@@ -5,7 +5,7 @@
   "clics": 0,
   "impressions": 7,
   "ctr": 0,
-  "position": 87.3
+  "position": 87
  },
  {
   "requete": "business to business podcast",
@@ -24,28 +24,12 @@
   "position": 69
  },
  {
-  "requete": "b2b marketing in apac",
-  "page": "https://listenly.org/podcast-btb/apac-s-b2b-growth-podcast-podcast.html",
-  "clics": 0,
-  "impressions": 2,
-  "ctr": 0,
-  "position": 86.5
- },
- {
   "requete": "staffing mastery",
   "page": "https://listenly.org/podcast-btb/secrets-of-staffing-success-podcast.html",
   "clics": 0,
   "impressions": 2,
   "ctr": 0,
   "position": 72
- },
- {
-  "requete": "we study billionaires podcast",
-  "page": "https://listenly.org/podcast-btb/the-investor-s-podcast-we-study-billiona-podcast.html",
-  "clics": 0,
-  "impressions": 2,
-  "ctr": 0,
-  "position": 68
  },
  {
   "requete": "apac b2b agency",
@@ -88,12 +72,12 @@
   "position": 25
  },
  {
-  "requete": "medtech commercialization podcast",
-  "page": "https://listenly.org/podcast-btb/medtech-business-academy-podcast.html",
+  "requete": "how to be a game warden",
+  "page": "https://listenly.org/podcast-btb/m/southeast-texas-works/how-to-become-a-texas-game-warden",
   "clics": 0,
   "impressions": 1,
   "ctr": 0,
-  "position": 75
+  "position": 99
  },
  {
   "requete": "new york times daily podcast",
@@ -134,5 +118,13 @@
   "impressions": 1,
   "ctr": 0,
   "position": 92
+ },
+ {
+  "requete": "we study billionaires podcast",
+  "page": "https://listenly.org/podcast-btb/the-investor-s-podcast-we-study-billiona-podcast.html",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 66
  }
 ]

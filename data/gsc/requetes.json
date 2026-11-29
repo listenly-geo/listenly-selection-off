@@ -49,6 +49,13 @@
   "position": 68.2
  },
  {
+  "requete": "commercial real estate podcast",
+  "clics": 0,
+  "impressions": 22,
+  "ctr": 0,
+  "position": 71.5
+ },
+ {
   "requete": "fast money podcast",
   "clics": 0,
   "impressions": 22,
@@ -61,13 +68,6 @@
   "impressions": 21,
   "ctr": 0,
   "position": 19.2
- },
- {
-  "requete": "commercial real estate podcast",
-  "clics": 0,
-  "impressions": 21,
-  "ctr": 0,
-  "position": 71.5
  },
  {
   "requete": "ai in healthcare podcast",
@@ -1734,6 +1734,13 @@
   "impressions": 1,
   "ctr": 0,
   "position": 7
+ },
+ {
+  "requete": "how to be a game warden",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 99
  },
  {
   "requete": "ideal room temperature for toddler",

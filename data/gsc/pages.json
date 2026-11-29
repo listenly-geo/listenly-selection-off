@@ -135,9 +135,9 @@
  {
   "page": "https://listenly.org/podcast-btb/commercial-real-estate-investment-confer-podcast.html",
   "clics": 0,
-  "impressions": 27,
+  "impressions": 28,
   "ctr": 0,
-  "position": 42.6
+  "position": 43.6
  },
  {
   "page": "https://listenly.org/podcast-btb/the-dsr-network-podcast.html",
@@ -315,6 +315,13 @@
   "position": 7.6
  },
  {
+  "page": "https://listenly.org/podcast/show/the-strategy-and-leadership-podcast-with-anthony-c-taylor",
+  "clics": 0,
+  "impressions": 16,
+  "ctr": 0,
+  "position": 8.3
+ },
+ {
   "page": "https://listenly.org/podcast-btb/the-bid-an-investing-podcast-from-blackr-podcast.html",
   "clics": 0,
   "impressions": 15,
@@ -341,13 +348,6 @@
   "impressions": 15,
   "ctr": 0,
   "position": 6.9
- },
- {
-  "page": "https://listenly.org/podcast/show/the-strategy-and-leadership-podcast-with-anthony-c-taylor",
-  "clics": 0,
-  "impressions": 15,
-  "ctr": 0,
-  "position": 8.7
  },
  {
   "page": "https://listenly.org/podcast/show/commercial-real-estate-investment-conference-podcast-creic",
@@ -509,6 +509,13 @@
   "impressions": 11,
   "ctr": 0,
   "position": 13.3
+ },
+ {
+  "page": "https://listenly.org/podcast-btb/le-si%C3%A8ge-podcast.html",
+  "clics": 1,
+  "impressions": 10,
+  "ctr": 0.1,
+  "position": 5.6
  },
  {
   "page": "https://listenly.org/podcast/show/inside-the-strategy-room",
@@ -805,13 +812,6 @@
   "position": 2.7
  },
  {
-  "page": "https://listenly.org/podcast-btb/le-si%C3%A8ge-podcast.html",
-  "clics": 1,
-  "impressions": 7,
-  "ctr": 0.1429,
-  "position": 3.7
- },
- {
   "page": "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/44c78a1f0b",
   "clics": 1,
   "impressions": 7,
@@ -922,6 +922,13 @@
   "impressions": 7,
   "ctr": 0,
   "position": 6
+ },
+ {
+  "page": "https://listenly.org/podcast/show/global-medical-device-podcast-powered-by-greenlight-guru",
+  "clics": 0,
+  "impressions": 7,
+  "ctr": 0,
+  "position": 12
  },
  {
   "page": "https://listenly.org/podcast/show/payments-beats",
@@ -1083,13 +1090,6 @@
   "impressions": 6,
   "ctr": 0,
   "position": 12.7
- },
- {
-  "page": "https://listenly.org/podcast/show/global-medical-device-podcast-powered-by-greenlight-guru",
-  "clics": 0,
-  "impressions": 6,
-  "ctr": 0,
-  "position": 12.5
  },
  {
   "page": "https://listenly.org/podcast/show/gtm-live",
@@ -1456,6 +1456,13 @@
   "position": 24.8
  },
  {
+  "page": "https://listenly.org/podcast-btb/the-founders-podcast-by-bullstrap-podcast.html",
+  "clics": 0,
+  "impressions": 4,
+  "ctr": 0,
+  "position": 6
+ },
+ {
   "page": "https://listenly.org/podcast-btb/the-freeing-energy-podcast-podcast.html",
   "clics": 0,
   "impressions": 4,
@@ -1720,13 +1727,6 @@
   "impressions": 3,
   "ctr": 0,
   "position": 7.7
- },
- {
-  "page": "https://listenly.org/podcast-btb/the-founders-podcast-by-bullstrap-podcast.html",
-  "clics": 0,
-  "impressions": 3,
-  "ctr": 0,
-  "position": 6.7
  },
  {
   "page": "https://listenly.org/podcast-btb/the-goal-digger-podcast-top-business-and-podcast.html",
@@ -2604,6 +2604,13 @@
   "position": 4
  },
  {
+  "page": "https://listenly.org/podcast-btb/commercially-speaking-podcast-commercial-podcast.html",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 9
+ },
+ {
   "page": "https://listenly.org/podcast-btb/counting-on-calibre-podcast.html",
   "clics": 0,
   "impressions": 1,
@@ -2812,6 +2819,13 @@
   "impressions": 1,
   "ctr": 0,
   "position": 7
+ },
+ {
+  "page": "https://listenly.org/podcast-btb/m/southeast-texas-works/how-to-become-a-texas-game-warden",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 99
  },
  {
   "page": "https://listenly.org/podcast-btb/m/the-angel-next-door/24f20ba97b",
