@@ -1,5 +1,5 @@
 {
- "date": "2026-11-28",
+ "date": "2026-11-29",
  "mode": "liste a traiter dans Claude + Chrome (demande d'indexation manuelle, validation par page)",
  "repartition": {
   "connu": 0,
@@ -11,48 +11,8 @@
  "a_rendre_indexables": 0,
  "urls": [
   {
-   "url": "https://listenly.org/podcast-btb/m/commercially-speaking-podcast-commercial/why-do-advisors-shun-alternatives",
-   "titre": "Why do advisors shun alternatives? | Commercially Speaking",
-   "score_qualite": 82,
-   "source": "mot_cle",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/empowering-industry-podcast-a-production/how-do-professional-networks-solve-logistics",
-   "titre": "How do professional networks solve logistics? | Listenly",
-   "score_qualite": 82,
-   "source": "mot_cle",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/ordinary-to-badass/do-job-labels-limit-career-growth",
-   "titre": "Do job labels limit career growth? | Ordinary To Badass",
-   "score_qualite": 82,
-   "source": "mot_cle",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/rock-your-money-rock-your-life/what-budget-gets-you-from-debt-to-wealth",
-   "titre": "What budget gets you from debt to wealth? | Rock Money",
-   "score_qualite": 82,
-   "source": "mot_cle",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/austin-tech-connect-the-podcast-for-the/why-is-strategy-hard-for-founders",
-   "titre": "Why is strategy hard for founders? | Austin Tech Connect",
+   "url": "https://listenly.org/podcast-btb/m/fort-worth-property-management-podcast/d1eb271d53",
+   "titre": "Which pricing tactics suit fall vs summer? | Fort Worth PM",
    "score_qualite": 80,
    "source": "mot_cle",
    "http": 200,
@@ -61,8 +21,8 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/better-business-better-life/4310c112d9",
-   "titre": "How to handle top performers who break values? | BBBL",
+   "url": "https://listenly.org/podcast-btb/m/gabfocus-self-storage-podcast/30d689be0d",
+   "titre": "Does a crossed-out price lift perceived value? | Gabfocus",
    "score_qualite": 80,
    "source": "mot_cle",
    "http": 200,
@@ -71,8 +31,8 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/building-pa-podcast/why-choose-construction-management",
-   "titre": "Why choose construction management? | Building PA Podcast",
+   "url": "https://listenly.org/podcast-btb/m/gabfocus-self-storage-podcast/826ef4c6bf",
+   "titre": "How does occupancy shape self-storage pricing? | Gabfocus",
    "score_qualite": 80,
    "source": "mot_cle",
    "http": 200,
@@ -81,8 +41,8 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/building-up-your-business/6767fd4dea",
-   "titre": "Why miss vendor cost savings? | BUILDING UP your business",
+   "url": "https://listenly.org/podcast-btb/m/leaders-of-b2b-podcast-interviews-on-bus/1825ad83c2",
+   "titre": "What are the levers of fit for startups? | Leaders of B2B",
    "score_qualite": 80,
    "source": "mot_cle",
    "http": 200,
@@ -91,8 +51,8 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/do-business-do-life-the-financial-adviso/a24a59801a",
-   "titre": "Why should advisors avoid leading with products? | DBDL",
+   "url": "https://listenly.org/podcast-btb/m/leaders-of-b2b-podcast-interviews-on-bus/6022116d0e",
+   "titre": "Do sales quotas clash with buying cycles? | Leaders of B2B",
    "score_qualite": 80,
    "source": "mot_cle",
    "http": 200,
@@ -101,8 +61,48 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/executive-edge-podcast/a3790cb60c",
-   "titre": "How is supply risk spotted early? | Executive Edge Podcast",
+   "url": "https://listenly.org/podcast-btb/m/sunny-s-silver-linings/951f050cb1",
+   "titre": "Why does AI security pay MSPs? | Sunny's Silver Linings",
+   "score_qualite": 80,
+   "source": "mot_cle",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/the-dynamo-show-a-dynamo-ventures-podcas/ff1185a05e",
+   "titre": "What cooling issues hit AI decommissioning? | Dynamo Show",
+   "score_qualite": 80,
+   "source": "mot_cle",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/the-gym-lords-podcast/6e4316e673",
+   "titre": "How to price a New Year challenge? | The Gym Lords Podcast",
+   "score_qualite": 80,
+   "source": "mot_cle",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/the-kansas-city-market-pulse/how-does-leverage-affect-year-one-cash-flow",
+   "titre": "How does leverage affect year-one cash flow? | Listenly",
+   "score_qualite": 80,
+   "source": "mot_cle",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/the-trimetric-roadmap-podcast-with-scott/how-does-borrowed-money-create-economic-value",
+   "titre": "How does borrowed money create economic value? | Listenly",
    "score_qualite": 80,
    "source": "mot_cle",
    "http": 200,

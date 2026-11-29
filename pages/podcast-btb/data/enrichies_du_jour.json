@@ -1,8 +1,6 @@
 {
- "date": "2026-11-28",
- "cles": [
-  "black-women-s-health/e6f3e09272"
- ],
+ "date": "2026-11-29",
+ "cles": [],
  "rapport": [
   {
    "groupe": "connu",
@@ -42,8 +40,8 @@
   },
   {
    "groupe": "connu",
-   "cle": "masters-of-scale/a989439e86",
-   "question": "Why did Chase Bank block Meta's Muse agent specifically?",
+   "cle": "date-line-nbc/447c70e748",
+   "question": "Why did Larry Miliete purchase spells from an online spellcaster according to prosecution testimony?",
    "resultat": "transcription insuffisante"
   },
   {
@@ -84,9 +82,9 @@
   },
   {
    "groupe": "mot_cle",
-   "cle": "black-women-s-health/e6f3e09272",
-   "question": "What women's health services does Midwest Express provide?",
-   "resultat": "ok"
+   "cle": "mindful-momentum-leadership-podcast/b31a2f2426",
+   "question": "How did Ron Stotts develop his approach to leadership after his experience in the Marine Corps at age 19?",
+   "resultat": "transcription insuffisante"
   }
  ]
 }
