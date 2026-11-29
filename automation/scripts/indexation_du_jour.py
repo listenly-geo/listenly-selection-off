@@ -316,6 +316,8 @@ def archiver_liste_precedente():
         fp = f"{PAGES}/data/index_requests.json"
         req = json.load(open(fp, encoding="utf-8"))
         e = req.get(jour)
+        if isinstance(e, dict) and e.get("urls_demandees"):
+            return   # 29/11/2026 : journee deja enregistree (vague partielle, quota) : on n'ajoute pas les fiches non demandees
         if not isinstance(e, dict):
             e = {"urls_demandees": [], "urls_en_attente": [], "deja_indexees": [], "essai": "", "resultat": ""}
         deja = set(e.get("urls_demandees", []))
