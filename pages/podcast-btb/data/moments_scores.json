@@ -84127,16 +84127,16 @@
 "credibilite": 15,
 "forme": 5,
 "maillage": 10,
-"richesse": 11,
-"sujet": 15
+"richesse": 15,
+"sujet": 25
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "Mindful Momentum: Leadership Podcast",
 "podcast": "mindful-momentum-leadership-podcast",
 "question": "How did Ron Stotts develop his approach to leadership after his experience in the Marine Corps at age 19?",
-"score": 56,
-"score_final": 45,
+"score": 70,
+"score_final": 56,
 "t": 1514
 },
 "mindful-momentum-leadership-podcast/d6f2b584c6": {

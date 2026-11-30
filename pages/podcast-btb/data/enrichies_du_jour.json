@@ -1,17 +1,13 @@
 {
- "date": "2026-11-29",
- "cles": [],
+ "date": "2026-11-30",
+ "cles": [
+  "mindful-momentum-leadership-podcast/b31a2f2426"
+ ],
  "rapport": [
   {
    "groupe": "connu",
    "cle": "the-diary-of-a-ceo-with-steven-bartlett/c1568118e2",
    "question": "What is Daniel Ek's current philosophy on company culture, and how has his perspective evolved since founding Spotify?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "guy-kawasaki-s-remarkable-people/6150c7b187",
-   "question": "What does the seesaw metaphor mean in Sonja Lyubomirsky's framework for feeling loved?",
    "resultat": "transcription insuffisante"
   },
   {
@@ -22,14 +18,20 @@
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/c790a2fa36",
-   "question": "What specific policy priorities will Governor-Elect Keisha Lance Bottoms pursue in her first days in office in Georgia?",
+   "cle": "guy-kawasaki-s-remarkable-people/6150c7b187",
+   "question": "What does the seesaw metaphor mean in Sonja Lyubomirsky's framework for feeling loved?",
    "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "the-bob-lefsetz-podcast/e6810db1d5",
    "question": "When did Val Garay leave Stanford School of Medicine to pursue music?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/c790a2fa36",
+   "question": "What specific policy priorities will Governor-Elect Keisha Lance Bottoms pursue in her first days in office in Georgia?",
    "resultat": "transcription insuffisante"
   },
   {
@@ -84,7 +86,7 @@
    "groupe": "mot_cle",
    "cle": "mindful-momentum-leadership-podcast/b31a2f2426",
    "question": "How did Ron Stotts develop his approach to leadership after his experience in the Marine Corps at age 19?",
-   "resultat": "transcription insuffisante"
+   "resultat": "ok"
   }
  ]
 }

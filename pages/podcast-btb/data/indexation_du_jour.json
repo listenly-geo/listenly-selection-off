@@ -1,5 +1,5 @@
 {
- "date": "2026-11-29",
+ "date": "2026-11-30",
  "mode": "liste a traiter dans Claude + Chrome (demande d'indexation manuelle, validation par page)",
  "repartition": {
   "connu": 0,
@@ -11,8 +11,8 @@
  "a_rendre_indexables": 0,
  "urls": [
   {
-   "url": "https://listenly.org/podcast-btb/m/fort-worth-property-management-podcast/d1eb271d53",
-   "titre": "Which pricing tactics suit fall vs summer? | Fort Worth PM",
+   "url": "https://listenly.org/podcast-btb/m/what-the-frac-your-fractional-executives/how-should-leaders-navigate-ai-adoption",
+   "titre": "How should leaders navigate AI adoption? | Listenly",
    "score_qualite": 80,
    "source": "mot_cle",
    "http": 200,
@@ -21,8 +21,8 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/gabfocus-self-storage-podcast/30d689be0d",
-   "titre": "Does a crossed-out price lift perceived value? | Gabfocus",
+   "url": "https://listenly.org/podcast-btb/m/winsday/how-to-use-demographics-in-local-marketing",
+   "titre": "How to use demographics in local marketing? | Listenly",
    "score_qualite": 80,
    "source": "mot_cle",
    "http": 200,
@@ -31,9 +31,9 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/gabfocus-self-storage-podcast/826ef4c6bf",
-   "titre": "How does occupancy shape self-storage pricing? | Gabfocus",
-   "score_qualite": 80,
+   "url": "https://listenly.org/podcast-btb/m/ai-a16z/when-did-open-source-ai-become-critical",
+   "titre": "When did open source AI become critical? | Listenly",
+   "score_qualite": 78,
    "source": "mot_cle",
    "http": 200,
    "existante": true,
@@ -41,9 +41,9 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/leaders-of-b2b-podcast-interviews-on-bus/1825ad83c2",
-   "titre": "What are the levers of fit for startups? | Leaders of B2B",
-   "score_qualite": 80,
+   "url": "https://listenly.org/podcast-btb/m/beyond-the-plan/40bafffa4b",
+   "titre": "How did governance blur into policing? | Beyond The Plan",
+   "score_qualite": 78,
    "source": "mot_cle",
    "http": 200,
    "existante": true,
@@ -51,9 +51,9 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/leaders-of-b2b-podcast-interviews-on-bus/6022116d0e",
-   "titre": "Do sales quotas clash with buying cycles? | Leaders of B2B",
-   "score_qualite": 80,
+   "url": "https://listenly.org/podcast-btb/m/ai-marketing-transformation/ecd513dafa",
+   "titre": "ANA AI certificates for marketers? | Listenly",
+   "score_qualite": 77,
    "source": "mot_cle",
    "http": 200,
    "existante": true,
@@ -61,9 +61,9 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/sunny-s-silver-linings/951f050cb1",
-   "titre": "Why does AI security pay MSPs? | Sunny's Silver Linings",
-   "score_qualite": 80,
+   "url": "https://listenly.org/podcast-btb/m/forum-focus/what-payment-terms-hurt-construction-most",
+   "titre": "What payment terms hurt construction most? | Forum Focus",
+   "score_qualite": 75,
    "source": "mot_cle",
    "http": 200,
    "existante": true,
@@ -71,9 +71,9 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/the-dynamo-show-a-dynamo-ventures-podcas/ff1185a05e",
-   "titre": "What cooling issues hit AI decommissioning? | Dynamo Show",
-   "score_qualite": 80,
+   "url": "https://listenly.org/podcast-btb/m/executive-wins-podcast/e84d903cbc",
+   "titre": "How will AI change leadership? | Executive Wins Podcast",
+   "score_qualite": 74,
    "source": "mot_cle",
    "http": 200,
    "existante": true,
@@ -81,9 +81,9 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/the-gym-lords-podcast/6e4316e673",
-   "titre": "How to price a New Year challenge? | The Gym Lords Podcast",
-   "score_qualite": 80,
+   "url": "https://listenly.org/podcast-btb/m/glazing-insider/6685be8d15",
+   "titre": "Can social value differentiate windows? | Glazing Insider",
+   "score_qualite": 74,
    "source": "mot_cle",
    "http": 200,
    "existante": true,
@@ -91,9 +91,9 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/the-kansas-city-market-pulse/how-does-leverage-affect-year-one-cash-flow",
-   "titre": "How does leverage affect year-one cash flow? | Listenly",
-   "score_qualite": 80,
+   "url": "https://listenly.org/podcast-btb/m/expert-insights/how-is-ai-changing-mortgage-marketing-teams",
+   "titre": "How is AI changing mortgage marketing teams? | Listenly",
+   "score_qualite": 73,
    "source": "mot_cle",
    "http": 200,
    "existante": true,
@@ -101,9 +101,9 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/the-trimetric-roadmap-podcast-with-scott/how-does-borrowed-money-create-economic-value",
-   "titre": "How does borrowed money create economic value? | Listenly",
-   "score_qualite": 80,
+   "url": "https://listenly.org/podcast-btb/m/beyond-luxury/e0a903f611",
+   "titre": "Can taste be built without much money? | Beyond Luxury",
+   "score_qualite": 66,
    "source": "mot_cle",
    "http": 200,
    "existante": true,
@@ -121,6 +121,11 @@
    "cle": "billion-dollar-backstory/c1e329b50c",
    "titre": "Relationship roles equal PMs? | Billion Dollar Backstory",
    "raison": "titre trop court ou trop vague pour une recherche"
+  },
+  {
+   "cle": "voice-is/2e94c005f3",
+   "titre": "What is the Supreme Court shadow docket? | Listenly",
+   "raison": "le titre parle d'un autre sujet que la question (Supreme, Court)"
   }
  ]
 }
