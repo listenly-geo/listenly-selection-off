@@ -67,7 +67,7 @@
   "derniere_exploration": "2026-10-17T14:19:35Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/2edf3461b2",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-11-28"
+  "controle": "2026-11-30"
  },
  "the-rest-is-history/32f58f000f": {
   "page": "https://listenly.org/podcast-btb/m/the-rest-is-history/32f58f000f",
@@ -967,7 +967,7 @@
   "derniere_exploration": "2026-11-04T08:50:24Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/young-and-profiting-with-hala-taha-entrepreneurship/f1eb6f3bb5",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-11-28"
+  "controle": "2026-11-30"
  },
  "young-and-profiting-with-hala-taha-entrepreneurship/c96dd7a467": {
   "page": "https://listenly.org/podcast-btb/m/young-and-profiting-with-hala-taha-entrepreneurship/c96dd7a467",
@@ -1047,7 +1047,7 @@
   "derniere_exploration": "2026-11-02T09:56:15Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/the-angel-next-door/ccecaf4d22",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-11-28"
+  "controle": "2026-11-30"
  },
  "freakonomics-radio/85bb20e157": {
   "page": "https://listenly.org/podcast-btb/m/freakonomics-radio/85bb20e157",
@@ -1087,7 +1087,7 @@
   "derniere_exploration": "2026-10-16T05:56:59Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/acq2-by-acquired/0e531f7012",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-11-28"
+  "controle": "2026-11-30"
  },
  "b2b-vault-the-biz-to-biz-podcast/083b1cebc1": {
   "page": "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/083b1cebc1",
@@ -1247,7 +1247,7 @@
   "derniere_exploration": "2026-11-04T08:52:52Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/the-diary-of-a-ceo-with-steven-bartlett/e93adcd000",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-11-28"
+  "controle": "2026-11-30"
  },
  "3-take-away/2722ffc999": {
   "page": "https://listenly.org/podcast-btb/m/3-take-away/2722ffc999",
@@ -1267,7 +1267,7 @@
   "derniere_exploration": "2026-11-08T14:16:26Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/the-mel-robbins-podcast/aa79a8d648",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-11-28"
+  "controle": "2026-11-30"
  },
  "the-diary-of-a-ceo-with-steven-bartlett/47dc6c9f7d": {
   "page": "https://listenly.org/podcast-btb/m/the-diary-of-a-ceo-with-steven-bartlett/47dc6c9f7d",
@@ -1407,7 +1407,7 @@
   "derniere_exploration": "2026-11-10T06:57:23Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/the-mel-robbins-podcast/b93c97d66b",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-11-28"
+  "controle": "2026-11-30"
  },
  "the-tim-ferriss-show/9c76b848ca": {
   "page": "https://listenly.org/podcast-btb/m/the-tim-ferriss-show/9c76b848ca",
@@ -1557,7 +1557,7 @@
   "derniere_exploration": "2026-11-12T14:06:12Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/the-bob-lefsetz-podcast/6892ad417f",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-11-28"
+  "controle": "2026-11-30"
  },
  "this-american-life/445346ea4a": {
   "page": "https://listenly.org/podcast-btb/m/this-american-life/445346ea4a",
@@ -1667,7 +1667,7 @@
   "derniere_exploration": "2026-11-13T11:16:59Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/d4c7bd64eb",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-11-28"
+  "controle": "2026-11-30"
  },
  "wait-wait-dont-tell-me/ba071d9aa4": {
   "page": "https://listenly.org/podcast-btb/m/wait-wait-dont-tell-me/ba071d9aa4",
@@ -1687,17 +1687,17 @@
   "derniere_exploration": "2026-11-12T14:06:11Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/the-mel-robbins-podcast/e86eb12ca4",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-11-28"
+  "controle": "2026-11-30"
  },
  "annex-wealth-management-show/c49b3fb793": {
   "page": "https://listenly.org/podcast-btb/m/annex-wealth-management-show/c49b3fb793",
-  "etat": "indexee",
-  "couverture": "Submitted and indexed",
-  "verdict": "PASS",
+  "etat": "explorée_non_indexee",
+  "couverture": "Crawled - currently not indexed",
+  "verdict": "NEUTRAL",
   "derniere_exploration": "2026-11-14T10:45:28Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/annex-wealth-management-show/c49b3fb793",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-11-28"
+  "controle": "2026-11-30"
  },
  "young-and-profiting-with-hala-taha-entrepreneurship/3d1db310f9": {
   "page": "https://listenly.org/podcast-btb/m/young-and-profiting-with-hala-taha-entrepreneurship/3d1db310f9",
@@ -1827,7 +1827,7 @@
   "derniere_exploration": "2026-11-16T16:40:50Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/beyond-luxury/c27f0614f9",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-11-28"
+  "controle": "2026-11-30"
  },
  "lcr-media-podcast/16c4357b24": {
   "page": "https://listenly.org/podcast-btb/m/lcr-media-podcast/16c4357b24",
@@ -1957,7 +1957,7 @@
   "derniere_exploration": "2026-10-24T16:24:28Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/the-diary-of-a-ceo-with-steven-bartlett/40c3eee48b",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-11-28"
+  "controle": "2026-11-30"
  },
  "young-and-profiting-with-hala-taha-entrepreneurship/a32aea6aba": {
   "page": "https://listenly.org/podcast-btb/m/young-and-profiting-with-hala-taha-entrepreneurship/a32aea6aba",
@@ -2067,7 +2067,7 @@
   "derniere_exploration": "2026-11-17T17:52:03Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/the-diary-of-a-ceo-with-steven-bartlett/9ed9bf7833",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-11-28"
+  "controle": "2026-11-30"
  },
  "freakonomics-radio/0105efef43": {
   "page": "https://listenly.org/podcast-btb/m/freakonomics-radio/0105efef43",
@@ -2367,7 +2367,7 @@
   "derniere_exploration": "2026-11-22T13:46:57Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/the-vurge/what-is-rural-health-digital-transformation",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-11-28"
+  "controle": "2026-11-30"
  },
  "construction-genius-construction-leaders/951fb6fa0d": {
   "page": "https://listenly.org/podcast-btb/m/construction-genius-construction-leaders/critical-problem-areas-in-construction",
@@ -2477,7 +2477,7 @@
   "derniere_exploration": "2026-11-21T07:38:40Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/f500a01525",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-11-28"
+  "controle": "2026-11-30"
  },
  "start-small-think-big-a-podcast-and-news/8804ff5600": {
   "page": "https://listenly.org/podcast-btb/m/start-small-think-big-a-podcast-and-news/why-does-ai-need-human-judgment-for-code",
@@ -2807,7 +2807,7 @@
   "derniere_exploration": "2026-11-27T11:06:10Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/the-entrepreneurial-strategy-series/3f1027a4ca",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-11-28"
+  "controle": "2026-11-30"
  },
  "extropy-on-air-finance-transformation-ap/3bd756b678": {
   "page": "https://listenly.org/podcast-btb/m/extropy-on-air-finance-transformation-ap/3bd756b678",
@@ -2907,7 +2907,7 @@
   "derniere_exploration": "2026-11-28T10:34:08Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/empowering-industry-podcast-a-production/how-do-professional-networks-solve-logistics",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-11-28"
+  "controle": "2026-11-30"
  },
  "building-up-your-business/6767fd4dea": {
   "page": "https://listenly.org/podcast-btb/m/building-up-your-business/6767fd4dea",
@@ -2917,7 +2917,7 @@
   "derniere_exploration": "2026-11-28T10:40:08Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/building-up-your-business/6767fd4dea",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-11-28"
+  "controle": "2026-11-30"
  },
  "better-business-better-life/4310c112d9": {
   "page": "https://listenly.org/podcast-btb/m/better-business-better-life/4310c112d9",
@@ -2957,7 +2957,7 @@
   "derniere_exploration": "2026-11-28T10:36:08Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/rock-your-money-rock-your-life/what-budget-gets-you-from-debt-to-wealth",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-11-28"
+  "controle": "2026-11-30"
  },
  "austin-tech-connect-the-podcast-for-the/ceef4f6a53": {
   "page": "https://listenly.org/podcast-btb/m/austin-tech-connect-the-podcast-for-the/why-is-strategy-hard-for-founders",
@@ -2967,7 +2967,7 @@
   "derniere_exploration": "2026-11-28T10:38:08Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/austin-tech-connect-the-podcast-for-the/why-is-strategy-hard-for-founders",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-11-28"
+  "controle": "2026-11-30"
  },
  "fort-worth-property-management-podcast/d1eb271d53": {
   "page": "https://listenly.org/podcast-btb/m/fort-worth-property-management-podcast/d1eb271d53",
