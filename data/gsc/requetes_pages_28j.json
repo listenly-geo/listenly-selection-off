@@ -56,14 +56,6 @@
   "position": 63.2
  },
  {
-  "requete": "site:linkedin.com/in -inurl:dir -inurl:pub (\"managing partner\") (\"power\") (\"b2b consulting\")",
-  "page": "https://listenly.org/podcast-btb/b2b-synergy-the-power-partners-usa-podca-podcast.html",
-  "clics": 0,
-  "impressions": 4,
-  "ctr": 0,
-  "position": 9
- },
- {
   "requete": "business to business podcast",
   "page": "https://listenly.org/podcast-btb/the-business-development-podcast-podcast.html",
   "clics": 0,
@@ -112,12 +104,12 @@
   "position": 86.5
  },
  {
-  "requete": "marketing millennials",
-  "page": "https://listenly.org/podcast-btb/the-marketing-millennials-podcast.html",
+  "requete": "ey women in utilities",
+  "page": "https://listenly.org/podcast-btb/women-in-utilities-podcast.html",
   "clics": 0,
   "impressions": 2,
   "ctr": 0,
-  "position": 93
+  "position": 24
  },
  {
   "requete": "medtech commercialization podcast",
@@ -256,20 +248,12 @@
   "position": 82
  },
  {
-  "requete": "ey women in utilities",
-  "page": "https://listenly.org/podcast-btb/women-in-utilities-podcast.html",
+  "requete": "executive connect",
+  "page": "https://listenly.org/podcast-btb/the-executive-connect-podcast-podcast.html",
   "clics": 0,
   "impressions": 1,
   "ctr": 0,
-  "position": 25
- },
- {
-  "requete": "founder friendly funding",
-  "page": "https://listenly.org/podcast-btb/founder-friendly-venture-capital-startup-podcast.html",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 75
+  "position": 98
  },
  {
   "requete": "founder friendly venture capital",
@@ -286,6 +270,22 @@
   "impressions": 1,
   "ctr": 0,
   "position": 99
+ },
+ {
+  "requete": "investors podcast",
+  "page": "https://listenly.org/podcast-btb/the-investor-s-podcast-we-study-billiona-podcast.html",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 69
+ },
+ {
+  "requete": "janet mcnamara diagnosis",
+  "page": "https://listenly.org/podcast-btb/m/this-american-life/babdc7b374",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 53
  },
  {
   "requete": "jordi hays wikipedia",
@@ -368,6 +368,14 @@
   "position": 93
  },
  {
+  "requete": "robot industry",
+  "page": "https://listenly.org/podcast-btb/the-robot-industry-podcast-podcast.html",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 72
+ },
+ {
   "requete": "rtm engineering bowen",
   "page": "https://listenly.org/podcast-btb/beyond-engineering-podcast.html",
   "clics": 0,
@@ -390,6 +398,14 @@
   "impressions": 1,
   "ctr": 0,
   "position": 63
+ },
+ {
+  "requete": "the daily new york times podcast",
+  "page": "https://listenly.org/podcast-btb/the-daily-podcast-podcast.html",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 74
  },
  {
   "requete": "the daily nyt",

@@ -315,6 +315,20 @@
   "position": 12.7
  },
  {
+  "requete": "executive connect",
+  "clics": 0,
+  "impressions": 6,
+  "ctr": 0,
+  "position": 42.5
+ },
+ {
+  "requete": "ey women in utilities",
+  "clics": 0,
+  "impressions": 6,
+  "ctr": 0,
+  "position": 17.5
+ },
+ {
   "requete": "leaders on purpose",
   "clics": 0,
   "impressions": 6,
@@ -404,20 +418,6 @@
   "impressions": 5,
   "ctr": 0,
   "position": 5.8
- },
- {
-  "requete": "executive connect",
-  "clics": 0,
-  "impressions": 5,
-  "ctr": 0,
-  "position": 31.4
- },
- {
-  "requete": "ey women in utilities",
-  "clics": 0,
-  "impressions": 5,
-  "ctr": 0,
-  "position": 16.4
  },
  {
   "requete": "founder friendly venture capital",
@@ -544,6 +544,13 @@
   "impressions": 4,
   "ctr": 0,
   "position": 10.2
+ },
+ {
+  "requete": "janet mcnamara diagnosis",
+  "clics": 0,
+  "impressions": 4,
+  "ctr": 0,
+  "position": 20.2
  },
  {
   "requete": "janssoone",
@@ -721,13 +728,6 @@
   "position": 10
  },
  {
-  "requete": "janet mcnamara diagnosis",
-  "clics": 0,
-  "impressions": 3,
-  "ctr": 0,
-  "position": 9.3
- },
- {
   "requete": "janet mcnamara this american life",
   "clics": 0,
   "impressions": 3,
@@ -775,6 +775,13 @@
   "impressions": 3,
   "ctr": 0,
   "position": 10.7
+ },
+ {
+  "requete": "robot industry",
+  "clics": 0,
+  "impressions": 3,
+  "ctr": 0,
+  "position": 37.3
  },
  {
   "requete": "tbpm",
@@ -1104,13 +1111,6 @@
   "impressions": 2,
   "ctr": 0,
   "position": 7.5
- },
- {
-  "requete": "robot industry",
-  "clics": 0,
-  "impressions": 2,
-  "ctr": 0,
-  "position": 20
  },
  {
   "requete": "sales vs supply chain will therapy help",
@@ -1799,6 +1799,13 @@
   "position": 11
  },
  {
+  "requete": "investors podcast",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 69
+ },
+ {
   "requete": "iot for all",
   "clics": 0,
   "impressions": 1,
@@ -2301,6 +2308,13 @@
   "impressions": 1,
   "ctr": 0,
   "position": 44
+ },
+ {
+  "requete": "the daily new york times podcast",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 74
  },
  {
   "requete": "the daily nyt",
