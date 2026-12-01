@@ -183,8 +183,46 @@ def titre_pour(slug, mid, titres):
     except Exception:
         return None
     if t["tronque"] or t["alerte_longueur"]:
-        return None   # question a reecrire : on passe a la suivante
+        # 01/12/2026 (Etienne : « rends-le plus flexible ») : 632 fiches sur 645 avaient une question trop longue
+        # et etaient ecartees faute de titre. Claude Haiku reformule alors la question en titre court (meme regle
+        # que enrichir_du_jour.titre_court) ; le titre passe ensuite les memes controles (coherence, sens, GSC).
+        return titre_reecrit(q, name)
     return t["titre"]
+
+
+_LLM_APPELS = [0]
+LLM_MAX_PAR_RUN = 80   # garde-fou de cout : ~1 appel Haiku par fiche essayee
+
+
+def titre_reecrit(question, podcast):
+    """Titre court en question (<= 58 caracteres avec ' | Listenly'), reformule par Claude. None si impossible."""
+    cle = os.environ.get("ANTHROPIC_API_KEY")
+    if not cle or _LLM_APPELS[0] >= LLM_MAX_PAR_RUN:
+        return None
+    suffix = " | Listenly"
+    room = 58 - len(suffix)
+    import urllib.request
+    for essai in range(2):
+        _LLM_APPELS[0] += 1
+        try:
+            body = json.dumps({"model": "claude-haiku-4-5-20251001", "max_tokens": 80, "messages": [{"role": "user", "content":
+                f"Rewrite this podcast question as a short natural Google search question in English, at most "
+                f"{room - 4 * essai} characters including the final question mark, keeping its meaning and its main "
+                f"keywords. Name the subject explicitly (no 'someone', no pronouns). No quotes, reply with the question "
+                f"only.\n\n{question}"}]}).encode()
+            req = urllib.request.Request("https://api.anthropic.com/v1/messages", data=body, method="POST", headers={
+                "x-api-key": cle, "anthropic-version": "2023-06-01", "content-type": "application/json"})
+            with urllib.request.urlopen(req, timeout=60) as r:
+                t = json.loads(r.read())["content"][0]["text"].strip(' "\n')
+        except Exception:
+            return None
+        t = _re.sub(r"\s+", " ", t)
+        if t and not t.endswith("?"):
+            t += "?"
+        t = t[:1].upper() + t[1:]
+        if len(t) > 12 and len(t + suffix) <= 58:
+            return t + suffix
+    return None
 
 
 import re as _re
