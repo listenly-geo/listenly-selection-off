@@ -1193,5 +1193,25 @@
   "essai": "",
   "resultat": "",
   "note": "Liste du jour archivee automatiquement"
+ },
+ "2026-12-01": {
+  "urls_demandees": [
+   "https://listenly.org/podcast-btb/m/what-the-frac-your-fractional-executives/how-should-leaders-navigate-ai-adoption",
+   "https://listenly.org/podcast-btb/m/winsday/how-to-use-demographics-in-local-marketing",
+   "https://listenly.org/podcast-btb/m/ai-a16z/when-did-open-source-ai-become-critical",
+   "https://listenly.org/podcast-btb/m/beyond-the-plan/40bafffa4b",
+   "https://listenly.org/podcast-btb/m/ai-marketing-transformation/ecd513dafa",
+   "https://listenly.org/podcast-btb/m/forum-focus/what-payment-terms-hurt-construction-most",
+   "https://listenly.org/podcast-btb/m/executive-wins-podcast/e84d903cbc",
+   "https://listenly.org/podcast-btb/m/glazing-insider/6685be8d15",
+   "https://listenly.org/podcast-btb/m/expert-insights/how-is-ai-changing-mortgage-marketing-teams",
+   "https://listenly.org/podcast-btb/m/beyond-luxury/e0a903f611"
+  ],
+  "urls_en_attente": [],
+  "deja_indexees": [],
+  "essai": "",
+  "resultat": "10 demandes acceptees (selection du 30/11)",
+  "date": "2026-12-01",
+  "note": "Vague du 01/12 a 9h40 : les 10 fiches de la liste du 30/11 (liste du 01/12 non indexable : noindex/404)"
  }
 }
