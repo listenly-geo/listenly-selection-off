@@ -1,19 +1,27 @@
 [
  {
+  "requete": "commercial real estate podcast",
+  "page": "https://listenly.org/podcast-btb/commercial-real-estate-investment-confer-podcast.html",
+  "clics": 0,
+  "impressions": 4,
+  "ctr": 0,
+  "position": 72.5
+ },
+ {
+  "requete": "utilities of the future",
+  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html",
+  "clics": 0,
+  "impressions": 4,
+  "ctr": 0,
+  "position": 96.5
+ },
+ {
   "requete": "business to business podcast",
   "page": "https://listenly.org/podcast-btb/the-business-development-podcast-podcast.html",
   "clics": 0,
   "impressions": 3,
   "ctr": 0,
   "position": 86.7
- },
- {
-  "requete": "commercial real estate podcast",
-  "page": "https://listenly.org/podcast-btb/commercial-real-estate-investment-confer-podcast.html",
-  "clics": 0,
-  "impressions": 3,
-  "ctr": 0,
-  "position": 73.7
  },
  {
   "requete": "apac b2b marketing",
@@ -54,14 +62,6 @@
   "impressions": 1,
   "ctr": 0,
   "position": 64
- },
- {
-  "requete": "commercial real estate podcasts",
-  "page": "https://listenly.org/podcast-btb/commercial-real-estate-investment-confer-podcast.html",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 97
  },
  {
   "requete": "daily podcast new york times",
@@ -158,6 +158,14 @@
   "impressions": 1,
   "ctr": 0,
   "position": 92
+ },
+ {
+  "requete": "the ny times daily",
+  "page": "https://listenly.org/podcast-btb/the-daily-podcast-podcast.html",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 59
  },
  {
   "requete": "we study billionaires podcast",

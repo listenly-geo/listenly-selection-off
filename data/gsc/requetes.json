@@ -42,18 +42,18 @@
   "position": 76.4
  },
  {
+  "requete": "commercial real estate podcast",
+  "clics": 0,
+  "impressions": 24,
+  "ctr": 0,
+  "position": 71.7
+ },
+ {
   "requete": "healthcare ai podcast",
   "clics": 0,
   "impressions": 24,
   "ctr": 0,
   "position": 68.2
- },
- {
-  "requete": "commercial real estate podcast",
-  "clics": 0,
-  "impressions": 22,
-  "ctr": 0,
-  "position": 71.5
  },
  {
   "requete": "fast money podcast",
@@ -621,6 +621,13 @@
   "impressions": 4,
   "ctr": 0,
   "position": 10
+ },
+ {
+  "requete": "utilities of the future",
+  "clics": 0,
+  "impressions": 4,
+  "ctr": 0,
+  "position": 96.5
  },
  {
   "requete": "women in power and utilities",
@@ -2395,6 +2402,13 @@
  },
  {
   "requete": "the new york times daily",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 59
+ },
+ {
+  "requete": "the ny times daily",
   "clics": 0,
   "impressions": 1,
   "ctr": 0,
