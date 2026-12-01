@@ -10427,16 +10427,16 @@
 "credibilite": 15,
 "forme": 30,
 "maillage": 10,
-"richesse": 6,
+"richesse": 20,
 "sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "Ayurveda and Women's Health: An Evolution To Your higHERself™ // A Harmony Inspired Health Podcast",
 "podcast": "ayurveda-and-women-s-health-an-evolution",
 "question": "What are the signs and symptoms of hypothalamic dysfunction?",
-"score": 76,
-"score_final": 61,
+"score": 90,
+"score_final": 72,
 "t": 762
 },
 "ayurveda-and-women-s-health-an-evolution/707377aa11": {

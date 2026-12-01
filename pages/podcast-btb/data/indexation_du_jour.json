@@ -1,114 +1,94 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-01",
  "mode": "liste a traiter dans Claude + Chrome (demande d'indexation manuelle, validation par page)",
  "repartition": {
   "connu": 0,
-  "mot_cle": 10
+  "mot_cle": 8
  },
  "selection": "note seule (volumes non a jour, Keyword Planner en echec)",
- "pretes": 10,
- "existantes": 10,
- "a_rendre_indexables": 0,
+ "pretes": 0,
+ "existantes": 6,
+ "a_rendre_indexables": 6,
  "urls": [
   {
-   "url": "https://listenly.org/podcast-btb/m/what-the-frac-your-fractional-executives/how-should-leaders-navigate-ai-adoption",
-   "titre": "How should leaders navigate AI adoption? | Listenly",
-   "score_qualite": 80,
+   "url": "https://listenly.org/podcast-btb/m/ayurveda-and-women-s-health-an-evolution/6329db13da",
+   "titre": "Hypothalamic dysfunction signs and symptoms? | Listenly",
+   "score_qualite": 72,
    "source": "mot_cle",
    "http": 200,
    "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
+   "noindex": true,
+   "pret_pour_demande": false
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/winsday/how-to-use-demographics-in-local-marketing",
-   "titre": "How to use demographics in local marketing? | Listenly",
-   "score_qualite": 80,
+   "url": "https://listenly.org/podcast-btb/m/engaging-marketeer/93d6acfaee",
+   "titre": "What traits make successful entrepreneurs? | Listenly",
+   "score_qualite": 76,
    "source": "mot_cle",
    "http": 200,
    "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
+   "noindex": true,
+   "pret_pour_demande": false
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/ai-a16z/when-did-open-source-ai-become-critical",
-   "titre": "When did open source AI become critical? | Listenly",
-   "score_qualite": 78,
+   "url": "https://listenly.org/podcast-btb/m/digital-transformation-ai-for-humans/3cf204e3cc",
+   "titre": "How does AI improve music creation? | Listenly",
+   "score_qualite": 68,
    "source": "mot_cle",
    "http": 200,
    "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
+   "noindex": true,
+   "pret_pour_demande": false
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/beyond-the-plan/40bafffa4b",
-   "titre": "How did governance blur into policing? | Beyond The Plan",
-   "score_qualite": 78,
+   "url": "https://listenly.org/podcast-btb/m/make-life-less-taxing-podcast/2be64225b5",
+   "titre": "How do banks use BOLI to build wealth? | Listenly",
+   "score_qualite": 68,
    "source": "mot_cle",
    "http": 200,
    "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
+   "noindex": true,
+   "pret_pour_demande": false
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/ai-marketing-transformation/ecd513dafa",
-   "titre": "ANA AI certificates for marketers? | Listenly",
-   "score_qualite": 77,
+   "url": "https://listenly.org/podcast-btb/m/insight-out-big-ideas-decoded/1240feb7af",
+   "titre": "How much testosterone do I need? | Listenly",
+   "score_qualite": 64,
    "source": "mot_cle",
    "http": 200,
    "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
+   "noindex": true,
+   "pret_pour_demande": false
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/forum-focus/what-payment-terms-hurt-construction-most",
-   "titre": "What payment terms hurt construction most? | Forum Focus",
-   "score_qualite": 75,
+   "url": "https://listenly.org/podcast-btb/m/the-cto-lens/54968e0ca8",
+   "titre": "How many employees is Barclays laying off? | Listenly",
+   "score_qualite": 57,
    "source": "mot_cle",
    "http": 200,
    "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
+   "noindex": true,
+   "pret_pour_demande": false
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/executive-wins-podcast/e84d903cbc",
-   "titre": "How will AI change leadership? | Executive Wins Podcast",
-   "score_qualite": 74,
+   "url": "https://listenly.org/podcast-btb/m/16-minutes-news-by-a16z/do-malaria-vaccines-stop-spread",
+   "titre": "Do malaria vaccines stop spread? | 16 Minutes News by a16z",
+   "score_qualite": 62,
    "source": "mot_cle",
-   "http": 200,
-   "existante": true,
+   "http": 404,
+   "existante": false,
    "noindex": false,
-   "pret_pour_demande": true
+   "pret_pour_demande": false
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/glazing-insider/6685be8d15",
-   "titre": "Can social value differentiate windows? | Glazing Insider",
-   "score_qualite": 74,
+   "url": "https://listenly.org/podcast-btb/m/a16z-crypto-show/what-did-the-lfkn-paper-add-to-proofs",
+   "titre": "What did the LFKN paper add to proofs? | a16z crypto show",
+   "score_qualite": 59,
    "source": "mot_cle",
-   "http": 200,
-   "existante": true,
+   "http": 404,
+   "existante": false,
    "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/expert-insights/how-is-ai-changing-mortgage-marketing-teams",
-   "titre": "How is AI changing mortgage marketing teams? | Listenly",
-   "score_qualite": 73,
-   "source": "mot_cle",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/beyond-luxury/e0a903f611",
-   "titre": "Can taste be built without much money? | Beyond Luxury",
-   "score_qualite": 66,
-   "source": "mot_cle",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
+   "pret_pour_demande": false
   }
  ],
  "ecartees_sens_recherche": [
