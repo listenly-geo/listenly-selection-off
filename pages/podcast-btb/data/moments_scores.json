@@ -123127,16 +123127,16 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 10,
-"richesse": 11,
-"sujet": 5
+"richesse": 20,
+"sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "The Jay Maymi Talk Show",
 "podcast": "the-jay-maymi-talk-show",
 "question": "What is the difference between Family Battery Systems whole home battery program and traditional Generac generators for home backup power?",
-"score": 61,
-"score_final": 55,
+"score": 80,
+"score_final": 70,
 "t": 1228
 },
 "the-jay-maymi-talk-show/a81b5fbf50": {

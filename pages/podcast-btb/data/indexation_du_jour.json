@@ -3,92 +3,112 @@
  "mode": "liste a traiter dans Claude + Chrome (demande d'indexation manuelle, validation par page)",
  "repartition": {
   "connu": 0,
-  "mot_cle": 8
+  "mot_cle": 10
  },
  "selection": "note seule (volumes non a jour, Keyword Planner en echec)",
- "pretes": 0,
- "existantes": 6,
- "a_rendre_indexables": 6,
+ "pretes": 10,
+ "existantes": 10,
+ "a_rendre_indexables": 0,
  "urls": [
   {
-   "url": "https://listenly.org/podcast-btb/m/ayurveda-and-women-s-health-an-evolution/6329db13da",
-   "titre": "Hypothalamic dysfunction signs and symptoms? | Listenly",
-   "score_qualite": 72,
+   "url": "https://listenly.org/podcast-btb/m/state-of-customer-storytelling/c51a93a9ab",
+   "titre": "How to maximize customer conversation output? | Listenly",
+   "score_qualite": 80,
    "source": "mot_cle",
    "http": 200,
    "existante": true,
-   "noindex": true,
-   "pret_pour_demande": false
+   "noindex": false,
+   "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/engaging-marketeer/93d6acfaee",
-   "titre": "What traits make successful entrepreneurs? | Listenly",
+   "url": "https://listenly.org/podcast-btb/m/sorry-we-re-closed-with-pat-light/68542b8000",
+   "titre": "How can bars legally run promotions? | Listenly",
+   "score_qualite": 78,
+   "source": "mot_cle",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/the-treppwire-podcast-a-commercial-real/897e80e073",
+   "titre": "What is refinance to new sales ratio CRE? | Listenly",
+   "score_qualite": 77,
+   "source": "mot_cle",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/builders-by-proxify/37173584f6",
+   "titre": "What prevents boards discussing AI impact? | Listenly",
    "score_qualite": 76,
    "source": "mot_cle",
    "http": 200,
    "existante": true,
-   "noindex": true,
-   "pret_pour_demande": false
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/digital-transformation-ai-for-humans/3cf204e3cc",
-   "titre": "How does AI improve music creation? | Listenly",
-   "score_qualite": 68,
-   "source": "mot_cle",
-   "http": 200,
-   "existante": true,
-   "noindex": true,
-   "pret_pour_demande": false
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/make-life-less-taxing-podcast/2be64225b5",
-   "titre": "How do banks use BOLI to build wealth? | Listenly",
-   "score_qualite": 68,
-   "source": "mot_cle",
-   "http": 200,
-   "existante": true,
-   "noindex": true,
-   "pret_pour_demande": false
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/insight-out-big-ideas-decoded/1240feb7af",
-   "titre": "How much testosterone do I need? | Listenly",
-   "score_qualite": 64,
-   "source": "mot_cle",
-   "http": 200,
-   "existante": true,
-   "noindex": true,
-   "pret_pour_demande": false
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/the-cto-lens/54968e0ca8",
-   "titre": "How many employees is Barclays laying off? | Listenly",
-   "score_qualite": 57,
-   "source": "mot_cle",
-   "http": 200,
-   "existante": true,
-   "noindex": true,
-   "pret_pour_demande": false
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/16-minutes-news-by-a16z/do-malaria-vaccines-stop-spread",
-   "titre": "Do malaria vaccines stop spread? | 16 Minutes News by a16z",
-   "score_qualite": 62,
-   "source": "mot_cle",
-   "http": 404,
-   "existante": false,
    "noindex": false,
-   "pret_pour_demande": false
+   "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/a16z-crypto-show/what-did-the-lfkn-paper-add-to-proofs",
-   "titre": "What did the LFKN paper add to proofs? | a16z crypto show",
-   "score_qualite": 59,
+   "url": "https://listenly.org/podcast-btb/m/creatures-of-the-industry/1a9d37452b",
+   "titre": "Ray Rowdy Smith music career to construction? | Listenly",
+   "score_qualite": 76,
    "source": "mot_cle",
-   "http": 404,
-   "existante": false,
+   "http": 200,
+   "existante": true,
    "noindex": false,
-   "pret_pour_demande": false
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/hit-the-brakes-the-can-t-miss-topics-in/3464eb9d29",
+   "titre": "How have freight spot rates changed recently? | Listenly",
+   "score_qualite": 76,
+   "source": "mot_cle",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/sorry-we-re-closed-with-pat-light/9a0b5335b5",
+   "titre": "How do saxophonists increase bar sales? | Listenly",
+   "score_qualite": 76,
+   "source": "mot_cle",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/the-conference-room/0172e39a39",
+   "titre": "What is digital transformation definition? | Listenly",
+   "score_qualite": 76,
+   "source": "mot_cle",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/the-aerospace-executive-podcast/def52469dc",
+   "titre": "What electronic components are scarce from AI? | Listenly",
+   "score_qualite": 75,
+   "source": "mot_cle",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/beyond-the-plan/6cee39b0c9",
+   "titre": "Why do projects fail after contract signing? | Listenly",
+   "score_qualite": 74,
+   "source": "mot_cle",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
   }
  ],
  "ecartees_sens_recherche": [

@@ -1,7 +1,7 @@
 {
  "date": "2026-12-01",
  "cles": [
-  "ayurveda-and-women-s-health-an-evolution/6329db13da"
+  "the-jay-maymi-talk-show/54b685ce07"
  ],
  "rapport": [
   {
@@ -12,14 +12,14 @@
   },
   {
    "groupe": "connu",
-   "cle": "guy-kawasaki-s-remarkable-people/6150c7b187",
-   "question": "What does the seesaw metaphor mean in Sonja Lyubomirsky's framework for feeling loved?",
+   "cle": "guy-kawasaki-s-remarkable-people/dad3407a75",
+   "question": "What are the five mindsets in Sonja Lyubomirsky's framework for feeling loved?",
    "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
-   "cle": "guy-kawasaki-s-remarkable-people/dad3407a75",
-   "question": "What are the five mindsets in Sonja Lyubomirsky's framework for feeling loved?",
+   "cle": "guy-kawasaki-s-remarkable-people/6150c7b187",
+   "question": "What does the seesaw metaphor mean in Sonja Lyubomirsky's framework for feeling loved?",
    "resultat": "transcription insuffisante"
   },
   {
@@ -42,8 +42,8 @@
   },
   {
    "groupe": "connu",
-   "cle": "date-line-nbc/447c70e748",
-   "question": "Why did Larry Miliete purchase spells from an online spellcaster according to prosecution testimony?",
+   "cle": "masters-of-scale/a989439e86",
+   "question": "Why did Chase Bank block Meta's Muse agent specifically?",
    "resultat": "transcription insuffisante"
   },
   {
@@ -84,10 +84,10 @@
   },
   {
    "groupe": "mot_cle",
-   "cle": "ayurveda-and-women-s-health-an-evolution/6329db13da",
-   "question": "What are the signs and symptoms of hypothalamic dysfunction?",
+   "cle": "the-jay-maymi-talk-show/54b685ce07",
+   "question": "What is the difference between Family Battery Systems whole home battery program and traditional Generac generators for home backup power?",
    "resultat": "ok",
-   "titre": "Hypothalamic dysfunction signs and symptoms? | Listenly"
+   "titre": "Family Battery Systems vs Generac generators? | Listenly"
   }
  ]
 }
