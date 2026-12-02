@@ -44,9 +44,9 @@
  {
   "requete": "commercial real estate podcast",
   "clics": 0,
-  "impressions": 24,
+  "impressions": 25,
   "ctr": 0,
-  "position": 71.7
+  "position": 72.1
  },
  {
   "requete": "healthcare ai podcast",
@@ -154,6 +154,13 @@
   "position": 21.8
  },
  {
+  "requete": "we study billionaires",
+  "clics": 0,
+  "impressions": 10,
+  "ctr": 0,
+  "position": 32.3
+ },
+ {
   "requete": "we study billionaires podcast",
   "clics": 0,
   "impressions": 10,
@@ -196,11 +203,11 @@
   "position": 19.7
  },
  {
-  "requete": "we study billionaires",
+  "requete": "utilities of the future",
   "clics": 0,
   "impressions": 9,
   "ctr": 0,
-  "position": 28.9
+  "position": 76.8
  },
  {
   "requete": "women in utilities",
@@ -292,6 +299,13 @@
   "impressions": 7,
   "ctr": 0,
   "position": 89.9
+ },
+ {
+  "requete": "we study markets",
+  "clics": 0,
+  "impressions": 7,
+  "ctr": 0,
+  "position": 27.6
  },
  {
   "requete": "zendesk insights",
@@ -434,6 +448,13 @@
   "position": 8
  },
  {
+  "requete": "inside the strategy room",
+  "clics": 0,
+  "impressions": 5,
+  "ctr": 0,
+  "position": 18.2
+ },
+ {
   "requete": "npr national public radio podcasts",
   "clics": 0,
   "impressions": 5,
@@ -483,13 +504,6 @@
   "position": 12
  },
  {
-  "requete": "we study markets",
-  "clics": 0,
-  "impressions": 5,
-  "ctr": 0,
-  "position": 20.6
- },
- {
   "requete": "wholesale changes",
   "clics": 0,
   "impressions": 5,
@@ -537,13 +551,6 @@
   "impressions": 4,
   "ctr": 0,
   "position": 7
- },
- {
-  "requete": "inside the strategy room",
-  "clics": 0,
-  "impressions": 4,
-  "ctr": 0,
-  "position": 10.2
  },
  {
   "requete": "janet mcnamara diagnosis",
@@ -621,13 +628,6 @@
   "impressions": 4,
   "ctr": 0,
   "position": 10
- },
- {
-  "requete": "utilities of the future",
-  "clics": 0,
-  "impressions": 4,
-  "ctr": 0,
-  "position": 96.5
  },
  {
   "requete": "women in power and utilities",
@@ -761,6 +761,13 @@
   "impressions": 3,
   "ctr": 0,
   "position": 48.7
+ },
+ {
+  "requete": "medtech commercialization podcast",
+  "clics": 0,
+  "impressions": 3,
+  "ctr": 0,
+  "position": 76.7
  },
  {
   "requete": "michael barbaro the daily",
@@ -1041,13 +1048,6 @@
   "impressions": 2,
   "ctr": 0,
   "position": 6.5
- },
- {
-  "requete": "medtech commercialization podcast",
-  "clics": 0,
-  "impressions": 2,
-  "ctr": 0,
-  "position": 75.5
  },
  {
   "requete": "new york times the daily",
@@ -1953,6 +1953,13 @@
   "position": 47
  },
  {
+  "requete": "morning brew daily podcast hosts",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 89
+ },
+ {
   "requete": "new york times daily",
   "clics": 0,
   "impressions": 1,
@@ -2427,6 +2434,13 @@
   "impressions": 1,
   "ctr": 0,
   "position": 20
+ },
+ {
+  "requete": "the wealth exchange podcast",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 56
  },
  {
   "requete": "this american life janet mcnamara",

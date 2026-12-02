@@ -207,7 +207,7 @@
   "https://listenly.org/podcast-btb/m/manufacturing-matters-jackson/5c4a4f5e20": "indexee",
   "https://listenly.org/podcast-btb/m/next-venture-alliance-show/0c86558152": "inconnue",
   "https://listenly.org/podcast-btb/m/nerding-out-with-viktor/c8004e31a5": "inconnue",
-  "https://listenly.org/podcast-btb/m/the-diary-of-a-ceo-with-steven-bartlett/9ed9bf7833": "explorée_non_indexee",
+  "https://listenly.org/podcast-btb/m/the-diary-of-a-ceo-with-steven-bartlett/9ed9bf7833": "indexee",
   "https://listenly.org/podcast-btb/m/freakonomics-radio/0105efef43": "indexee",
   "https://listenly.org/podcast-btb/m/b2b-insights-podcast/a7a0bd01f0": "inconnue",
   "https://listenly.org/podcast-btb/m/lcr-media-podcast/7bea42e43e": "inconnue",
@@ -316,6 +316,8 @@
   "https://listenly.org/podcast-btb/m/ai-a16z/when-did-open-source-ai-become-critical": "indexee",
   "https://listenly.org/podcast-btb/m/expert-insights/how-is-ai-changing-mortgage-marketing-teams": "indexee",
   "https://listenly.org/podcast-btb/m/glazing-insider/6685be8d15": "indexee",
-  "https://listenly.org/podcast-btb/m/beyond-the-plan/40bafffa4b": "indexee"
+  "https://listenly.org/podcast-btb/m/beyond-the-plan/40bafffa4b": "indexee",
+  "https://listenly.org/podcast-btb/m/sorry-we-re-closed-with-pat-light/68542b8000": "inconnue",
+  "https://listenly.org/podcast-btb/m/state-of-customer-storytelling/c51a93a9ab": "inconnue"
  }
 }
