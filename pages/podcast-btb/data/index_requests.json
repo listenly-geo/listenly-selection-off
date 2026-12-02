@@ -1213,5 +1213,19 @@
   "resultat": "10 demandes acceptees (selection du 30/11)",
   "date": "2026-12-01",
   "note": "Vague du 01/12 a 9h40 : les 10 fiches de la liste du 30/11 (liste du 01/12 non indexable : noindex/404)"
+ },
+ "2026-12-02": {
+  "urls_demandees": [
+   "https://listenly.org/podcast-btb/m/state-of-customer-storytelling/c51a93a9ab",
+   "https://listenly.org/podcast-btb/m/sorry-we-re-closed-with-pat-light/68542b8000"
+  ],
+  "urls_en_attente": [],
+  "deja_indexees": [
+   "https://listenly.org/podcast-btb/m/empowering-industry-podcast-a-production/adaf5571d7"
+  ],
+  "essai": "",
+  "resultat": "2 demandes acceptees, 1 deja indexee, quota depasse a la 4e fiche",
+  "date": "2026-12-02",
+  "note": "Vague du 02/12 a 9h35 : quota depasse apres 2 demandes. Les 7 autres fiches de la liste du jour restent a demander."
  }
 }
