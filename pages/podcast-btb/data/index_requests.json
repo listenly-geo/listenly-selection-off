@@ -1217,15 +1217,22 @@
  "2026-12-02": {
   "urls_demandees": [
    "https://listenly.org/podcast-btb/m/state-of-customer-storytelling/c51a93a9ab",
-   "https://listenly.org/podcast-btb/m/sorry-we-re-closed-with-pat-light/68542b8000"
+   "https://listenly.org/podcast-btb/m/sorry-we-re-closed-with-pat-light/68542b8000",
+   "https://listenly.org/podcast-btb/m/the-treppwire-podcast-a-commercial-real/d04350af94",
+   "https://listenly.org/podcast-btb/m/the-treppwire-podcast-a-commercial-real/897e80e073",
+   "https://listenly.org/podcast-btb/m/builders-by-proxify/37173584f6",
+   "https://listenly.org/podcast-btb/m/creatures-of-the-industry/1a9d37452b",
+   "https://listenly.org/podcast-btb/m/hit-the-brakes-the-can-t-miss-topics-in/3464eb9d29",
+   "https://listenly.org/podcast-btb/m/sorry-we-re-closed-with-pat-light/9a0b5335b5"
   ],
   "urls_en_attente": [],
   "deja_indexees": [
-   "https://listenly.org/podcast-btb/m/empowering-industry-podcast-a-production/adaf5571d7"
+   "https://listenly.org/podcast-btb/m/empowering-industry-podcast-a-production/adaf5571d7",
+   "https://listenly.org/podcast-btb/m/the-crexi-commercial-real-estate-podcast/00be8a2852"
   ],
   "essai": "",
-  "resultat": "2 demandes acceptees, 1 deja indexee, quota depasse a la 4e fiche",
+  "resultat": "8 demandes acceptees, 2 deja indexees (liste du 02/12 complete)",
   "date": "2026-12-02",
-  "note": "Vague du 02/12 a 9h35 : quota depasse apres 2 demandes. Les 7 autres fiches de la liste du jour restent a demander."
+  "note": "Vague du 02/12 : 2 demandes a 9h35 (quota depasse a la 3e), reprise a 10h20 : 6 demandes acceptees, 2 fiches deja indexees ; la fiche 10 a demande un 2e essai (erreur Google temporaire)."
  }
 }
