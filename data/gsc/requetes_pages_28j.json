@@ -80,22 +80,6 @@
   "position": 5.3
  },
  {
-  "requete": "janssoone",
-  "page": "https://listenly.org/podcast-btb/in-the-air-podcast.html",
-  "clics": 0,
-  "impressions": 3,
-  "ctr": 0,
-  "position": 86.3
- },
- {
-  "requete": "the road to autonomy",
-  "page": "https://listenly.org/podcast-btb/the-road-to-autonomy-podcast.html",
-  "clics": 0,
-  "impressions": 3,
-  "ctr": 0,
-  "position": 46.3
- },
- {
   "requete": "apac b2b marketing",
   "page": "https://listenly.org/podcast-btb/apac-s-b2b-growth-podcast-podcast.html",
   "clics": 0,
@@ -118,6 +102,14 @@
   "impressions": 2,
   "ctr": 0,
   "position": 24
+ },
+ {
+  "requete": "janssoone",
+  "page": "https://listenly.org/podcast-btb/in-the-air-podcast.html",
+  "clics": 0,
+  "impressions": 2,
+  "ctr": 0,
+  "position": 84
  },
  {
   "requete": "medtech commercialization podcast",
@@ -144,12 +136,12 @@
   "position": 72
  },
  {
-  "requete": "tbpm",
-  "page": "https://listenly.org/podcast-btb/tbpn-podcast.html",
+  "requete": "the road to autonomy",
+  "page": "https://listenly.org/podcast-btb/the-road-to-autonomy-podcast.html",
   "clics": 0,
   "impressions": 2,
   "ctr": 0,
-  "position": 81
+  "position": 49.5
  },
  {
   "requete": "the road to autonomy podcast",
@@ -398,6 +390,14 @@
   "impressions": 1,
   "ctr": 0,
   "position": 71
+ },
+ {
+  "requete": "tbpm",
+  "page": "https://listenly.org/podcast-btb/tbpn-podcast.html",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 82
  },
  {
   "requete": "the cfo office",

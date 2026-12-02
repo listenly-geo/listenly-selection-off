@@ -32,14 +32,6 @@
   "position": 69
  },
  {
-  "requete": "ey women in utilities",
-  "page": "https://listenly.org/podcast-btb/women-in-utilities-podcast.html",
-  "clics": 0,
-  "impressions": 2,
-  "ctr": 0,
-  "position": 24
- },
- {
   "requete": "staffing mastery",
   "page": "https://listenly.org/podcast-btb/secrets-of-staffing-success-podcast.html",
   "clics": 0,
@@ -78,6 +70,14 @@
   "impressions": 1,
   "ctr": 0,
   "position": 98
+ },
+ {
+  "requete": "ey women in utilities",
+  "page": "https://listenly.org/podcast-btb/women-in-utilities-podcast.html",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 23
  },
  {
   "requete": "how to be a game warden",
