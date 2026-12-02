@@ -1,0 +1,7 @@
+{
+  "note": "02/12/2026 (Etienne) : pour le moment The Daily seulement. Vider podcasts_seuls ([]) pour revenir a la selection normale.",
+  "podcasts_seuls": [
+    "the-daily-podcast"
+  ],
+  "max_par_podcast": 10
+}

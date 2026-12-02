@@ -18,6 +18,7 @@ RETARD = []    # slug/id des fiches en retard (non demandees la veille), priorit
 SOURCES = {}   # slug/id -> "connu" | "mot_cle" (08/11/2026 : repartition 50/50 pendant 14 jours, puis reglage selon la Search Console)
 QUOTA_CONNU = 5
 QUOTA_MOTCLE = 5
+MAX_PAR_PODCAST = 3
 REJETS = []   # 19/11/2026 : fiches ecartees par le filtre « sens dans la recherche »
 
 
@@ -132,6 +133,15 @@ def choisir():
                   if isinstance(v, dict) and v.get("gate") and niv.get(key.split("/", 1)[0], "C") == "A"
                   and titres.get(key) and BASE + "m/" + key not in deja)
     ouvrir_B = stock_A < 20
+    # 02/12/2026 (Etienne) : « The Daily seulement ». Reglage : data/selection_reglages.json
+    # {"podcasts_seuls": [...], "max_par_podcast": N}. Liste vide ou fichier absent = comportement normal.
+    try:
+        _reg = json.load(open(f"{PAGES}/data/selection_reglages.json", encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        _reg = {}
+    SEULS = set(_reg.get("podcasts_seuls") or [])
+    global MAX_PAR_PODCAST
+    MAX_PAR_PODCAST = int(_reg.get("max_par_podcast") or 3) if SEULS else 3
     cands = []
     motcle = volumes_motcle()
     # 08/11/2026 : les fiches rallongees aujourd'hui (enrichir_du_jour.py) passent en premier dans leur groupe
@@ -141,6 +151,8 @@ def choisir():
         enrichies = set()
     for key, v in scores.items():
         if not isinstance(v, dict) or not v.get("gate"):
+            continue
+        if SEULS and key.split("/", 1)[0] not in SEULS:
             continue
         lvl = niv.get(key.split("/", 1)[0], "C")
         vol = (demande.get(key) or {}).get("volume", 0)
@@ -411,7 +423,7 @@ def main():
         if (slug, mid) in vus or (slug + "/" + mid) in exclues:
             return
         vus.add((slug, mid))
-        if par_podcast.get(slug, 0) >= 3:
+        if par_podcast.get(slug, 0) >= MAX_PAR_PODCAST:
             return
         titre = titre_pour(slug, mid, titres)
         if not titre:
