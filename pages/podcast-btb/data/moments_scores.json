@@ -117687,7 +117687,7 @@
 "credibilite": 15,
 "forme": 0,
 "maillage": 10,
-"richesse": 6,
+"richesse": 15,
 "sujet": 25
 },
 "gate": false,
@@ -117695,8 +117695,8 @@
 "nom": "The Digital Accessibility Podcast",
 "podcast": "the-digital-accessibility-podcast",
 "question": "Has the European Accessibility Act changed boardroom conversations about accessibility at Asda?",
-"score": 56,
-"score_final": 45,
+"score": 65,
+"score_final": 52,
 "t": 500
 },
 "the-digital-accessibility-podcast/1d5cb08b8b": {

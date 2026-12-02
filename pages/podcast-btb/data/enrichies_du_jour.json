@@ -1,7 +1,7 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "cles": [
-  "the-jay-maymi-talk-show/54b685ce07"
+  "the-digital-accessibility-podcast/137075cb4f"
  ],
  "rapport": [
   {
@@ -12,14 +12,14 @@
   },
   {
    "groupe": "connu",
-   "cle": "guy-kawasaki-s-remarkable-people/dad3407a75",
-   "question": "What are the five mindsets in Sonja Lyubomirsky's framework for feeling loved?",
+   "cle": "guy-kawasaki-s-remarkable-people/6150c7b187",
+   "question": "What does the seesaw metaphor mean in Sonja Lyubomirsky's framework for feeling loved?",
    "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
-   "cle": "guy-kawasaki-s-remarkable-people/6150c7b187",
-   "question": "What does the seesaw metaphor mean in Sonja Lyubomirsky's framework for feeling loved?",
+   "cle": "guy-kawasaki-s-remarkable-people/dad3407a75",
+   "question": "What are the five mindsets in Sonja Lyubomirsky's framework for feeling loved?",
    "resultat": "transcription insuffisante"
   },
   {
@@ -84,10 +84,9 @@
   },
   {
    "groupe": "mot_cle",
-   "cle": "the-jay-maymi-talk-show/54b685ce07",
-   "question": "What is the difference between Family Battery Systems whole home battery program and traditional Generac generators for home backup power?",
-   "resultat": "ok",
-   "titre": "Family Battery Systems vs Generac generators? | Listenly"
+   "cle": "the-digital-accessibility-podcast/137075cb4f",
+   "question": "Has the European Accessibility Act changed boardroom conversations about accessibility at Asda?",
+   "resultat": "ok"
   }
  ]
 }

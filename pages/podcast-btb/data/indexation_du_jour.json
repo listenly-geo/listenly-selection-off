@@ -1,5 +1,5 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "mode": "liste a traiter dans Claude + Chrome (demande d'indexation manuelle, validation par page)",
  "repartition": {
   "connu": 0,
@@ -21,9 +21,39 @@
    "pret_pour_demande": true
   },
   {
+   "url": "https://listenly.org/podcast-btb/m/empowering-industry-podcast-a-production/adaf5571d7",
+   "titre": "What makes logistics customer service better? | Listenly",
+   "score_qualite": 78,
+   "source": "mot_cle",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
    "url": "https://listenly.org/podcast-btb/m/sorry-we-re-closed-with-pat-light/68542b8000",
    "titre": "How can bars legally run promotions? | Listenly",
    "score_qualite": 78,
+   "source": "mot_cle",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/the-treppwire-podcast-a-commercial-real/d04350af94",
+   "titre": "Did Google buy Spirit Airlines data for AI? | Listenly",
+   "score_qualite": 78,
+   "source": "mot_cle",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/the-crexi-commercial-real-estate-podcast/00be8a2852",
+   "titre": "How does pressure compromise real estate deals? | Listenly",
+   "score_qualite": 77,
    "source": "mot_cle",
    "http": 200,
    "existante": true,
@@ -74,36 +104,6 @@
    "url": "https://listenly.org/podcast-btb/m/sorry-we-re-closed-with-pat-light/9a0b5335b5",
    "titre": "How do saxophonists increase bar sales? | Listenly",
    "score_qualite": 76,
-   "source": "mot_cle",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/the-conference-room/0172e39a39",
-   "titre": "What is digital transformation definition? | Listenly",
-   "score_qualite": 76,
-   "source": "mot_cle",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/the-aerospace-executive-podcast/def52469dc",
-   "titre": "What electronic components are scarce from AI? | Listenly",
-   "score_qualite": 75,
-   "source": "mot_cle",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/beyond-the-plan/6cee39b0c9",
-   "titre": "Why do projects fail after contract signing? | Listenly",
-   "score_qualite": 74,
    "source": "mot_cle",
    "http": 200,
    "existante": true,
