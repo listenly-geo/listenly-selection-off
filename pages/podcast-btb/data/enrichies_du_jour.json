@@ -1,93 +1,115 @@
 {
  "date": "2026-12-03",
  "cles": [
-  "get-business-smart-with-tony-bradshaw/0140ee078b"
+  "the-daily-podcast/2bf31d353a",
+  "the-daily-podcast/5ab41905cc",
+  "the-daily-podcast/9d81dfc932",
+  "the-daily-podcast/9744f62a7f",
+  "the-daily-podcast/2e44bf2cf6",
+  "the-daily-podcast/31c8a99eb3",
+  "the-daily-podcast/8f0bca18ea",
+  "the-daily-podcast/ea4b95489e",
+  "the-daily-podcast/f4580941ac",
+  "the-daily-podcast/ce100de9ca"
  ],
  "rapport": [
   {
    "groupe": "connu",
-   "cle": "the-diary-of-a-ceo-with-steven-bartlett/c1568118e2",
-   "question": "What is Daniel Ek's current philosophy on company culture, and how has his perspective evolved since founding Spotify?",
+   "cle": "the-daily-podcast/5756f1c343",
+   "question": "How does running to music change your listening experience compared to listening while stationary?",
    "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
-   "cle": "guy-kawasaki-s-remarkable-people/6150c7b187",
-   "question": "What does the seesaw metaphor mean in Sonja Lyubomirsky's framework for feeling loved?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "guy-kawasaki-s-remarkable-people/dad3407a75",
-   "question": "What are the five mindsets in Sonja Lyubomirsky's framework for feeling loved?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/c790a2fa36",
-   "question": "What specific policy priorities will Governor-Elect Keisha Lance Bottoms pursue in her first days in office in Georgia?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-bob-lefsetz-podcast/e6810db1d5",
-   "question": "When did Val Garay leave Stanford School of Medicine to pursue music?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/797063edb0",
-   "question": "Why did Keisha Lance Bottoms win the Georgia governor's race despite being outspent by Republican rival Rick Jackson?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "date-line-nbc/447c70e748",
-   "question": "Why did Larry Miliete purchase spells from an online spellcaster according to prosecution testimony?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "mot_cle",
-   "cle": "authority-hacker-podcast-ai-automation-f/92ccf9bfb6",
-   "question": "What are the individual Claude subscription pricing tiers and usage limits in 2024?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "mot_cle",
-   "cle": "mcnamaraonmoney/1a69387777",
-   "question": "What is a Student Aid Index (SAI) calculator and how do families use it to estimate financial aid eligibility?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "mot_cle",
-   "cle": "the-ecom-ops-podcast/766eff2f07",
-   "question": "What is the difference between innovation and invention in e-commerce product trends?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "mot_cle",
-   "cle": "the-integration-hub/5d2bc14a8f",
-   "question": "What is the main thesis of 'The Comfort Crisis' by Michael Easter according to Dave Finnegan?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "mot_cle",
-   "cle": "the-campaign-a-marketing-podcast-by-97th/225a09e8b9",
-   "question": "Why should marketers adopt short-form video as their primary creative practice in the zero click era?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "mot_cle",
-   "cle": "benefits-executive-roundtable/de8408837e",
-   "question": "What is the Medicare Part B late enrollment penalty structure for those who delay enrollment?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "mot_cle",
-   "cle": "get-business-smart-with-tony-bradshaw/0140ee078b",
-   "question": "How many times is the power of words mentioned in the Bible according to Melanie Cox?",
+   "cle": "the-daily-podcast/2bf31d353a",
+   "question": "What is Abdul El-Sayed's vision for Medicare for All and how would it be funded?",
    "resultat": "ok",
-   "titre": "How many times power of words mentioned Bible? | Listenly"
+   "titre": "How would Medicare for All be funded? | The Daily"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/5ab41905cc",
+   "question": "What are the dimensions and age of the Bayeux Tapestry and why is it central to British identity?",
+   "resultat": "ok",
+   "titre": "What are the Bayeux Tapestry dimensions? | The Daily"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/9d81dfc932",
+   "question": "Why did New York City and Los Angeles public schools ban student-facing AI and what does Google's response mean for schools?",
+   "resultat": "ok",
+   "titre": "Why did NYC and LA schools ban student AI? | The Daily"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/a40f084487",
+   "question": "What is the hot coffee scandal and how did it affect Grand Theft Auto San Andreas?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/840f06610a",
+   "question": "How should you prepare a dry brine for turkey compared to a wet brine method?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/9744f62a7f",
+   "question": "What is the kill zone in the Ukraine-Russia war and how wide can it stretch?",
+   "resultat": "ok",
+   "titre": "What is the kill zone in Ukraine Russia war? | The Daily"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/2e44bf2cf6",
+   "question": "What part of the brain controls memory formation and location awareness that can be damaged by falls or brain bleeds?",
+   "resultat": "ok",
+   "titre": "What brain part controls memory and location? | The Daily"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/31c8a99eb3",
+   "question": "How did Pedro Pascal's early separation from his mother during the Chilean dictatorship affect his lifelong struggles with sleep and emotional development?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/8f0bca18ea",
+   "question": "How did Google become so dominant in American public schools and what percentage of student devices did Chromebooks reach?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/e05a0386c3",
+   "question": "Why did Abdul El-Sayed back Chris Van Hollen to challenge Chuck Schumer for Senate Majority Leader?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/ea4b95489e",
+   "question": "What is Behemoth about and how does Pedro Pascal's character address generational trauma in the film?",
+   "resultat": "ok",
+   "titre": "How does Behemoth address generational trauma? | The Daily"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/f4580941ac",
+   "question": "How do certain emotionally intense memories survive brain damage when newer memories are lost?",
+   "resultat": "ok",
+   "titre": "Why do old memories survive brain damage? | The Daily"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/711205b42b",
+   "question": "Why have chocolate candy prices increased significantly for Halloween 2026?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/ce100de9ca",
+   "question": "How did Emmanuel Macron enable the Bayeux Tapestry loan to London and what conservation techniques were used?",
+   "resultat": "ok",
+   "titre": "How did Macron loan Bayeux Tapestry to London? | The Daily"
   }
  ]
 }

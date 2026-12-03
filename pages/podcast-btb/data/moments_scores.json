@@ -116267,16 +116267,16 @@
 "credibilite": 15,
 "forme": 30,
 "maillage": 5,
-"richesse": 11,
-"sujet": 5
+"richesse": 20,
+"sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "What is Abdul El-Sayed's vision for Medicare for All and how would it be funded?",
-"score": 66,
-"score_final": 53,
+"score": 85,
+"score_final": 68,
 "t": 1135
 },
 "the-daily-podcast/2e44bf2cf6": {
@@ -116287,16 +116287,16 @@
 "credibilite": 15,
 "forme": 30,
 "maillage": 5,
-"richesse": 6,
+"richesse": 15,
 "sujet": 5
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "What part of the brain controls memory formation and location awareness that can be damaged by falls or brain bleeds?",
-"score": 61,
-"score_final": 49,
+"score": 70,
+"score_final": 56,
 "t": 1438
 },
 "the-daily-podcast/2edf3461b2": {
@@ -116327,16 +116327,16 @@
 "credibilite": 15,
 "forme": 30,
 "maillage": 5,
-"richesse": 6,
+"richesse": 20,
 "sujet": 5
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "How did Pedro Pascal's early separation from his mother during the Chilean dictatorship affect his lifelong struggles with sleep and emotional development?",
-"score": 61,
-"score_final": 49,
+"score": 75,
+"score_final": 60,
 "t": 1370
 },
 "the-daily-podcast/34addf4256": {
@@ -116427,16 +116427,16 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 5,
-"richesse": 11,
+"richesse": 20,
 "sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "What are the dimensions and age of the Bayeux Tapestry and why is it central to British identity?",
-"score": 66,
-"score_final": 53,
+"score": 75,
+"score_final": 60,
 "t": 241
 },
 "the-daily-podcast/6160bbc2d6": {
@@ -116627,16 +116627,16 @@
 "credibilite": 15,
 "forme": 15,
 "maillage": 5,
-"richesse": 11,
-"sujet": 15
+"richesse": 20,
+"sujet": 25
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "How did Google become so dominant in American public schools and what percentage of student devices did Chromebooks reach?",
-"score": 61,
-"score_final": 49,
+"score": 80,
+"score_final": 64,
 "t": 644
 },
 "the-daily-podcast/9744f62a7f": {
@@ -116647,16 +116647,16 @@
 "credibilite": 15,
 "forme": 30,
 "maillage": 5,
-"richesse": 8,
-"sujet": 5
+"richesse": 20,
+"sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "What is the kill zone in the Ukraine-Russia war and how wide can it stretch?",
-"score": 63,
-"score_final": 50,
+"score": 85,
+"score_final": 68,
 "t": 202
 },
 "the-daily-podcast/9b960d516e": {
@@ -116687,16 +116687,16 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 5,
-"richesse": 11,
+"richesse": 20,
 "sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "Why did New York City and Los Angeles public schools ban student-facing AI and what does Google's response mean for schools?",
-"score": 66,
-"score_final": 53,
+"score": 75,
+"score_final": 60,
 "t": 123
 },
 "the-daily-podcast/a40f084487": {
@@ -116827,7 +116827,7 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 5,
-"richesse": 11,
+"richesse": 20,
 "sujet": 5
 },
 "gate": false,
@@ -116835,8 +116835,8 @@
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "How did Emmanuel Macron enable the Bayeux Tapestry loan to London and what conservation techniques were used?",
-"score": 56,
-"score_final": 45,
+"score": 65,
+"score_final": 52,
 "t": 858
 },
 "the-daily-podcast/ce8296044e": {
@@ -116887,16 +116887,16 @@
 "credibilite": 15,
 "forme": 30,
 "maillage": 5,
-"richesse": 6,
+"richesse": 15,
 "sujet": 5
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "What is Behemoth about and how does Pedro Pascal's character address generational trauma in the film?",
-"score": 61,
-"score_final": 49,
+"score": 70,
+"score_final": 56,
 "t": 347
 },
 "the-daily-podcast/eafc896619": {
@@ -116947,16 +116947,16 @@
 "credibilite": 15,
 "forme": 30,
 "maillage": 5,
-"richesse": 6,
-"sujet": 5
+"richesse": 15,
+"sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "How do certain emotionally intense memories survive brain damage when newer memories are lost?",
-"score": 61,
-"score_final": 49,
+"score": 80,
+"score_final": 64,
 "t": 1545
 },
 "the-daily-podcast/f4e9ee5e13": {

@@ -2,14 +2,84 @@
  "date": "2026-12-03",
  "mode": "liste a traiter dans Claude + Chrome (demande d'indexation manuelle, validation par page)",
  "repartition": {
-  "connu": 1,
+  "connu": 8,
   "mot_cle": 0
  },
  "selection": "note seule (volumes non a jour, Keyword Planner en echec)",
- "pretes": 1,
- "existantes": 1,
+ "pretes": 8,
+ "existantes": 8,
  "a_rendre_indexables": 0,
  "urls": [
+  {
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/2bf31d353a",
+   "titre": "How would Medicare for All be funded? | The Daily",
+   "score_qualite": 68,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/9744f62a7f",
+   "titre": "What is the kill zone in Ukraine Russia war? | The Daily",
+   "score_qualite": 68,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/f4580941ac",
+   "titre": "Why do old memories survive brain damage? | The Daily",
+   "score_qualite": 64,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/5ab41905cc",
+   "titre": "What are the Bayeux Tapestry dimensions? | The Daily",
+   "score_qualite": 60,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/9d81dfc932",
+   "titre": "Why did NYC and LA schools ban student AI? | The Daily",
+   "score_qualite": 60,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/2e44bf2cf6",
+   "titre": "What brain part controls memory and location? | The Daily",
+   "score_qualite": 56,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/ea4b95489e",
+   "titre": "How does Behemoth address generational trauma? | The Daily",
+   "score_qualite": 56,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
   {
    "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/ff3e7bcb34",
    "titre": "Keisha Lance Bottoms pandemic mayor lessons? | Listenly",
