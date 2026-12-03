@@ -300,14 +300,14 @@
   "controle": "2026-12-01"
  },
  "a16z-crypto-show/2c99222eeb": {
-  "page": "https://listenly.org/podcast-btb/m/a16z-crypto-show/2c99222eeb",
-  "etat": "indexee",
-  "couverture": "Submitted and indexed",
-  "verdict": "PASS",
-  "derniere_exploration": "2026-10-16T09:04:56Z",
-  "canonique_google": "https://listenly.org/podcast-btb/m/a16z-crypto-show/2c99222eeb",
-  "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-11-30"
+  "page": "https://listenly.org/podcast-btb/m/a16z-crypto-show/what-did-the-lfkn-paper-add-to-proofs",
+  "etat": "inconnue",
+  "couverture": "URL is unknown to Google",
+  "verdict": "NEUTRAL",
+  "derniere_exploration": "",
+  "canonique_google": "",
+  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "controle": "2026-12-03"
  },
  "ai-a16z/60c6ec4dbd": {
   "page": "https://listenly.org/podcast-btb/m/ai-a16z/60c6ec4dbd",
@@ -617,7 +617,7 @@
   "derniere_exploration": "2026-11-28T14:59:32Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/the-mel-robbins-podcast/f9ca264f43",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-11-30"
+  "controle": "2026-12-03"
  },
  "the-mel-robbins-podcast/f9f3860031": {
   "page": "https://listenly.org/podcast-btb/m/the-mel-robbins-podcast/f9f3860031",
@@ -807,7 +807,7 @@
   "derniere_exploration": "2026-11-14T10:39:26Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/coffee-cap-rates-commercial-real-estate/7454d64b9f",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-11-30"
+  "controle": "2026-12-03"
  },
  "the-mel-robbins-podcast/ce38781aba": {
   "page": "https://listenly.org/podcast-btb/m/the-mel-robbins-podcast/ce38781aba",
@@ -877,7 +877,7 @@
   "derniere_exploration": "2026-10-16T19:09:34Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/founders/20937c140b",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-11-30"
+  "controle": "2026-12-03"
  },
  "commercially-speaking-podcast-commercial/70cb367c6d": {
   "page": "https://listenly.org/podcast-btb/m/commercially-speaking-podcast-commercial/70cb367c6d",
@@ -927,7 +927,7 @@
   "derniere_exploration": "2026-10-16T06:19:44Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/4fb9c9c774",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-11-30"
+  "controle": "2026-12-03"
  },
  "lcr-media-podcast/8afda803db": {
   "page": "https://listenly.org/podcast-btb/m/lcr-media-podcast/8afda803db",
@@ -947,7 +947,7 @@
   "derniere_exploration": "2026-11-02T10:04:18Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/this-american-life/d542b2645b",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-11-30"
+  "controle": "2026-12-03"
  },
  "young-and-profiting-with-hala-taha-entrepreneurship/d946c98f20": {
   "page": "https://listenly.org/podcast-btb/m/young-and-profiting-with-hala-taha-entrepreneurship/d946c98f20",
@@ -957,7 +957,7 @@
   "derniere_exploration": "2026-11-08T14:14:26Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/young-and-profiting-with-hala-taha-entrepreneurship/d946c98f20",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-11-30"
+  "controle": "2026-12-03"
  },
  "young-and-profiting-with-hala-taha-entrepreneurship/f1eb6f3bb5": {
   "page": "https://listenly.org/podcast-btb/m/young-and-profiting-with-hala-taha-entrepreneurship/f1eb6f3bb5",
@@ -1157,7 +1157,7 @@
   "derniere_exploration": "2026-11-08T14:12:28Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/the-diary-of-a-ceo-with-steven-bartlett/8bec35e172",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-11-30"
+  "controle": "2026-12-03"
  },
  "the-diary-of-a-ceo-with-steven-bartlett/ee247c4acc": {
   "page": "https://listenly.org/podcast-btb/m/the-diary-of-a-ceo-with-steven-bartlett/ee247c4acc",
@@ -1237,7 +1237,7 @@
   "derniere_exploration": "2026-11-08T14:12:29Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/the-mel-robbins-podcast/fba5ddc26b",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-11-30"
+  "controle": "2026-12-03"
  },
  "the-diary-of-a-ceo-with-steven-bartlett/e93adcd000": {
   "page": "https://listenly.org/podcast-btb/m/the-diary-of-a-ceo-with-steven-bartlett/e93adcd000",
@@ -1257,7 +1257,7 @@
   "derniere_exploration": "2026-11-02T09:58:21Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/3-take-away/2722ffc999",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-11-30"
+  "controle": "2026-12-03"
  },
  "the-mel-robbins-podcast/aa79a8d648": {
   "page": "https://listenly.org/podcast-btb/m/the-mel-robbins-podcast/aa79a8d648",
@@ -1357,7 +1357,7 @@
   "derniere_exploration": "2026-11-10T07:01:26Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/the-tim-ferriss-show/764329b23d",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-11-30"
+  "controle": "2026-12-03"
  },
  "msp-unplugged/13a34219c7": {
   "page": "https://listenly.org/podcast-btb/m/msp-unplugged/13a34219c7",
@@ -1427,7 +1427,7 @@
   "derniere_exploration": "2026-11-10T06:59:24Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/masters-of-scale/3e5f0c1039",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-11-30"
+  "controle": "2026-12-03"
  },
  "the-daily-podcast/ae9de9569e": {
   "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/ae9de9569e",
@@ -1527,7 +1527,7 @@
   "derniere_exploration": "2026-11-11T07:41:45Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/the-abic-podcast/cb553f8589",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-11-30"
+  "controle": "2026-12-03"
  },
  "ecommerce-australia/00665cace3": {
   "page": "https://listenly.org/podcast-btb/m/ecommerce-australia/00665cace3",
@@ -1877,7 +1877,7 @@
   "derniere_exploration": "2026-10-23T12:24:40Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/f38107c05b",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-11-30"
+  "controle": "2026-12-03"
  },
  "the-angel-next-door/3f4ed0a520": {
   "page": "https://listenly.org/podcast-btb/m/the-angel-next-door/3f4ed0a520",
@@ -2031,13 +2031,13 @@
  },
  "manufacturing-matters-jackson/5c4a4f5e20": {
   "page": "https://listenly.org/podcast-btb/m/manufacturing-matters-jackson/5c4a4f5e20",
-  "etat": "indexee",
-  "couverture": "Submitted and indexed",
-  "verdict": "PASS",
+  "etat": "explorée_non_indexee",
+  "couverture": "Crawled - currently not indexed",
+  "verdict": "NEUTRAL",
   "derniere_exploration": "2026-11-17T17:56:05Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/manufacturing-matters-jackson/5c4a4f5e20",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-11-30"
+  "controle": "2026-12-03"
  },
  "next-venture-alliance-show/0c86558152": {
   "page": "https://listenly.org/podcast-btb/m/next-venture-alliance-show/0c86558152",
@@ -2117,7 +2117,7 @@
   "derniere_exploration": "2026-11-18T18:09:14Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/proven-podcast/df11809354",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-11-30"
+  "controle": "2026-12-03"
  },
  "lcr-media-podcast/8af4b0637a": {
   "page": "https://listenly.org/podcast-btb/m/lcr-media-podcast/8af4b0637a",
@@ -2227,7 +2227,7 @@
   "derniere_exploration": "2026-11-18T18:03:15Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/90e238f7c5",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-11-30"
+  "controle": "2026-12-03"
  },
  "beyond-the-plan/7e4e97e9dc": {
   "page": "https://listenly.org/podcast-btb/m/beyond-the-plan/7e4e97e9dc",
@@ -2297,7 +2297,7 @@
   "derniere_exploration": "2026-11-19T20:44:19Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/dentists-who-invest-podcast/7570f21840",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-11-30"
+  "controle": "2026-12-03"
  },
  "executive-edge-podcast/00766ec85f": {
   "page": "https://listenly.org/podcast-btb/m/executive-edge-podcast/00766ec85f",
@@ -2897,7 +2897,7 @@
   "derniere_exploration": "2026-11-28T10:36:08Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/ordinary-to-badass/do-job-labels-limit-career-growth",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-11-30"
+  "controle": "2026-12-03"
  },
  "empowering-industry-podcast-a-production/0bca597933": {
   "page": "https://listenly.org/podcast-btb/m/empowering-industry-podcast-a-production/how-do-professional-networks-solve-logistics",
@@ -2907,7 +2907,7 @@
   "derniere_exploration": "2026-11-28T10:34:08Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/empowering-industry-podcast-a-production/how-do-professional-networks-solve-logistics",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-11-30"
+  "controle": "2026-12-03"
  },
  "building-up-your-business/6767fd4dea": {
   "page": "https://listenly.org/podcast-btb/m/building-up-your-business/6767fd4dea",

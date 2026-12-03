@@ -19,9 +19,9 @@
   "requete": "utilities of the future",
   "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html",
   "clics": 0,
-  "impressions": 9,
+  "impressions": 10,
   "ctr": 0,
-  "position": 76.8
+  "position": 78.6
  },
  {
   "requete": "office of the cfo",
@@ -118,6 +118,14 @@
   "impressions": 2,
   "ctr": 0,
   "position": 86.5
+ },
+ {
+  "requete": "commercial real estate podcast",
+  "page": "https://listenly.org/podcast-btb/commercial-real-estate-mastery-podcast-podcast.html",
+  "clics": 0,
+  "impressions": 2,
+  "ctr": 0,
+  "position": 82.5
  },
  {
   "requete": "ey women in utilities",
@@ -224,14 +232,6 @@
   "position": 54
  },
  {
-  "requete": "commercial real estate podcast",
-  "page": "https://listenly.org/podcast-btb/commercial-real-estate-mastery-podcast-podcast.html",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 82
- },
- {
   "requete": "commercial real estate podcasts",
   "page": "https://listenly.org/podcast-btb/commercial-real-estate-investment-confer-podcast.html",
   "clics": 0,
@@ -318,6 +318,14 @@
   "impressions": 1,
   "ctr": 0,
   "position": 55
+ },
+ {
+  "requete": "monitoring supply chain",
+  "page": "https://listenly.org/podcast-btb/m/executive-edge-podcast/00766ec85f",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 96
  },
  {
   "requete": "morning brew daily podcast hosts",
