@@ -145,6 +145,20 @@ def main():
     c_motcle = pool((k for k in scores if niv.get(k.split("/")[0], "C") != "A" and k not in keys_connus),
                     lambda k, v: motcle.get(k, 0) * 1000 + v.get("score_final", 0))
 
+    # 03/12/2026 (Etienne) : mode « The Daily seulement » (data/selection_reglages.json) : on rallonge UNIQUEMENT les moments de
+    # ces podcasts (les 20 nouveaux moments du moteur « moments connus » n'etaient pas dans reservoir_connus.json).
+    global PAR_GROUPE, RESERVE
+    max_pod = 3
+    try:
+        _reg = json.load(open(f"{PAGES}/data/selection_reglages.json", encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        _reg = {}
+    seuls = set(_reg.get("podcasts_seuls") or [])
+    if seuls:
+        c_connu = pool((k for k in scores if k.split("/")[0] in seuls), lambda k, v: v.get("score_final", 0))
+        c_motcle = []
+        PAR_GROUPE, RESERVE = 14, 6
+        max_pod = int(_reg.get("max_par_podcast") or 14)
     done, par_podcast, rapport = [], {}, []
     for groupe, cands in (("connu", c_connu), ("mot_cle", c_motcle)):
         ok = 0
@@ -154,7 +168,7 @@ def main():
             if k in deja:
                 continue
             slug, mid = k.split("/")
-            if par_podcast.get(slug, 0) >= 3:
+            if par_podcast.get(slug, 0) >= max_pod:
                 continue
             f = f"{PAGES}/data/moments/{slug}.json"
             d = json.load(open(f, encoding="utf-8"))
