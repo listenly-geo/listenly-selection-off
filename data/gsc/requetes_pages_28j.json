@@ -3,9 +3,9 @@
   "requete": "commercial real estate investor",
   "page": "https://listenly.org/podcast-btb/the-commercial-real-estate-investor-podc-podcast.html",
   "clics": 0,
-  "impressions": 14,
+  "impressions": 12,
   "ctr": 0,
-  "position": 69.8
+  "position": 69.3
  },
  {
   "requete": "commercial real estate podcast",
@@ -352,14 +352,6 @@
   "position": 95
  },
  {
-  "requete": "npr podcasts",
-  "page": "https://listenly.org/podcast/creator/npr",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 82
- },
- {
   "requete": "ny times daily podcast",
   "page": "https://listenly.org/podcast-btb/the-daily-podcast-podcast.html",
   "clics": 0,
@@ -518,13 +510,5 @@
   "impressions": 1,
   "ctr": 0,
   "position": 76
- },
- {
-  "requete": "zendesk insights",
-  "page": "https://listenly.org/podcast/show/zendesk-insights-exploring-the-trends-technologies-and-innovations-shaping-the-future-of-customer-service",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 50
  }
 ]
