@@ -116139,6 +116139,26 @@
 "score_final": 62,
 "t": 236
 },
+"the-daily-podcast/082f265f96": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 5,
+"richesse": 11,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "How did Ukrainian soldiers Gennady and Mikhailo survive nearly 200 days in the kill zone?",
+"score": 51,
+"score_final": 41,
+"t": 673
+},
 "the-daily-podcast/1509e26669": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -116178,6 +116198,26 @@
 "score": 66,
 "score_final": 53,
 "t": 620
+},
+"the-daily-podcast/1f211ae527": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What is the average cost of turkey per pound in the United States according to the American Farm Bureau Federation?",
+"score": 53,
+"score_final": 42,
+"t": 852
 },
 "the-daily-podcast/1f94ddf2af": {
 "bonus_recherche": 0,
@@ -116219,6 +116259,46 @@
 "score_final": 45,
 "t": 1030
 },
+"the-daily-podcast/2bf31d353a": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 5,
+"richesse": 11,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What is Abdul El-Sayed's vision for Medicare for All and how would it be funded?",
+"score": 66,
+"score_final": 53,
+"t": 1135
+},
+"the-daily-podcast/2e44bf2cf6": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 5,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What part of the brain controls memory formation and location awareness that can be damaged by falls or brain bleeds?",
+"score": 61,
+"score_final": 49,
+"t": 1438
+},
 "the-daily-podcast/2edf3461b2": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -116238,6 +116318,26 @@
 "score": 93,
 "score_final": 74,
 "t": 603
+},
+"the-daily-podcast/31c8a99eb3": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 5,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "How did Pedro Pascal's early separation from his mother during the Chilean dictatorship affect his lifelong struggles with sleep and emotional development?",
+"score": 61,
+"score_final": 49,
+"t": 1370
 },
 "the-daily-podcast/34addf4256": {
 "bonus_recherche": 0,
@@ -116259,6 +116359,26 @@
 "score_final": 74,
 "t": 900
 },
+"the-daily-podcast/41f80f2234": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 5,
+"maillage": 5,
+"richesse": 11,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What made Grand Theft Auto 3 a cultural turning point compared to earlier GTA games?",
+"score": 41,
+"score_final": 33,
+"t": 540
+},
 "the-daily-podcast/456e72f7b6": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -116279,6 +116399,66 @@
 "score_final": 49,
 "t": 1437
 },
+"the-daily-podcast/5756f1c343": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 5,
+"richesse": 6,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "How does running to music change your listening experience compared to listening while stationary?",
+"score": 71,
+"score_final": 57,
+"t": 1031
+},
+"the-daily-podcast/5ab41905cc": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 11,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What are the dimensions and age of the Bayeux Tapestry and why is it central to British identity?",
+"score": 66,
+"score_final": 53,
+"t": 241
+},
+"the-daily-podcast/6160bbc2d6": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 5,
+"maillage": 5,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What are the top-selling Halloween candies in 2026 according to The Candy Store data?",
+"score": 38,
+"score_final": 30,
+"t": 212
+},
 "the-daily-podcast/6810d37e3b": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -116298,6 +116478,46 @@
 "score": 48,
 "score_final": 38,
 "t": 1793
+},
+"the-daily-podcast/711205b42b": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 5,
+"richesse": 8,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "Why have chocolate candy prices increased significantly for Halloween 2026?",
+"score": 58,
+"score_final": 46,
+"t": 717
+},
+"the-daily-podcast/7919aa060d": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What inspired Isabel Allende to write The House of the Spirits as a letter to her dying grandfather?",
+"score": 51,
+"score_final": 41,
+"t": 197
 },
 "the-daily-podcast/797063edb0": {
 "bonus_recherche": 0,
@@ -116359,6 +116579,26 @@
 "score_final": 74,
 "t": 1200
 },
+"the-daily-podcast/840f06610a": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 5,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "How should you prepare a dry brine for turkey compared to a wet brine method?",
+"score": 63,
+"score_final": 50,
+"t": 1352
+},
 "the-daily-podcast/84c4df3027": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -116399,6 +116639,26 @@
 "score_final": 49,
 "t": 644
 },
+"the-daily-podcast/9744f62a7f": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 5,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What is the kill zone in the Ukraine-Russia war and how wide can it stretch?",
+"score": 63,
+"score_final": 50,
+"t": 202
+},
 "the-daily-podcast/9b960d516e": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -116438,6 +116698,46 @@
 "score": 66,
 "score_final": 53,
 "t": 123
+},
+"the-daily-podcast/a40f084487": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 11,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What is the hot coffee scandal and how did it affect Grand Theft Auto San Andreas?",
+"score": 66,
+"score_final": 53,
+"t": 784
+},
+"the-daily-podcast/ab54dcad03": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What did Ben Ratliff discover about Mal Waldron's piano solo on Eric Dolphy's The Prophet by running to it?",
+"score": 51,
+"score_final": 41,
+"t": 1397
 },
 "the-daily-podcast/ae9de9569e": {
 "bonus_recherche": 0,
@@ -116519,6 +116819,26 @@
 "score_final": 54,
 "t": 300
 },
+"the-daily-podcast/ce100de9ca": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 11,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "How did Emmanuel Macron enable the Bayeux Tapestry loan to London and what conservation techniques were used?",
+"score": 56,
+"score_final": 45,
+"t": 858
+},
 "the-daily-podcast/ce8296044e": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -116538,6 +116858,46 @@
 "score": 61,
 "score_final": 49,
 "t": 1440
+},
+"the-daily-podcast/e05a0386c3": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 6,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "Why did Abdul El-Sayed back Chris Van Hollen to challenge Chuck Schumer for Senate Majority Leader?",
+"score": 61,
+"score_final": 49,
+"t": 824
+},
+"the-daily-podcast/ea4b95489e": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 5,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What is Behemoth about and how does Pedro Pascal's character address generational trauma in the film?",
+"score": 61,
+"score_final": 49,
+"t": 347
 },
 "the-daily-podcast/eafc896619": {
 "bonus_recherche": 0,
@@ -116578,6 +116938,46 @@
 "score": 93,
 "score_final": 74,
 "t": 903
+},
+"the-daily-podcast/f4580941ac": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 5,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "How do certain emotionally intense memories survive brain damage when newer memories are lost?",
+"score": 61,
+"score_final": 49,
+"t": 1545
+},
+"the-daily-podcast/f4e9ee5e13": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 5,
+"maillage": 5,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "How did daily letter writing between Isabel Allende and her mother for over 30 years shape her development as a writer?",
+"score": 36,
+"score_final": 29,
+"t": 1047
 },
 "the-daily-podcast/ff3e7bcb34": {
 "bonus_recherche": 0,
