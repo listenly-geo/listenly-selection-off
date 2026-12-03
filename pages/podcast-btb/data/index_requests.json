@@ -1234,5 +1234,23 @@
   "resultat": "8 demandes acceptees, 2 deja indexees (liste du 02/12 complete)",
   "date": "2026-12-02",
   "note": "Vague du 02/12 : 2 demandes a 9h35 (quota depasse a la 3e), reprise a 10h20 : 6 demandes acceptees, 2 fiches deja indexees ; la fiche 10 a demande un 2e essai (erreur Google temporaire)."
+ },
+ "2026-12-03": {
+  "urls_demandees": [
+   "https://listenly.org/podcast-btb/m/the-daily-podcast/2bf31d353a",
+   "https://listenly.org/podcast-btb/m/the-daily-podcast/9744f62a7f",
+   "https://listenly.org/podcast-btb/m/the-daily-podcast/f4580941ac",
+   "https://listenly.org/podcast-btb/m/the-daily-podcast/5ab41905cc",
+   "https://listenly.org/podcast-btb/m/the-daily-podcast/9d81dfc932",
+   "https://listenly.org/podcast-btb/m/the-daily-podcast/2e44bf2cf6",
+   "https://listenly.org/podcast-btb/m/the-daily-podcast/ea4b95489e",
+   "https://listenly.org/podcast-btb/m/the-daily-podcast/ff3e7bcb34"
+  ],
+  "urls_en_attente": [],
+  "deja_indexees": [],
+  "essai": "",
+  "resultat": "8 demandes acceptees, 0 deja indexee (liste du 03/12 complete, The Daily seulement)",
+  "date": "2026-12-03",
+  "note": "Vague du 03/12 lancee vers 11h15 (programmee 10h30) : 8 demandes sur 8 acceptees, quota non atteint, aucune erreur Google."
  }
 }
