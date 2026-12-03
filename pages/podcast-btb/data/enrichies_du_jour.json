@@ -1,7 +1,7 @@
 {
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "cles": [
-  "the-digital-accessibility-podcast/137075cb4f"
+  "get-business-smart-with-tony-bradshaw/0140ee078b"
  ],
  "rapport": [
   {
@@ -12,14 +12,14 @@
   },
   {
    "groupe": "connu",
-   "cle": "guy-kawasaki-s-remarkable-people/6150c7b187",
-   "question": "What does the seesaw metaphor mean in Sonja Lyubomirsky's framework for feeling loved?",
+   "cle": "guy-kawasaki-s-remarkable-people/dad3407a75",
+   "question": "What are the five mindsets in Sonja Lyubomirsky's framework for feeling loved?",
    "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
-   "cle": "guy-kawasaki-s-remarkable-people/dad3407a75",
-   "question": "What are the five mindsets in Sonja Lyubomirsky's framework for feeling loved?",
+   "cle": "guy-kawasaki-s-remarkable-people/6150c7b187",
+   "question": "What does the seesaw metaphor mean in Sonja Lyubomirsky's framework for feeling loved?",
    "resultat": "transcription insuffisante"
   },
   {
@@ -42,8 +42,8 @@
   },
   {
    "groupe": "connu",
-   "cle": "masters-of-scale/a989439e86",
-   "question": "Why did Chase Bank block Meta's Muse agent specifically?",
+   "cle": "date-line-nbc/447c70e748",
+   "question": "Why did Larry Miliete purchase spells from an online spellcaster according to prosecution testimony?",
    "resultat": "transcription insuffisante"
   },
   {
@@ -84,9 +84,10 @@
   },
   {
    "groupe": "mot_cle",
-   "cle": "the-digital-accessibility-podcast/137075cb4f",
-   "question": "Has the European Accessibility Act changed boardroom conversations about accessibility at Asda?",
-   "resultat": "ok"
+   "cle": "get-business-smart-with-tony-bradshaw/0140ee078b",
+   "question": "How many times is the power of words mentioned in the Bible according to Melanie Cox?",
+   "resultat": "ok",
+   "titre": "How many times power of words mentioned Bible? | Listenly"
   }
  ]
 }

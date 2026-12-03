@@ -1,11 +1,11 @@
 {
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "moments_par_jour": 10,
  "raison_rythme": "pas assez de pages inspectees : rythme stable",
  "max_par_podcast": 3,
  "taux_indexation_pct": null,
  "pages_inspectees": 0,
- "moments_qualite": 7343,
+ "moments_qualite": 7345,
  "porte_entree_complete": 1006,
  "hubs_candidats": 93,
  "titres_a_valider": 30,

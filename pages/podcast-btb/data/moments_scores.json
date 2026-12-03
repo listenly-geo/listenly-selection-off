@@ -52887,7 +52887,7 @@
 "credibilite": 15,
 "forme": 15,
 "maillage": 10,
-"richesse": 8,
+"richesse": 16,
 "sujet": 5
 },
 "gate": false,
@@ -52895,8 +52895,8 @@
 "nom": "Get Business Smart with Tony Bradshaw",
 "podcast": "get-business-smart-with-tony-bradshaw",
 "question": "How many times is the power of words mentioned in the Bible according to Melanie Cox?",
-"score": 53,
-"score_final": 42,
+"score": 61,
+"score_final": 49,
 "t": 492
 },
 "get-business-smart-with-tony-bradshaw/2af7f0cd67": {
@@ -116379,6 +116379,26 @@
 "score_final": 49,
 "t": 360
 },
+"the-daily-podcast/8f0bca18ea": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 5,
+"richesse": 11,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "How did Google become so dominant in American public schools and what percentage of student devices did Chromebooks reach?",
+"score": 61,
+"score_final": 49,
+"t": 644
+},
 "the-daily-podcast/9b960d516e": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -116398,6 +116418,26 @@
 "score": 64,
 "score_final": 51,
 "t": 428
+},
+"the-daily-podcast/9d81dfc932": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 11,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "Why did New York City and Los Angeles public schools ban student-facing AI and what does Google's response mean for schools?",
+"score": 66,
+"score_final": 53,
+"t": 123
 },
 "the-daily-podcast/ae9de9569e": {
 "bonus_recherche": 0,
