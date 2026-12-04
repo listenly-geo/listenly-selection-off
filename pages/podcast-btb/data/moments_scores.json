@@ -116147,7 +116147,7 @@
 "credibilite": 15,
 "forme": 15,
 "maillage": 5,
-"richesse": 11,
+"richesse": 20,
 "sujet": 5
 },
 "gate": false,
@@ -116155,8 +116155,8 @@
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "How did Ukrainian soldiers Gennady and Mikhailo survive nearly 200 days in the kill zone?",
-"score": 51,
-"score_final": 41,
+"score": 60,
+"score_final": 48,
 "t": 673
 },
 "the-daily-podcast/1509e26669": {
@@ -116507,7 +116507,7 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 5,
-"richesse": 6,
+"richesse": 15,
 "sujet": 5
 },
 "gate": false,
@@ -116515,8 +116515,8 @@
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "What inspired Isabel Allende to write The House of the Spirits as a letter to her dying grandfather?",
-"score": 51,
-"score_final": 41,
+"score": 60,
+"score_final": 48,
 "t": 197
 },
 "the-daily-podcast/797063edb0": {
@@ -116727,7 +116727,7 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 5,
-"richesse": 6,
+"richesse": 15,
 "sujet": 5
 },
 "gate": false,
@@ -116735,8 +116735,8 @@
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "What did Ben Ratliff discover about Mal Waldron's piano solo on Eric Dolphy's The Prophet by running to it?",
-"score": 51,
-"score_final": 41,
+"score": 60,
+"score_final": 48,
 "t": 1397
 },
 "the-daily-podcast/ae9de9569e": {
@@ -116967,7 +116967,7 @@
 "credibilite": 15,
 "forme": 5,
 "maillage": 5,
-"richesse": 6,
+"richesse": 20,
 "sujet": 5
 },
 "gate": false,
@@ -116975,8 +116975,8 @@
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "How did daily letter writing between Isabel Allende and her mother for over 30 years shape her development as a writer?",
-"score": 36,
-"score_final": 29,
+"score": 50,
+"score_final": 40,
 "t": 1047
 },
 "the-daily-podcast/ff3e7bcb34": {

@@ -1,16 +1,10 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "cles": [
-  "the-daily-podcast/2bf31d353a",
-  "the-daily-podcast/5ab41905cc",
-  "the-daily-podcast/9d81dfc932",
-  "the-daily-podcast/9744f62a7f",
-  "the-daily-podcast/2e44bf2cf6",
-  "the-daily-podcast/31c8a99eb3",
-  "the-daily-podcast/8f0bca18ea",
-  "the-daily-podcast/ea4b95489e",
-  "the-daily-podcast/f4580941ac",
-  "the-daily-podcast/ce100de9ca"
+  "the-daily-podcast/082f265f96",
+  "the-daily-podcast/7919aa060d",
+  "the-daily-podcast/ab54dcad03",
+  "the-daily-podcast/f4e9ee5e13"
  ],
  "rapport": [
   {
@@ -18,27 +12,6 @@
    "cle": "the-daily-podcast/5756f1c343",
    "question": "How does running to music change your listening experience compared to listening while stationary?",
    "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/2bf31d353a",
-   "question": "What is Abdul El-Sayed's vision for Medicare for All and how would it be funded?",
-   "resultat": "ok",
-   "titre": "How would Medicare for All be funded? | The Daily"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/5ab41905cc",
-   "question": "What are the dimensions and age of the Bayeux Tapestry and why is it central to British identity?",
-   "resultat": "ok",
-   "titre": "What are the Bayeux Tapestry dimensions? | The Daily"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/9d81dfc932",
-   "question": "Why did New York City and Los Angeles public schools ban student-facing AI and what does Google's response mean for schools?",
-   "resultat": "ok",
-   "titre": "Why did NYC and LA schools ban student AI? | The Daily"
   },
   {
    "groupe": "connu",
@@ -54,49 +27,9 @@
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/9744f62a7f",
-   "question": "What is the kill zone in the Ukraine-Russia war and how wide can it stretch?",
-   "resultat": "ok",
-   "titre": "What is the kill zone in Ukraine Russia war? | The Daily"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/2e44bf2cf6",
-   "question": "What part of the brain controls memory formation and location awareness that can be damaged by falls or brain bleeds?",
-   "resultat": "ok",
-   "titre": "What brain part controls memory and location? | The Daily"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/31c8a99eb3",
-   "question": "How did Pedro Pascal's early separation from his mother during the Chilean dictatorship affect his lifelong struggles with sleep and emotional development?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/8f0bca18ea",
-   "question": "How did Google become so dominant in American public schools and what percentage of student devices did Chromebooks reach?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
    "cle": "the-daily-podcast/e05a0386c3",
    "question": "Why did Abdul El-Sayed back Chris Van Hollen to challenge Chuck Schumer for Senate Majority Leader?",
    "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/ea4b95489e",
-   "question": "What is Behemoth about and how does Pedro Pascal's character address generational trauma in the film?",
-   "resultat": "ok",
-   "titre": "How does Behemoth address generational trauma? | The Daily"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/f4580941ac",
-   "question": "How do certain emotionally intense memories survive brain damage when newer memories are lost?",
-   "resultat": "ok",
-   "titre": "Why do old memories survive brain damage? | The Daily"
   },
   {
    "groupe": "connu",
@@ -106,10 +39,95 @@
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/ce100de9ca",
-   "question": "How did Emmanuel Macron enable the Bayeux Tapestry loan to London and what conservation techniques were used?",
+   "cle": "the-daily-podcast/1f211ae527",
+   "question": "What is the average cost of turkey per pound in the United States according to the American Farm Bureau Federation?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/082f265f96",
+   "question": "How did Ukrainian soldiers Gennady and Mikhailo survive nearly 200 days in the kill zone?",
    "resultat": "ok",
-   "titre": "How did Macron loan Bayeux Tapestry to London? | The Daily"
+   "titre": "How did Ukrainian soldiers survive 200 days? | The Daily"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/7919aa060d",
+   "question": "What inspired Isabel Allende to write The House of the Spirits as a letter to her dying grandfather?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/ab54dcad03",
+   "question": "What did Ben Ratliff discover about Mal Waldron's piano solo on Eric Dolphy's The Prophet by running to it?",
+   "resultat": "ok",
+   "titre": "How did Ben Ratliff analyze Waldron's piano? | The Daily"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/41f80f2234",
+   "question": "What made Grand Theft Auto 3 a cultural turning point compared to earlier GTA games?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/6160bbc2d6",
+   "question": "What are the top-selling Halloween candies in 2026 according to The Candy Store data?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/f4e9ee5e13",
+   "question": "How did daily letter writing between Isabel Allende and her mother for over 30 years shape her development as a writer?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/c84238fb7a",
+   "question": "What is the market size and adoption rate for health tracking wearables among American consumers?",
+   "resultat": "transcription introuvable"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/15c6a281a0",
+   "question": "What are the privacy safeguards Nanit claims to implement regarding baby data collection?",
+   "resultat": "transcription introuvable"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/9b960d516e",
+   "question": "How did the Houthis emerge as a major power player in Yemen and what triggered their recent military advances?",
+   "resultat": "transcription introuvable"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/456e72f7b6",
+   "question": "How did French experts publicly divide over the parenting debate through open letters?",
+   "resultat": "transcription introuvable"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/84c4df3027",
+   "question": "How does Nanit CEO Anushka Salinas justify expanded data collection and AI-driven advice for babies?",
+   "resultat": "transcription introuvable"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/c790a2fa36",
+   "question": "What specific policy priorities will Governor-Elect Keisha Lance Bottoms pursue in her first days in office in Georgia?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/ce8296044e",
+   "question": "How did Whoop age affect one user's lifestyle and health behaviors?",
+   "resultat": "transcription introuvable"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/eafc896619",
+   "question": "What is the book 'Bringing Up Bébé' and why did it resonate so strongly with American parents?",
+   "resultat": "transcription introuvable"
   }
  ]
 }
