@@ -1,19 +1,19 @@
 [
  {
-  "requete": "commercial real estate investor",
-  "page": "https://listenly.org/podcast-btb/the-commercial-real-estate-investor-podc-podcast.html",
-  "clics": 0,
-  "impressions": 12,
-  "ctr": 0,
-  "position": 69.3
- },
- {
   "requete": "commercial real estate podcast",
   "page": "https://listenly.org/podcast-btb/commercial-real-estate-investment-confer-podcast.html",
   "clics": 0,
   "impressions": 12,
   "ctr": 0,
   "position": 81.3
+ },
+ {
+  "requete": "commercial real estate investor",
+  "page": "https://listenly.org/podcast-btb/the-commercial-real-estate-investor-podc-podcast.html",
+  "clics": 0,
+  "impressions": 11,
+  "ctr": 0,
+  "position": 69.3
  },
  {
   "requete": "utilities of the future",
@@ -32,20 +32,20 @@
   "position": 89.9
  },
  {
-  "requete": "we study billionaires podcast",
-  "page": "https://listenly.org/podcast-btb/the-investor-s-podcast-we-study-billiona-podcast.html",
-  "clics": 0,
-  "impressions": 7,
-  "ctr": 0,
-  "position": 67.9
- },
- {
   "requete": "b2b brand storytelling",
   "page": "https://listenly.org/podcast-btb/storydriven-marketing-the-b2b-brand-stor-podcast.html",
   "clics": 0,
   "impressions": 6,
   "ctr": 0,
   "position": 85.2
+ },
+ {
+  "requete": "we study billionaires podcast",
+  "page": "https://listenly.org/podcast-btb/the-investor-s-podcast-we-study-billiona-podcast.html",
+  "clics": 0,
+  "impressions": 6,
+  "ctr": 0,
+  "position": 67.8
  },
  {
   "requete": "b2b storytelling",
@@ -62,14 +62,6 @@
   "impressions": 4,
   "ctr": 0,
   "position": 63.2
- },
- {
-  "requete": "we study markets",
-  "page": "https://listenly.org/podcast-btb/the-investor-s-podcast-we-study-billiona-podcast.html",
-  "clics": 0,
-  "impressions": 4,
-  "ctr": 0,
-  "position": 38
  },
  {
   "requete": "business to business podcast",
@@ -176,20 +168,20 @@
   "position": 46.5
  },
  {
+  "requete": "we study markets",
+  "page": "https://listenly.org/podcast-btb/the-investor-s-podcast-we-study-billiona-podcast.html",
+  "clics": 0,
+  "impressions": 2,
+  "ctr": 0,
+  "position": 45
+ },
+ {
   "requete": "\"laurel mintz\"",
   "page": "https://listenly.org/podcast-btb/m/the-angel-next-door/901b239770",
   "clics": 0,
   "impressions": 1,
   "ctr": 0,
   "position": 2
- },
- {
-  "requete": "\"teen mental health\"",
-  "page": "https://listenly.org/podcast-btb/m/the-diary-of-a-ceo-with-steven-bartlett/ee247c4acc",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 73
  },
  {
   "requete": "acq2",

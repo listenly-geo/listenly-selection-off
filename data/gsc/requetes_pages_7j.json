@@ -184,14 +184,6 @@
   "position": 74
  },
  {
-  "requete": "the daily nyt",
-  "page": "https://listenly.org/podcast-btb/the-daily-podcast-podcast.html",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 84
- },
- {
   "requete": "the daily podcast nyt",
   "page": "https://listenly.org/podcast-btb/the-daily-podcast-podcast.html",
   "clics": 0,
@@ -254,13 +246,5 @@
   "impressions": 1,
   "ctr": 0,
   "position": 63
- },
- {
-  "requete": "we study billionaires podcast",
-  "page": "https://listenly.org/podcast-btb/the-investor-s-podcast-we-study-billiona-podcast.html",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 66
  }
 ]
