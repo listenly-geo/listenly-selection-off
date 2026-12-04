@@ -195,6 +195,11 @@ def titre_pour(slug, mid, titres):
     except Exception:
         return None
     if t["tronque"] or t["alerte_longueur"]:
+        # 04/12/2026 (Etienne : « il faut absolument 10 fiches The Daily par jour ») : 3 fiches etoffees etaient ecartees
+        # faute de titre. Si Claude ne rend rien de valide, repli sans IA : la question raccourcie a la proposition utile.
+        r = titre_reecrit(q, name) or titre_repli(q)
+        return r
+    if False:
         # 01/12/2026 (Etienne : « rends-le plus flexible ») : 632 fiches sur 645 avaient une question trop longue
         # et etaient ecartees faute de titre. Claude Haiku reformule alors la question en titre court (meme regle
         # que enrichir_du_jour.titre_court) ; le titre passe ensuite les memes controles (coherence, sens, GSC).
@@ -203,7 +208,24 @@ def titre_pour(slug, mid, titres):
 
 
 _LLM_APPELS = [0]
-LLM_MAX_PAR_RUN = 80   # garde-fou de cout : ~1 appel Haiku par fiche essayee
+LLM_MAX_PAR_RUN = 200   # garde-fou de cout : ~1 appel Haiku par fiche essayee
+
+
+def titre_repli(question):
+    """Repli sans IA : coupe la question avant « and / while / , » puis au dernier mot entier, termine par « ? »."""
+    suffix = " | Listenly"
+    room = 58 - len(suffix)
+    t = question.strip().rstrip("?").strip()
+    for sep in (" and how ", " and what ", " and why ", " while ", " compared to ", " versus ", ", ", " and "):
+        i = t.lower().find(sep)
+        if i > 20:
+            t = t[:i]
+            break
+    if len(t) + 1 > room:
+        return None   # jamais de titre coupe au milieu d'une phrase : on prefere ecarter la fiche
+    t = t.strip(" ,;:-") + "?"
+    t = t[:1].upper() + t[1:]
+    return t + suffix if len(t) > 12 and len(t + suffix) <= 58 else None
 
 
 def titre_reecrit(question, podcast):
@@ -214,7 +236,7 @@ def titre_reecrit(question, podcast):
     suffix = " | Listenly"
     room = 58 - len(suffix)
     import urllib.request
-    for essai in range(2):
+    for essai in range(3):
         _LLM_APPELS[0] += 1
         try:
             body = json.dumps({"model": "claude-haiku-4-5-20251001", "max_tokens": 80, "messages": [{"role": "user", "content":

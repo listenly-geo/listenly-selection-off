@@ -157,8 +157,8 @@ def main():
     if seuls:
         c_connu = pool((k for k in scores if k.split("/")[0] in seuls), lambda k, v: v.get("score_final", 0))
         c_motcle = []
-        PAR_GROUPE, RESERVE = 14, 6
-        max_pod = int(_reg.get("max_par_podcast") or 14)
+        PAR_GROUPE, RESERVE = 20, 10
+        max_pod = int(_reg.get("max_par_podcast") or 20)
     done, par_podcast, rapport = [], {}, []
     for groupe, cands in (("connu", c_connu), ("mot_cle", c_motcle)):
         ok = 0
