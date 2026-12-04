@@ -1,10 +1,16 @@
 {
  "date": "2026-12-04",
  "cles": [
+  "the-daily-podcast/02b448415f",
+  "the-daily-podcast/3e9d88e6fc",
+  "the-daily-podcast/9d54c38426",
+  "the-daily-podcast/b3b6d886d5",
+  "the-daily-podcast/c3c8788132",
+  "the-daily-podcast/3d7e5bc3dd",
+  "the-daily-podcast/cd4bcdcc6a",
   "the-daily-podcast/082f265f96",
   "the-daily-podcast/7919aa060d",
-  "the-daily-podcast/ab54dcad03",
-  "the-daily-podcast/f4e9ee5e13"
+  "the-daily-podcast/ab54dcad03"
  ],
  "rapport": [
   {
@@ -15,9 +21,47 @@
   },
   {
    "groupe": "connu",
+   "cle": "the-daily-podcast/02b448415f",
+   "question": "What is known about Alice Wong's background and how did she rise from obscure origins to becoming connected to NVIDIA CEO Jensen Huang?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/3e9d88e6fc",
+   "question": "What is Travelize and how does it pair blind and sighted travelers together?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/9d54c38426",
+   "question": "What is the greatest rivalry in tennis history according to Matthew Futterman?",
+   "resultat": "ok",
+   "titre": "Greatest tennis rivalry history Futterman? | The Daily"
+  },
+  {
+   "groupe": "connu",
    "cle": "the-daily-podcast/a40f084487",
    "question": "What is the hot coffee scandal and how did it affect Grand Theft Auto San Andreas?",
    "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/b1bb3ad232",
+   "question": "How did Alice Wong and her husband Kong Wei gain access to advanced NVIDIA AI chips through their company Megaspeed?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/b3b6d886d5",
+   "question": "Why did Modern Times restaurant in Minneapolis remove prices from its menu?",
+   "resultat": "ok",
+   "titre": "Why did Modern Times restaurant remove prices? | The Daily"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/c3c8788132",
+   "question": "How did Gustavo Dudamel transform the Los Angeles Philharmonic into a popular institution while maintaining classical music credibility?",
+   "resultat": "ok"
   },
   {
    "groupe": "connu",
@@ -27,20 +71,26 @@
   },
   {
    "groupe": "connu",
+   "cle": "the-daily-podcast/3d7e5bc3dd",
+   "question": "How do critics define a good-bad movie versus a genuinely good film?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/9591d95e9c",
+   "question": "What specific qualities make Grease 2 a good-bad movie example?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/cd4bcdcc6a",
+   "question": "What is stiff person syndrome and how does it affect Celine Dion's ability to sing?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
    "cle": "the-daily-podcast/e05a0386c3",
    "question": "Why did Abdul El-Sayed back Chris Van Hollen to challenge Chuck Schumer for Senate Majority Leader?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/711205b42b",
-   "question": "Why have chocolate candy prices increased significantly for Halloween 2026?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/1f211ae527",
-   "question": "What is the average cost of turkey per pound in the United States according to the American Farm Bureau Federation?",
    "resultat": "transcription insuffisante"
   },
   {
@@ -54,7 +104,8 @@
    "groupe": "connu",
    "cle": "the-daily-podcast/7919aa060d",
    "question": "What inspired Isabel Allende to write The House of the Spirits as a letter to her dying grandfather?",
-   "resultat": "ok"
+   "resultat": "ok",
+   "titre": "What inspired isabel allende house spirits? | The Daily"
   },
   {
    "groupe": "connu",
@@ -62,72 +113,6 @@
    "question": "What did Ben Ratliff discover about Mal Waldron's piano solo on Eric Dolphy's The Prophet by running to it?",
    "resultat": "ok",
    "titre": "How did Ben Ratliff analyze Waldron's piano? | The Daily"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/41f80f2234",
-   "question": "What made Grand Theft Auto 3 a cultural turning point compared to earlier GTA games?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/6160bbc2d6",
-   "question": "What are the top-selling Halloween candies in 2026 according to The Candy Store data?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/f4e9ee5e13",
-   "question": "How did daily letter writing between Isabel Allende and her mother for over 30 years shape her development as a writer?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/c84238fb7a",
-   "question": "What is the market size and adoption rate for health tracking wearables among American consumers?",
-   "resultat": "transcription introuvable"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/15c6a281a0",
-   "question": "What are the privacy safeguards Nanit claims to implement regarding baby data collection?",
-   "resultat": "transcription introuvable"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/9b960d516e",
-   "question": "How did the Houthis emerge as a major power player in Yemen and what triggered their recent military advances?",
-   "resultat": "transcription introuvable"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/456e72f7b6",
-   "question": "How did French experts publicly divide over the parenting debate through open letters?",
-   "resultat": "transcription introuvable"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/84c4df3027",
-   "question": "How does Nanit CEO Anushka Salinas justify expanded data collection and AI-driven advice for babies?",
-   "resultat": "transcription introuvable"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/c790a2fa36",
-   "question": "What specific policy priorities will Governor-Elect Keisha Lance Bottoms pursue in her first days in office in Georgia?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/ce8296044e",
-   "question": "How did Whoop age affect one user's lifestyle and health behaviors?",
-   "resultat": "transcription introuvable"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/eafc896619",
-   "question": "What is the book 'Bringing Up Bébé' and why did it resonate so strongly with American parents?",
-   "resultat": "transcription introuvable"
   }
  ]
 }

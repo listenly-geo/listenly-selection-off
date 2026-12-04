@@ -116139,6 +116139,26 @@
 "score_final": 62,
 "t": 236
 },
+"the-daily-podcast/02b448415f": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 20,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What is known about Alice Wong's background and how did she rise from obscure origins to becoming connected to NVIDIA CEO Jensen Huang?",
+"score": 85,
+"score_final": 68,
+"t": 278
+},
 "the-daily-podcast/082f265f96": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -116358,6 +116378,66 @@
 "score": 93,
 "score_final": 74,
 "t": 900
+},
+"the-daily-podcast/3d7e5bc3dd": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 5,
+"richesse": 15,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "How do critics define a good-bad movie versus a genuinely good film?",
+"score": 70,
+"score_final": 56,
+"t": 1025
+},
+"the-daily-podcast/3e9d88e6fc": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 5,
+"richesse": 20,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What is Travelize and how does it pair blind and sighted travelers together?",
+"score": 75,
+"score_final": 60,
+"t": 339
+},
+"the-daily-podcast/40852ea986": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 0,
+"maillage": 5,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What percentage of restaurant owners report their restaurants are not profitable in 2025?",
+"score": 33,
+"score_final": 26,
+"t": 1470
 },
 "the-daily-podcast/41f80f2234": {
 "bonus_recherche": 0,
@@ -116639,6 +116719,26 @@
 "score_final": 64,
 "t": 644
 },
+"the-daily-podcast/9591d95e9c": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 5,
+"richesse": 11,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What specific qualities make Grease 2 a good-bad movie example?",
+"score": 61,
+"score_final": 49,
+"t": 1399
+},
 "the-daily-podcast/9744f62a7f": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -116679,6 +116779,26 @@
 "score_final": 51,
 "t": 428
 },
+"the-daily-podcast/9d54c38426": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 5,
+"richesse": 20,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What is the greatest rivalry in tennis history according to Matthew Futterman?",
+"score": 75,
+"score_final": 60,
+"t": 290
+},
 "the-daily-podcast/9d81dfc932": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -116698,6 +116818,26 @@
 "score": 75,
 "score_final": 60,
 "t": 123
+},
+"the-daily-podcast/9ee4ad69e0": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What is the current state of classical music audiences in the United States and why has the New York Philharmonic struggled to attract younger listeners?",
+"score": 51,
+"score_final": 41,
+"t": 550
 },
 "the-daily-podcast/a40f084487": {
 "bonus_recherche": 0,
@@ -116759,6 +116899,126 @@
 "score_final": 62,
 "t": 1017
 },
+"the-daily-podcast/b1bb3ad232": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 11,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "How did Alice Wong and her husband Kong Wei gain access to advanced NVIDIA AI chips through their company Megaspeed?",
+"score": 66,
+"score_final": 53,
+"t": 960
+},
+"the-daily-podcast/b3b6d886d5": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 15,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "Why did Modern Times restaurant in Minneapolis remove prices from its menu?",
+"score": 80,
+"score_final": 64,
+"t": 262
+},
+"the-daily-podcast/c2f7b8f550": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "How does Andy Isaacson describe the difference between how blind travelers and sighted travelers experience places?",
+"score": 51,
+"score_final": 41,
+"t": 1690
+},
+"the-daily-podcast/c2fc548a1a": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 5,
+"maillage": 5,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "When did Celine Dion perform at the Paris Olympics 2024 opening ceremony and what song did she sing?",
+"score": 38,
+"score_final": 30,
+"t": 1534
+},
+"the-daily-podcast/c3c8788132": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 15,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "How did Gustavo Dudamel transform the Los Angeles Philharmonic into a popular institution while maintaining classical music credibility?",
+"score": 70,
+"score_final": 56,
+"t": 1166
+},
+"the-daily-podcast/c74e089df6": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "Why is the U.S. Open considered the most unpredictable of the Grand Slam tournaments?",
+"score": 51,
+"score_final": 41,
+"t": 541
+},
 "the-daily-podcast/c790a2fa36": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -116818,6 +117078,26 @@
 "score": 68,
 "score_final": 54,
 "t": 300
+},
+"the-daily-podcast/cd4bcdcc6a": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 5,
+"richesse": 15,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What is stiff person syndrome and how does it affect Celine Dion's ability to sing?",
+"score": 70,
+"score_final": 56,
+"t": 1240
 },
 "the-daily-podcast/ce100de9ca": {
 "bonus_recherche": 0,
@@ -116918,6 +117198,26 @@
 "score": 61,
 "score_final": 49,
 "t": 295
+},
+"the-daily-podcast/eb2429ed6e": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What is the Savannah Bananas' ticket waitlist size compared to major events like the Super Bowl and Taylor Swift concerts?",
+"score": 51,
+"score_final": 41,
+"t": 313
 },
 "the-daily-podcast/f38107c05b": {
 "bonus_recherche": 0,

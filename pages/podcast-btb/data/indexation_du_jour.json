@@ -2,13 +2,64 @@
  "date": "2026-12-04",
  "mode": "liste a traiter dans Claude + Chrome (demande d'indexation manuelle, validation par page)",
  "repartition": {
-  "connu": 0,
+  "connu": 5,
   "mot_cle": 0
  },
  "selection": "note seule (volumes non a jour, Keyword Planner en echec)",
- "pretes": 0,
- "existantes": 0,
+ "pretes": 5,
+ "existantes": 5,
  "a_rendre_indexables": 0,
- "urls": [],
+ "urls": [
+  {
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/02b448415f",
+   "titre": "How did Alice Wong connect with Jensen Huang? | Listenly",
+   "score_qualite": 68,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/b3b6d886d5",
+   "titre": "Why did Modern Times restaurant remove prices? | The Daily",
+   "score_qualite": 64,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/9d54c38426",
+   "titre": "Greatest tennis rivalry history Futterman? | The Daily",
+   "score_qualite": 60,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/cd4bcdcc6a",
+   "titre": "How does stiff person syndrome affect singing? | Listenly",
+   "score_qualite": 56,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/8f0bca18ea",
+   "titre": "How dominant are Chromebooks in US schools? | Listenly",
+   "score_qualite": 64,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  }
+ ],
  "ecartees_sens_recherche": []
 }
