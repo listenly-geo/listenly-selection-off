@@ -1,16 +1,16 @@
 {
  "date": "2026-12-04",
  "cles": [
-  "the-daily-podcast/02b448415f",
-  "the-daily-podcast/3e9d88e6fc",
-  "the-daily-podcast/9d54c38426",
-  "the-daily-podcast/b3b6d886d5",
-  "the-daily-podcast/c3c8788132",
-  "the-daily-podcast/3d7e5bc3dd",
-  "the-daily-podcast/cd4bcdcc6a",
+  "the-daily-podcast/8f819761ab",
+  "the-daily-podcast/3679d6531a",
+  "the-daily-podcast/3be239877f",
+  "the-daily-podcast/56a66ebc55",
   "the-daily-podcast/082f265f96",
   "the-daily-podcast/7919aa060d",
-  "the-daily-podcast/ab54dcad03"
+  "the-daily-podcast/ab54dcad03",
+  "the-daily-podcast/1f211ae527",
+  "the-daily-podcast/869cd96bb0",
+  "the-daily-podcast/9ee4ad69e0"
  ],
  "rapport": [
   {
@@ -21,22 +21,10 @@
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/02b448415f",
-   "question": "What is known about Alice Wong's background and how did she rise from obscure origins to becoming connected to NVIDIA CEO Jensen Huang?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/3e9d88e6fc",
-   "question": "What is Travelize and how does it pair blind and sighted travelers together?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/9d54c38426",
-   "question": "What is the greatest rivalry in tennis history according to Matthew Futterman?",
+   "cle": "the-daily-podcast/8f819761ab",
+   "question": "Why is Lionel Messi considered the engine of Argentina's World Cup final appearance",
    "resultat": "ok",
-   "titre": "Greatest tennis rivalry history Futterman? | The Daily"
+   "titre": "Why is messi argentina's world cup engine? | The Daily"
   },
   {
    "groupe": "connu",
@@ -52,27 +40,28 @@
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/b3b6d886d5",
-   "question": "Why did Modern Times restaurant in Minneapolis remove prices from its menu?",
-   "resultat": "ok",
-   "titre": "Why did Modern Times restaurant remove prices? | The Daily"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/c3c8788132",
-   "question": "How did Gustavo Dudamel transform the Los Angeles Philharmonic into a popular institution while maintaining classical music credibility?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
    "cle": "the-daily-podcast/840f06610a",
    "question": "How should you prepare a dry brine for turkey compared to a wet brine method?",
    "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/3d7e5bc3dd",
-   "question": "How do critics define a good-bad movie versus a genuinely good film?",
+   "cle": "the-daily-podcast/3679d6531a",
+   "question": "Does Tana French outline her mystery novels before writing, or does she discover the plot as she writes?",
+   "resultat": "ok",
+   "titre": "Does Tana French outline before writing? | The Daily"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/3be239877f",
+   "question": "What are the symptoms and effects of sickle cell disease on the body?",
+   "resultat": "ok",
+   "titre": "What are sickle cell disease symptoms? | The Daily"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/56a66ebc55",
+   "question": "How did Yawande Komalafe return to cooking and recipe development after losing her limbs?",
    "resultat": "ok"
   },
   {
@@ -80,12 +69,6 @@
    "cle": "the-daily-podcast/9591d95e9c",
    "question": "What specific qualities make Grease 2 a good-bad movie example?",
    "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/cd4bcdcc6a",
-   "question": "What is stiff person syndrome and how does it affect Celine Dion's ability to sing?",
-   "resultat": "ok"
   },
   {
    "groupe": "connu",
@@ -113,6 +96,31 @@
    "question": "What did Ben Ratliff discover about Mal Waldron's piano solo on Eric Dolphy's The Prophet by running to it?",
    "resultat": "ok",
    "titre": "How did Ben Ratliff analyze Waldron's piano? | The Daily"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/711205b42b",
+   "question": "Why have chocolate candy prices increased significantly for Halloween 2026?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/1f211ae527",
+   "question": "What is the average cost of turkey per pound in the United States according to the American Farm Bureau Federation?",
+   "resultat": "ok",
+   "titre": "What is the average cost of turkey per pound? | The Daily"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/869cd96bb0",
+   "question": "Why did Tana French leave the ending of In the Woods unsolved, and does she know what actually happened in the woods?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/9ee4ad69e0",
+   "question": "What is the current state of classical music audiences in the United States and why has the New York Philharmonic struggled to attract younger listeners?",
+   "resultat": "ok"
   }
  ]
 }

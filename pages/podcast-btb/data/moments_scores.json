@@ -116227,16 +116227,16 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 5,
-"richesse": 8,
-"sujet": 5
+"richesse": 16,
+"sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "What is the average cost of turkey per pound in the United States according to the American Farm Bureau Federation?",
-"score": 53,
-"score_final": 42,
+"score": 71,
+"score_final": 57,
 "t": 852
 },
 "the-daily-podcast/1f94ddf2af": {
@@ -116278,6 +116278,26 @@
 "score": 56,
 "score_final": 45,
 "t": 1030
+},
+"the-daily-podcast/2b60cb987b": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 5,
+"maillage": 5,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What was the original inspiration for Tana French's debut novel In the Woods, which ranked number three on The New York Times best thrillers list?",
+"score": 36,
+"score_final": 29,
+"t": 1051
 },
 "the-daily-podcast/2bf31d353a": {
 "bonus_recherche": 0,
@@ -116339,6 +116359,26 @@
 "score_final": 74,
 "t": 603
 },
+"the-daily-podcast/30aadccf36": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What body parts did Yawande Komalafe have amputated after her sickle cell crisis and coma?",
+"score": 48,
+"score_final": 38,
+"t": 627
+},
 "the-daily-podcast/31c8a99eb3": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -116378,6 +116418,46 @@
 "score": 93,
 "score_final": 74,
 "t": 900
+},
+"the-daily-podcast/3679d6531a": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 15,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "Does Tana French outline her mystery novels before writing, or does she discover the plot as she writes?",
+"score": 70,
+"score_final": 56,
+"t": 1224
+},
+"the-daily-podcast/3be239877f": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 5,
+"richesse": 20,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What are the symptoms and effects of sickle cell disease on the body?",
+"score": 75,
+"score_final": 60,
+"t": 78
 },
 "the-daily-podcast/3d7e5bc3dd": {
 "bonus_recherche": 0,
@@ -116479,6 +116559,26 @@
 "score_final": 49,
 "t": 1437
 },
+"the-daily-podcast/56a66ebc55": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 15,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "How did Yawande Komalafe return to cooking and recipe development after losing her limbs?",
+"score": 70,
+"score_final": 56,
+"t": 1308
+},
 "the-daily-podcast/5756f1c343": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -116518,6 +116618,26 @@
 "score": 75,
 "score_final": 60,
 "t": 241
+},
+"the-daily-podcast/5d45f16e92": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 5,
+"maillage": 5,
+"richesse": 11,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What was Cape Verde's historic achievement at the 2026 World Cup against Argentina",
+"score": 41,
+"score_final": 33,
+"t": 216
 },
 "the-daily-podcast/6160bbc2d6": {
 "bonus_recherche": 0,
@@ -116699,6 +116819,26 @@
 "score_final": 49,
 "t": 360
 },
+"the-daily-podcast/869cd96bb0": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 15,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "Why did Tana French leave the ending of In the Woods unsolved, and does she know what actually happened in the woods?",
+"score": 70,
+"score_final": 56,
+"t": 1536
+},
 "the-daily-podcast/8f0bca18ea": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -116718,6 +116858,26 @@
 "score": 80,
 "score_final": 64,
 "t": 644
+},
+"the-daily-podcast/8f819761ab": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 20,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "Why is Lionel Messi considered the engine of Argentina's World Cup final appearance",
+"score": 75,
+"score_final": 60,
+"t": 1331
 },
 "the-daily-podcast/9591d95e9c": {
 "bonus_recherche": 0,
@@ -116827,16 +116987,16 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 5,
-"richesse": 6,
-"sujet": 5
+"richesse": 15,
+"sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "What is the current state of classical music audiences in the United States and why has the New York Philharmonic struggled to attract younger listeners?",
-"score": 51,
-"score_final": 41,
+"score": 70,
+"score_final": 56,
 "t": 550
 },
 "the-daily-podcast/a40f084487": {
@@ -117278,6 +117438,26 @@
 "score": 50,
 "score_final": 40,
 "t": 1047
+},
+"the-daily-podcast/f8c85406a8": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 5,
+"maillage": 5,
+"richesse": 6,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "How did Spain defeat France 2-0 in the World Cup semifinal despite France being the favorite",
+"score": 46,
+"score_final": 37,
+"t": 903
 },
 "the-daily-podcast/ff3e7bcb34": {
 "bonus_recherche": 0,
