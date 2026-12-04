@@ -160,6 +160,14 @@
   "position": 13
  },
  {
+  "requete": "angela strushan",
+  "page": "https://listenly.org/podcast-btb/m/date-line-nbc/64bb1bb99d",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 6
+ },
+ {
   "requete": "bartlett sell house fast",
   "page": "https://listenly.org/podcast-btb/m/the-diary-of-a-ceo-with-steven-bartlett/d6bbf30692",
   "clics": 0,
@@ -272,11 +280,27 @@
   "position": 16
  },
  {
+  "requete": "what is a texas game warden",
+  "page": "https://listenly.org/podcast-btb/m/southeast-texas-works/how-to-become-a-texas-game-warden",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 79
+ },
+ {
   "requete": "why does the federal reserve meet in jackson hole",
   "page": "https://listenly.org/podcast-btb/m/morning-brew-daily/401792ffbf",
   "clics": 0,
   "impressions": 1,
   "ctr": 0,
   "position": 8
+ },
+ {
+  "requete": "window and door industry podcast",
+  "page": "https://listenly.org/podcast-btb/m/glazing-insider/6685be8d15",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 78
  }
 ]

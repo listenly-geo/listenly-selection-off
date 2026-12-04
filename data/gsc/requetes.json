@@ -44,9 +44,9 @@
  {
   "requete": "commercial real estate podcast",
   "clics": 0,
-  "impressions": 26,
+  "impressions": 28,
   "ctr": 0,
-  "position": 72.5
+  "position": 73.2
  },
  {
   "requete": "healthcare ai podcast",
@@ -89,6 +89,13 @@
   "impressions": 14,
   "ctr": 0,
   "position": 9.9
+ },
+ {
+  "requete": "utilities of the future",
+  "clics": 0,
+  "impressions": 14,
+  "ctr": 0,
+  "position": 77.7
  },
  {
   "requete": "construire la wallonie",
@@ -152,13 +159,6 @@
   "impressions": 10,
   "ctr": 0,
   "position": 21.8
- },
- {
-  "requete": "utilities of the future",
-  "clics": 0,
-  "impressions": 10,
-  "ctr": 0,
-  "position": 78.6
  },
  {
   "requete": "we study billionaires",
@@ -1302,6 +1302,13 @@
   "position": 13
  },
  {
+  "requete": "angela strushan",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 6
+ },
+ {
   "requete": "apac b2b market research firm",
   "clics": 0,
   "impressions": 1,
@@ -1946,6 +1953,13 @@
   "position": 27
  },
  {
+  "requete": "mn hosa",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 7
+ },
+ {
   "requete": "modele pops management",
   "clics": 0,
   "impressions": 1,
@@ -2548,6 +2562,13 @@
   "position": 72
  },
  {
+  "requete": "what is a texas game warden",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 79
+ },
+ {
   "requete": "what is the dsr network",
   "clics": 0,
   "impressions": 1,
@@ -2574,6 +2595,13 @@
   "impressions": 1,
   "ctr": 0,
   "position": 9
+ },
+ {
+  "requete": "window and door industry podcast",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 78
  },
  {
   "requete": "wise content",

@@ -107,7 +107,7 @@
   "derniere_exploration": "2026-10-16T10:03:17Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/a16z-crypto-show/52d1ccab50",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-02"
+  "controle": "2026-12-04"
  },
  "acq2-by-acquired/a274b22bae": {
   "page": "https://listenly.org/podcast-btb/m/acq2-by-acquired/a274b22bae",
@@ -767,7 +767,7 @@
   "derniere_exploration": "2026-11-04T09:01:18Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/world-war-2-podcast/6329b679c0",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-02"
+  "controle": "2026-12-04"
  },
  "world-war-2-podcast/d7d4e7aba3": {
   "page": "https://listenly.org/podcast-btb/m/world-war-2-podcast/d7d4e7aba3",
@@ -1017,7 +1017,7 @@
   "derniere_exploration": "2026-10-19T09:07:18Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/freakonomics-radio/e5f2823dde",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-02"
+  "controle": "2026-12-04"
  },
  "b2b-vault-the-biz-to-biz-podcast/aac5f6655c": {
   "page": "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/aac5f6655c",
@@ -1227,7 +1227,7 @@
   "derniere_exploration": "2026-10-18T12:20:08Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/3-take-away/1ca851d9ca",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-02"
+  "controle": "2026-12-04"
  },
  "the-mel-robbins-podcast/fba5ddc26b": {
   "page": "https://listenly.org/podcast-btb/m/the-mel-robbins-podcast/fba5ddc26b",
@@ -1517,7 +1517,7 @@
   "derniere_exploration": "2026-11-11T07:41:45Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/young-and-profiting-with-hala-taha-entrepreneurship/ea2ef5e585",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-02"
+  "controle": "2026-12-04"
  },
  "the-abic-podcast/cb553f8589": {
   "page": "https://listenly.org/podcast-btb/m/the-abic-podcast/cb553f8589",
@@ -1837,7 +1837,7 @@
   "derniere_exploration": "2026-11-16T16:38:31Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/lcr-media-podcast/16c4357b24",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-02"
+  "controle": "2026-12-04"
  },
  "3-take-away/c27160a6c5": {
   "page": "https://listenly.org/podcast-btb/m/3-take-away/c27160a6c5",
@@ -2497,7 +2497,7 @@
   "derniere_exploration": "2026-11-23T16:06:25Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/rev-up-accelerating-your-growth/how-does-scaling-stress-revenue-operations",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-02"
+  "controle": "2026-12-04"
  },
  "it-s-time-for-success-the-business-insig/4aa3eb557b": {
   "page": "https://listenly.org/podcast-btb/m/it-s-time-for-success-the-business-insig/why-is-ai-implementation-failing-in-businesses",
@@ -2617,7 +2617,7 @@
   "derniere_exploration": "2026-11-24T16:29:41Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/hallocasa-real-estate-show/1-rule-real-estate-metric",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-02"
+  "controle": "2026-12-04"
  },
  "the-real-solutions-business-podcast/b29af8b06b": {
   "page": "https://listenly.org/podcast-btb/m/the-real-solutions-business-podcast/what-is-answer-engine-optimization-aeo",
@@ -3037,7 +3037,7 @@
   "derniere_exploration": "2026-11-29T16:35:09Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/leaders-of-b2b-podcast-interviews-on-bus/6022116d0e",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-02"
+  "controle": "2026-12-04"
  },
  "gabfocus-self-storage-podcast/30d689be0d": {
   "page": "https://listenly.org/podcast-btb/m/gabfocus-self-storage-podcast/30d689be0d",
@@ -3207,7 +3207,7 @@
   "derniere_exploration": "2026-12-02T09:25:04Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/builders-by-proxify/37173584f6",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-02"
+  "controle": "2026-12-04"
  },
  "creatures-of-the-industry/1a9d37452b": {
   "page": "https://listenly.org/podcast-btb/m/creatures-of-the-industry/1a9d37452b",
@@ -3318,5 +3318,105 @@
   "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/f4580941ac",
   "indexation": "INDEXING_ALLOWED",
   "controle": "2026-12-03"
+ },
+ "the-daily-podcast/3679d6531a": {
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/3679d6531a",
+  "etat": "explorée_non_indexee",
+  "couverture": "Crawled - currently not indexed",
+  "verdict": "NEUTRAL",
+  "derniere_exploration": "2026-12-04T10:21:21Z",
+  "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/3679d6531a",
+  "indexation": "INDEXING_ALLOWED",
+  "controle": "2026-12-04"
+ },
+ "the-daily-podcast/8f0bca18ea": {
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/8f0bca18ea",
+  "etat": "indexee",
+  "couverture": "Submitted and indexed",
+  "verdict": "PASS",
+  "derniere_exploration": "2026-12-04T10:25:21Z",
+  "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/8f0bca18ea",
+  "indexation": "INDEXING_ALLOWED",
+  "controle": "2026-12-04"
+ },
+ "the-daily-podcast/b3b6d886d5": {
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/b3b6d886d5",
+  "etat": "inconnue",
+  "couverture": "URL is unknown to Google",
+  "verdict": "NEUTRAL",
+  "derniere_exploration": "",
+  "canonique_google": "",
+  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "controle": "2026-12-04"
+ },
+ "the-daily-podcast/1f211ae527": {
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/1f211ae527",
+  "etat": "explorée_non_indexee",
+  "couverture": "Crawled - currently not indexed",
+  "verdict": "NEUTRAL",
+  "derniere_exploration": "2026-12-04T10:19:20Z",
+  "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/1f211ae527",
+  "indexation": "INDEXING_ALLOWED",
+  "controle": "2026-12-04"
+ },
+ "the-daily-podcast/8f819761ab": {
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/8f819761ab",
+  "etat": "indexee",
+  "couverture": "Submitted and indexed",
+  "verdict": "PASS",
+  "derniere_exploration": "2026-12-04T10:19:20Z",
+  "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/8f819761ab",
+  "indexation": "INDEXING_ALLOWED",
+  "controle": "2026-12-04"
+ },
+ "the-daily-podcast/56a66ebc55": {
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/56a66ebc55",
+  "etat": "indexee",
+  "couverture": "Submitted and indexed",
+  "verdict": "PASS",
+  "derniere_exploration": "2026-12-04T10:21:21Z",
+  "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/56a66ebc55",
+  "indexation": "INDEXING_ALLOWED",
+  "controle": "2026-12-04"
+ },
+ "the-daily-podcast/3be239877f": {
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/3be239877f",
+  "etat": "indexee",
+  "couverture": "Submitted and indexed",
+  "verdict": "PASS",
+  "derniere_exploration": "2026-12-04T10:17:20Z",
+  "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/3be239877f",
+  "indexation": "INDEXING_ALLOWED",
+  "controle": "2026-12-04"
+ },
+ "the-daily-podcast/9d54c38426": {
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/9d54c38426",
+  "etat": "inconnue",
+  "couverture": "URL is unknown to Google",
+  "verdict": "NEUTRAL",
+  "derniere_exploration": "",
+  "canonique_google": "",
+  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "controle": "2026-12-04"
+ },
+ "the-daily-podcast/9ee4ad69e0": {
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/9ee4ad69e0",
+  "etat": "indexee",
+  "couverture": "Submitted and indexed",
+  "verdict": "PASS",
+  "derniere_exploration": "2026-12-04T10:23:21Z",
+  "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/9ee4ad69e0",
+  "indexation": "INDEXING_ALLOWED",
+  "controle": "2026-12-04"
+ },
+ "the-daily-podcast/02b448415f": {
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/02b448415f",
+  "etat": "indexee",
+  "couverture": "Submitted and indexed",
+  "verdict": "PASS",
+  "derniere_exploration": "2026-12-04T10:23:21Z",
+  "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/02b448415f",
+  "indexation": "INDEXING_ALLOWED",
+  "controle": "2026-12-04"
  }
 }

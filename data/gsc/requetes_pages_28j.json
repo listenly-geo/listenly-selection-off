@@ -1,5 +1,13 @@
 [
  {
+  "requete": "utilities of the future",
+  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html",
+  "clics": 0,
+  "impressions": 14,
+  "ctr": 0,
+  "position": 77.7
+ },
+ {
   "requete": "commercial real estate podcast",
   "page": "https://listenly.org/podcast-btb/commercial-real-estate-investment-confer-podcast.html",
   "clics": 0,
@@ -14,14 +22,6 @@
   "impressions": 11,
   "ctr": 0,
   "position": 69.3
- },
- {
-  "requete": "utilities of the future",
-  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html",
-  "clics": 0,
-  "impressions": 10,
-  "ctr": 0,
-  "position": 78.6
  },
  {
   "requete": "office of the cfo",
@@ -54,6 +54,14 @@
   "impressions": 4,
   "ctr": 0,
   "position": 80
+ },
+ {
+  "requete": "commercial real estate podcast",
+  "page": "https://listenly.org/podcast-btb/commercial-real-estate-mastery-podcast-podcast.html",
+  "clics": 0,
+  "impressions": 4,
+  "ctr": 0,
+  "position": 82.8
  },
  {
   "requete": "podsmart marketing for manufacturing",
@@ -110,14 +118,6 @@
   "impressions": 2,
   "ctr": 0,
   "position": 86.5
- },
- {
-  "requete": "commercial real estate podcast",
-  "page": "https://listenly.org/podcast-btb/commercial-real-estate-mastery-podcast-podcast.html",
-  "clics": 0,
-  "impressions": 2,
-  "ctr": 0,
-  "position": 82.5
  },
  {
   "requete": "ey women in utilities",
@@ -190,6 +190,14 @@
   "impressions": 1,
   "ctr": 0,
   "position": 37
+ },
+ {
+  "requete": "angela strushan",
+  "page": "https://listenly.org/podcast-btb/m/date-line-nbc/64bb1bb99d",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 6
  },
  {
   "requete": "apac b2b agency",
@@ -310,6 +318,14 @@
   "impressions": 1,
   "ctr": 0,
   "position": 55
+ },
+ {
+  "requete": "mn hosa",
+  "page": "https://listenly.org/podcast-btb/hospital-matters-from-the-minnesota-hosp-podcast.html",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 7
  },
  {
   "requete": "monitoring supply chain",
@@ -510,5 +526,21 @@
   "impressions": 1,
   "ctr": 0,
   "position": 76
+ },
+ {
+  "requete": "what is a texas game warden",
+  "page": "https://listenly.org/podcast-btb/m/southeast-texas-works/how-to-become-a-texas-game-warden",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 79
+ },
+ {
+  "requete": "window and door industry podcast",
+  "page": "https://listenly.org/podcast-btb/m/glazing-insider/6685be8d15",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 78
  }
 ]

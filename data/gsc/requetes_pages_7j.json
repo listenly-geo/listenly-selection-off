@@ -3,9 +3,9 @@
   "requete": "utilities of the future",
   "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html",
   "clics": 0,
-  "impressions": 10,
+  "impressions": 14,
   "ctr": 0,
-  "position": 78.6
+  "position": 77.7
  },
  {
   "requete": "commercial real estate podcast",
@@ -14,6 +14,14 @@
   "impressions": 4,
   "ctr": 0,
   "position": 72.5
+ },
+ {
+  "requete": "commercial real estate podcast",
+  "page": "https://listenly.org/podcast-btb/commercial-real-estate-mastery-podcast-podcast.html",
+  "clics": 0,
+  "impressions": 4,
+  "ctr": 0,
+  "position": 82.8
  },
  {
   "requete": "business to business podcast",
@@ -32,14 +40,6 @@
   "position": 69
  },
  {
-  "requete": "commercial real estate podcast",
-  "page": "https://listenly.org/podcast-btb/commercial-real-estate-mastery-podcast-podcast.html",
-  "clics": 0,
-  "impressions": 2,
-  "ctr": 0,
-  "position": 82.5
- },
- {
   "requete": "staffing mastery",
   "page": "https://listenly.org/podcast-btb/secrets-of-staffing-success-podcast.html",
   "clics": 0,
@@ -54,6 +54,14 @@
   "impressions": 2,
   "ctr": 0,
   "position": 45
+ },
+ {
+  "requete": "angela strushan",
+  "page": "https://listenly.org/podcast-btb/m/date-line-nbc/64bb1bb99d",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 6
  },
  {
   "requete": "apac b2b agency",
@@ -134,6 +142,14 @@
   "impressions": 1,
   "ctr": 0,
   "position": 79
+ },
+ {
+  "requete": "mn hosa",
+  "page": "https://listenly.org/podcast-btb/hospital-matters-from-the-minnesota-hosp-podcast.html",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 7
  },
  {
   "requete": "monitoring supply chain",
@@ -246,5 +262,21 @@
   "impressions": 1,
   "ctr": 0,
   "position": 63
+ },
+ {
+  "requete": "what is a texas game warden",
+  "page": "https://listenly.org/podcast-btb/m/southeast-texas-works/how-to-become-a-texas-game-warden",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 79
+ },
+ {
+  "requete": "window and door industry podcast",
+  "page": "https://listenly.org/podcast-btb/m/glazing-insider/6685be8d15",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 78
  }
 ]

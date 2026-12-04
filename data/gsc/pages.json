@@ -107,16 +107,23 @@
  {
   "page": "https://listenly.org/podcast-btb/the-cro-spotlight-podcast-podcast.html",
   "clics": 0,
-  "impressions": 33,
+  "impressions": 35,
   "ctr": 0,
-  "position": 10.0
+  "position": 9.8
  },
  {
   "page": "https://listenly.org/podcast-btb/commercial-real-estate-investment-confer-podcast.html",
   "clics": 0,
-  "impressions": 31,
+  "impressions": 32,
   "ctr": 0,
-  "position": 44.2
+  "position": 42.8
+ },
+ {
+  "page": "https://listenly.org/podcast-btb/risk-management-brick-by-brick-podcast.html",
+  "clics": 0,
+  "impressions": 30,
+  "ctr": 0,
+  "position": 12.3
  },
  {
   "page": "https://listenly.org/podcast-btb/apac-s-b2b-growth-podcast-podcast.html",
@@ -124,13 +131,6 @@
   "impressions": 29,
   "ctr": 0,
   "position": 40.6
- },
- {
-  "page": "https://listenly.org/podcast-btb/risk-management-brick-by-brick-podcast.html",
-  "clics": 0,
-  "impressions": 29,
-  "ctr": 0,
-  "position": 11.7
  },
  {
   "page": "https://listenly.org/podcast-btb/the-big-4-accounting-firms-podcast-podcast.html",
@@ -329,6 +329,13 @@
   "position": 28.1
  },
  {
+  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html",
+  "clics": 0,
+  "impressions": 15,
+  "ctr": 0,
+  "position": 77.3
+ },
+ {
   "page": "https://listenly.org/podcast-btb/the-marketing-millennials-podcast.html",
   "clics": 0,
   "impressions": 15,
@@ -378,6 +385,13 @@
   "position": 12.4
  },
  {
+  "page": "https://listenly.org/podcast-btb/the-preconstruction-podcast-commercial-c-podcast.html",
+  "clics": 0,
+  "impressions": 14,
+  "ctr": 0,
+  "position": 26.1
+ },
+ {
   "page": "https://listenly.org/podcast/show/zendesk-insights-exploring-the-trends-technologies-and-innovations-shaping-the-future-of-customer-service",
   "clics": 0,
   "impressions": 14,
@@ -406,13 +420,6 @@
   "position": 34
  },
  {
-  "page": "https://listenly.org/podcast-btb/the-preconstruction-podcast-commercial-c-podcast.html",
-  "clics": 0,
-  "impressions": 13,
-  "ctr": 0,
-  "position": 23.5
- },
- {
   "page": "https://listenly.org/podcast-btb/vivlio-health-improving-the-medical-reco-podcast.html",
   "clics": 0,
   "impressions": 13,
@@ -439,6 +446,13 @@
   "impressions": 12,
   "ctr": 0,
   "position": 7.7
+ },
+ {
+  "page": "https://listenly.org/podcast-btb/the-business-development-podcast-podcast.html",
+  "clics": 0,
+  "impressions": 12,
+  "ctr": 0,
+  "position": 46.1
  },
  {
   "page": "https://listenly.org/podcast-btb/the-rev-up-podcast.html",
@@ -481,20 +495,6 @@
   "impressions": 11,
   "ctr": 0,
   "position": 51.5
- },
- {
-  "page": "https://listenly.org/podcast-btb/the-business-development-podcast-podcast.html",
-  "clics": 0,
-  "impressions": 11,
-  "ctr": 0,
-  "position": 43.4
- },
- {
-  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html",
-  "clics": 0,
-  "impressions": 11,
-  "ctr": 0,
-  "position": 77.9
  },
  {
   "page": "https://listenly.org/podcast-btb/the-payroll-podcast-podcast.html",
@@ -875,6 +875,13 @@
   "position": 8
  },
  {
+  "page": "https://listenly.org/podcast-btb/hospital-matters-from-the-minnesota-hosp-podcast.html",
+  "clics": 0,
+  "impressions": 7,
+  "ctr": 0,
+  "position": 20.9
+ },
+ {
   "page": "https://listenly.org/podcast-btb/leaders-of-b2b-podcast-interviews-on-bus-podcast.html",
   "clics": 0,
   "impressions": 7,
@@ -1015,6 +1022,13 @@
   "position": 59.8
  },
  {
+  "page": "https://listenly.org/podcast-btb/commercial-real-estate-mastery-podcast-podcast.html",
+  "clics": 0,
+  "impressions": 6,
+  "ctr": 0,
+  "position": 57.2
+ },
+ {
   "page": "https://listenly.org/podcast-btb/de-la-cave-au-grenier-podcast.html",
   "clics": 0,
   "impressions": 6,
@@ -1027,13 +1041,6 @@
   "impressions": 6,
   "ctr": 0,
   "position": 21
- },
- {
-  "page": "https://listenly.org/podcast-btb/hospital-matters-from-the-minnesota-hosp-podcast.html",
-  "clics": 0,
-  "impressions": 6,
-  "ctr": 0,
-  "position": 23.2
  },
  {
   "page": "https://listenly.org/podcast-btb/j-aime-quand-vous-souriez-podcast.html",
@@ -1342,13 +1349,6 @@
   "impressions": 4,
   "ctr": 0,
   "position": 11.8
- },
- {
-  "page": "https://listenly.org/podcast-btb/commercial-real-estate-mastery-podcast-podcast.html",
-  "clics": 0,
-  "impressions": 4,
-  "ctr": 0,
-  "position": 44.2
  },
  {
   "page": "https://listenly.org/podcast-btb/ctrl-s-podcast-podcast.html",
@@ -2044,6 +2044,13 @@
   "position": 12.5
  },
  {
+  "page": "https://listenly.org/podcast-btb/fei-podcast-podcast.html",
+  "clics": 0,
+  "impressions": 2,
+  "ctr": 0,
+  "position": 92
+ },
+ {
   "page": "https://listenly.org/podcast-btb/fondy-famous-podcast.html",
   "clics": 0,
   "impressions": 2,
@@ -2154,6 +2161,13 @@
   "impressions": 2,
   "ctr": 0,
   "position": 9.5
+ },
+ {
+  "page": "https://listenly.org/podcast-btb/m/southeast-texas-works/how-to-become-a-texas-game-warden",
+  "clics": 0,
+  "impressions": 2,
+  "ctr": 0,
+  "position": 89
  },
  {
   "page": "https://listenly.org/podcast-btb/m/the-angel-next-door/f4eb2f8c72",
@@ -2301,6 +2315,13 @@
   "impressions": 2,
   "ctr": 0,
   "position": 38.5
+ },
+ {
+  "page": "https://listenly.org/podcast-btb/the-nassau-reimagine-podcast-podcast.html",
+  "clics": 0,
+  "impressions": 2,
+  "ctr": 0,
+  "position": 5
  },
  {
   "page": "https://listenly.org/podcast-btb/the-property-couch-podcast.html",
@@ -2786,6 +2807,13 @@
   "position": 1
  },
  {
+  "page": "https://listenly.org/podcast-btb/m/date-line-nbc/64bb1bb99d",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 6
+ },
+ {
   "page": "https://listenly.org/podcast-btb/m/education-joining-the-dots/6e1377e341",
   "clics": 0,
   "impressions": 1,
@@ -2835,6 +2863,13 @@
   "position": 9
  },
  {
+  "page": "https://listenly.org/podcast-btb/m/glazing-insider/6685be8d15",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 78
+ },
+ {
   "page": "https://listenly.org/podcast-btb/m/guy-kawasaki-s-remarkable-people/7df64452fa",
   "clics": 0,
   "impressions": 1,
@@ -2875,13 +2910,6 @@
   "impressions": 1,
   "ctr": 0,
   "position": 7
- },
- {
-  "page": "https://listenly.org/podcast-btb/m/southeast-texas-works/how-to-become-a-texas-game-warden",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 99
  },
  {
   "page": "https://listenly.org/podcast-btb/m/the-angel-next-door/24f20ba97b",
@@ -3108,6 +3136,13 @@
   "position": 6
  },
  {
+  "page": "https://listenly.org/podcast-btb/revenue-builders-podcast.html",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 10
+ },
+ {
   "page": "https://listenly.org/podcast-btb/social-pulse-podcast-agency-edition-podcast.html",
   "clics": 0,
   "impressions": 1,
@@ -3260,13 +3295,6 @@
   "impressions": 1,
   "ctr": 0,
   "position": 6
- },
- {
-  "page": "https://listenly.org/podcast-btb/the-nassau-reimagine-podcast-podcast.html",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 5
  },
  {
   "page": "https://listenly.org/podcast-btb/the-rag-company-podcast-podcast.html",
