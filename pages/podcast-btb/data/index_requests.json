@@ -1272,5 +1272,25 @@
     "resultat": "10 demandes acceptees, 0 deja indexee (liste du 04/12 complete, The Daily seulement)",
     "date": "2026-12-04",
     "note": "Vague du 04/12 lancee vers 11h20 apres accord d'Etienne : 10 demandes sur 10 acceptees, quota non atteint, aucune erreur Google."
+  },
+  "2026-12-05": {
+    "urls_demandees": [
+      "https://listenly.org/podcast-btb/m/the-daily-podcast/when-did-nvidia-block-megaspeed-shipping",
+      "https://listenly.org/podcast-btb/m/the-daily-podcast/jensen-huang-nvidia-chips-china-us-benefits",
+      "https://listenly.org/podcast-btb/m/the-daily-podcast/how-does-love-on-the-spectrum-protect-consent",
+      "https://listenly.org/podcast-btb/m/the-daily-podcast/why-did-lisa-davidsson-avoid-having-children",
+      "https://listenly.org/podcast-btb/m/the-daily-podcast/how-does-ibogaine-work-in-the-brain",
+      "https://listenly.org/podcast-btb/m/the-daily-podcast/how-did-clavicular-influence-looks-maxing",
+      "https://listenly.org/podcast-btb/m/the-daily-podcast/ibogaine-treatment-cost-and-process-ambio",
+      "https://listenly.org/podcast-btb/m/the-daily-podcast/why-is-greg-warchuk-requesting-dna-retesting-in-david-woods-capital",
+      "https://listenly.org/podcast-btb/m/the-daily-podcast/3d7e5bc3dd",
+      "https://listenly.org/podcast-btb/m/the-daily-podcast/cd4bcdcc6a"
+    ],
+    "urls_en_attente": [],
+    "deja_indexees": [],
+    "essai": "",
+    "resultat": "10 demandes acceptees, 0 deja indexee (liste du 05/12 complete, The Daily seulement)",
+    "date": "2026-12-05",
+    "note": "Vague du 05/12 lancee vers 11h40 (programmee 11h30) apres accord d'Etienne : 10 demandes sur 10 acceptees, quota non atteint, aucune erreur Google. 8 fiches avec adresse par question, 2 avec adresse code."
   }
 }
