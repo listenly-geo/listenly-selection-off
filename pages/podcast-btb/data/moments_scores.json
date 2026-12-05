@@ -116179,6 +116179,46 @@
 "score_final": 48,
 "t": 673
 },
+"the-daily-podcast/131b13325f": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 5,
+"richesse": 20,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What specific philosophy of masculinity did Tom Juneau's father Lou teach him as a boy?",
+"score": 75,
+"score_final": 60,
+"t": 344
+},
+"the-daily-podcast/147786bd9f": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 5,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What is looks-maxing and what techniques do looks-maxers use to improve their appearance?",
+"score": 61,
+"score_final": 49,
+"t": 149
+},
 "the-daily-podcast/1509e26669": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -116279,6 +116319,46 @@
 "score_final": 45,
 "t": 1030
 },
+"the-daily-podcast/2265da8883": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What does Steven Spielberg identify as the core theme of Disclosure Day beyond aliens?",
+"score": 51,
+"score_final": 41,
+"t": 402
+},
+"the-daily-podcast/2ae47c10c6": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 5,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "How did Lisa Davidsson's voice actually change after giving birth to twins?",
+"score": 61,
+"score_final": 49,
+"t": 1072
+},
 "the-daily-podcast/2b60cb987b": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -116338,6 +116418,26 @@
 "score": 70,
 "score_final": 56,
 "t": 1438
+},
+"the-daily-podcast/2e4d27569a": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "Which The Daily podcast episode featured a Mother's Day special with mom mantras?",
+"score": 53,
+"score_final": 42,
+"t": 162
 },
 "the-daily-podcast/2edf3461b2": {
 "bonus_recherche": 0,
@@ -116399,6 +116499,26 @@
 "score_final": 60,
 "t": 1370
 },
+"the-daily-podcast/32606d0b45": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 11,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "How did Olivia Rodrigo move away from pop punk toward new wave and alternative sounds on her latest album?",
+"score": 56,
+"score_final": 45,
+"t": 1527
+},
 "the-daily-podcast/34addf4256": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -116438,6 +116558,66 @@
 "score": 70,
 "score_final": 56,
 "t": 1224
+},
+"the-daily-podcast/36a045b81e": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 5,
+"maillage": 5,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What was the timeline of Jensen Huang's sexual relationship with Alice Wong, the CEO of Megaspeed?",
+"score": 38,
+"score_final": 30,
+"t": 392
+},
+"the-daily-podcast/37498f8554": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 6,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "Why is Ibogaine illegal in the United States and what are its medical risks?",
+"score": 61,
+"score_final": 49,
+"t": 547
+},
+"the-daily-podcast/3843e21d3d": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 16,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "Why is Greg Warchuk requesting DNA retesting in David Wood's capital case?",
+"score": 71,
+"score_final": 57,
+"t": 1245
 },
 "the-daily-podcast/3be239877f": {
 "bonus_recherche": 0,
@@ -116499,6 +116679,26 @@
 "score_final": 60,
 "t": 339
 },
+"the-daily-podcast/3fc3500fd4": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "How did Ryan Murphy respond to Jack Schlossberg's criticism that Love Story exploits the Kennedy family without authorization?",
+"score": 51,
+"score_final": 41,
+"t": 1582
+},
 "the-daily-podcast/40852ea986": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -116539,6 +116739,26 @@
 "score_final": 33,
 "t": 540
 },
+"the-daily-podcast/424b1488cb": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "Why has Every Brilliant Thing become a global phenomenon across dozens of countries?",
+"score": 51,
+"score_final": 41,
+"t": 923
+},
 "the-daily-podcast/456e72f7b6": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -116558,6 +116778,26 @@
 "score": 61,
 "score_final": 49,
 "t": 1437
+},
+"the-daily-podcast/4ab66353e4": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 20,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What made Lisa Davidsson change her mind about having children despite the risks to her voice?",
+"score": 75,
+"score_final": 60,
+"t": 639
 },
 "the-daily-podcast/56a66ebc55": {
 "bonus_recherche": 0,
@@ -116619,6 +116859,46 @@
 "score_final": 60,
 "t": 241
 },
+"the-daily-podcast/5c06fa85de": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 5,
+"richesse": 20,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "Why did NVIDIA place Megaspeed on a no-ship block list and when did this occur?",
+"score": 95,
+"score_final": 76,
+"t": 627
+},
+"the-daily-podcast/5ccb82b868": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 11,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "Why has the Love Story limited series become the most streamed show in Hulu's history?",
+"score": 56,
+"score_final": 45,
+"t": 642
+},
 "the-daily-podcast/5d45f16e92": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -116638,6 +116918,26 @@
 "score": 41,
 "score_final": 33,
 "t": 216
+},
+"the-daily-podcast/6010e5a473": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 6,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What is the narrative structure of Olivia Rodrigo's album You Seem Pretty Sad for a Girl So in Love?",
+"score": 61,
+"score_final": 49,
+"t": 541
 },
 "the-daily-podcast/6160bbc2d6": {
 "bonus_recherche": 0,
@@ -116659,6 +116959,26 @@
 "score_final": 30,
 "t": 212
 },
+"the-daily-podcast/631cc8e4c8": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 5,
+"richesse": 15,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What is Taylor Swift's approach to using criticism as fuel for her songwriting process?",
+"score": 80,
+"score_final": 64,
+"t": 1323
+},
 "the-daily-podcast/6810d37e3b": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -116678,6 +116998,26 @@
 "score": 48,
 "score_final": 38,
 "t": 1793
+},
+"the-daily-podcast/6eb32eb074": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 0,
+"maillage": 5,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "How much more expensive are 2026 World Cup final tickets compared to the previous tournament in Qatar?",
+"score": 33,
+"score_final": 26,
+"t": 1549
 },
 "the-daily-podcast/711205b42b": {
 "bonus_recherche": 0,
@@ -116759,6 +117099,26 @@
 "score_final": 64,
 "t": 885
 },
+"the-daily-podcast/81287a78eb": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "Does Steven Spielberg actually believe aliens exist based on evidence he has reviewed?",
+"score": 51,
+"score_final": 41,
+"t": 260
+},
 "the-daily-podcast/82c936b2d5": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -116798,6 +117158,26 @@
 "score": 63,
 "score_final": 50,
 "t": 1352
+},
+"the-daily-podcast/84512075da": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 11,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What inspired Steven Spielberg to make Disclosure Day about government efforts to hide alien information?",
+"score": 56,
+"score_final": 45,
+"t": 101
 },
 "the-daily-podcast/84c4df3027": {
 "bonus_recherche": 0,
@@ -116878,6 +117258,46 @@
 "score": 75,
 "score_final": 60,
 "t": 1331
+},
+"the-daily-podcast/950f3acdd7": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What is the plot of Every Brilliant Thing starring Daniel Radcliffe on Broadway?",
+"score": 51,
+"score_final": 41,
+"t": 149
+},
+"the-daily-podcast/955a2bfde8": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 5,
+"richesse": 20,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What is Ibogaine and how does it work in the brain according to recent research?",
+"score": 75,
+"score_final": 60,
+"t": 331
 },
 "the-daily-podcast/9591d95e9c": {
 "bonus_recherche": 0,
@@ -116999,6 +117419,26 @@
 "score_final": 56,
 "t": 550
 },
+"the-daily-podcast/a0b505a32d": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "How did emo music and bands like Dashboard Confessional influence Taylor Swift's approach to lyrical wordplay and language?",
+"score": 51,
+"score_final": 41,
+"t": 793
+},
 "the-daily-podcast/a40f084487": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -117018,6 +117458,66 @@
 "score": 66,
 "score_final": 53,
 "t": 784
+},
+"the-daily-podcast/a42cf5b887": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 5,
+"maillage": 5,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What makes the 2026 FIFA World Cup historically different from all previous tournaments?",
+"score": 38,
+"score_final": 30,
+"t": 158
+},
+"the-daily-podcast/a6740df2a9": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 5,
+"maillage": 5,
+"richesse": 11,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What made Carolyn Bessette Kennedy's fashion style from the 1990s become a major cultural trend after Love Story aired?",
+"score": 41,
+"score_final": 33,
+"t": 1220
+},
+"the-daily-podcast/a8cfa28aad": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What approach did Pete Wells take to reset his relationship with food and alcohol after his health crisis?",
+"score": 51,
+"score_final": 41,
+"t": 858
 },
 "the-daily-podcast/ab54dcad03": {
 "bonus_recherche": 0,
@@ -117039,6 +117539,26 @@
 "score_final": 48,
 "t": 1397
 },
+"the-daily-podcast/ab9e1eb8eb": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What physical evidence connects David Wood to the six desert murders in El Paso?",
+"score": 51,
+"score_final": 41,
+"t": 905
+},
 "the-daily-podcast/ae9de9569e": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -117058,6 +117578,46 @@
 "score": 78,
 "score_final": 62,
 "t": 1017
+},
+"the-daily-podcast/b110560380": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 5,
+"richesse": 11,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What is Clavicular's personal drug regimen and medical measurements as part of his looks-maxing practice?",
+"score": 76,
+"score_final": 61,
+"t": 1439
+},
+"the-daily-podcast/b1a2ccf2aa": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What songwriting technique does Taylor Swift use involving perspective shifts and plot twists in songs like Tim McGraw and Our Song?",
+"score": 51,
+"score_final": 41,
+"t": 658
 },
 "the-daily-podcast/b1bb3ad232": {
 "bonus_recherche": 0,
@@ -117098,6 +117658,106 @@
 "score": 80,
 "score_final": 64,
 "t": 262
+},
+"the-daily-podcast/b3e3e1355b": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "How does audience participation work in Every Brilliant Thing?",
+"score": 51,
+"score_final": 41,
+"t": 272
+},
+"the-daily-podcast/b543e0066b": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What inspired Olivia Rodrigo to explore sadness in love songs on her new album?",
+"score": 51,
+"score_final": 41,
+"t": 766
+},
+"the-daily-podcast/badd7a861a": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 11,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What specific health warning did Pete Wells receive that prompted his dietary reset?",
+"score": 56,
+"score_final": 45,
+"t": 320
+},
+"the-daily-podcast/be2b5d9af8": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 5,
+"richesse": 20,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "How did Clavicular become the central figure of the looks-maxing movement and gain mainstream influence?",
+"score": 75,
+"score_final": 60,
+"t": 484
+},
+"the-daily-podcast/bfb40a80fb": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 5,
+"maillage": 5,
+"richesse": 11,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "How did Tom Juneau discover his father's secret life at age 16?",
+"score": 41,
+"score_final": 33,
+"t": 1039
 },
 "the-daily-podcast/c2f7b8f550": {
 "bonus_recherche": 0,
@@ -117299,6 +117959,146 @@
 "score_final": 49,
 "t": 1440
 },
+"the-daily-podcast/cec3cbd161": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 11,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What did Tom Juneau discover about his father's greatest love late in his father's life?",
+"score": 56,
+"score_final": 45,
+"t": 1694
+},
+"the-daily-podcast/cfceacdccb": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What is the mantra Alice Chesler Abrams told people about appreciating the present moment?",
+"score": 51,
+"score_final": 41,
+"t": 32
+},
+"the-daily-podcast/d1ae67ba84": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What is the origin story of Love on the Spectrum and how did Keanu Cleary come to create it?",
+"score": 51,
+"score_final": 41,
+"t": 430
+},
+"the-daily-podcast/d92b6b692c": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What artistic concept did director Yuval Sharon add to the new Metropolitan Opera production of Tristan and Isolde to reflect Lisa Davidsson's motherhood?",
+"score": 51,
+"score_final": 41,
+"t": 1535
+},
+"the-daily-podcast/d9b71191d8": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 5,
+"maillage": 5,
+"richesse": 6,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "Why are 2026 World Cup ticket prices so extraordinarily high compared to previous tournaments?",
+"score": 46,
+"score_final": 37,
+"t": 1621
+},
+"the-daily-podcast/ddad411f1a": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 5,
+"richesse": 15,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "How does Love on the Spectrum handle consent and participant protection differently from typical reality dating shows?",
+"score": 80,
+"score_final": 64,
+"t": 552
+},
+"the-daily-podcast/de60cee77e": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 20,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What is the cost and process for receiving Ibogaine treatment at Ambio Life Science in Tijuana?",
+"score": 75,
+"score_final": 60,
+"t": 797
+},
 "the-daily-podcast/e05a0386c3": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -117318,6 +118118,26 @@
 "score": 61,
 "score_final": 49,
 "t": 824
+},
+"the-daily-podcast/e108a8e999": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What advice does Alice Chesler Abrams give to mothers about parenting?",
+"score": 51,
+"score_final": 41,
+"t": 1682
 },
 "the-daily-podcast/ea4b95489e": {
 "bonus_recherche": 0,
@@ -117339,6 +118159,26 @@
 "score_final": 56,
 "t": 347
 },
+"the-daily-podcast/eaad5e3fe4": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "Why did Pete Wells leave his job as restaurant critic at The New York Times?",
+"score": 51,
+"score_final": 41,
+"t": 497
+},
 "the-daily-podcast/eafc896619": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -117359,6 +118199,26 @@
 "score_final": 49,
 "t": 295
 },
+"the-daily-podcast/eb1d2ca98b": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 5,
+"richesse": 11,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What criticism has Love on the Spectrum faced regarding representation of the autism spectrum?",
+"score": 66,
+"score_final": 53,
+"t": 1451
+},
 "the-daily-podcast/eb2429ed6e": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -117378,6 +118238,26 @@
 "score": 51,
 "score_final": 41,
 "t": 313
+},
+"the-daily-podcast/ebd7333e6b": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 5,
+"richesse": 15,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What is Jensen Huang's argument for why selling NVIDIA chips to China benefits the United States?",
+"score": 90,
+"score_final": 72,
+"t": 1277
 },
 "the-daily-podcast/f38107c05b": {
 "bonus_recherche": 0,
@@ -117438,6 +118318,26 @@
 "score": 50,
 "score_final": 40,
 "t": 1047
+},
+"the-daily-podcast/f5dd7ee704": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 11,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What is the evidence that George Hall claims shows fabricated testimony in David Wood's murder trial?",
+"score": 56,
+"score_final": 45,
+"t": 314
 },
 "the-daily-podcast/f8c85406a8": {
 "bonus_recherche": 0,

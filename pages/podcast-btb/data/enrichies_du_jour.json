@@ -1,18 +1,31 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "cles": [
-  "the-daily-podcast/8f819761ab",
-  "the-daily-podcast/3679d6531a",
-  "the-daily-podcast/3be239877f",
-  "the-daily-podcast/56a66ebc55",
-  "the-daily-podcast/082f265f96",
-  "the-daily-podcast/7919aa060d",
-  "the-daily-podcast/ab54dcad03",
-  "the-daily-podcast/1f211ae527",
-  "the-daily-podcast/869cd96bb0",
-  "the-daily-podcast/9ee4ad69e0"
+  "the-daily-podcast/5c06fa85de",
+  "the-daily-podcast/631cc8e4c8",
+  "the-daily-podcast/ddad411f1a",
+  "the-daily-podcast/ebd7333e6b",
+  "the-daily-podcast/3843e21d3d",
+  "the-daily-podcast/4ab66353e4",
+  "the-daily-podcast/955a2bfde8",
+  "the-daily-podcast/be2b5d9af8",
+  "the-daily-podcast/de60cee77e",
+  "the-daily-podcast/131b13325f"
  ],
  "rapport": [
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/b110560380",
+   "question": "What is Clavicular's personal drug regimen and medical measurements as part of his looks-maxing practice?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/5c06fa85de",
+   "question": "Why did NVIDIA place Megaspeed on a no-ship block list and when did this occur?",
+   "resultat": "ok",
+   "titre": "When did NVIDIA block Megaspeed shipping? | The Daily"
+  },
   {
    "groupe": "connu",
    "cle": "the-daily-podcast/5756f1c343",
@@ -21,10 +34,42 @@
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/8f819761ab",
-   "question": "Why is Lionel Messi considered the engine of Argentina's World Cup final appearance",
+   "cle": "the-daily-podcast/631cc8e4c8",
+   "question": "What is Taylor Swift's approach to using criticism as fuel for her songwriting process?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/ddad411f1a",
+   "question": "How does Love on the Spectrum handle consent and participant protection differently from typical reality dating shows?",
    "resultat": "ok",
-   "titre": "Why is messi argentina's world cup engine? | The Daily"
+   "titre": "How does Love on the Spectrum handle consent? | The Daily"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/ebd7333e6b",
+   "question": "What is Jensen Huang's argument for why selling NVIDIA chips to China benefits the United States?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/3843e21d3d",
+   "question": "Why is Greg Warchuk requesting DNA retesting in David Wood's capital case?",
+   "resultat": "ok",
+   "titre": "Why is Greg Warchuk requesting DNA retesting? | The Daily"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/4ab66353e4",
+   "question": "What made Lisa Davidsson change her mind about having children despite the risks to her voice?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/955a2bfde8",
+   "question": "What is Ibogaine and how does it work in the brain according to recent research?",
+   "resultat": "ok",
+   "titre": "How does ibogaine work in the brain? | The Daily"
   },
   {
    "groupe": "connu",
@@ -40,86 +85,33 @@
   },
   {
    "groupe": "connu",
+   "cle": "the-daily-podcast/be2b5d9af8",
+   "question": "How did Clavicular become the central figure of the looks-maxing movement and gain mainstream influence?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/de60cee77e",
+   "question": "What is the cost and process for receiving Ibogaine treatment at Ambio Life Science in Tijuana?",
+   "resultat": "ok",
+   "titre": "Ibogaine treatment cost Ambio Life Science? | The Daily"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/eb1d2ca98b",
+   "question": "What criticism has Love on the Spectrum faced regarding representation of the autism spectrum?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
    "cle": "the-daily-podcast/840f06610a",
    "question": "How should you prepare a dry brine for turkey compared to a wet brine method?",
    "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/3679d6531a",
-   "question": "Does Tana French outline her mystery novels before writing, or does she discover the plot as she writes?",
-   "resultat": "ok",
-   "titre": "Does Tana French outline before writing? | The Daily"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/3be239877f",
-   "question": "What are the symptoms and effects of sickle cell disease on the body?",
-   "resultat": "ok",
-   "titre": "What are sickle cell disease symptoms? | The Daily"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/56a66ebc55",
-   "question": "How did Yawande Komalafe return to cooking and recipe development after losing her limbs?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/9591d95e9c",
-   "question": "What specific qualities make Grease 2 a good-bad movie example?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/e05a0386c3",
-   "question": "Why did Abdul El-Sayed back Chris Van Hollen to challenge Chuck Schumer for Senate Majority Leader?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/082f265f96",
-   "question": "How did Ukrainian soldiers Gennady and Mikhailo survive nearly 200 days in the kill zone?",
-   "resultat": "ok",
-   "titre": "How did Ukrainian soldiers survive 200 days? | The Daily"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/7919aa060d",
-   "question": "What inspired Isabel Allende to write The House of the Spirits as a letter to her dying grandfather?",
-   "resultat": "ok",
-   "titre": "What inspired isabel allende house spirits? | The Daily"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/ab54dcad03",
-   "question": "What did Ben Ratliff discover about Mal Waldron's piano solo on Eric Dolphy's The Prophet by running to it?",
-   "resultat": "ok",
-   "titre": "How did Ben Ratliff analyze Waldron's piano? | The Daily"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/711205b42b",
-   "question": "Why have chocolate candy prices increased significantly for Halloween 2026?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/1f211ae527",
-   "question": "What is the average cost of turkey per pound in the United States according to the American Farm Bureau Federation?",
-   "resultat": "ok",
-   "titre": "What is the average cost of turkey per pound? | The Daily"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/869cd96bb0",
-   "question": "Why did Tana French leave the ending of In the Woods unsolved, and does she know what actually happened in the woods?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/9ee4ad69e0",
-   "question": "What is the current state of classical music audiences in the United States and why has the New York Philharmonic struggled to attract younger listeners?",
+   "cle": "the-daily-podcast/131b13325f",
+   "question": "What specific philosophy of masculinity did Tom Juneau's father Lou teach him as a boy?",
    "resultat": "ok"
   }
  ]
