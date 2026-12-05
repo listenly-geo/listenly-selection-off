@@ -52,7 +52,7 @@ jobs:
           git add pages/podcast-btb/data/suivi_fiches.json pages/podcast-btb/data/suivi_vues.json pages/podcast-btb/data/statut_indexation.json data/gsc || true
           git diff --cached --quiet && exit 0
           git commit -m "Tableau de suivi : mise a jour automatique"
-          for i in 1 2 3 4 5; do git pull -q --rebase -X theirs origin main && git push -q && exit 0; sleep $((i*5)); done
+          for i in 1 2 3 4 5; do git pull -q --rebase --autostash -X theirs origin main && git push -q && exit 0; sleep $((i*5)); done
           exit 1
       - name: Preparer les fichiers du tableau uniquement
         run: |
