@@ -17,7 +17,7 @@ concurrency:
 jobs:
   selection:
     timeout-minutes: 30
-    runs-on: [self-hosted, hostinger]
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - name: Garde (liste du jour deja faite ?)
