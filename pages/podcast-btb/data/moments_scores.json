@@ -116207,16 +116207,16 @@
 "credibilite": 15,
 "forme": 30,
 "maillage": 5,
-"richesse": 6,
+"richesse": 20,
 "sujet": 5
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "What is looks-maxing and what techniques do looks-maxers use to improve their appearance?",
-"score": 61,
-"score_final": 49,
+"score": 75,
+"score_final": 60,
 "t": 149
 },
 "the-daily-podcast/1509e26669": {
@@ -116507,16 +116507,16 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 5,
-"richesse": 11,
-"sujet": 5
+"richesse": 20,
+"sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "How did Olivia Rodrigo move away from pop punk toward new wave and alternative sounds on her latest album?",
-"score": 56,
-"score_final": 45,
+"score": 75,
+"score_final": 60,
 "t": 1527
 },
 "the-daily-podcast/34addf4256": {
@@ -116587,16 +116587,16 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 5,
-"richesse": 6,
+"richesse": 20,
 "sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "Why is Ibogaine illegal in the United States and what are its medical risks?",
-"score": 61,
-"score_final": 49,
+"score": 75,
+"score_final": 60,
 "t": 547
 },
 "the-daily-podcast/3843e21d3d": {
@@ -116887,16 +116887,16 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 5,
-"richesse": 11,
-"sujet": 5
+"richesse": 20,
+"sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "Why has the Love Story limited series become the most streamed show in Hulu's history?",
-"score": 56,
-"score_final": 45,
+"score": 75,
+"score_final": 60,
 "t": 642
 },
 "the-daily-podcast/5d45f16e92": {
@@ -116927,16 +116927,16 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 5,
-"richesse": 6,
+"richesse": 15,
 "sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "What is the narrative structure of Olivia Rodrigo's album You Seem Pretty Sad for a Girl So in Love?",
-"score": 61,
-"score_final": 49,
+"score": 70,
+"score_final": 56,
 "t": 541
 },
 "the-daily-podcast/6160bbc2d6": {
@@ -117027,16 +117027,16 @@
 "credibilite": 15,
 "forme": 15,
 "maillage": 5,
-"richesse": 8,
+"richesse": 20,
 "sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "Why have chocolate candy prices increased significantly for Halloween 2026?",
-"score": 58,
-"score_final": 46,
+"score": 70,
+"score_final": 56,
 "t": 717
 },
 "the-daily-podcast/7919aa060d": {
@@ -117707,7 +117707,7 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 5,
-"richesse": 11,
+"richesse": 20,
 "sujet": 5
 },
 "gate": false,
@@ -117715,8 +117715,8 @@
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "What specific health warning did Pete Wells receive that prompted his dietary reset?",
-"score": 56,
-"score_final": 45,
+"score": 65,
+"score_final": 52,
 "t": 320
 },
 "the-daily-podcast/be2b5d9af8": {
@@ -117967,7 +117967,7 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 5,
-"richesse": 11,
+"richesse": 20,
 "sujet": 5
 },
 "gate": false,
@@ -117975,8 +117975,8 @@
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "What did Tom Juneau discover about his father's greatest love late in his father's life?",
-"score": 56,
-"score_final": 45,
+"score": 65,
+"score_final": 52,
 "t": 1694
 },
 "the-daily-podcast/cfceacdccb": {
@@ -118207,16 +118207,16 @@
 "credibilite": 15,
 "forme": 30,
 "maillage": 5,
-"richesse": 11,
-"sujet": 5
+"richesse": 20,
+"sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "What criticism has Love on the Spectrum faced regarding representation of the autism spectrum?",
-"score": 66,
-"score_final": 53,
+"score": 85,
+"score_final": 68,
 "t": 1451
 },
 "the-daily-podcast/eb2429ed6e": {
@@ -118327,7 +118327,7 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 5,
-"richesse": 11,
+"richesse": 20,
 "sujet": 5
 },
 "gate": false,
@@ -118335,8 +118335,8 @@
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "What is the evidence that George Hall claims shows fabricated testimony in David Wood's murder trial?",
-"score": 56,
-"score_final": 45,
+"score": 65,
+"score_final": 52,
 "t": 314
 },
 "the-daily-podcast/f8c85406a8": {

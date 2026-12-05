@@ -2,18 +2,18 @@
  "date": "2026-12-05",
  "mode": "liste a traiter dans Claude + Chrome (demande d'indexation manuelle, validation par page)",
  "repartition": {
-  "connu": 10,
+  "connu": 6,
   "mot_cle": 0
  },
  "selection": "note seule (volumes non a jour, Keyword Planner en echec)",
- "pretes": 10,
- "existantes": 10,
+ "pretes": 6,
+ "existantes": 6,
  "a_rendre_indexables": 0,
  "urls": [
   {
-   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/when-did-nvidia-block-megaspeed-shipping",
-   "titre": "When did NVIDIA block Megaspeed shipping? | The Daily",
-   "score_qualite": 76,
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/autism-representation-love-on-the-spectrum",
+   "titre": "What criticism does Love on the Spectrum face? | The Daily",
+   "score_qualite": 68,
    "source": "connu",
    "http": 200,
    "existante": true,
@@ -21,28 +21,8 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/jensen-huang-nvidia-chips-china-us-benefits",
-   "titre": "How do NVIDIA chips sold to China benefit US? | Listenly",
-   "score_qualite": 72,
-   "source": "connu",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-does-love-on-the-spectrum-protect-consent",
-   "titre": "How does Love on the Spectrum handle consent? | The Daily",
-   "score_qualite": 64,
-   "source": "connu",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-did-lisa-davidsson-avoid-having-children",
-   "titre": "Why did Lisa Davidsson decide against children? | Listenly",
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-techniques-do-looks-maxers-use",
+   "titre": "What is looksmaxxing and techniques? | The Daily",
    "score_qualite": 60,
    "source": "connu",
    "http": 200,
@@ -51,8 +31,8 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-does-ibogaine-work-in-the-brain",
-   "titre": "How does ibogaine work in the brain? | The Daily",
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-did-olivia-rodrigo-shift-to-new-wave",
+   "titre": "How did olivia rodrigo shift to new wave? | The Daily",
    "score_qualite": 60,
    "source": "connu",
    "http": 200,
@@ -61,8 +41,8 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-did-clavicular-influence-looks-maxing",
-   "titre": "How did Clavicular become a looks-maxing icon? | Listenly",
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-is-ibogaine-illegal-in-the-us",
+   "titre": "Is ibogaine illegal in the us risks? | The Daily",
    "score_qualite": 60,
    "source": "connu",
    "http": 200,
@@ -71,8 +51,8 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/ibogaine-treatment-cost-and-process-ambio",
-   "titre": "Ibogaine treatment cost Ambio Life Science? | The Daily",
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-is-love-story-the-most-streamed-hulu-show",
+   "titre": "Why is Love Story the most streamed Hulu show? | The Daily",
    "score_qualite": 60,
    "source": "connu",
    "http": 200,
@@ -81,28 +61,8 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-is-greg-warchuk-requesting-dna-retesting-in-david-woods-capital",
-   "titre": "Why is Greg Warchuk requesting DNA retesting? | The Daily",
-   "score_qualite": 57,
-   "source": "connu",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/3d7e5bc3dd",
-   "titre": "How do critics define good-bad movies? | Listenly",
-   "score_qualite": 56,
-   "source": "connu",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/cd4bcdcc6a",
-   "titre": "How does stiff person syndrome affect singing? | Listenly",
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/does-olivia-rodrigos-album-have-a-narrative",
+   "titre": "How is Olivia Rodrigo's album structured? | The Daily",
    "score_qualite": 56,
    "source": "connu",
    "http": 200,

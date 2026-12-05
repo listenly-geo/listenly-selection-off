@@ -1,16 +1,16 @@
 {
  "date": "2026-12-05",
  "cles": [
-  "the-daily-podcast/5c06fa85de",
-  "the-daily-podcast/631cc8e4c8",
-  "the-daily-podcast/ddad411f1a",
-  "the-daily-podcast/ebd7333e6b",
-  "the-daily-podcast/3843e21d3d",
-  "the-daily-podcast/4ab66353e4",
-  "the-daily-podcast/955a2bfde8",
-  "the-daily-podcast/be2b5d9af8",
-  "the-daily-podcast/de60cee77e",
-  "the-daily-podcast/131b13325f"
+  "the-daily-podcast/eb1d2ca98b",
+  "the-daily-podcast/147786bd9f",
+  "the-daily-podcast/37498f8554",
+  "the-daily-podcast/6010e5a473",
+  "the-daily-podcast/711205b42b",
+  "the-daily-podcast/32606d0b45",
+  "the-daily-podcast/5ccb82b868",
+  "the-daily-podcast/badd7a861a",
+  "the-daily-podcast/cec3cbd161",
+  "the-daily-podcast/f5dd7ee704"
  ],
  "rapport": [
   {
@@ -21,55 +21,9 @@
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/5c06fa85de",
-   "question": "Why did NVIDIA place Megaspeed on a no-ship block list and when did this occur?",
-   "resultat": "ok",
-   "titre": "When did NVIDIA block Megaspeed shipping? | The Daily"
-  },
-  {
-   "groupe": "connu",
    "cle": "the-daily-podcast/5756f1c343",
    "question": "How does running to music change your listening experience compared to listening while stationary?",
    "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/631cc8e4c8",
-   "question": "What is Taylor Swift's approach to using criticism as fuel for her songwriting process?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/ddad411f1a",
-   "question": "How does Love on the Spectrum handle consent and participant protection differently from typical reality dating shows?",
-   "resultat": "ok",
-   "titre": "How does Love on the Spectrum handle consent? | The Daily"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/ebd7333e6b",
-   "question": "What is Jensen Huang's argument for why selling NVIDIA chips to China benefits the United States?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/3843e21d3d",
-   "question": "Why is Greg Warchuk requesting DNA retesting in David Wood's capital case?",
-   "resultat": "ok",
-   "titre": "Why is Greg Warchuk requesting DNA retesting? | The Daily"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/4ab66353e4",
-   "question": "What made Lisa Davidsson change her mind about having children despite the risks to her voice?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/955a2bfde8",
-   "question": "What is Ibogaine and how does it work in the brain according to recent research?",
-   "resultat": "ok",
-   "titre": "How does ibogaine work in the brain? | The Daily"
   },
   {
    "groupe": "connu",
@@ -85,22 +39,10 @@
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/be2b5d9af8",
-   "question": "How did Clavicular become the central figure of the looks-maxing movement and gain mainstream influence?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/de60cee77e",
-   "question": "What is the cost and process for receiving Ibogaine treatment at Ambio Life Science in Tijuana?",
-   "resultat": "ok",
-   "titre": "Ibogaine treatment cost Ambio Life Science? | The Daily"
-  },
-  {
-   "groupe": "connu",
    "cle": "the-daily-podcast/eb1d2ca98b",
    "question": "What criticism has Love on the Spectrum faced regarding representation of the autism spectrum?",
-   "resultat": "transcription insuffisante"
+   "resultat": "ok",
+   "titre": "What criticism does Love on the Spectrum face? | The Daily"
   },
   {
    "groupe": "connu",
@@ -110,8 +52,87 @@
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/131b13325f",
-   "question": "What specific philosophy of masculinity did Tom Juneau's father Lou teach him as a boy?",
+   "cle": "the-daily-podcast/147786bd9f",
+   "question": "What is looks-maxing and what techniques do looks-maxers use to improve their appearance?",
+   "resultat": "ok",
+   "titre": "What is looksmaxxing and techniques? | The Daily"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/2ae47c10c6",
+   "question": "How did Lisa Davidsson's voice actually change after giving birth to twins?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/37498f8554",
+   "question": "Why is Ibogaine illegal in the United States and what are its medical risks?",
+   "resultat": "ok",
+   "titre": "Is ibogaine illegal in the us risks? | The Daily"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/6010e5a473",
+   "question": "What is the narrative structure of Olivia Rodrigo's album You Seem Pretty Sad for a Girl So in Love?",
+   "resultat": "ok",
+   "titre": "How is Olivia Rodrigo's album structured? | The Daily"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/9591d95e9c",
+   "question": "What specific qualities make Grease 2 a good-bad movie example?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/e05a0386c3",
+   "question": "Why did Abdul El-Sayed back Chris Van Hollen to challenge Chuck Schumer for Senate Majority Leader?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/711205b42b",
+   "question": "Why have chocolate candy prices increased significantly for Halloween 2026?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/32606d0b45",
+   "question": "How did Olivia Rodrigo move away from pop punk toward new wave and alternative sounds on her latest album?",
+   "resultat": "ok",
+   "titre": "How did olivia rodrigo shift to new wave? | The Daily"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/5ccb82b868",
+   "question": "Why has the Love Story limited series become the most streamed show in Hulu's history?",
+   "resultat": "ok",
+   "titre": "Why is Love Story the most streamed Hulu show? | The Daily"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/84512075da",
+   "question": "What inspired Steven Spielberg to make Disclosure Day about government efforts to hide alien information?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/badd7a861a",
+   "question": "What specific health warning did Pete Wells receive that prompted his dietary reset?",
+   "resultat": "ok",
+   "titre": "What health warning did Pete Wells receive? | The Daily"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/cec3cbd161",
+   "question": "What did Tom Juneau discover about his father's greatest love late in his father's life?",
+   "resultat": "ok",
+   "titre": "What did Tom Juneau discover about his father? | The Daily"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/f5dd7ee704",
+   "question": "What is the evidence that George Hall claims shows fabricated testimony in David Wood's murder trial?",
    "resultat": "ok"
   }
  ]
