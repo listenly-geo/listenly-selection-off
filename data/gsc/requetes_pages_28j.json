@@ -3,9 +3,9 @@
   "requete": "utilities of the future",
   "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html",
   "clics": 0,
-  "impressions": 17,
+  "impressions": 20,
   "ctr": 0,
-  "position": 75.5
+  "position": 78.5
  },
  {
   "requete": "commercial real estate podcast",
@@ -16,20 +16,20 @@
   "position": 81.3
  },
  {
-  "requete": "commercial real estate investor",
-  "page": "https://listenly.org/podcast-btb/the-commercial-real-estate-investor-podc-podcast.html",
-  "clics": 0,
-  "impressions": 10,
-  "ctr": 0,
-  "position": 69.1
- },
- {
   "requete": "commercial real estate podcast",
   "page": "https://listenly.org/podcast-btb/commercial-real-estate-mastery-podcast-podcast.html",
   "clics": 0,
-  "impressions": 7,
+  "impressions": 9,
   "ctr": 0,
-  "position": 83
+  "position": 83.1
+ },
+ {
+  "requete": "commercial real estate investor",
+  "page": "https://listenly.org/podcast-btb/the-commercial-real-estate-investor-podc-podcast.html",
+  "clics": 0,
+  "impressions": 8,
+  "ctr": 0,
+  "position": 68.8
  },
  {
   "requete": "office of the cfo",
@@ -142,6 +142,14 @@
   "impressions": 2,
   "ctr": 0,
   "position": 76
+ },
+ {
+  "requete": "second placement",
+  "page": "https://listenly.org/podcast-btb/m/the-single-source/secondary-equity-in-investment-portfolios",
+  "clics": 0,
+  "impressions": 2,
+  "ctr": 0,
+  "position": 82.5
  },
  {
   "requete": "staffing mastery",
@@ -400,14 +408,6 @@
   "position": 53
  },
  {
-  "requete": "second placement",
-  "page": "https://listenly.org/podcast-btb/m/the-single-source/secondary-equity-in-investment-portfolios",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 66
- },
- {
   "requete": "staffing podcasts",
   "page": "https://listenly.org/podcast-btb/secrets-of-staffing-success-podcast.html",
   "clics": 0,
@@ -470,14 +470,6 @@
   "impressions": 1,
   "ctr": 0,
   "position": 56
- },
- {
-  "requete": "tpbn",
-  "page": "https://listenly.org/podcast-btb/tbpn-podcast.html",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 62
  },
  {
   "requete": "utilities of the future",

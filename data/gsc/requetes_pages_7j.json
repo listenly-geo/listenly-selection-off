@@ -3,33 +3,33 @@
   "requete": "utilities of the future",
   "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html",
   "clics": 0,
-  "impressions": 17,
+  "impressions": 20,
   "ctr": 0,
-  "position": 75.5
+  "position": 78.5
  },
  {
   "requete": "commercial real estate podcast",
   "page": "https://listenly.org/podcast-btb/commercial-real-estate-mastery-podcast-podcast.html",
   "clics": 0,
-  "impressions": 7,
+  "impressions": 9,
   "ctr": 0,
-  "position": 83
+  "position": 83.1
  },
  {
   "requete": "commercial real estate podcast",
   "page": "https://listenly.org/podcast-btb/commercial-real-estate-investment-confer-podcast.html",
   "clics": 0,
-  "impressions": 4,
-  "ctr": 0,
-  "position": 72.5
- },
- {
-  "requete": "business to business podcast",
-  "page": "https://listenly.org/podcast-btb/the-business-development-podcast-podcast.html",
-  "clics": 0,
   "impressions": 3,
   "ctr": 0,
-  "position": 86.7
+  "position": 73
+ },
+ {
+  "requete": "second placement",
+  "page": "https://listenly.org/podcast-btb/m/the-single-source/secondary-equity-in-investment-portfolios",
+  "clics": 0,
+  "impressions": 2,
+  "ctr": 0,
+  "position": 82.5
  },
  {
   "requete": "we study markets",
@@ -54,22 +54,6 @@
   "impressions": 1,
   "ctr": 0,
   "position": 69
- },
- {
-  "requete": "b2b marketing apac",
-  "page": "https://listenly.org/podcast-btb/apac-s-b2b-growth-podcast-podcast.html",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 64
- },
- {
-  "requete": "daily podcast new york times",
-  "page": "https://listenly.org/podcast-btb/the-daily-podcast-podcast.html",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 82
  },
  {
   "requete": "executive connect",
@@ -152,32 +136,8 @@
   "position": 89
  },
  {
-  "requete": "new york times daily podcast",
-  "page": "https://listenly.org/podcast-btb/the-daily-podcast-podcast.html",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 93
- },
- {
   "requete": "robot industry",
   "page": "https://listenly.org/podcast-btb/the-robot-industry-podcast-podcast.html",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 72
- },
- {
-  "requete": "second placement",
-  "page": "https://listenly.org/podcast-btb/m/the-single-source/secondary-equity-in-investment-portfolios",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 66
- },
- {
-  "requete": "staffing mastery",
-  "page": "https://listenly.org/podcast-btb/secrets-of-staffing-success-podcast.html",
   "clics": 0,
   "impressions": 1,
   "ctr": 0,
@@ -190,14 +150,6 @@
   "impressions": 1,
   "ctr": 0,
   "position": 74
- },
- {
-  "requete": "the daily podcast nyt",
-  "page": "https://listenly.org/podcast-btb/the-daily-podcast-podcast.html",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 92
  },
  {
   "requete": "the ny times daily",

@@ -35,18 +35,18 @@
   "position": 48.8
  },
  {
+  "requete": "commercial real estate podcast",
+  "clics": 0,
+  "impressions": 33,
+  "ctr": 0,
+  "position": 74.8
+ },
+ {
   "requete": "b2b storytelling",
   "clics": 0,
   "impressions": 32,
   "ctr": 0,
   "position": 76.4
- },
- {
-  "requete": "commercial real estate podcast",
-  "clics": 0,
-  "impressions": 31,
-  "ctr": 0,
-  "position": 74.2
  },
  {
   "requete": "healthcare ai podcast",
@@ -70,6 +70,13 @@
   "position": 19.2
  },
  {
+  "requete": "utilities of the future",
+  "clics": 0,
+  "impressions": 20,
+  "ctr": 0,
+  "position": 78.5
+ },
+ {
   "requete": "ai in healthcare podcast",
   "clics": 0,
   "impressions": 19,
@@ -82,13 +89,6 @@
   "impressions": 18,
   "ctr": 0,
   "position": 14.1
- },
- {
-  "requete": "utilities of the future",
-  "clics": 0,
-  "impressions": 17,
-  "ctr": 0,
-  "position": 75.5
  },
  {
   "requete": "beyond fulfillment podcast",
@@ -1125,6 +1125,13 @@
   "impressions": 2,
   "ctr": 0,
   "position": 37.5
+ },
+ {
+  "requete": "second placement",
+  "clics": 0,
+  "impressions": 2,
+  "ctr": 0,
+  "position": 82.5
  },
  {
   "requete": "should this exist podcast",
@@ -2189,13 +2196,6 @@
   "impressions": 1,
   "ctr": 0,
   "position": 10
- },
- {
-  "requete": "second placement",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 66
  },
  {
   "requete": "semiconductor workforce talent podcast episode 2026",
