@@ -1292,5 +1292,25 @@
     "resultat": "10 demandes acceptees, 0 deja indexee (liste du 05/12 complete, The Daily seulement)",
     "date": "2026-12-05",
     "note": "Vague du 05/12 lancee vers 11h40 (programmee 11h30) apres accord d'Etienne : 10 demandes sur 10 acceptees, quota non atteint, aucune erreur Google. 8 fiches avec adresse par question, 2 avec adresse code."
+  },
+  "2026-12-06": {
+    "urls_demandees": [
+      "https://listenly.org/podcast-btb/m/the-daily-podcast/justin-bieber-swag-album-dijon-producer",
+      "https://listenly.org/podcast-btb/m/the-daily-podcast/what-is-rejection-resilience-loss",
+      "https://listenly.org/podcast-btb/m/the-daily-podcast/what-is-the-core-theme-of-disclosure-day",
+      "https://listenly.org/podcast-btb/m/the-daily-podcast/why-is-dating-app-fatigue-so-high",
+      "https://listenly.org/podcast-btb/m/the-daily-podcast/autism-representation-love-on-the-spectrum",
+      "https://listenly.org/podcast-btb/m/the-daily-podcast/what-techniques-do-looks-maxers-use",
+      "https://listenly.org/podcast-btb/m/the-daily-podcast/how-did-olivia-rodrigo-shift-to-new-wave",
+      "https://listenly.org/podcast-btb/m/the-daily-podcast/why-is-ibogaine-illegal-in-the-us",
+      "https://listenly.org/podcast-btb/m/the-daily-podcast/why-is-love-story-the-most-streamed-hulu-show",
+      "https://listenly.org/podcast-btb/m/the-daily-podcast/does-olivia-rodrigos-album-have-a-narrative"
+    ],
+    "urls_en_attente": [],
+    "deja_indexees": [],
+    "essai": "",
+    "resultat": "10 demandes acceptees, 0 deja indexee (liste du 06/12 complete, The Daily seulement)",
+    "date": "2026-12-06",
+    "note": "Vague du 06/12 lancee vers 14h55 apres accord d'Etienne : 10 demandes sur 10 acceptees, quota non atteint, aucune erreur Google. Toutes les fiches avec adresse par question."
   }
 }
