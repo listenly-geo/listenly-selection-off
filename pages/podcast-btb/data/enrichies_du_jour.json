@@ -1,16 +1,16 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "cles": [
-  "the-daily-podcast/eb1d2ca98b",
-  "the-daily-podcast/147786bd9f",
-  "the-daily-podcast/37498f8554",
-  "the-daily-podcast/6010e5a473",
-  "the-daily-podcast/711205b42b",
-  "the-daily-podcast/32606d0b45",
-  "the-daily-podcast/5ccb82b868",
-  "the-daily-podcast/badd7a861a",
-  "the-daily-podcast/cec3cbd161",
-  "the-daily-podcast/f5dd7ee704"
+  "the-daily-podcast/29e47fbbbe",
+  "the-daily-podcast/086daa3f3f",
+  "the-daily-podcast/c03154b13d",
+  "the-daily-podcast/04de1641cc",
+  "the-daily-podcast/81a7bf57e8",
+  "the-daily-podcast/ce3ec764a3",
+  "the-daily-podcast/ed3af5aa32",
+  "the-daily-podcast/2e4d27569a",
+  "the-daily-podcast/0d4722019b",
+  "the-daily-podcast/2265da8883"
  ],
  "rapport": [
   {
@@ -27,6 +27,13 @@
   },
   {
    "groupe": "connu",
+   "cle": "the-daily-podcast/29e47fbbbe",
+   "question": "What evidence proves Neanderthals had intelligence and complex behavior?",
+   "resultat": "ok",
+   "titre": "Did Neanderthals have intelligence? | The Daily"
+  },
+  {
+   "groupe": "connu",
    "cle": "the-daily-podcast/a40f084487",
    "question": "What is the hot coffee scandal and how did it affect Grand Theft Auto San Andreas?",
    "resultat": "transcription insuffisante"
@@ -39,10 +46,9 @@
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/eb1d2ca98b",
-   "question": "What criticism has Love on the Spectrum faced regarding representation of the autism spectrum?",
-   "resultat": "ok",
-   "titre": "What criticism does Love on the Spectrum face? | The Daily"
+   "cle": "the-daily-podcast/eafa1f83e2",
+   "question": "How did Bad Bunny use his new album tour to make a political statement against Trump's immigration enforcement?",
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
@@ -52,10 +58,10 @@
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/147786bd9f",
-   "question": "What is looks-maxing and what techniques do looks-maxers use to improve their appearance?",
+   "cle": "the-daily-podcast/086daa3f3f",
+   "question": "What is rejection resilience loss and how does it relate to dating apps?",
    "resultat": "ok",
-   "titre": "What is looksmaxxing and techniques? | The Daily"
+   "titre": "Rejection resilience loss dating apps? | The Daily"
   },
   {
    "groupe": "connu",
@@ -65,23 +71,16 @@
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/37498f8554",
-   "question": "Why is Ibogaine illegal in the United States and what are its medical risks?",
-   "resultat": "ok",
-   "titre": "Is ibogaine illegal in the us risks? | The Daily"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/6010e5a473",
-   "question": "What is the narrative structure of Olivia Rodrigo's album You Seem Pretty Sad for a Girl So in Love?",
-   "resultat": "ok",
-   "titre": "How is Olivia Rodrigo's album structured? | The Daily"
-  },
-  {
-   "groupe": "connu",
    "cle": "the-daily-podcast/9591d95e9c",
    "question": "What specific qualities make Grease 2 a good-bad movie example?",
    "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/c03154b13d",
+   "question": "Why is dating app fatigue at an all-time high according to New York Times reporting?",
+   "resultat": "ok",
+   "titre": "Why is dating app fatigue at all-time high? | The Daily"
   },
   {
    "groupe": "connu",
@@ -91,23 +90,29 @@
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/711205b42b",
-   "question": "Why have chocolate candy prices increased significantly for Halloween 2026?",
-   "resultat": "ok"
+   "cle": "the-daily-podcast/04de1641cc",
+   "question": "What was notable about Justin Bieber's Swag albums and his collaboration with producers like Dijon?",
+   "resultat": "ok",
+   "titre": "What was notable about Justin Bieber Swag? | The Daily"
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/32606d0b45",
-   "question": "How did Olivia Rodrigo move away from pop punk toward new wave and alternative sounds on her latest album?",
-   "resultat": "ok",
-   "titre": "How did olivia rodrigo shift to new wave? | The Daily"
+   "cle": "the-daily-podcast/e921d8819b",
+   "question": "Why did Lady Gaga's Mayhem album initially receive negative reception before becoming critically reassessed?",
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/5ccb82b868",
-   "question": "Why has the Love Story limited series become the most streamed show in Hulu's history?",
+   "cle": "the-daily-podcast/5ae04e4ba1",
+   "question": "Why is Ethan Hawke's performance as Lorenz Hart in Blue Moon considered a profound and restrained Oscar-worthy portrayal?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/81a7bf57e8",
+   "question": "Why did Bad Bunny never record songs in English despite becoming a global superstar?",
    "resultat": "ok",
-   "titre": "Why is Love Story the most streamed Hulu show? | The Daily"
+   "titre": "Why doesn't Bad Bunny sing in English? | The Daily"
   },
   {
    "groupe": "connu",
@@ -117,22 +122,33 @@
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/badd7a861a",
-   "question": "What specific health warning did Pete Wells receive that prompted his dietary reset?",
-   "resultat": "ok",
-   "titre": "What health warning did Pete Wells receive? | The Daily"
+   "cle": "the-daily-podcast/ce3ec764a3",
+   "question": "What is The Loneliness of Sonia and Sunny by Kiran Desai and how long was it in development?",
+   "resultat": "ok"
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/cec3cbd161",
-   "question": "What did Tom Juneau discover about his father's greatest love late in his father's life?",
-   "resultat": "ok",
-   "titre": "What did Tom Juneau discover about his father? | The Daily"
+   "cle": "the-daily-podcast/ed3af5aa32",
+   "question": "How did the Old Man of La Chapelle skeleton create the false image of Neanderthals as primitive?",
+   "resultat": "ok"
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/f5dd7ee704",
-   "question": "What is the evidence that George Hall claims shows fabricated testimony in David Wood's murder trial?",
+   "cle": "the-daily-podcast/2e4d27569a",
+   "question": "Which The Daily podcast episode featured a Mother's Day special with mom mantras?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/0d4722019b",
+   "question": "What specific acting techniques does Julianne Moore use to portray a bad amateur actor in The Debut?",
+   "resultat": "ok",
+   "titre": "How does Julianne Moore act badly in Debut? | The Daily"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/2265da8883",
+   "question": "What does Steven Spielberg identify as the core theme of Disclosure Day beyond aliens?",
    "resultat": "ok"
   }
  ]

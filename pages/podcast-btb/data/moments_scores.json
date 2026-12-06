@@ -116159,6 +116159,26 @@
 "score_final": 68,
 "t": 278
 },
+"the-daily-podcast/04de1641cc": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 5,
+"richesse": 20,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What was notable about Justin Bieber's Swag albums and his collaboration with producers like Dijon?",
+"score": 75,
+"score_final": 60,
+"t": 666
+},
 "the-daily-podcast/082f265f96": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -116178,6 +116198,46 @@
 "score": 60,
 "score_final": 48,
 "t": 673
+},
+"the-daily-podcast/086daa3f3f": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 5,
+"richesse": 15,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What is rejection resilience loss and how does it relate to dating apps?",
+"score": 70,
+"score_final": 56,
+"t": 365
+},
+"the-daily-podcast/0d4722019b": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 15,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What specific acting techniques does Julianne Moore use to portray a bad amateur actor in The Debut?",
+"score": 60,
+"score_final": 48,
+"t": 414
 },
 "the-daily-podcast/131b13325f": {
 "bonus_recherche": 0,
@@ -116259,6 +116319,46 @@
 "score_final": 53,
 "t": 620
 },
+"the-daily-podcast/1bbd019d69": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 5,
+"maillage": 5,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What percentage of Neanderthal DNA do modern humans carry today?",
+"score": 38,
+"score_final": 30,
+"t": 993
+},
+"the-daily-podcast/1dececa0d7": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 5,
+"maillage": 5,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What was Bad Bunny's political response to the 2019 Puerto Rico corruption scandal?",
+"score": 36,
+"score_final": 29,
+"t": 1342
+},
 "the-daily-podcast/1f211ae527": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -116327,17 +116427,77 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 5,
-"richesse": 6,
+"richesse": 15,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What does Steven Spielberg identify as the core theme of Disclosure Day beyond aliens?",
+"score": 70,
+"score_final": 56,
+"t": 402
+},
+"the-daily-podcast/2489f6916e": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 3,
 "sujet": 5
 },
 "gate": false,
 "impressions": 0,
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
-"question": "What does Steven Spielberg identify as the core theme of Disclosure Day beyond aliens?",
+"question": "Why do editors at The New York Times Book Review recommend translated fiction and what makes translations valuable?",
+"score": 48,
+"score_final": 38,
+"t": 372
+},
+"the-daily-podcast/28b235003c": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 5,
+"richesse": 11,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What was the pivotal moment that became the happiest day of Jesse Eisenberg's life?",
 "score": 51,
 "score_final": 41,
-"t": 402
+"t": 1384
+},
+"the-daily-podcast/29e47fbbbe": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 5,
+"richesse": 20,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What evidence proves Neanderthals had intelligence and complex behavior?",
+"score": 75,
+"score_final": 60,
+"t": 1254
 },
 "the-daily-podcast/2ae47c10c6": {
 "bonus_recherche": 0,
@@ -116427,7 +116587,7 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 5,
-"richesse": 8,
+"richesse": 20,
 "sujet": 5
 },
 "gate": false,
@@ -116435,8 +116595,8 @@
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "Which The Daily podcast episode featured a Mother's Day special with mom mantras?",
-"score": 53,
-"score_final": 42,
+"score": 65,
+"score_final": 52,
 "t": 162
 },
 "the-daily-podcast/2edf3461b2": {
@@ -116518,6 +116678,26 @@
 "score": 75,
 "score_final": 60,
 "t": 1527
+},
+"the-daily-podcast/33404dd7b0": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 5,
+"maillage": 5,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "Why is Jesse Buckley the frontrunner to win Best Actress at the 2026 Oscars for her role in Hamnet?",
+"score": 36,
+"score_final": 29,
+"t": 215
 },
 "the-daily-podcast/34addf4256": {
 "bonus_recherche": 0,
@@ -116759,6 +116939,26 @@
 "score_final": 41,
 "t": 923
 },
+"the-daily-podcast/4530cc2cc8": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 5,
+"maillage": 5,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What conspiracy-themed shows did Jim Ponowazik identify as top television from 2025?",
+"score": 33,
+"score_final": 26,
+"t": 233
+},
 "the-daily-podcast/456e72f7b6": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -116858,6 +117058,26 @@
 "score": 75,
 "score_final": 60,
 "t": 241
+},
+"the-daily-podcast/5ae04e4ba1": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 11,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "Why is Ethan Hawke's performance as Lorenz Hart in Blue Moon considered a profound and restrained Oscar-worthy portrayal?",
+"score": 56,
+"score_final": 45,
+"t": 1228
 },
 "the-daily-podcast/5c06fa85de": {
 "bonus_recherche": 0,
@@ -116978,6 +117198,26 @@
 "score": 80,
 "score_final": 64,
 "t": 1323
+},
+"the-daily-podcast/6525e1fe86": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 5,
+"maillage": 5,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What made Bad Bunny's Debbie Tirar Más Fotos album stand out among 2025 music releases?",
+"score": 38,
+"score_final": 30,
+"t": 248
 },
 "the-daily-podcast/6810d37e3b": {
 "bonus_recherche": 0,
@@ -117119,6 +117359,46 @@
 "score_final": 41,
 "t": 260
 },
+"the-daily-podcast/81a7bf57e8": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 20,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "Why did Bad Bunny never record songs in English despite becoming a global superstar?",
+"score": 65,
+"score_final": 52,
+"t": 915
+},
+"the-daily-podcast/827f839a20": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 5,
+"maillage": 5,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What is Long Story Short and why is it Jim Ponowazik's absolute favorite show of 2025?",
+"score": 36,
+"score_final": 29,
+"t": 1587
+},
 "the-daily-podcast/82c936b2d5": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -117239,6 +117519,26 @@
 "score_final": 64,
 "t": 644
 },
+"the-daily-podcast/8f6a40b8da": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "Why did Severance season two rank on the New York Times chief critic's top ten list despite not being stellar?",
+"score": 51,
+"score_final": 41,
+"t": 338
+},
 "the-daily-podcast/8f819761ab": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -117258,6 +117558,26 @@
 "score": 75,
 "score_final": 60,
 "t": 1331
+},
+"the-daily-podcast/9087e7ae42": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 5,
+"maillage": 5,
+"richesse": 11,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What is The Colony by Annika Norlin about and why was it included in The New York Times Book Review's 100 Notable Books?",
+"score": 41,
+"score_final": 33,
+"t": 298
 },
 "the-daily-podcast/950f3acdd7": {
 "bonus_recherche": 0,
@@ -117419,6 +117739,26 @@
 "score_final": 56,
 "t": 550
 },
+"the-daily-podcast/a035fb709c": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 5,
+"maillage": 5,
+"richesse": 6,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "How did the crowd at the 2026 Milan Olympic opening ceremony differentiate between American athletes and American leadership when the U.S. delegation entered?",
+"score": 46,
+"score_final": 37,
+"t": 230
+},
 "the-daily-podcast/a0b505a32d": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -117438,6 +117778,26 @@
 "score": 51,
 "score_final": 41,
 "t": 793
+},
+"the-daily-podcast/a1265fc546": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What makes Renata Rensveij's performance in Sentimental Value a compelling alternative to Jesse Buckley for Best Actress despite being subtler?",
+"score": 51,
+"score_final": 41,
+"t": 604
 },
 "the-daily-podcast/a40f084487": {
 "bonus_recherche": 0,
@@ -117759,6 +118119,26 @@
 "score_final": 33,
 "t": 1039
 },
+"the-daily-podcast/c03154b13d": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 15,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "Why is dating app fatigue at an all-time high according to New York Times reporting?",
+"score": 70,
+"score_final": 56,
+"t": 207
+},
 "the-daily-podcast/c2f7b8f550": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -117939,6 +118319,26 @@
 "score_final": 52,
 "t": 858
 },
+"the-daily-podcast/ce3ec764a3": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 16,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What is The Loneliness of Sonia and Sunny by Kiran Desai and how long was it in development?",
+"score": 61,
+"score_final": 49,
+"t": 567
+},
 "the-daily-podcast/ce8296044e": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -118099,6 +118499,26 @@
 "score_final": 60,
 "t": 797
 },
+"the-daily-podcast/e03ae79667": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 5,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What percentage of single men show up to in-person dating events compared to women?",
+"score": 48,
+"score_final": 38,
+"t": 1037
+},
 "the-daily-podcast/e05a0386c3": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -118139,6 +118559,26 @@
 "score_final": 41,
 "t": 1682
 },
+"the-daily-podcast/e921d8819b": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 5,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "Why did Lady Gaga's Mayhem album initially receive negative reception before becoming critically reassessed?",
+"score": 58,
+"score_final": 46,
+"t": 456
+},
 "the-daily-podcast/ea4b95489e": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -118178,6 +118618,26 @@
 "score": 51,
 "score_final": 41,
 "t": 497
+},
+"the-daily-podcast/eafa1f83e2": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 11,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "How did Bad Bunny use his new album tour to make a political statement against Trump's immigration enforcement?",
+"score": 66,
+"score_final": 53,
+"t": 1570
 },
 "the-daily-podcast/eafc896619": {
 "bonus_recherche": 0,
@@ -118259,6 +118719,26 @@
 "score_final": 72,
 "t": 1277
 },
+"the-daily-podcast/ed3af5aa32": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 20,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "How did the Old Man of La Chapelle skeleton create the false image of Neanderthals as primitive?",
+"score": 75,
+"score_final": 60,
+"t": 476
+},
 "the-daily-podcast/f38107c05b": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -118278,6 +118758,26 @@
 "score": 93,
 "score_final": 74,
 "t": 903
+},
+"the-daily-podcast/f3bc41d0cc": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 5,
+"maillage": 5,
+"richesse": 11,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What specific political actions by President Trump escalated tensions between the United States and Canada before the 2026 Winter Olympics?",
+"score": 41,
+"score_final": 33,
+"t": 1096
 },
 "the-daily-podcast/f4580941ac": {
 "bonus_recherche": 0,
@@ -118358,6 +118858,46 @@
 "score": 46,
 "score_final": 37,
 "t": 903
+},
+"the-daily-podcast/fc1694306f": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 5,
+"maillage": 5,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "How did community theater in New Jersey in the 1990s help Jesse Eisenberg overcome childhood anxiety and shyness?",
+"score": 36,
+"score_final": 29,
+"t": 161
+},
+"the-daily-podcast/fc99daaf87": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 5,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "Why did Italian officials and citizens express concern about ICE agents accompanying the U.S. diplomatic delegation to the 2026 Winter Olympics?",
+"score": 46,
+"score_final": 37,
+"t": 148
 },
 "the-daily-podcast/ff3e7bcb34": {
 "bonus_recherche": 0,

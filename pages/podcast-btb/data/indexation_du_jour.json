@@ -1,15 +1,55 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "mode": "liste a traiter dans Claude + Chrome (demande d'indexation manuelle, validation par page)",
  "repartition": {
-  "connu": 6,
+  "connu": 10,
   "mot_cle": 0
  },
  "selection": "note seule (volumes non a jour, Keyword Planner en echec)",
- "pretes": 6,
- "existantes": 6,
+ "pretes": 10,
+ "existantes": 10,
  "a_rendre_indexables": 0,
  "urls": [
+  {
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/justin-bieber-swag-album-dijon-producer",
+   "titre": "What was notable about Justin Bieber Swag? | The Daily",
+   "score_qualite": 60,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-is-rejection-resilience-loss",
+   "titre": "Rejection resilience loss dating apps? | The Daily",
+   "score_qualite": 56,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-is-the-core-theme-of-disclosure-day",
+   "titre": "What is Disclosure Day's core theme? | Listenly",
+   "score_qualite": 56,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-is-dating-app-fatigue-so-high",
+   "titre": "Why is dating app fatigue at all-time high? | The Daily",
+   "score_qualite": 56,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
   {
    "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/autism-representation-love-on-the-spectrum",
    "titre": "What criticism does Love on the Spectrum face? | The Daily",
@@ -71,5 +111,11 @@
    "pret_pour_demande": true
   }
  ],
- "ecartees_sens_recherche": []
+ "ecartees_sens_recherche": [
+  {
+   "cle": "the-daily-podcast/29e47fbbbe",
+   "titre": "Did Neanderthals have intelligence? | The Daily",
+   "raison": "titre trop court ou trop vague pour une recherche"
+  }
+ ]
 }
