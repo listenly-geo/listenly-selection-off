@@ -21,10 +21,10 @@
  },
  "beyond-the-plan/15ce652197": {
   "page": "https://listenly.org/podcast-btb/m/beyond-the-plan/15ce652197",
-  "etat": "explorée_non_indexee",
-  "couverture": "Crawled - currently not indexed",
+  "etat": "inconnue",
+  "couverture": "URL is unknown to Google",
   "verdict": "NEUTRAL",
-  "derniere_exploration": "2026-10-15T19:02:48Z",
+  "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
   "controle": "2026-12-07"
@@ -147,7 +147,7 @@
   "derniere_exploration": "2026-10-15T19:04:49Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/best-damn-coach-podcast-conversations-fo/a9b48876e0",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-04"
+  "controle": "2026-12-07"
  },
  "beyond-the-deck/82b7e6f45a": {
   "page": "https://listenly.org/podcast-btb/m/beyond-the-deck/82b7e6f45a",
@@ -347,7 +347,7 @@
   "derniere_exploration": "2026-11-15T13:01:27Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/beyond-luxury/1a55291ad7",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-04"
+  "controle": "2026-12-07"
  },
  "freakonomics-radio/e7f243d0dd": {
   "page": "https://listenly.org/podcast-btb/m/freakonomics-radio/e7f243d0dd",
@@ -841,12 +841,8 @@
  },
  "morning-brew-daily/6587148dcf": {
   "page": "https://listenly.org/podcast-btb/m/morning-brew-daily/6587148dcf",
-  "etat": "inconnue",
-  "couverture": "URL is unknown to Google",
-  "verdict": "NEUTRAL",
-  "derniere_exploration": "",
-  "canonique_google": "",
-  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "etat": "erreur",
+  "detail": "500 Server Error: Internal Server Error for url: https://searchconsole.googleapis.com/v1/urlInspection/index:inspect",
   "controle": "2026-12-07"
  },
  "morning-brew-daily/bd309575a3": {
@@ -1577,7 +1573,7 @@
   "derniere_exploration": "2026-11-14T10:39:26Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/this-american-life/81532615dd",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-04"
+  "controle": "2026-12-07"
  },
  "the-tim-ferriss-show/f683fd4366": {
   "page": "https://listenly.org/podcast-btb/m/the-tim-ferriss-show/f683fd4366",
@@ -1637,7 +1633,7 @@
   "derniere_exploration": "2026-11-12T14:08:12Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/the-tim-ferriss-show/a6013cc99e",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-04"
+  "controle": "2026-12-07"
  },
  "acq2-by-acquired/8083488071": {
   "page": "https://listenly.org/podcast-btb/m/acq2-by-acquired/8083488071",
@@ -1857,7 +1853,7 @@
   "derniere_exploration": "2026-10-24T16:22:27Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/the-mel-robbins-podcast/754725d1f1",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-04"
+  "controle": "2026-12-07"
  },
  "the-daily-podcast/7c74ac3fd6": {
   "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/7c74ac3fd6",
@@ -2567,7 +2563,7 @@
   "derniere_exploration": "2026-11-22T13:52:37Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/legal-innovation-spotlight/law-firm-expertise-gaps-launching-products",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-04"
+  "controle": "2026-12-07"
  },
  "digital-construction-podcast/6e3e7243c3": {
   "page": "https://listenly.org/podcast-btb/m/digital-construction-podcast/career-advice-architecture-bim",
@@ -2627,7 +2623,7 @@
   "derniere_exploration": "2026-11-24T16:21:44Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/the-real-solutions-business-podcast/what-is-answer-engine-optimization-aeo",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-04"
+  "controle": "2026-12-07"
  },
  "beyond-the-plan/9ed7094430": {
   "page": "https://listenly.org/podcast-btb/m/beyond-the-plan/how-should-brm-work-in-big-projects",
@@ -2651,12 +2647,8 @@
  },
  "extraordinary-america/837a7ffddb": {
   "page": "https://listenly.org/podcast-btb/m/extraordinary-america/cbdc-concerns-freedom-perspective",
-  "etat": "inconnue",
-  "couverture": "URL is unknown to Google",
-  "verdict": "NEUTRAL",
-  "derniere_exploration": "",
-  "canonique_google": "",
-  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "etat": "erreur",
+  "detail": "500 Server Error: Internal Server Error for url: https://searchconsole.googleapis.com/v1/urlInspection/index:inspect",
   "controle": "2026-12-07"
  },
  "creative-genius-podcast/c1b464ec08": {
@@ -2927,7 +2919,7 @@
   "derniere_exploration": "2026-11-28T10:38:08Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/better-business-better-life/4310c112d9",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-04"
+  "controle": "2026-12-07"
  },
  "do-business-do-life-the-financial-adviso/a24a59801a": {
   "page": "https://listenly.org/podcast-btb/m/do-business-do-life-the-financial-adviso/a24a59801a",
@@ -2957,7 +2949,7 @@
   "derniere_exploration": "2026-11-28T10:36:08Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/rock-your-money-rock-your-life/what-budget-gets-you-from-debt-to-wealth",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-04"
+  "controle": "2026-12-07"
  },
  "austin-tech-connect-the-podcast-for-the/ceef4f6a53": {
   "page": "https://listenly.org/podcast-btb/m/austin-tech-connect-the-podcast-for-the/why-is-strategy-hard-for-founders",
@@ -3197,7 +3189,7 @@
   "derniere_exploration": "2026-12-02T09:23:15Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/the-treppwire-podcast-a-commercial-real/897e80e073",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-04"
+  "controle": "2026-12-07"
  },
  "builders-by-proxify/37173584f6": {
   "page": "https://listenly.org/podcast-btb/m/builders-by-proxify/37173584f6",
@@ -3307,7 +3299,7 @@
   "derniere_exploration": "2026-12-03T10:24:08Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/9744f62a7f",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-04"
+  "controle": "2026-12-07"
  },
  "the-daily-podcast/f4580941ac": {
   "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/f4580941ac",
@@ -3337,7 +3329,7 @@
   "derniere_exploration": "2026-12-04T10:25:21Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/8f0bca18ea",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-04"
+  "controle": "2026-12-07"
  },
  "the-daily-podcast/b3b6d886d5": {
   "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/b3b6d886d5",
@@ -3407,7 +3399,7 @@
   "derniere_exploration": "2026-12-04T10:23:21Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/9ee4ad69e0",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-04"
+  "controle": "2026-12-07"
  },
  "the-daily-podcast/02b448415f": {
   "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/02b448415f",
