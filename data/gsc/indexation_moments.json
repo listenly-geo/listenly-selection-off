@@ -21,10 +21,10 @@
  },
  "beyond-the-plan/15ce652197": {
   "page": "https://listenly.org/podcast-btb/m/beyond-the-plan/15ce652197",
-  "etat": "inconnue",
-  "couverture": "URL is unknown to Google",
+  "etat": "explorée_non_indexee",
+  "couverture": "Crawled - currently not indexed",
   "verdict": "NEUTRAL",
-  "derniere_exploration": "",
+  "derniere_exploration": "2026-10-15T19:02:48Z",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
   "controle": "2026-12-07"
@@ -237,7 +237,7 @@
   "derniere_exploration": "2026-11-04T00:53:54Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/acq2-by-acquired/5befe269b3",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-04"
+  "controle": "2026-12-07"
  },
  "ai-a16z/de75aa3c5b": {
   "page": "https://listenly.org/podcast-btb/m/ai-a16z/de75aa3c5b",
@@ -357,7 +357,7 @@
   "derniere_exploration": "2026-10-20T08:01:58Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/freakonomics-radio/e7f243d0dd",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-04"
+  "controle": "2026-12-07"
  },
  "the-angel-next-door/302403ee8e": {
   "page": "https://listenly.org/podcast-btb/m/the-angel-next-door/302403ee8e",
@@ -417,7 +417,7 @@
   "derniere_exploration": "2026-10-16T09:58:22Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/masters-of-scale/4fcbd0bfc0",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-04"
+  "controle": "2026-12-07"
  },
  "masters-of-scale/76a7893dd2": {
   "page": "https://listenly.org/podcast-btb/m/masters-of-scale/76a7893dd2",
@@ -841,8 +841,12 @@
  },
  "morning-brew-daily/6587148dcf": {
   "page": "https://listenly.org/podcast-btb/m/morning-brew-daily/6587148dcf",
-  "etat": "erreur",
-  "detail": "500 Server Error: Internal Server Error for url: https://searchconsole.googleapis.com/v1/urlInspection/index:inspect",
+  "etat": "inconnue",
+  "couverture": "URL is unknown to Google",
+  "verdict": "NEUTRAL",
+  "derniere_exploration": "",
+  "canonique_google": "",
+  "indexation": "INDEXING_STATE_UNSPECIFIED",
   "controle": "2026-12-07"
  },
  "morning-brew-daily/bd309575a3": {
@@ -1093,7 +1097,7 @@
   "derniere_exploration": "2026-10-16T09:14:30Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/083b1cebc1",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-04"
+  "controle": "2026-12-07"
  },
  "the-tim-ferriss-show/26009ab316": {
   "page": "https://listenly.org/podcast-btb/m/the-tim-ferriss-show/26009ab316",
@@ -1123,7 +1127,7 @@
   "derniere_exploration": "2026-11-08T14:10:24Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/the-diary-of-a-ceo-with-steven-bartlett/593ab462aa",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-04"
+  "controle": "2026-12-07"
  },
  "restaurant-influencers/97436fe30e": {
   "page": "https://listenly.org/podcast-btb/m/restaurant-influencers/97436fe30e",
@@ -1223,7 +1227,7 @@
   "derniere_exploration": "2026-10-18T12:20:08Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/3-take-away/1ca851d9ca",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-04"
+  "controle": "2026-12-07"
  },
  "the-mel-robbins-podcast/fba5ddc26b": {
   "page": "https://listenly.org/podcast-btb/m/the-mel-robbins-podcast/fba5ddc26b",
@@ -1413,7 +1417,7 @@
   "derniere_exploration": "2026-11-10T07:01:25Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/the-tim-ferriss-show/9c76b848ca",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-04"
+  "controle": "2026-12-07"
  },
  "masters-of-scale/3e5f0c1039": {
   "page": "https://listenly.org/podcast-btb/m/masters-of-scale/3e5f0c1039",
@@ -1753,7 +1757,7 @@
   "derniere_exploration": "2026-11-15T12:41:23Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/the-angel-next-door/54f084bbc3",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-04"
+  "controle": "2026-12-07"
  },
  "how-i-built-this-with-guy-raz/2aa431fdbe": {
   "page": "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/2aa431fdbe",
@@ -1823,7 +1827,7 @@
   "derniere_exploration": "2026-11-16T16:40:50Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/beyond-luxury/c27f0614f9",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-04"
+  "controle": "2026-12-07"
  },
  "lcr-media-podcast/16c4357b24": {
   "page": "https://listenly.org/podcast-btb/m/lcr-media-podcast/16c4357b24",
@@ -1893,7 +1897,7 @@
   "derniere_exploration": "2026-10-24T16:26:28Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/the-tim-ferriss-show/c288d991aa",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-04"
+  "controle": "2026-12-07"
  },
  "black-women-s-health/2a1eefdf6b": {
   "page": "https://listenly.org/podcast-btb/m/black-women-s-health/2a1eefdf6b",
@@ -2483,7 +2487,7 @@
   "derniere_exploration": "2026-11-23T16:06:23Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/start-small-think-big-a-podcast-and-news/why-does-ai-need-human-judgment-for-code",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-04"
+  "controle": "2026-12-07"
  },
  "rev-up-accelerating-your-growth/7422a55621": {
   "page": "https://listenly.org/podcast-btb/m/rev-up-accelerating-your-growth/how-does-scaling-stress-revenue-operations",
@@ -2533,7 +2537,7 @@
   "derniere_exploration": "2026-11-22T13:50:55Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/restaurant-rockstars-podcast/restaurant-sale-with-vs-without-real-estate",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-04"
+  "controle": "2026-12-07"
  },
  "leaders-of-b2b-podcast-interviews-on-bus/e199d9f6c3": {
   "page": "https://listenly.org/podcast-btb/m/leaders-of-b2b-podcast-interviews-on-bus/how-to-avoid-commoditization-in-sales-talks",
@@ -2647,8 +2651,12 @@
  },
  "extraordinary-america/837a7ffddb": {
   "page": "https://listenly.org/podcast-btb/m/extraordinary-america/cbdc-concerns-freedom-perspective",
-  "etat": "erreur",
-  "detail": "500 Server Error: Internal Server Error for url: https://searchconsole.googleapis.com/v1/urlInspection/index:inspect",
+  "etat": "inconnue",
+  "couverture": "URL is unknown to Google",
+  "verdict": "NEUTRAL",
+  "derniere_exploration": "",
+  "canonique_google": "",
+  "indexation": "INDEXING_STATE_UNSPECIFIED",
   "controle": "2026-12-07"
  },
  "creative-genius-podcast/c1b464ec08": {
@@ -3389,7 +3397,7 @@
   "derniere_exploration": "2026-12-04T10:27:22Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/9d54c38426",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-04"
+  "controle": "2026-12-07"
  },
  "the-daily-podcast/9ee4ad69e0": {
   "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/9ee4ad69e0",
