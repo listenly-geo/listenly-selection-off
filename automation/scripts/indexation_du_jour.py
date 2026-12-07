@@ -229,23 +229,25 @@ def titre_repli(question):
 
 
 def titre_reecrit(question, podcast):
-    """Titre court en question (<= 58 caracteres avec ' | Listenly'), reformule par Claude. None si impossible."""
+    """Titre court en question (<= 58 caracteres avec ' | Listenly'), reformule par Claude. None si impossible.
+    07/12/2026 : 3 fiches a 6,4-6,8/10 etaient ecartees « sans titre » car Claude depassait la limite. Desormais, un titre trop
+    long lui est renvoye a raccourcir (jusqu'a 5 tours) au lieu d'abandonner."""
     cle = os.environ.get("ANTHROPIC_API_KEY")
-    if not cle or _LLM_APPELS[0] >= LLM_MAX_PAR_RUN:
+    if not cle:
         return None
     suffix = " | Listenly"
     room = 58 - len(suffix)
     import urllib.request
-    for essai in range(3):
+
+    def appel(consigne):
+        if _LLM_APPELS[0] >= LLM_MAX_PAR_RUN:
+            return None
         _LLM_APPELS[0] += 1
+        body = json.dumps({"model": "claude-haiku-4-5-20251001", "max_tokens": 80,
+                           "messages": [{"role": "user", "content": consigne}]}).encode()
+        req = urllib.request.Request("https://api.anthropic.com/v1/messages", data=body, method="POST", headers={
+            "x-api-key": cle, "anthropic-version": "2023-06-01", "content-type": "application/json"})
         try:
-            body = json.dumps({"model": "claude-haiku-4-5-20251001", "max_tokens": 80, "messages": [{"role": "user", "content":
-                f"Rewrite this podcast question as a short natural Google search question in English, at most "
-                f"{room - 4 * essai} characters including the final question mark, keeping its meaning and its main "
-                f"keywords. Name the subject explicitly (no 'someone', no pronouns). No quotes, reply with the question "
-                f"only.\n\n{question}"}]}).encode()
-            req = urllib.request.Request("https://api.anthropic.com/v1/messages", data=body, method="POST", headers={
-                "x-api-key": cle, "anthropic-version": "2023-06-01", "content-type": "application/json"})
             with urllib.request.urlopen(req, timeout=60) as r:
                 t = json.loads(r.read())["content"][0]["text"].strip(' "\n')
         except Exception:
@@ -253,9 +255,20 @@ def titre_reecrit(question, podcast):
         t = _re.sub(r"\s+", " ", t)
         if t and not t.endswith("?"):
             t += "?"
-        t = t[:1].upper() + t[1:]
+        return t[:1].upper() + t[1:]
+
+    t = appel(f"Rewrite this podcast question as a short natural Google search question in English, at most "
+              f"{room} characters including the final question mark, keeping its meaning and its main "
+              f"keywords. Name the subject explicitly (no 'someone', no pronouns). No quotes, reply with the question "
+              f"only.\n\n{question}")
+    for tour in range(5):
+        if not t:
+            return None
         if len(t) > 12 and len(t + suffix) <= 58:
             return t + suffix
+        cible = max(room - 4 * (tour + 1), 24)
+        t = appel(f"This question is {len(t)} characters, too long. Shorten it to at most {cible} characters including "
+                  f"the final question mark, keeping the subject and the main keyword. Reply with the question only.\n\n{t}")
     return None
 
 
