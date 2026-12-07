@@ -2,18 +2,88 @@
  "date": "2026-12-07",
  "mode": "liste a traiter dans Claude + Chrome (demande d'indexation manuelle, validation par page)",
  "repartition": {
-  "connu": 5,
+  "connu": 10,
   "mot_cle": 0
  },
  "selection": "note seule (volumes non a jour, Keyword Planner en echec)",
- "pretes": 5,
- "existantes": 5,
+ "pretes": 10,
+ "existantes": 10,
  "a_rendre_indexables": 0,
  "urls": [
+  {
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-did-lisa-davidssons-voice-actually-change-after-giving-birth-to",
+   "titre": "How does childbirth affect voice? | The Daily",
+   "score_qualite": 64,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-do-partial-and-total-solar-eclipses-differ",
+   "titre": "Difference between partial and total eclipse? | The Daily",
+   "score_qualite": 60,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-are-1990-1991-millennials-significant",
+   "titre": "Why is 1990-1991 significant for millennials? | The Daily",
+   "score_qualite": 56,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-has-the-peak-millennial-generations-size-affected-housing",
+   "titre": "How has size affected housing affordability? | Listenly",
+   "score_qualite": 68,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
   {
    "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-was-cybertrucks-original-vs-actual-price",
    "titre": "Cybertruck original price vs actual price? | Listenly",
    "score_qualite": 65,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-is-taylor-swifts-approach-to-using-criticism-as-fuel-for-her",
+   "titre": "How does Taylor Swift use criticism in writing? | Listenly",
+   "score_qualite": 64,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-is-the-suns-corona-visually-different-at-each-total-solar-eclipse",
+   "titre": "Why does the sun's corona look different? | Listenly",
+   "score_qualite": 64,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-did-inherited-holocaust-trauma-shape-taffy-brodesser-eckners",
+   "titre": "Did Holocaust trauma affect Brodesser-Akner? | Listenly",
+   "score_qualite": 64,
    "source": "connu",
    "http": 200,
    "existante": true,
@@ -31,29 +101,9 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-is-claviculars-drug-regimen",
-   "titre": "What is Clavicular's drug regimen? | Listenly",
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-specific-philosophy-of-masculinity-did-tom-juneaus-father-lou",
+   "titre": "What masculinity did Lou teach Tom? | Listenly",
    "score_qualite": 60,
-   "source": "connu",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/when-did-elon-musk-discontinue-cybertruck",
-   "titre": "When did Elon Musk stop Cybertruck? | The Daily",
-   "score_qualite": 60,
-   "source": "connu",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/869cd96bb0",
-   "titre": "Did Tana French solve In the Woods ending? | Listenly",
-   "score_qualite": 56,
    "source": "connu",
    "http": 200,
    "existante": true,
@@ -61,11 +111,5 @@
    "pret_pour_demande": true
   }
  ],
- "ecartees_sens_recherche": [
-  {
-   "cle": "the-daily-podcast/29e47fbbbe",
-   "titre": "Did Neanderthals have intelligence? | The Daily",
-   "raison": "titre trop court ou trop vague pour une recherche"
-  }
- ]
+ "ecartees_sens_recherche": []
 }

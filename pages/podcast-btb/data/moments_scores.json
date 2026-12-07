@@ -116607,16 +116607,16 @@
 "credibilite": 15,
 "forme": 15,
 "maillage": 5,
-"richesse": 11,
-"sujet": 5
+"richesse": 20,
+"sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "What is the peak millennial generation and why is 1990-1991 significant for the U.S. economy?",
-"score": 51,
-"score_final": 41,
+"score": 70,
+"score_final": 56,
 "t": 259
 },
 "the-daily-podcast/28b235003c": {
@@ -116667,16 +116667,16 @@
 "credibilite": 15,
 "forme": 30,
 "maillage": 5,
-"richesse": 6,
-"sujet": 5
+"richesse": 15,
+"sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "How did Lisa Davidsson's voice actually change after giving birth to twins?",
-"score": 61,
-"score_final": 49,
+"score": 80,
+"score_final": 64,
 "t": 1072
 },
 "the-daily-podcast/2b60cb987b": {
@@ -116787,7 +116787,7 @@
 "credibilite": 15,
 "forme": 15,
 "maillage": 5,
-"richesse": 11,
+"richesse": 20,
 "sujet": 5
 },
 "gate": false,
@@ -116795,8 +116795,8 @@
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "What was the Old Leatherman's walking route and how regularly did he complete it?",
-"score": 51,
-"score_final": 41,
+"score": 60,
+"score_final": 48,
 "t": 480
 },
 "the-daily-podcast/2edf3461b2": {
@@ -117147,7 +117147,7 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 5,
-"richesse": 6,
+"richesse": 15,
 "sujet": 5
 },
 "gate": false,
@@ -117155,8 +117155,8 @@
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "Why has Every Brilliant Thing become a global phenomenon across dozens of countries?",
-"score": 51,
-"score_final": 41,
+"score": 60,
+"score_final": 48,
 "t": 923
 },
 "the-daily-podcast/440c2ccedf": {
@@ -117367,7 +117367,7 @@
 "credibilite": 15,
 "forme": 15,
 "maillage": 5,
-"richesse": 11,
+"richesse": 20,
 "sujet": 5
 },
 "gate": false,
@@ -117375,8 +117375,8 @@
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "How did a 50-year-old camera discovered on Aconcagua's Polish glacier provide new clues to the 1973 mystery?",
-"score": 51,
-"score_final": 41,
+"score": 60,
+"score_final": 48,
 "t": 525
 },
 "the-daily-podcast/5ccb82b868": {
@@ -117787,16 +117787,16 @@
 "credibilite": 15,
 "forme": 30,
 "maillage": 5,
-"richesse": 11,
+"richesse": 20,
 "sujet": 5
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "What is the difference between a partial eclipse and a total solar eclipse that makes total eclipses scientifically and experientially superior?",
-"score": 66,
-"score_final": 53,
+"score": 75,
+"score_final": 60,
 "t": 234
 },
 "the-daily-podcast/827f839a20": {
@@ -117867,7 +117867,7 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 5,
-"richesse": 11,
+"richesse": 20,
 "sujet": 5
 },
 "gate": false,
@@ -117875,8 +117875,8 @@
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "What inspired Steven Spielberg to make Disclosure Day about government efforts to hide alien information?",
-"score": 56,
-"score_final": 45,
+"score": 65,
+"score_final": 52,
 "t": 101
 },
 "the-daily-podcast/84c4df3027": {

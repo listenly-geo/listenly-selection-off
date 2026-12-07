@@ -1,30 +1,18 @@
 {
  "date": "2026-12-07",
  "cles": [
-  "the-daily-podcast/b110560380",
-  "the-daily-podcast/c71493734b",
-  "the-daily-podcast/edb9a25754",
-  "the-daily-podcast/440c2ccedf",
-  "the-daily-podcast/84dfb9fe66",
-  "the-daily-podcast/fa2a7fa005",
+  "the-daily-podcast/81c3263e6b",
   "the-daily-podcast/5ae04e4ba1",
   "the-daily-podcast/d4613fef56",
   "the-daily-podcast/f54ed1a566",
-  "the-daily-podcast/c3e0d97e2f"
+  "the-daily-podcast/2ae47c10c6",
+  "the-daily-podcast/84512075da",
+  "the-daily-podcast/2743b2eeeb",
+  "the-daily-podcast/2ebae663e9",
+  "the-daily-podcast/424b1488cb",
+  "the-daily-podcast/5c1214b434"
  ],
  "rapport": [
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/b110560380",
-   "question": "What is Clavicular's personal drug regimen and medical measurements as part of his looks-maxing practice?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/c71493734b",
-   "question": "What was Elon Musk's original price promise for the Cybertruck versus the actual price at launch?",
-   "resultat": "ok"
-  },
   {
    "groupe": "connu",
    "cle": "the-daily-podcast/5756f1c343",
@@ -33,15 +21,10 @@
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/edb9a25754",
-   "question": "Why is the sun's corona visually different at each total solar eclipse?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
    "cle": "the-daily-podcast/81c3263e6b",
    "question": "What is the difference between a partial eclipse and a total solar eclipse that makes total eclipses scientifically and experientially superior?",
-   "resultat": "transcription insuffisante"
+   "resultat": "ok",
+   "titre": "Difference between partial and total eclipse? | The Daily"
   },
   {
    "groupe": "connu",
@@ -63,9 +46,24 @@
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/440c2ccedf",
-   "question": "How has the peak millennial generation's size affected housing affordability and homebuying age?",
-   "resultat": "ok"
+   "cle": "the-daily-podcast/5ae04e4ba1",
+   "question": "Why is Ethan Hawke's performance as Lorenz Hart in Blue Moon considered a profound and restrained Oscar-worthy portrayal?",
+   "resultat": "ok",
+   "titre": "Why is ethan hawke oscar worthy in blue moon? | The Daily"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/d4613fef56",
+   "question": "How did Fred Espinak become an eclipse chaser and what role did NASA play in his career?",
+   "resultat": "ok",
+   "titre": "How did Fred Espinak become an eclipse chaser? | The Daily"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/f54ed1a566",
+   "question": "What role did Be More Chill play in demonstrating how fan engagement could drive a musical from off-off-Broadway to Broadway?",
+   "resultat": "ok",
+   "titre": "How did be more chill reach broadway? | The Daily"
   },
   {
    "groupe": "connu",
@@ -77,20 +75,14 @@
    "groupe": "connu",
    "cle": "the-daily-podcast/2ae47c10c6",
    "question": "How did Lisa Davidsson's voice actually change after giving birth to twins?",
-   "resultat": "transcription insuffisante"
+   "resultat": "ok",
+   "titre": "How does childbirth affect voice? | The Daily"
   },
   {
    "groupe": "connu",
    "cle": "the-daily-podcast/704f5c4e9f",
    "question": "What changed the theater industry's approach to streaming live performances after decades of avoiding it?",
    "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/84dfb9fe66",
-   "question": "How much does it cost to record a Broadway cast album?",
-   "resultat": "ok",
-   "titre": "How much does it cost to record broadway? | The Daily"
   },
   {
    "groupe": "connu",
@@ -103,12 +95,6 @@
    "cle": "the-daily-podcast/e05a0386c3",
    "question": "Why did Abdul El-Sayed back Chris Van Hollen to challenge Chuck Schumer for Senate Majority Leader?",
    "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/fa2a7fa005",
-   "question": "How did inherited Holocaust trauma shape Taffy Brodesser-Eckner's understanding of her own family identity?",
-   "resultat": "ok"
   },
   {
    "groupe": "connu",
@@ -130,37 +116,49 @@
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/5ae04e4ba1",
-   "question": "Why is Ethan Hawke's performance as Lorenz Hart in Blue Moon considered a profound and restrained Oscar-worthy portrayal?",
-   "resultat": "ok",
-   "titre": "Why is ethan hawke oscar worthy in blue moon? | The Daily"
+   "cle": "the-daily-podcast/84512075da",
+   "question": "What inspired Steven Spielberg to make Disclosure Day about government efforts to hide alien information?",
+   "resultat": "ok"
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/84512075da",
-   "question": "What inspired Steven Spielberg to make Disclosure Day about government efforts to hide alien information?",
+   "cle": "the-daily-podcast/2743b2eeeb",
+   "question": "What is the peak millennial generation and why is 1990-1991 significant for the U.S. economy?",
+   "resultat": "ok",
+   "titre": "Why is 1990-1991 significant for millennials? | The Daily"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/28b235003c",
+   "question": "What was the pivotal moment that became the happiest day of Jesse Eisenberg's life?",
    "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/d4613fef56",
-   "question": "How did Fred Espinak become an eclipse chaser and what role did NASA play in his career?",
+   "cle": "the-daily-podcast/2ebae663e9",
+   "question": "What was the Old Leatherman's walking route and how regularly did he complete it?",
    "resultat": "ok",
-   "titre": "How did Fred Espinak become an eclipse chaser? | The Daily"
+   "titre": "What was the Old Leatherman's route? | The Daily"
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/f54ed1a566",
-   "question": "What role did Be More Chill play in demonstrating how fan engagement could drive a musical from off-off-Broadway to Broadway?",
-   "resultat": "ok",
-   "titre": "How did be more chill reach broadway? | The Daily"
+   "cle": "the-daily-podcast/3fc3500fd4",
+   "question": "How did Ryan Murphy respond to Jack Schlossberg's criticism that Love Story exploits the Kennedy family without authorization?",
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/c3e0d97e2f",
-   "question": "When did Elon Musk announce the discontinuation of the Cybertruck?",
+   "cle": "the-daily-podcast/424b1488cb",
+   "question": "Why has Every Brilliant Thing become a global phenomenon across dozens of countries?",
    "resultat": "ok",
-   "titre": "When did Elon Musk stop Cybertruck? | The Daily"
+   "titre": "Why is every brilliant thing so popular? | The Daily"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/5c1214b434",
+   "question": "How did a 50-year-old camera discovered on Aconcagua's Polish glacier provide new clues to the 1973 mystery?",
+   "resultat": "ok",
+   "titre": "Old camera found on Aconcagua glacier 1973? | The Daily"
   }
  ]
 }
