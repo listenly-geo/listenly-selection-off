@@ -37,9 +37,9 @@
  {
   "requete": "commercial real estate podcast",
   "clics": 0,
-  "impressions": 33,
+  "impressions": 34,
   "ctr": 0,
-  "position": 74.8
+  "position": 75
  },
  {
   "requete": "b2b storytelling",
@@ -63,18 +63,18 @@
   "position": 28.9
  },
  {
+  "requete": "utilities of the future",
+  "clics": 0,
+  "impressions": 22,
+  "ctr": 0,
+  "position": 80.1
+ },
+ {
   "requete": "brittany palmer adaptation ventures",
   "clics": 0,
   "impressions": 21,
   "ctr": 0,
   "position": 19.2
- },
- {
-  "requete": "utilities of the future",
-  "clics": 0,
-  "impressions": 20,
-  "ctr": 0,
-  "position": 78.5
  },
  {
   "requete": "ai in healthcare podcast",
@@ -1477,6 +1477,13 @@
   "position": 36
  },
  {
+  "requete": "ceo",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 32
+ },
+ {
   "requete": "citrus juicery podcast",
   "clics": 0,
   "impressions": 1,
@@ -2126,6 +2133,13 @@
   "impressions": 1,
   "ctr": 0,
   "position": 11
+ },
+ {
+  "requete": "problem areas",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 81
  },
  {
   "requete": "procurement podcast",

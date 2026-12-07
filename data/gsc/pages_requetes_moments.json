@@ -184,6 +184,14 @@
   "position": 10
  },
  {
+  "requete": "ceo",
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/when-did-nvidia-block-megaspeed-shipping",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 32
+ },
+ {
   "requete": "citrus juicery podcast",
   "page": "https://listenly.org/podcast-btb/m/the-produce-industry-podcast-w-patrick-k/e4fc55d62b",
   "clics": 0,
@@ -254,6 +262,14 @@
   "impressions": 1,
   "ctr": 0,
   "position": 26
+ },
+ {
+  "requete": "problem areas",
+  "page": "https://listenly.org/podcast-btb/m/construction-genius-construction-leaders/critical-problem-areas-in-construction",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 81
  },
  {
   "requete": "room temperature for toddler",

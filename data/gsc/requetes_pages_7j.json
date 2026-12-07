@@ -3,23 +3,23 @@
   "requete": "utilities of the future",
   "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html",
   "clics": 0,
-  "impressions": 20,
+  "impressions": 22,
   "ctr": 0,
-  "position": 78.5
+  "position": 80.1
  },
  {
   "requete": "commercial real estate podcast",
   "page": "https://listenly.org/podcast-btb/commercial-real-estate-mastery-podcast-podcast.html",
   "clics": 0,
-  "impressions": 9,
+  "impressions": 10,
   "ctr": 0,
-  "position": 83.1
+  "position": 83
  },
  {
   "requete": "commercial real estate podcast",
   "page": "https://listenly.org/podcast-btb/commercial-real-estate-investment-confer-podcast.html",
   "clics": 0,
-  "impressions": 3,
+  "impressions": 2,
   "ctr": 0,
   "position": 73
  },
@@ -56,6 +56,14 @@
   "position": 69
  },
  {
+  "requete": "ceo",
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/when-did-nvidia-block-megaspeed-shipping",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 32
+ },
+ {
   "requete": "executive connect",
   "page": "https://listenly.org/podcast-btb/the-executive-connect-podcast-podcast.html",
   "clics": 0,
@@ -70,14 +78,6 @@
   "impressions": 1,
   "ctr": 0,
   "position": 23
- },
- {
-  "requete": "how to be a game warden",
-  "page": "https://listenly.org/podcast-btb/m/southeast-texas-works/how-to-become-a-texas-game-warden",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 99
  },
  {
   "requete": "inside the strategy room",
@@ -134,6 +134,14 @@
   "impressions": 1,
   "ctr": 0,
   "position": 89
+ },
+ {
+  "requete": "problem areas",
+  "page": "https://listenly.org/podcast-btb/m/construction-genius-construction-leaders/critical-problem-areas-in-construction",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 81
  },
  {
   "requete": "robot industry",

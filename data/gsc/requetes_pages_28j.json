@@ -3,9 +3,9 @@
   "requete": "utilities of the future",
   "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html",
   "clics": 0,
-  "impressions": 20,
+  "impressions": 22,
   "ctr": 0,
-  "position": 78.5
+  "position": 80.1
  },
  {
   "requete": "commercial real estate podcast",
@@ -19,17 +19,9 @@
   "requete": "commercial real estate podcast",
   "page": "https://listenly.org/podcast-btb/commercial-real-estate-mastery-podcast-podcast.html",
   "clics": 0,
-  "impressions": 9,
+  "impressions": 10,
   "ctr": 0,
-  "position": 83.1
- },
- {
-  "requete": "commercial real estate investor",
-  "page": "https://listenly.org/podcast-btb/the-commercial-real-estate-investor-podc-podcast.html",
-  "clics": 0,
-  "impressions": 8,
-  "ctr": 0,
-  "position": 68.8
+  "position": 83
  },
  {
   "requete": "office of the cfo",
@@ -46,6 +38,14 @@
   "impressions": 6,
   "ctr": 0,
   "position": 85.2
+ },
+ {
+  "requete": "commercial real estate investor",
+  "page": "https://listenly.org/podcast-btb/the-commercial-real-estate-investor-podc-podcast.html",
+  "clics": 0,
+  "impressions": 6,
+  "ctr": 0,
+  "position": 68.2
  },
  {
   "requete": "we study billionaires podcast",
@@ -232,6 +232,14 @@
   "position": 54
  },
  {
+  "requete": "ceo",
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/when-did-nvidia-block-megaspeed-shipping",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 32
+ },
+ {
   "requete": "commercial real estate podcasts",
   "page": "https://listenly.org/podcast-btb/commercial-real-estate-investment-confer-podcast.html",
   "clics": 0,
@@ -294,14 +302,6 @@
   "impressions": 1,
   "ctr": 0,
   "position": 53
- },
- {
-  "requete": "jordi hays wikipedia",
-  "page": "https://listenly.org/podcast-btb/tbpn-podcast.html",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 10
  },
  {
   "requete": "mina stein dsr network",
@@ -374,6 +374,14 @@
   "impressions": 1,
   "ctr": 0,
   "position": 71
+ },
+ {
+  "requete": "problem areas",
+  "page": "https://listenly.org/podcast-btb/m/construction-genius-construction-leaders/critical-problem-areas-in-construction",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 81
  },
  {
   "requete": "raise podcast",
