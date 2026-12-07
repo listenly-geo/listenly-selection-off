@@ -1,18 +1,38 @@
 {
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "mode": "liste a traiter dans Claude + Chrome (demande d'indexation manuelle, validation par page)",
  "repartition": {
-  "connu": 10,
+  "connu": 5,
   "mot_cle": 0
  },
  "selection": "note seule (volumes non a jour, Keyword Planner en echec)",
- "pretes": 10,
- "existantes": 10,
+ "pretes": 5,
+ "existantes": 5,
  "a_rendre_indexables": 0,
  "urls": [
   {
-   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/justin-bieber-swag-album-dijon-producer",
-   "titre": "What was notable about Justin Bieber Swag? | The Daily",
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-was-cybertrucks-original-vs-actual-price",
+   "titre": "Cybertruck original price vs actual price? | Listenly",
+   "score_qualite": 65,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-much-does-a-broadway-cast-album-cost",
+   "titre": "How much does it cost to record broadway? | The Daily",
+   "score_qualite": 61,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-is-claviculars-drug-regimen",
+   "titre": "What is Clavicular's drug regimen? | Listenly",
    "score_qualite": 60,
    "source": "connu",
    "http": 200,
@@ -21,48 +41,8 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-is-rejection-resilience-loss",
-   "titre": "Rejection resilience loss dating apps? | The Daily",
-   "score_qualite": 56,
-   "source": "connu",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-is-the-core-theme-of-disclosure-day",
-   "titre": "What is Disclosure Day's core theme? | Listenly",
-   "score_qualite": 56,
-   "source": "connu",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-is-dating-app-fatigue-so-high",
-   "titre": "Why is dating app fatigue at all-time high? | The Daily",
-   "score_qualite": 56,
-   "source": "connu",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/autism-representation-love-on-the-spectrum",
-   "titre": "What criticism does Love on the Spectrum face? | The Daily",
-   "score_qualite": 68,
-   "source": "connu",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-techniques-do-looks-maxers-use",
-   "titre": "What is looksmaxxing and techniques? | The Daily",
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/when-did-elon-musk-discontinue-cybertruck",
+   "titre": "When did Elon Musk stop Cybertruck? | The Daily",
    "score_qualite": 60,
    "source": "connu",
    "http": 200,
@@ -71,38 +51,8 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-did-olivia-rodrigo-shift-to-new-wave",
-   "titre": "How did olivia rodrigo shift to new wave? | The Daily",
-   "score_qualite": 60,
-   "source": "connu",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-is-ibogaine-illegal-in-the-us",
-   "titre": "Is ibogaine illegal in the us risks? | The Daily",
-   "score_qualite": 60,
-   "source": "connu",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-is-love-story-the-most-streamed-hulu-show",
-   "titre": "Why is Love Story the most streamed Hulu show? | The Daily",
-   "score_qualite": 60,
-   "source": "connu",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/does-olivia-rodrigos-album-have-a-narrative",
-   "titre": "How is Olivia Rodrigo's album structured? | The Daily",
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/869cd96bb0",
+   "titre": "Did Tana French solve In the Woods ending? | Listenly",
    "score_qualite": 56,
    "source": "connu",
    "http": 200,
