@@ -23,9 +23,9 @@
  {
   "page": "https://listenly.org/podcast-btb/the-investor-s-podcast-we-study-billiona-podcast.html",
   "clics": 0,
-  "impressions": 54,
+  "impressions": 56,
   "ctr": 0,
-  "position": 51.1
+  "position": 51.7
  },
  {
   "page": "https://listenly.org/podcast-btb/grow-your-law-firm-podcast.html",
@@ -149,9 +149,9 @@
  {
   "page": "https://listenly.org/podcast-btb/the-dsr-network-podcast.html",
   "clics": 0,
-  "impressions": 27,
+  "impressions": 28,
   "ctr": 0,
-  "position": 15.3
+  "position": 17.4
  },
  {
   "page": "https://listenly.org/podcast-btb/m/this-american-life/babdc7b374",
@@ -182,18 +182,25 @@
   "position": 31.2
  },
  {
+  "page": "https://listenly.org/podcast-btb/inside-the-strategy-room-podcast.html",
+  "clics": 0,
+  "impressions": 24,
+  "ctr": 0,
+  "position": 30.8
+ },
+ {
+  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html",
+  "clics": 0,
+  "impressions": 24,
+  "ctr": 0,
+  "position": 80.4
+ },
+ {
   "page": "https://listenly.org/podcast/creator/npr",
   "clics": 0,
   "impressions": 24,
   "ctr": 0,
   "position": 54.8
- },
- {
-  "page": "https://listenly.org/podcast-btb/inside-the-strategy-room-podcast.html",
-  "clics": 0,
-  "impressions": 23,
-  "ctr": 0,
-  "position": 29.8
  },
  {
   "page": "https://listenly.org/podcast-btb/speak-your-way-to-cash-podcast.html",
@@ -203,11 +210,11 @@
   "position": 13.9
  },
  {
-  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html",
+  "page": "https://listenly.org/podcast-btb/women-in-utilities-podcast.html",
   "clics": 0,
   "impressions": 23,
   "ctr": 0,
-  "position": 79.7
+  "position": 18.0
  },
  {
   "page": "https://listenly.org/podcast-btb/m/morning-brew-daily/401792ffbf",
@@ -224,11 +231,11 @@
   "position": 42.8
  },
  {
-  "page": "https://listenly.org/podcast-btb/women-in-utilities-podcast.html",
-  "clics": 0,
-  "impressions": 22,
-  "ctr": 0,
-  "position": 17.6
+  "page": "https://listenly.org/podcast-btb/the-insurance-coffee-house-with-nick-hoa-podcast.html",
+  "clics": 1,
+  "impressions": 21,
+  "ctr": 0.0476,
+  "position": 9.3
  },
  {
   "page": "https://listenly.org/podcast-btb/the-foundr-podcast-with-nathan-chan-podcast.html",
@@ -236,13 +243,6 @@
   "impressions": 21,
   "ctr": 0,
   "position": 24.8
- },
- {
-  "page": "https://listenly.org/podcast-btb/the-insurance-coffee-house-with-nick-hoa-podcast.html",
-  "clics": 1,
-  "impressions": 20,
-  "ctr": 0.05,
-  "position": 9.3
  },
  {
   "page": "https://listenly.org/podcast-btb/slow-marketing-le-podcast-des-cmo-a-impact-podcast.html",
@@ -327,6 +327,13 @@
   "impressions": 16,
   "ctr": 0,
   "position": 8.3
+ },
+ {
+  "page": "https://listenly.org/podcast-btb/commercial-real-estate-mastery-podcast-podcast.html",
+  "clics": 0,
+  "impressions": 15,
+  "ctr": 0,
+  "position": 72.6
  },
  {
   "page": "https://listenly.org/podcast-btb/the-bid-an-investing-podcast-from-blackr-podcast.html",
@@ -432,13 +439,6 @@
   "impressions": 12,
   "ctr": 0,
   "position": 43.1
- },
- {
-  "page": "https://listenly.org/podcast-btb/commercial-real-estate-mastery-podcast-podcast.html",
-  "clics": 0,
-  "impressions": 12,
-  "ctr": 0,
-  "position": 70.2
  },
  {
   "page": "https://listenly.org/podcast-btb/dig-deep-podcast.html",
@@ -805,6 +805,13 @@
   "position": 16.5
  },
  {
+  "page": "https://listenly.org/podcast/show/executive-edge-podcast",
+  "clics": 0,
+  "impressions": 8,
+  "ctr": 0,
+  "position": 6
+ },
+ {
   "page": "https://listenly.org/podcast/show/hearts-mines",
   "clics": 0,
   "impressions": 8,
@@ -952,13 +959,6 @@
   "position": 41.6
  },
  {
-  "page": "https://listenly.org/podcast/show/executive-edge-podcast",
-  "clics": 0,
-  "impressions": 7,
-  "ctr": 0,
-  "position": 6
- },
- {
   "page": "https://listenly.org/podcast/show/global-medical-device-podcast-powered-by-greenlight-guru",
   "clics": 0,
   "impressions": 7,
@@ -1090,6 +1090,13 @@
   "impressions": 6,
   "ctr": 0,
   "position": 6.5
+ },
+ {
+  "page": "https://listenly.org/podcast-btb/the-energy-executive-360-with-emilio-fau-podcast.html",
+  "clics": 0,
+  "impressions": 6,
+  "ctr": 0,
+  "position": 18.3
  },
  {
   "page": "https://listenly.org/podcast-btb/the-robot-industry-podcast-podcast.html",
@@ -1230,13 +1237,6 @@
   "impressions": 5,
   "ctr": 0,
   "position": 28
- },
- {
-  "page": "https://listenly.org/podcast-btb/the-energy-executive-360-with-emilio-fau-podcast.html",
-  "clics": 0,
-  "impressions": 5,
-  "ctr": 0,
-  "position": 8
  },
  {
   "page": "https://listenly.org/podcast-btb/the-make-more-placements-show-for-recrui-podcast.html",
@@ -2205,6 +2205,13 @@
   "position": 6.5
  },
  {
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/jensen-huang-nvidia-chips-china-us-benefits",
+  "clics": 0,
+  "impressions": 2,
+  "ctr": 0,
+  "position": 19
+ },
+ {
   "page": "https://listenly.org/podcast-btb/m/the-diary-of-a-ceo-with-steven-bartlett/ee247c4acc",
   "clics": 0,
   "impressions": 2,
@@ -2259,6 +2266,13 @@
   "impressions": 2,
   "ctr": 0,
   "position": 5.5
+ },
+ {
+  "page": "https://listenly.org/podcast-btb/revenue-builders-podcast.html",
+  "clics": 0,
+  "impressions": 2,
+  "ctr": 0,
+  "position": 28.5
  },
  {
   "page": "https://listenly.org/podcast-btb/shore-capital-podcast-network-podcast.html",
@@ -2546,6 +2560,13 @@
   "impressions": 2,
   "ctr": 0,
   "position": 4.5
+ },
+ {
+  "page": "https://listenly.org/podcast-btb/m/creatures-of-the-industry/1a9d37452b",
+  "clics": 1,
+  "impressions": 1,
+  "ctr": 1,
+  "position": 1
  },
  {
   "page": "https://listenly.org/podcast-btb/m/the-angel-next-door/137fb32659",
@@ -3031,6 +3052,13 @@
   "position": 10
  },
  {
+  "page": "https://listenly.org/podcast-btb/m/the-entrepreneurial-strategy-series/3f1027a4ca",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 14
+ },
+ {
   "page": "https://listenly.org/podcast-btb/m/the-mel-robbins-podcast/a2ee56467d",
   "clics": 0,
   "impressions": 1,
@@ -3162,13 +3190,6 @@
   "impressions": 1,
   "ctr": 0,
   "position": 6
- },
- {
-  "page": "https://listenly.org/podcast-btb/revenue-builders-podcast.html",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 10
  },
  {
   "page": "https://listenly.org/podcast-btb/social-pulse-podcast-agency-edition-podcast.html",

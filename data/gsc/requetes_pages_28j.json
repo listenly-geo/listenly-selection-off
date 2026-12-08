@@ -3,9 +3,9 @@
   "requete": "utilities of the future",
   "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html",
   "clics": 0,
-  "impressions": 22,
+  "impressions": 23,
   "ctr": 0,
-  "position": 80.1
+  "position": 80.8
  },
  {
   "requete": "commercial real estate podcast",
@@ -19,7 +19,7 @@
   "requete": "commercial real estate podcast",
   "page": "https://listenly.org/podcast-btb/commercial-real-estate-mastery-podcast-podcast.html",
   "clics": 0,
-  "impressions": 10,
+  "impressions": 11,
   "ctr": 0,
   "position": 83
  },
@@ -80,6 +80,14 @@
   "position": 5.3
  },
  {
+  "requete": "ey women in utilities",
+  "page": "https://listenly.org/podcast-btb/women-in-utilities-podcast.html",
+  "clics": 0,
+  "impressions": 3,
+  "ctr": 0,
+  "position": 24.3
+ },
+ {
   "requete": "medtech commercialization podcast",
   "page": "https://listenly.org/podcast-btb/medtech-business-academy-podcast.html",
   "clics": 0,
@@ -118,14 +126,6 @@
   "impressions": 2,
   "ctr": 0,
   "position": 86.5
- },
- {
-  "requete": "ey women in utilities",
-  "page": "https://listenly.org/podcast-btb/women-in-utilities-podcast.html",
-  "clics": 0,
-  "impressions": 2,
-  "ctr": 0,
-  "position": 24
  },
  {
   "requete": "janssoone",
@@ -224,12 +224,12 @@
   "position": 64
  },
  {
-  "requete": "bbc business daily",
-  "page": "https://listenly.org/podcast-btb/business-daily-podcast.html",
+  "requete": "best commercial real estate podcast",
+  "page": "https://listenly.org/podcast-btb/commercial-real-estate-mastery-podcast-podcast.html",
   "clics": 0,
   "impressions": 1,
   "ctr": 0,
-  "position": 54
+  "position": 91
  },
  {
   "requete": "ceo",
@@ -256,12 +256,28 @@
   "position": 82
  },
  {
+  "requete": "dsr network",
+  "page": "https://listenly.org/podcast-btb/the-dsr-network-podcast.html",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 74
+ },
+ {
   "requete": "executive connect",
   "page": "https://listenly.org/podcast-btb/the-executive-connect-podcast-podcast.html",
   "clics": 0,
   "impressions": 1,
   "ctr": 0,
   "position": 98
+ },
+ {
+  "requete": "executive energy management",
+  "page": "https://listenly.org/podcast-btb/the-energy-executive-360-with-emilio-fau-podcast.html",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 70
  },
  {
   "requete": "founder friendly venture capital",
@@ -390,6 +406,14 @@
   "impressions": 1,
   "ctr": 0,
   "position": 65
+ },
+ {
+  "requete": "revenue builders podcast",
+  "page": "https://listenly.org/podcast-btb/revenue-builders-podcast.html",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 47
  },
  {
   "requete": "road to autonomy youtube",

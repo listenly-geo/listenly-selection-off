@@ -37,9 +37,9 @@
  {
   "requete": "commercial real estate podcast",
   "clics": 0,
-  "impressions": 34,
+  "impressions": 35,
   "ctr": 0,
-  "position": 75
+  "position": 75.2
  },
  {
   "requete": "b2b storytelling",
@@ -56,18 +56,18 @@
   "position": 68.2
  },
  {
+  "requete": "utilities of the future",
+  "clics": 0,
+  "impressions": 23,
+  "ctr": 0,
+  "position": 80.8
+ },
+ {
   "requete": "fast money podcast",
   "clics": 0,
   "impressions": 22,
   "ctr": 0,
   "position": 28.9
- },
- {
-  "requete": "utilities of the future",
-  "clics": 0,
-  "impressions": 22,
-  "ctr": 0,
-  "position": 80.1
  },
  {
   "requete": "brittany palmer adaptation ventures",
@@ -147,6 +147,13 @@
   "position": 7.2
  },
  {
+  "requete": "dsr network",
+  "clics": 0,
+  "impressions": 10,
+  "ctr": 0,
+  "position": 25.1
+ },
+ {
   "requete": "podcast maladies rares",
   "clics": 0,
   "impressions": 10,
@@ -201,13 +208,6 @@
   "impressions": 9,
   "ctr": 0,
   "position": 5.6
- },
- {
-  "requete": "dsr network",
-  "clics": 0,
-  "impressions": 9,
-  "ctr": 0,
-  "position": 19.7
  },
  {
   "requete": "women in utilities",
@@ -273,6 +273,13 @@
   "position": 7.9
  },
  {
+  "requete": "ey women in utilities",
+  "clics": 0,
+  "impressions": 7,
+  "ctr": 0,
+  "position": 18.6
+ },
+ {
   "requete": "in the air podcast",
   "clics": 0,
   "impressions": 7,
@@ -334,13 +341,6 @@
   "impressions": 6,
   "ctr": 0,
   "position": 42.5
- },
- {
-  "requete": "ey women in utilities",
-  "clics": 0,
-  "impressions": 6,
-  "ctr": 0,
-  "position": 17.5
  },
  {
   "requete": "leaders on purpose",
@@ -1407,6 +1407,13 @@
   "position": 31
  },
  {
+  "requete": "best commercial real estate podcast",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 91
+ },
+ {
   "requete": "best diversity podcasts",
   "clics": 0,
   "impressions": 1,
@@ -1622,6 +1629,13 @@
   "impressions": 1,
   "ctr": 0,
   "position": 59
+ },
+ {
+  "requete": "executive energy management",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 70
  },
  {
   "requete": "florent delvart",
@@ -2175,6 +2189,13 @@
   "impressions": 1,
   "ctr": 0,
   "position": 30
+ },
+ {
+  "requete": "revenue builders podcast",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 47
  },
  {
   "requete": "richard triggs podcast",
