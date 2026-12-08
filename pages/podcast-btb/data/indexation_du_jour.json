@@ -1,38 +1,18 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "mode": "liste a traiter dans Claude + Chrome (demande d'indexation manuelle, validation par page)",
  "repartition": {
-  "connu": 10,
+  "connu": 9,
   "mot_cle": 0
  },
  "selection": "note seule (volumes non a jour, Keyword Planner en echec)",
- "pretes": 10,
- "existantes": 10,
+ "pretes": 9,
+ "existantes": 9,
  "a_rendre_indexables": 0,
  "urls": [
   {
-   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-did-lisa-davidssons-voice-actually-change-after-giving-birth-to",
-   "titre": "How does childbirth affect voice? | The Daily",
-   "score_qualite": 64,
-   "source": "connu",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-do-partial-and-total-solar-eclipses-differ",
-   "titre": "Difference between partial and total eclipse? | The Daily",
-   "score_qualite": 60,
-   "source": "connu",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-are-1990-1991-millennials-significant",
-   "titre": "Why is 1990-1991 significant for millennials? | The Daily",
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-was-jesse-eisenbergs-happiest-day",
+   "titre": "What was Jesse Eisenberg's happiest day? | The Daily",
    "score_qualite": 56,
    "source": "connu",
    "http": 200,
@@ -41,69 +21,79 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-has-the-peak-millennial-generations-size-affected-housing",
-   "titre": "How has size affected housing affordability? | Listenly",
-   "score_qualite": 68,
-   "source": "connu",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-was-cybertrucks-original-vs-actual-price",
-   "titre": "Cybertruck original price vs actual price? | Listenly",
-   "score_qualite": 65,
-   "source": "connu",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-is-taylor-swifts-approach-to-using-criticism-as-fuel-for-her",
-   "titre": "How does Taylor Swift use criticism in writing? | Listenly",
-   "score_qualite": 64,
-   "source": "connu",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-is-the-suns-corona-visually-different-at-each-total-solar-eclipse",
-   "titre": "Why does the sun's corona look different? | Listenly",
-   "score_qualite": 64,
-   "source": "connu",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-did-inherited-holocaust-trauma-shape-taffy-brodesser-eckners",
-   "titre": "Did Holocaust trauma affect Brodesser-Akner? | Listenly",
-   "score_qualite": 64,
-   "source": "connu",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-much-does-a-broadway-cast-album-cost",
-   "titre": "How much does it cost to record broadway? | The Daily",
-   "score_qualite": 61,
-   "source": "connu",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-specific-philosophy-of-masculinity-did-tom-juneaus-father-lou",
-   "titre": "What masculinity did Lou teach Tom? | Listenly",
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/31c8a99eb3",
+   "titre": "How did Chilean dictatorship affect Pascal? | Listenly",
    "score_qualite": 60,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/3e9d88e6fc",
+   "titre": "How does Travelize pair travelers? | Listenly",
+   "score_qualite": 60,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-is-claviculars-drug-regimen",
+   "titre": "What is Clavicular's drug regimen? | Listenly",
+   "score_qualite": 60,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/when-did-elon-musk-discontinue-cybertruck",
+   "titre": "When did Elon Musk stop Cybertruck? | The Daily",
+   "score_qualite": 60,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-did-the-old-man-of-la-chapelle-skeleton-create-the-false-image-of",
+   "titre": "Did Old Man of La Chapelle affect Neanderthals? | Listenly",
+   "score_qualite": 60,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/711205b42b",
+   "titre": "Why are chocolate candy prices up? | Listenly",
+   "score_qualite": 56,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/869cd96bb0",
+   "titre": "Did Tana French solve In the Woods ending? | Listenly",
+   "score_qualite": 56,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/c3c8788132",
+   "titre": "How did Dudamel make LA Philharmonic popular? | Listenly",
+   "score_qualite": 56,
    "source": "connu",
    "http": 200,
    "existante": true,
@@ -111,5 +101,11 @@
    "pret_pour_demande": true
   }
  ],
- "ecartees_sens_recherche": []
+ "ecartees_sens_recherche": [
+  {
+   "cle": "the-daily-podcast/29e47fbbbe",
+   "titre": "Did Neanderthals have intelligence? | The Daily",
+   "raison": "titre trop court ou trop vague pour une recherche"
+  }
+ ]
 }

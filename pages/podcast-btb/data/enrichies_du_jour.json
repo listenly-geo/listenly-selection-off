@@ -1,16 +1,16 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "cles": [
-  "the-daily-podcast/81c3263e6b",
-  "the-daily-podcast/5ae04e4ba1",
-  "the-daily-podcast/d4613fef56",
-  "the-daily-podcast/f54ed1a566",
-  "the-daily-podcast/2ae47c10c6",
-  "the-daily-podcast/84512075da",
-  "the-daily-podcast/2743b2eeeb",
-  "the-daily-podcast/2ebae663e9",
-  "the-daily-podcast/424b1488cb",
-  "the-daily-podcast/5c1214b434"
+  "the-daily-podcast/28b235003c",
+  "the-daily-podcast/6c767e3584",
+  "the-daily-podcast/75e87cb04d",
+  "the-daily-podcast/81287a78eb",
+  "the-daily-podcast/8f6a40b8da",
+  "the-daily-podcast/950f3acdd7",
+  "the-daily-podcast/a0b505a32d",
+  "the-daily-podcast/a8cfa28aad",
+  "the-daily-podcast/ab9e1eb8eb",
+  "the-daily-podcast/b1a2ccf2aa"
  ],
  "rapport": [
   {
@@ -18,13 +18,6 @@
    "cle": "the-daily-podcast/5756f1c343",
    "question": "How does running to music change your listening experience compared to listening while stationary?",
    "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/81c3263e6b",
-   "question": "What is the difference between a partial eclipse and a total solar eclipse that makes total eclipses scientifically and experientially superior?",
-   "resultat": "ok",
-   "titre": "Difference between partial and total eclipse? | The Daily"
   },
   {
    "groupe": "connu",
@@ -46,37 +39,9 @@
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/5ae04e4ba1",
-   "question": "Why is Ethan Hawke's performance as Lorenz Hart in Blue Moon considered a profound and restrained Oscar-worthy portrayal?",
-   "resultat": "ok",
-   "titre": "Why is ethan hawke oscar worthy in blue moon? | The Daily"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/d4613fef56",
-   "question": "How did Fred Espinak become an eclipse chaser and what role did NASA play in his career?",
-   "resultat": "ok",
-   "titre": "How did Fred Espinak become an eclipse chaser? | The Daily"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/f54ed1a566",
-   "question": "What role did Be More Chill play in demonstrating how fan engagement could drive a musical from off-off-Broadway to Broadway?",
-   "resultat": "ok",
-   "titre": "How did be more chill reach broadway? | The Daily"
-  },
-  {
-   "groupe": "connu",
    "cle": "the-daily-podcast/840f06610a",
    "question": "How should you prepare a dry brine for turkey compared to a wet brine method?",
    "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/2ae47c10c6",
-   "question": "How did Lisa Davidsson's voice actually change after giving birth to twins?",
-   "resultat": "ok",
-   "titre": "How does childbirth affect voice? | The Daily"
   },
   {
    "groupe": "connu",
@@ -116,29 +81,10 @@
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/84512075da",
-   "question": "What inspired Steven Spielberg to make Disclosure Day about government efforts to hide alien information?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/2743b2eeeb",
-   "question": "What is the peak millennial generation and why is 1990-1991 significant for the U.S. economy?",
-   "resultat": "ok",
-   "titre": "Why is 1990-1991 significant for millennials? | The Daily"
-  },
-  {
-   "groupe": "connu",
    "cle": "the-daily-podcast/28b235003c",
    "question": "What was the pivotal moment that became the happiest day of Jesse Eisenberg's life?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/2ebae663e9",
-   "question": "What was the Old Leatherman's walking route and how regularly did he complete it?",
    "resultat": "ok",
-   "titre": "What was the Old Leatherman's route? | The Daily"
+   "titre": "What was Jesse Eisenberg's happiest day? | The Daily"
   },
   {
    "groupe": "connu",
@@ -148,17 +94,66 @@
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/424b1488cb",
-   "question": "Why has Every Brilliant Thing become a global phenomenon across dozens of countries?",
-   "resultat": "ok",
-   "titre": "Why is every brilliant thing so popular? | The Daily"
+   "cle": "the-daily-podcast/6c767e3584",
+   "question": "What was Yehuda Lindenblatt's experience during the Nazi occupation of Budapest in 1944?",
+   "resultat": "ok"
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/5c1214b434",
-   "question": "How did a 50-year-old camera discovered on Aconcagua's Polish glacier provide new clues to the 1973 mystery?",
+   "cle": "the-daily-podcast/75e87cb04d",
+   "question": "What made Taffy Brodesser-Eckner finally agree to write about Yehuda Lindenblatt's Holocaust survival story after years of refusing?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/81287a78eb",
+   "question": "Does Steven Spielberg actually believe aliens exist based on evidence he has reviewed?",
    "resultat": "ok",
-   "titre": "Old camera found on Aconcagua glacier 1973? | The Daily"
+   "titre": "Does Steven Spielberg believe aliens exist? | The Daily"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/8f6a40b8da",
+   "question": "Why did Severance season two rank on the New York Times chief critic's top ten list despite not being stellar?",
+   "resultat": "ok",
+   "titre": "Why is Severance season 2 on NYT top ten? | The Daily"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/950f3acdd7",
+   "question": "What is the plot of Every Brilliant Thing starring Daniel Radcliffe on Broadway?",
+   "resultat": "ok",
+   "titre": "Every Brilliant Thing Daniel Radcliffe plot? | The Daily"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/a0b505a32d",
+   "question": "How did emo music and bands like Dashboard Confessional influence Taylor Swift's approach to lyrical wordplay and language?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/a1265fc546",
+   "question": "What makes Renata Rensveij's performance in Sentimental Value a compelling alternative to Jesse Buckley for Best Actress despite being subtler?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/a8cfa28aad",
+   "question": "What approach did Pete Wells take to reset his relationship with food and alcohol after his health crisis?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/ab9e1eb8eb",
+   "question": "What physical evidence connects David Wood to the six desert murders in El Paso?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/b1a2ccf2aa",
+   "question": "What songwriting technique does Taylor Swift use involving perspective shifts and plot twists in songs like Tim McGraw and Our Song?",
+   "resultat": "ok"
   }
  ]
 }

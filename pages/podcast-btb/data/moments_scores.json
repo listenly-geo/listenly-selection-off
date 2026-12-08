@@ -116627,16 +116627,16 @@
 "credibilite": 15,
 "forme": 15,
 "maillage": 5,
-"richesse": 11,
-"sujet": 5
+"richesse": 20,
+"sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "What was the pivotal moment that became the happiest day of Jesse Eisenberg's life?",
-"score": 51,
-"score_final": 41,
+"score": 70,
+"score_final": 56,
 "t": 1384
 },
 "the-daily-podcast/29e47fbbbe": {
@@ -117547,7 +117547,7 @@
 "credibilite": 15,
 "forme": 15,
 "maillage": 5,
-"richesse": 11,
+"richesse": 20,
 "sujet": 5
 },
 "gate": false,
@@ -117555,8 +117555,8 @@
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "What was Yehuda Lindenblatt's experience during the Nazi occupation of Budapest in 1944?",
-"score": 51,
-"score_final": 41,
+"score": 60,
+"score_final": 48,
 "t": 1097
 },
 "the-daily-podcast/6eb32eb074": {
@@ -117627,7 +117627,7 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 5,
-"richesse": 6,
+"richesse": 20,
 "sujet": 5
 },
 "gate": false,
@@ -117635,8 +117635,8 @@
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "What made Taffy Brodesser-Eckner finally agree to write about Yehuda Lindenblatt's Holocaust survival story after years of refusing?",
-"score": 51,
-"score_final": 41,
+"score": 65,
+"score_final": 52,
 "t": 369
 },
 "the-daily-podcast/7919aa060d": {
@@ -117747,7 +117747,7 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 5,
-"richesse": 6,
+"richesse": 15,
 "sujet": 5
 },
 "gate": false,
@@ -117755,8 +117755,8 @@
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "Does Steven Spielberg actually believe aliens exist based on evidence he has reviewed?",
-"score": 51,
-"score_final": 41,
+"score": 60,
+"score_final": 48,
 "t": 260
 },
 "the-daily-podcast/81a7bf57e8": {
@@ -117967,7 +117967,7 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 5,
-"richesse": 6,
+"richesse": 15,
 "sujet": 5
 },
 "gate": false,
@@ -117975,8 +117975,8 @@
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "Why did Severance season two rank on the New York Times chief critic's top ten list despite not being stellar?",
-"score": 51,
-"score_final": 41,
+"score": 60,
+"score_final": 48,
 "t": 338
 },
 "the-daily-podcast/8f819761ab": {
@@ -118027,7 +118027,7 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 5,
-"richesse": 6,
+"richesse": 15,
 "sujet": 5
 },
 "gate": false,
@@ -118035,8 +118035,8 @@
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "What is the plot of Every Brilliant Thing starring Daniel Radcliffe on Broadway?",
-"score": 51,
-"score_final": 41,
+"score": 60,
+"score_final": 48,
 "t": 149
 },
 "the-daily-podcast/955a2bfde8": {
@@ -118227,7 +118227,7 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 5,
-"richesse": 6,
+"richesse": 15,
 "sujet": 5
 },
 "gate": false,
@@ -118235,8 +118235,8 @@
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "How did emo music and bands like Dashboard Confessional influence Taylor Swift's approach to lyrical wordplay and language?",
-"score": 51,
-"score_final": 41,
+"score": 60,
+"score_final": 48,
 "t": 793
 },
 "the-daily-podcast/a1265fc546": {
@@ -118347,7 +118347,7 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 5,
-"richesse": 6,
+"richesse": 15,
 "sujet": 5
 },
 "gate": false,
@@ -118355,8 +118355,8 @@
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "What approach did Pete Wells take to reset his relationship with food and alcohol after his health crisis?",
-"score": 51,
-"score_final": 41,
+"score": 60,
+"score_final": 48,
 "t": 858
 },
 "the-daily-podcast/ab54dcad03": {
@@ -118387,7 +118387,7 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 5,
-"richesse": 6,
+"richesse": 20,
 "sujet": 5
 },
 "gate": false,
@@ -118395,8 +118395,8 @@
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "What physical evidence connects David Wood to the six desert murders in El Paso?",
-"score": 51,
-"score_final": 41,
+"score": 65,
+"score_final": 52,
 "t": 905
 },
 "the-daily-podcast/ae9de9569e": {
@@ -118447,7 +118447,7 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 5,
-"richesse": 6,
+"richesse": 15,
 "sujet": 5
 },
 "gate": false,
@@ -118455,8 +118455,8 @@
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "What songwriting technique does Taylor Swift use involving perspective shifts and plot twists in songs like Tim McGraw and Our Song?",
-"score": 51,
-"score_final": 41,
+"score": 60,
+"score_final": 48,
 "t": 658
 },
 "the-daily-podcast/b1bb3ad232": {
