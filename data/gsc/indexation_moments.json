@@ -187,7 +187,7 @@
   "derniere_exploration": "2026-10-30T12:54:40Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/the-angel-next-door/24f20ba97b",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-05"
+  "controle": "2026-12-08"
  },
  "the-single-source/00e0c7ba4d": {
   "page": "https://listenly.org/podcast-btb/m/the-single-source/00e0c7ba4d",
@@ -1177,7 +1177,7 @@
   "derniere_exploration": "2026-11-08T14:12:28Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/the-diary-of-a-ceo-with-steven-bartlett/e98207ad61",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-05"
+  "controle": "2026-12-08"
  },
  "the-tim-ferriss-show/b92c4cdcc2": {
   "page": "https://listenly.org/podcast-btb/m/the-tim-ferriss-show/b92c4cdcc2",
@@ -1477,7 +1477,7 @@
   "derniere_exploration": "2026-11-11T07:35:44Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/3c65cb5ff6",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-05"
+  "controle": "2026-12-08"
  },
  "the-tim-ferriss-show/eca14c9697": {
   "page": "https://listenly.org/podcast-btb/m/the-tim-ferriss-show/eca14c9697",
@@ -3618,5 +3618,105 @@
   "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-techniques-do-looks-maxers-use",
   "indexation": "INDEXING_ALLOWED",
   "controle": "2026-12-06"
+ },
+ "the-daily-podcast/c71493734b": {
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-was-cybertrucks-original-vs-actual-price",
+  "etat": "indexee",
+  "couverture": "Submitted and indexed",
+  "verdict": "PASS",
+  "derniere_exploration": "2026-12-08T07:28:02Z",
+  "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-was-cybertrucks-original-vs-actual-price",
+  "indexation": "INDEXING_ALLOWED",
+  "controle": "2026-12-08"
+ },
+ "the-daily-podcast/81c3263e6b": {
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-do-partial-and-total-solar-eclipses-differ",
+  "etat": "explorée_non_indexee",
+  "couverture": "Crawled - currently not indexed",
+  "verdict": "NEUTRAL",
+  "derniere_exploration": "2026-12-08T07:23:36Z",
+  "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-do-partial-and-total-solar-eclipses-differ",
+  "indexation": "INDEXING_ALLOWED",
+  "controle": "2026-12-08"
+ },
+ "the-daily-podcast/fa2a7fa005": {
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-did-inherited-holocaust-trauma-shape-taffy-brodesser-eckners",
+  "etat": "indexee",
+  "couverture": "Submitted and indexed",
+  "verdict": "PASS",
+  "derniere_exploration": "2026-12-08T07:34:00Z",
+  "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-did-inherited-holocaust-trauma-shape-taffy-brodesser-eckners",
+  "indexation": "INDEXING_ALLOWED",
+  "controle": "2026-12-08"
+ },
+ "the-daily-podcast/84dfb9fe66": {
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-much-does-a-broadway-cast-album-cost",
+  "etat": "indexee",
+  "couverture": "Submitted and indexed",
+  "verdict": "PASS",
+  "derniere_exploration": "2026-12-08T07:34:00Z",
+  "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-much-does-a-broadway-cast-album-cost",
+  "indexation": "INDEXING_ALLOWED",
+  "controle": "2026-12-08"
+ },
+ "the-daily-podcast/131b13325f": {
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-specific-philosophy-of-masculinity-did-tom-juneaus-father-lou",
+  "etat": "inconnue",
+  "couverture": "URL is unknown to Google",
+  "verdict": "NEUTRAL",
+  "derniere_exploration": "",
+  "canonique_google": "",
+  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "controle": "2026-12-08"
+ },
+ "the-daily-podcast/631cc8e4c8": {
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-is-taylor-swifts-approach-to-using-criticism-as-fuel-for-her",
+  "etat": "indexee",
+  "couverture": "Submitted and indexed",
+  "verdict": "PASS",
+  "derniere_exploration": "2026-12-08T07:29:59Z",
+  "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-is-taylor-swifts-approach-to-using-criticism-as-fuel-for-her",
+  "indexation": "INDEXING_ALLOWED",
+  "controle": "2026-12-08"
+ },
+ "the-daily-podcast/440c2ccedf": {
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-has-the-peak-millennial-generations-size-affected-housing",
+  "etat": "indexee",
+  "couverture": "Submitted and indexed",
+  "verdict": "PASS",
+  "derniere_exploration": "2026-12-08T07:28:02Z",
+  "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-has-the-peak-millennial-generations-size-affected-housing",
+  "indexation": "INDEXING_ALLOWED",
+  "controle": "2026-12-08"
+ },
+ "the-daily-podcast/2743b2eeeb": {
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-are-1990-1991-millennials-significant",
+  "etat": "indexee",
+  "couverture": "Submitted and indexed",
+  "verdict": "PASS",
+  "derniere_exploration": "2026-12-08T07:25:44Z",
+  "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-are-1990-1991-millennials-significant",
+  "indexation": "INDEXING_ALLOWED",
+  "controle": "2026-12-08"
+ },
+ "the-daily-podcast/2ae47c10c6": {
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-did-lisa-davidssons-voice-actually-change-after-giving-birth-to",
+  "etat": "indexee",
+  "couverture": "Submitted and indexed",
+  "verdict": "PASS",
+  "derniere_exploration": "2026-12-08T07:21:35Z",
+  "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-did-lisa-davidssons-voice-actually-change-after-giving-birth-to",
+  "indexation": "INDEXING_ALLOWED",
+  "controle": "2026-12-08"
+ },
+ "the-daily-podcast/edb9a25754": {
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-is-the-suns-corona-visually-different-at-each-total-solar-eclipse",
+  "etat": "indexee",
+  "couverture": "Submitted and indexed",
+  "verdict": "PASS",
+  "derniere_exploration": "2026-12-08T07:32:03Z",
+  "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-is-the-suns-corona-visually-different-at-each-total-solar-eclipse",
+  "indexation": "INDEXING_ALLOWED",
+  "controle": "2026-12-08"
  }
 }
