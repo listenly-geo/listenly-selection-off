@@ -118327,7 +118327,7 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 5,
-"richesse": 6,
+"richesse": 15,
 "sujet": 5
 },
 "gate": false,
@@ -118335,8 +118335,8 @@
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "What makes Renata Rensveij's performance in Sentimental Value a compelling alternative to Jesse Buckley for Best Actress despite being subtler?",
-"score": 51,
-"score_final": 41,
+"score": 60,
+"score_final": 48,
 "t": 604
 },
 "the-daily-podcast/a40f084487": {
@@ -119087,7 +119087,7 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 5,
-"richesse": 6,
+"richesse": 15,
 "sujet": 5
 },
 "gate": false,
@@ -119095,8 +119095,8 @@
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "What is the origin story of Love on the Spectrum and how did Keanu Cleary come to create it?",
-"score": 51,
-"score_final": 41,
+"score": 60,
+"score_final": 48,
 "t": 430
 },
 "the-daily-podcast/d4613fef56": {
@@ -119127,7 +119127,7 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 5,
-"richesse": 6,
+"richesse": 15,
 "sujet": 5
 },
 "gate": false,
@@ -119135,8 +119135,8 @@
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "What artistic concept did director Yuval Sharon add to the new Metropolitan Opera production of Tristan and Isolde to reflect Lisa Davidsson's motherhood?",
-"score": 51,
-"score_final": 41,
+"score": 60,
+"score_final": 48,
 "t": 1535
 },
 "the-daily-podcast/d9b71191d8": {
@@ -119267,7 +119267,7 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 5,
-"richesse": 6,
+"richesse": 11,
 "sujet": 5
 },
 "gate": false,
@@ -119275,8 +119275,8 @@
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "What advice does Alice Chesler Abrams give to mothers about parenting?",
-"score": 51,
-"score_final": 41,
+"score": 56,
+"score_final": 45,
 "t": 1682
 },
 "the-daily-podcast/e921d8819b": {
@@ -119327,16 +119327,16 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 5,
-"richesse": 6,
-"sujet": 5
+"richesse": 20,
+"sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "Why did Pete Wells leave his job as restaurant critic at The New York Times?",
-"score": 51,
-"score_final": 41,
+"score": 75,
+"score_final": 60,
 "t": 497
 },
 "the-daily-podcast/eafa1f83e2": {

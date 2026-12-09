@@ -1,16 +1,16 @@
 {
  "date": "2026-12-09",
  "cles": [
-  "the-daily-podcast/3ed33d6983",
-  "the-daily-podcast/628331a358",
   "the-daily-podcast/b0001f7636",
-  "the-daily-podcast/de2dca6e90",
-  "the-daily-podcast/a4d66b4bb3",
+  "the-daily-podcast/c429bfd690",
   "the-daily-podcast/b3e3e1355b",
   "the-daily-podcast/b543e0066b",
-  "the-daily-podcast/c2f7b8f550",
-  "the-daily-podcast/c429bfd690",
-  "the-daily-podcast/cfceacdccb"
+  "the-daily-podcast/cfceacdccb",
+  "the-daily-podcast/a1265fc546",
+  "the-daily-podcast/d1ae67ba84",
+  "the-daily-podcast/d92b6b692c",
+  "the-daily-podcast/e108a8e999",
+  "the-daily-podcast/eaad5e3fe4"
  ],
  "rapport": [
   {
@@ -18,19 +18,6 @@
    "cle": "the-daily-podcast/5756f1c343",
    "question": "How does running to music change your listening experience compared to listening while stationary?",
    "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/3ed33d6983",
-   "question": "How did the conflict between Dorland and Larson escalate over the kidney story?",
-   "resultat": "ok",
-   "titre": "How did Dorland Larson kidney conflict? | The Daily"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/628331a358",
-   "question": "What is the significance of Hayden Carruth's poetry and philosophy in John Mowalem's story about the Alaska kayaking accident?",
-   "resultat": "ok"
   },
   {
    "groupe": "connu",
@@ -49,6 +36,20 @@
    "cle": "the-daily-podcast/eafa1f83e2",
    "question": "How did Bad Bunny use his new album tour to make a political statement against Trump's immigration enforcement?",
    "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/b0001f7636",
+   "question": "What happened during the kayaking trip in Glacier Bay National Park that upended the lives of John Mowalem and his friends?",
+   "resultat": "ok",
+   "titre": "What happened to John Mowalem in Glacier Bay? | The Daily"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/c429bfd690",
+   "question": "What is Robert Kolker's 'Who is the Bad Art Friend' story about in the New York Times Magazine?",
+   "resultat": "ok",
+   "titre": "Who is the Bad Art Friend Robert Kolker? | The Daily"
   },
   {
    "groupe": "connu",
@@ -76,6 +77,27 @@
   },
   {
    "groupe": "connu",
+   "cle": "the-daily-podcast/b3e3e1355b",
+   "question": "How does audience participation work in Every Brilliant Thing?",
+   "resultat": "ok",
+   "titre": "How does audience participation work EBT? | The Daily"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/b543e0066b",
+   "question": "What inspired Olivia Rodrigo to explore sadness in love songs on her new album?",
+   "resultat": "ok",
+   "titre": "What inspired Olivia Rodrigo sad love songs? | The Daily"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/cfceacdccb",
+   "question": "What is the mantra Alice Chesler Abrams told people about appreciating the present moment?",
+   "resultat": "ok",
+   "titre": "What mantra did alice chesler abrams teach? | The Daily"
+  },
+  {
+   "groupe": "connu",
    "cle": "the-daily-podcast/1730fab0d2",
    "question": "What is the most viewed movie on Netflix of all time as of mid-August and what songs from it charted on Billboard?",
    "resultat": "transcription insuffisante"
@@ -94,25 +116,6 @@
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/b0001f7636",
-   "question": "What happened during the kayaking trip in Glacier Bay National Park that upended the lives of John Mowalem and his friends?",
-   "resultat": "ok",
-   "titre": "What happened to John Mowalem in Glacier Bay? | The Daily"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/de2dca6e90",
-   "question": "Why did Dawn Dorland donate a kidney and what did Sonia Larson write about it?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/a4d66b4bb3",
-   "question": "What is the current streak of global temperature records above the Paris Climate Agreement threshold?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
    "cle": "the-daily-podcast/3fc3500fd4",
    "question": "How did Ryan Murphy respond to Jack Schlossberg's criticism that Love Story exploits the Kennedy family without authorization?",
    "resultat": "transcription insuffisante"
@@ -121,34 +124,7 @@
    "groupe": "connu",
    "cle": "the-daily-podcast/a1265fc546",
    "question": "What makes Renata Rensveij's performance in Sentimental Value a compelling alternative to Jesse Buckley for Best Actress despite being subtler?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/b3e3e1355b",
-   "question": "How does audience participation work in Every Brilliant Thing?",
-   "resultat": "ok",
-   "titre": "How does audience participation work EBT? | The Daily"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/b543e0066b",
-   "question": "What inspired Olivia Rodrigo to explore sadness in love songs on her new album?",
-   "resultat": "ok",
-   "titre": "What inspired Olivia Rodrigo sad love songs? | The Daily"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/c2f7b8f550",
-   "question": "How does Andy Isaacson describe the difference between how blind travelers and sighted travelers experience places?",
    "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/c429bfd690",
-   "question": "What is Robert Kolker's 'Who is the Bad Art Friend' story about in the New York Times Magazine?",
-   "resultat": "ok",
-   "titre": "Who is the Bad Art Friend Robert Kolker? | The Daily"
   },
   {
    "groupe": "connu",
@@ -158,10 +134,29 @@
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/cfceacdccb",
-   "question": "What is the mantra Alice Chesler Abrams told people about appreciating the present moment?",
+   "cle": "the-daily-podcast/d1ae67ba84",
+   "question": "What is the origin story of Love on the Spectrum and how did Keanu Cleary come to create it?",
    "resultat": "ok",
-   "titre": "What mantra did alice chesler abrams teach? | The Daily"
+   "titre": "Who created Love on the Spectrum? | The Daily"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/d92b6b692c",
+   "question": "What artistic concept did director Yuval Sharon add to the new Metropolitan Opera production of Tristan and Isolde to reflect Lisa Davidsson's motherhood?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/e108a8e999",
+   "question": "What advice does Alice Chesler Abrams give to mothers about parenting?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/eaad5e3fe4",
+   "question": "Why did Pete Wells leave his job as restaurant critic at The New York Times?",
+   "resultat": "ok",
+   "titre": "Why did Pete Wells leave New York Times? | The Daily"
   }
  ]
 }
