@@ -257,7 +257,7 @@
   "derniere_exploration": "2026-10-21T07:15:17Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/freakonomics-radio/d99c42589a",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-06"
+  "controle": "2026-12-09"
  },
  "the-angel-next-door/264b2917f4": {
   "page": "https://listenly.org/podcast-btb/m/the-angel-next-door/264b2917f4",
@@ -907,7 +907,7 @@
   "derniere_exploration": "2026-10-28T10:15:34Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/the-diary-of-a-ceo-with-steven-bartlett/498e253701",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-06"
+  "controle": "2026-12-09"
  },
  "young-and-profiting-with-hala-taha-entrepreneurship/21a6ac64f7": {
   "page": "https://listenly.org/podcast-btb/m/young-and-profiting-with-hala-taha-entrepreneurship/21a6ac64f7",
@@ -1727,7 +1727,7 @@
   "derniere_exploration": "2026-11-15T12:43:25Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/young-and-profiting-with-hala-taha-entrepreneurship/6d053f85f7",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-06"
+  "controle": "2026-12-09"
  },
  "ai-pulse-podcast/87b23ecc80": {
   "page": "https://listenly.org/podcast-btb/m/ai-pulse-podcast/87b23ecc80",
@@ -2067,7 +2067,7 @@
   "derniere_exploration": "2026-11-17T17:52:03Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/the-diary-of-a-ceo-with-steven-bartlett/9ed9bf7833",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-06"
+  "controle": "2026-12-09"
  },
  "freakonomics-radio/0105efef43": {
   "page": "https://listenly.org/podcast-btb/m/freakonomics-radio/0105efef43",
@@ -3718,5 +3718,95 @@
   "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-is-the-suns-corona-visually-different-at-each-total-solar-eclipse",
   "indexation": "INDEXING_ALLOWED",
   "controle": "2026-12-08"
+ },
+ "the-daily-podcast/c3e0d97e2f": {
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/when-did-elon-musk-discontinue-cybertruck",
+  "etat": "inconnue",
+  "couverture": "URL is unknown to Google",
+  "verdict": "NEUTRAL",
+  "derniere_exploration": "",
+  "canonique_google": "",
+  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "controle": "2026-12-09"
+ },
+ "the-daily-podcast/869cd96bb0": {
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/869cd96bb0",
+  "etat": "inconnue",
+  "couverture": "URL is unknown to Google",
+  "verdict": "NEUTRAL",
+  "derniere_exploration": "",
+  "canonique_google": "",
+  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "controle": "2026-12-09"
+ },
+ "the-daily-podcast/31c8a99eb3": {
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/31c8a99eb3",
+  "etat": "inconnue",
+  "couverture": "URL is unknown to Google",
+  "verdict": "NEUTRAL",
+  "derniere_exploration": "",
+  "canonique_google": "",
+  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "controle": "2026-12-09"
+ },
+ "the-daily-podcast/b110560380": {
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-is-claviculars-drug-regimen",
+  "etat": "inconnue",
+  "couverture": "URL is unknown to Google",
+  "verdict": "NEUTRAL",
+  "derniere_exploration": "",
+  "canonique_google": "",
+  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "controle": "2026-12-09"
+ },
+ "the-daily-podcast/ed3af5aa32": {
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-did-the-old-man-of-la-chapelle-skeleton-create-the-false-image-of",
+  "etat": "inconnue",
+  "couverture": "URL is unknown to Google",
+  "verdict": "NEUTRAL",
+  "derniere_exploration": "",
+  "canonique_google": "",
+  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "controle": "2026-12-09"
+ },
+ "the-daily-podcast/28b235003c": {
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-was-jesse-eisenbergs-happiest-day",
+  "etat": "inconnue",
+  "couverture": "URL is unknown to Google",
+  "verdict": "NEUTRAL",
+  "derniere_exploration": "",
+  "canonique_google": "",
+  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "controle": "2026-12-09"
+ },
+ "the-daily-podcast/c3c8788132": {
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/c3c8788132",
+  "etat": "inconnue",
+  "couverture": "URL is unknown to Google",
+  "verdict": "NEUTRAL",
+  "derniere_exploration": "",
+  "canonique_google": "",
+  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "controle": "2026-12-09"
+ },
+ "the-daily-podcast/711205b42b": {
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/711205b42b",
+  "etat": "inconnue",
+  "couverture": "URL is unknown to Google",
+  "verdict": "NEUTRAL",
+  "derniere_exploration": "",
+  "canonique_google": "",
+  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "controle": "2026-12-09"
+ },
+ "the-daily-podcast/3e9d88e6fc": {
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/3e9d88e6fc",
+  "etat": "inconnue",
+  "couverture": "URL is unknown to Google",
+  "verdict": "NEUTRAL",
+  "derniere_exploration": "",
+  "canonique_google": "",
+  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "controle": "2026-12-09"
  }
 }
