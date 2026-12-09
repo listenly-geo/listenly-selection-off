@@ -121,9 +121,9 @@
  {
   "page": "https://listenly.org/podcast-btb/apac-s-b2b-growth-podcast-podcast.html",
   "clics": 0,
-  "impressions": 30,
+  "impressions": 31,
   "ctr": 0,
-  "position": 41.6
+  "position": 42.3
  },
  {
   "page": "https://listenly.org/podcast-btb/risk-management-brick-by-brick-podcast.html",
@@ -161,6 +161,20 @@
   "position": 9.9
  },
  {
+  "page": "https://listenly.org/podcast-btb/the-best-of-yvonne-podcast-podcast.html",
+  "clics": 0,
+  "impressions": 26,
+  "ctr": 0,
+  "position": 6.6
+ },
+ {
+  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html",
+  "clics": 0,
+  "impressions": 26,
+  "ctr": 0,
+  "position": 78.3
+ },
+ {
   "page": "https://listenly.org/podcast-btb/beyond-fulfillment-podcast-podcast.html",
   "clics": 0,
   "impressions": 25,
@@ -168,11 +182,11 @@
   "position": 9.9
  },
  {
-  "page": "https://listenly.org/podcast-btb/the-best-of-yvonne-podcast-podcast.html",
+  "page": "https://listenly.org/podcast-btb/inside-the-strategy-room-podcast.html",
   "clics": 0,
   "impressions": 25,
   "ctr": 0,
-  "position": 6.4
+  "position": 32.0
  },
  {
   "page": "https://listenly.org/podcast-btb/cnbc-s-fast-money-podcast.html",
@@ -180,20 +194,6 @@
   "impressions": 24,
   "ctr": 0,
   "position": 31.2
- },
- {
-  "page": "https://listenly.org/podcast-btb/inside-the-strategy-room-podcast.html",
-  "clics": 0,
-  "impressions": 24,
-  "ctr": 0,
-  "position": 30.8
- },
- {
-  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html",
-  "clics": 0,
-  "impressions": 24,
-  "ctr": 0,
-  "position": 80.4
  },
  {
   "page": "https://listenly.org/podcast/creator/npr",
@@ -287,6 +287,13 @@
   "position": 16.6
  },
  {
+  "page": "https://listenly.org/podcast-btb/commercial-real-estate-mastery-podcast-podcast.html",
+  "clics": 0,
+  "impressions": 17,
+  "ctr": 0,
+  "position": 73.9
+ },
+ {
   "page": "https://listenly.org/podcast-btb/l-art-de-la-gestion-patrimoniale-podcast.html",
   "clics": 0,
   "impressions": 17,
@@ -327,13 +334,6 @@
   "impressions": 16,
   "ctr": 0,
   "position": 8.3
- },
- {
-  "page": "https://listenly.org/podcast-btb/commercial-real-estate-mastery-podcast-podcast.html",
-  "clics": 0,
-  "impressions": 15,
-  "ctr": 0,
-  "position": 72.6
  },
  {
   "page": "https://listenly.org/podcast-btb/the-bid-an-investing-podcast-from-blackr-podcast.html",
@@ -392,6 +392,13 @@
   "position": 27.8
  },
  {
+  "page": "https://listenly.org/podcast-btb/the-executive-connect-podcast-podcast.html",
+  "clics": 0,
+  "impressions": 14,
+  "ctr": 0,
+  "position": 38.6
+ },
+ {
   "page": "https://listenly.org/podcast-btb/the-growth-hub-podcast-podcast.html",
   "clics": 0,
   "impressions": 14,
@@ -420,18 +427,18 @@
   "position": 34.6
  },
  {
-  "page": "https://listenly.org/podcast-btb/the-executive-connect-podcast-podcast.html",
-  "clics": 0,
-  "impressions": 13,
-  "ctr": 0,
-  "position": 34
- },
- {
   "page": "https://listenly.org/podcast-btb/vivlio-health-improving-the-medical-reco-podcast.html",
   "clics": 0,
   "impressions": 13,
   "ctr": 0,
   "position": 8.6
+ },
+ {
+  "page": "https://listenly.org/podcast-btb/le-si%C3%A8ge-podcast.html",
+  "clics": 1,
+  "impressions": 12,
+  "ctr": 0.0833,
+  "position": 6.3
  },
  {
   "page": "https://listenly.org/podcast-btb/b2b-healthcare-marketing-strategies-to-b-podcast.html",
@@ -481,13 +488,6 @@
   "impressions": 12,
   "ctr": 0,
   "position": 12.9
- },
- {
-  "page": "https://listenly.org/podcast-btb/le-si%C3%A8ge-podcast.html",
-  "clics": 1,
-  "impressions": 11,
-  "ctr": 0.0909,
-  "position": 6
  },
  {
   "page": "https://listenly.org/podcast/show/the-mobile-home-park-investing-podcast-real-estate-investing-niche",
@@ -854,6 +854,13 @@
   "position": 9.1
  },
  {
+  "page": "https://listenly.org/podcast-btb/ai-a16z-podcast.html",
+  "clics": 0,
+  "impressions": 7,
+  "ctr": 0,
+  "position": 30.6
+ },
+ {
   "page": "https://listenly.org/podcast-btb/alpha-beta-launch-fintech-founder-storie-podcast.html",
   "clics": 0,
   "impressions": 7,
@@ -1001,13 +1008,6 @@
   "position": 21.8
  },
  {
-  "page": "https://listenly.org/podcast-btb/ai-a16z-podcast.html",
-  "clics": 0,
-  "impressions": 6,
-  "ctr": 0,
-  "position": 23.2
- },
- {
   "page": "https://listenly.org/podcast-btb/bite-sized-business-law-podcast.html",
   "clics": 0,
   "impressions": 6,
@@ -1111,6 +1111,13 @@
   "impressions": 6,
   "ctr": 0,
   "position": 9
+ },
+ {
+  "page": "https://listenly.org/podcast/show/building-efficiency-podcast",
+  "clics": 0,
+  "impressions": 6,
+  "ctr": 0,
+  "position": 17.2
  },
  {
   "page": "https://listenly.org/podcast/show/commercial-real-estate-blueprint-podcast",
@@ -1272,13 +1279,6 @@
   "impressions": 5,
   "ctr": 0,
   "position": 13.2
- },
- {
-  "page": "https://listenly.org/podcast/show/building-efficiency-podcast",
-  "clics": 0,
-  "impressions": 5,
-  "ctr": 0,
-  "position": 8
  },
  {
   "page": "https://listenly.org/podcast/show/multifamily-investor-nation",
@@ -1722,11 +1722,25 @@
   "position": 1
  },
  {
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/jensen-huang-nvidia-chips-china-us-benefits",
+  "clics": 0,
+  "impressions": 3,
+  "ctr": 0,
+  "position": 19
+ },
+ {
   "page": "https://listenly.org/podcast-btb/m/the-diary-of-a-ceo-with-steven-bartlett/9ed9bf7833",
   "clics": 0,
   "impressions": 3,
   "ctr": 0,
   "position": 5.3
+ },
+ {
+  "page": "https://listenly.org/podcast-btb/m/the-single-source/secondary-equity-in-investment-portfolios",
+  "clics": 0,
+  "impressions": 3,
+  "ctr": 0,
+  "position": 87
  },
  {
   "page": "https://listenly.org/podcast-btb/mentors-collective-ceo-interviews-podcast.html",
@@ -2037,6 +2051,13 @@
   "position": 6
  },
  {
+  "page": "https://listenly.org/podcast-btb/contracting-officer-podcast-2-0-samples-podcast.html",
+  "clics": 0,
+  "impressions": 2,
+  "ctr": 0,
+  "position": 22
+ },
+ {
   "page": "https://listenly.org/podcast-btb/drew-talks-business-investing-entreprene-podcast.html",
   "clics": 0,
   "impressions": 2,
@@ -2205,13 +2226,6 @@
   "position": 6.5
  },
  {
-  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/jensen-huang-nvidia-chips-china-us-benefits",
-  "clics": 0,
-  "impressions": 2,
-  "ctr": 0,
-  "position": 19
- },
- {
   "page": "https://listenly.org/podcast-btb/m/the-diary-of-a-ceo-with-steven-bartlett/ee247c4acc",
   "clics": 0,
   "impressions": 2,
@@ -2219,18 +2233,18 @@
   "position": 40.5
  },
  {
+  "page": "https://listenly.org/podcast-btb/m/the-entrepreneurial-strategy-series/3f1027a4ca",
+  "clics": 0,
+  "impressions": 2,
+  "ctr": 0,
+  "position": 14.5
+ },
+ {
   "page": "https://listenly.org/podcast-btb/m/the-rest-is-history/32f58f000f",
   "clics": 0,
   "impressions": 2,
   "ctr": 0,
   "position": 3.5
- },
- {
-  "page": "https://listenly.org/podcast-btb/m/the-single-source/secondary-equity-in-investment-portfolios",
-  "clics": 0,
-  "impressions": 2,
-  "ctr": 0,
-  "position": 82.5
  },
  {
   "page": "https://listenly.org/podcast-btb/m/the-wealth-exchange/c368c5891e",
@@ -2343,6 +2357,34 @@
   "impressions": 2,
   "ctr": 0,
   "position": 8
+ },
+ {
+  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html#ep-how-batteries-can-reduce-fuel-poverty-and-limit-burgeoning-grid-costs",
+  "clics": 0,
+  "impressions": 2,
+  "ctr": 0,
+  "position": 8.5
+ },
+ {
+  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html#ep-talking-gibberish-and-siloed-solutions-how-water-issues-can-learn-from",
+  "clics": 0,
+  "impressions": 2,
+  "ctr": 0,
+  "position": 8.5
+ },
+ {
+  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html#ep-the-future-of-energy-security-the-role-of-gas-networks",
+  "clics": 0,
+  "impressions": 2,
+  "ctr": 0,
+  "position": 8.5
+ },
+ {
+  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html#ep-the-intersection-of-behavioural-science-the-water-sector-and-utilities",
+  "clics": 0,
+  "impressions": 2,
+  "ctr": 0,
+  "position": 8.5
  },
  {
   "page": "https://listenly.org/podcast-btb/the-mastering-commercial-real-estate-pod-podcast.html",
@@ -3024,6 +3066,13 @@
   "position": 8
  },
  {
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/9744f62a7f",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 17
+ },
+ {
   "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/when-did-nvidia-block-megaspeed-shipping",
   "clics": 0,
   "impressions": 1,
@@ -3050,13 +3099,6 @@
   "impressions": 1,
   "ctr": 0,
   "position": 10
- },
- {
-  "page": "https://listenly.org/podcast-btb/m/the-entrepreneurial-strategy-series/3f1027a4ca",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 14
  },
  {
   "page": "https://listenly.org/podcast-btb/m/the-mel-robbins-podcast/a2ee56467d",
@@ -3262,34 +3304,6 @@
   "position": 12
  },
  {
-  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html#ep-how-batteries-can-reduce-fuel-poverty-and-limit-burgeoning-grid-costs",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 7
- },
- {
-  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html#ep-talking-gibberish-and-siloed-solutions-how-water-issues-can-learn-from",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 7
- },
- {
-  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html#ep-the-future-of-energy-security-the-role-of-gas-networks",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 7
- },
- {
-  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html#ep-the-intersection-of-behavioural-science-the-water-sector-and-utilities",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 7
- },
- {
   "page": "https://listenly.org/podcast-btb/the-good-grow-great-podcast-podcast.html",
   "clics": 0,
   "impressions": 1,
@@ -3323,6 +3337,13 @@
   "impressions": 1,
   "ctr": 0,
   "position": 10
+ },
+ {
+  "page": "https://listenly.org/podcast-btb/the-legal-innovation-forum-podcast-podcast.html",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 81
  },
  {
   "page": "https://listenly.org/podcast-btb/the-managementos-podcast-scale-without-s-podcast.html",

@@ -3,9 +3,17 @@
   "requete": "utilities of the future",
   "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html",
   "clics": 0,
-  "impressions": 23,
+  "impressions": 25,
   "ctr": 0,
-  "position": 80.8
+  "position": 78.6
+ },
+ {
+  "requete": "commercial real estate podcast",
+  "page": "https://listenly.org/podcast-btb/commercial-real-estate-mastery-podcast-podcast.html",
+  "clics": 0,
+  "impressions": 13,
+  "ctr": 0,
+  "position": 83.2
  },
  {
   "requete": "commercial real estate podcast",
@@ -14,14 +22,6 @@
   "impressions": 12,
   "ctr": 0,
   "position": 81.3
- },
- {
-  "requete": "commercial real estate podcast",
-  "page": "https://listenly.org/podcast-btb/commercial-real-estate-mastery-podcast-podcast.html",
-  "clics": 0,
-  "impressions": 11,
-  "ctr": 0,
-  "position": 83
  },
  {
   "requete": "office of the cfo",
@@ -40,14 +40,6 @@
   "position": 85.2
  },
  {
-  "requete": "commercial real estate investor",
-  "page": "https://listenly.org/podcast-btb/the-commercial-real-estate-investor-podc-podcast.html",
-  "clics": 0,
-  "impressions": 6,
-  "ctr": 0,
-  "position": 68.2
- },
- {
   "requete": "we study billionaires podcast",
   "page": "https://listenly.org/podcast-btb/the-investor-s-podcast-we-study-billiona-podcast.html",
   "clics": 0,
@@ -62,6 +54,14 @@
   "impressions": 4,
   "ctr": 0,
   "position": 80
+ },
+ {
+  "requete": "commercial real estate investor",
+  "page": "https://listenly.org/podcast-btb/the-commercial-real-estate-investor-podc-podcast.html",
+  "clics": 0,
+  "impressions": 4,
+  "ctr": 0,
+  "position": 68
  },
  {
   "requete": "business to business podcast",
@@ -96,6 +96,14 @@
   "position": 76.7
  },
  {
+  "requete": "second placement",
+  "page": "https://listenly.org/podcast-btb/m/the-single-source/secondary-equity-in-investment-portfolios",
+  "clics": 0,
+  "impressions": 3,
+  "ctr": 0,
+  "position": 87
+ },
+ {
   "requete": "we study billionaires",
   "page": "https://listenly.org/podcast-btb/the-investor-s-podcast-we-study-billiona-podcast.html",
   "clics": 0,
@@ -120,6 +128,14 @@
   "position": 69
  },
  {
+  "requete": "b2b marketing apac",
+  "page": "https://listenly.org/podcast-btb/apac-s-b2b-growth-podcast-podcast.html",
+  "clics": 0,
+  "impressions": 2,
+  "ctr": 0,
+  "position": 63.5
+ },
+ {
   "requete": "b2b marketing in apac",
   "page": "https://listenly.org/podcast-btb/apac-s-b2b-growth-podcast-podcast.html",
   "clics": 0,
@@ -128,12 +144,12 @@
   "position": 86.5
  },
  {
-  "requete": "janssoone",
-  "page": "https://listenly.org/podcast-btb/in-the-air-podcast.html",
+  "requete": "executive connect",
+  "page": "https://listenly.org/podcast-btb/the-executive-connect-podcast-podcast.html",
   "clics": 0,
   "impressions": 2,
   "ctr": 0,
-  "position": 84
+  "position": 98.5
  },
  {
   "requete": "podcast about podcasts npr",
@@ -144,14 +160,6 @@
   "position": 76
  },
  {
-  "requete": "second placement",
-  "page": "https://listenly.org/podcast-btb/m/the-single-source/secondary-equity-in-investment-portfolios",
-  "clics": 0,
-  "impressions": 2,
-  "ctr": 0,
-  "position": 82.5
- },
- {
   "requete": "staffing mastery",
   "page": "https://listenly.org/podcast-btb/secrets-of-staffing-success-podcast.html",
   "clics": 0,
@@ -160,20 +168,36 @@
   "position": 72
  },
  {
-  "requete": "the road to autonomy",
-  "page": "https://listenly.org/podcast-btb/the-road-to-autonomy-podcast.html",
+  "requete": "utilities of the future",
+  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html#ep-how-batteries-can-reduce-fuel-poverty-and-limit-burgeoning-grid-costs",
   "clics": 0,
   "impressions": 2,
   "ctr": 0,
-  "position": 49.5
+  "position": 8.5
  },
  {
-  "requete": "the road to autonomy podcast",
-  "page": "https://listenly.org/podcast-btb/the-road-to-autonomy-podcast.html",
+  "requete": "utilities of the future",
+  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html#ep-talking-gibberish-and-siloed-solutions-how-water-issues-can-learn-from",
   "clics": 0,
   "impressions": 2,
   "ctr": 0,
-  "position": 46.5
+  "position": 8.5
+ },
+ {
+  "requete": "utilities of the future",
+  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html#ep-the-future-of-energy-security-the-role-of-gas-networks",
+  "clics": 0,
+  "impressions": 2,
+  "ctr": 0,
+  "position": 8.5
+ },
+ {
+  "requete": "utilities of the future",
+  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html#ep-the-intersection-of-behavioural-science-the-water-sector-and-utilities",
+  "clics": 0,
+  "impressions": 2,
+  "ctr": 0,
+  "position": 8.5
  },
  {
   "requete": "we study markets",
@@ -216,14 +240,6 @@
   "position": 75
  },
  {
-  "requete": "b2b marketing apac",
-  "page": "https://listenly.org/podcast-btb/apac-s-b2b-growth-podcast-podcast.html",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 64
- },
- {
   "requete": "best commercial real estate podcast",
   "page": "https://listenly.org/podcast-btb/commercial-real-estate-mastery-podcast-podcast.html",
   "clics": 0,
@@ -262,14 +278,6 @@
   "impressions": 1,
   "ctr": 0,
   "position": 74
- },
- {
-  "requete": "executive connect",
-  "page": "https://listenly.org/podcast-btb/the-executive-connect-podcast-podcast.html",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 98
  },
  {
   "requete": "executive energy management",
@@ -318,6 +326,22 @@
   "impressions": 1,
   "ctr": 0,
   "position": 53
+ },
+ {
+  "requete": "janssoone",
+  "page": "https://listenly.org/podcast-btb/in-the-air-podcast.html",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 86
+ },
+ {
+  "requete": "legal innovation forum",
+  "page": "https://listenly.org/podcast-btb/the-legal-innovation-forum-podcast-podcast.html",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 81
  },
  {
   "requete": "mina stein dsr network",
@@ -448,14 +472,6 @@
   "position": 71
  },
  {
-  "requete": "tbpm",
-  "page": "https://listenly.org/podcast-btb/tbpn-podcast.html",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 82
- },
- {
   "requete": "the cfo office",
   "page": "https://listenly.org/podcast-btb/inside-the-cfo-office-podcast.html",
   "clics": 0,
@@ -496,44 +512,28 @@
   "position": 59
  },
  {
+  "requete": "the road to autonomy",
+  "page": "https://listenly.org/podcast-btb/the-road-to-autonomy-podcast.html",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 29
+ },
+ {
+  "requete": "the road to autonomy podcast",
+  "page": "https://listenly.org/podcast-btb/the-road-to-autonomy-podcast.html",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 48
+ },
+ {
   "requete": "the wealth exchange podcast",
   "page": "https://listenly.org/podcast-btb/m/the-wealth-exchange/c368c5891e",
   "clics": 0,
   "impressions": 1,
   "ctr": 0,
   "position": 56
- },
- {
-  "requete": "utilities of the future",
-  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html#ep-how-batteries-can-reduce-fuel-poverty-and-limit-burgeoning-grid-costs",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 7
- },
- {
-  "requete": "utilities of the future",
-  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html#ep-talking-gibberish-and-siloed-solutions-how-water-issues-can-learn-from",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 7
- },
- {
-  "requete": "utilities of the future",
-  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html#ep-the-future-of-energy-security-the-role-of-gas-networks",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 7
- },
- {
-  "requete": "utilities of the future",
-  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html#ep-the-intersection-of-behavioural-science-the-water-sector-and-utilities",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 7
  },
  {
   "requete": "veteran business community",

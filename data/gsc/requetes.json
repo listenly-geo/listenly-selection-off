@@ -37,9 +37,9 @@
  {
   "requete": "commercial real estate podcast",
   "clics": 0,
-  "impressions": 35,
+  "impressions": 37,
   "ctr": 0,
-  "position": 75.2
+  "position": 75.7
  },
  {
   "requete": "b2b storytelling",
@@ -49,18 +49,18 @@
   "position": 76.4
  },
  {
+  "requete": "utilities of the future",
+  "clics": 0,
+  "impressions": 25,
+  "ctr": 0,
+  "position": 78.6
+ },
+ {
   "requete": "healthcare ai podcast",
   "clics": 0,
   "impressions": 24,
   "ctr": 0,
   "position": 68.2
- },
- {
-  "requete": "utilities of the future",
-  "clics": 0,
-  "impressions": 23,
-  "ctr": 0,
-  "position": 80.8
  },
  {
   "requete": "fast money podcast",
@@ -273,6 +273,13 @@
   "position": 7.9
  },
  {
+  "requete": "executive connect",
+  "clics": 0,
+  "impressions": 7,
+  "ctr": 0,
+  "position": 50.6
+ },
+ {
   "requete": "ey women in utilities",
   "clics": 0,
   "impressions": 7,
@@ -334,13 +341,6 @@
   "impressions": 6,
   "ctr": 0,
   "position": 12.7
- },
- {
-  "requete": "executive connect",
-  "clics": 0,
-  "impressions": 6,
-  "ctr": 0,
-  "position": 42.5
  },
  {
   "requete": "leaders on purpose",
@@ -658,6 +658,13 @@
   "position": 25.7
  },
  {
+  "requete": "b2b marketing apac",
+  "clics": 0,
+  "impressions": 3,
+  "ctr": 0,
+  "position": 61.3
+ },
+ {
   "requete": "best podcasts for senior talent acquisition leaders",
   "clics": 0,
   "impressions": 3,
@@ -798,6 +805,13 @@
   "position": 37.3
  },
  {
+  "requete": "second placement",
+  "clics": 0,
+  "impressions": 3,
+  "ctr": 0,
+  "position": 87
+ },
+ {
   "requete": "tbpm",
   "clics": 0,
   "impressions": 3,
@@ -866,13 +880,6 @@
   "impressions": 2,
   "ctr": 0,
   "position": 45
- },
- {
-  "requete": "b2b marketing apac",
-  "clics": 0,
-  "impressions": 2,
-  "ctr": 0,
-  "position": 60.5
  },
  {
   "requete": "b2b podcast storytelling",
@@ -1125,13 +1132,6 @@
   "impressions": 2,
   "ctr": 0,
   "position": 37.5
- },
- {
-  "requete": "second placement",
-  "clics": 0,
-  "impressions": 2,
-  "ctr": 0,
-  "position": 82.5
  },
  {
   "requete": "should this exist podcast",
@@ -1923,6 +1923,13 @@
   "impressions": 1,
   "ctr": 0,
   "position": 93
+ },
+ {
+  "requete": "legal innovation forum",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 81
  },
  {
   "requete": "listentomyvoice",
