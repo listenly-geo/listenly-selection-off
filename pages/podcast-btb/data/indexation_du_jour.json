@@ -2,27 +2,17 @@
  "date": "2026-12-09",
  "mode": "liste a traiter dans Claude + Chrome (demande d'indexation manuelle, validation par page)",
  "repartition": {
-  "connu": 3,
+  "connu": 10,
   "mot_cle": 0
  },
  "selection": "note seule (volumes non a jour, Keyword Planner en echec)",
- "pretes": 3,
- "existantes": 3,
+ "pretes": 10,
+ "existantes": 10,
  "a_rendre_indexables": 0,
  "urls": [
   {
-   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-did-pete-wells-leave-new-york-times",
-   "titre": "Why did Pete Wells leave New York Times? | The Daily",
-   "score_qualite": 60,
-   "source": "connu",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/hayden-carruth-poetry-alaska-kayaking-accident",
-   "titre": "Did Carruth influence Mowalem's kayaking? | Listenly",
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-did-disney-retheme-tower-of-terror",
+   "titre": "Why did Disney retheme Tower of Terror? | The Daily",
    "score_qualite": 68,
    "source": "connu",
    "http": 200,
@@ -31,9 +21,89 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-did-the-conflict-between-dorland",
-   "titre": "How did Dorland Larson kidney conflict? | The Daily",
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/eb2429ed6e",
+   "titre": "Savannah Bananas ticket waitlist size? | The Daily",
    "score_qualite": 60,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-happened-to-john-mowalem-in-glacier-bay",
+   "titre": "What happened to John Mowalem in Glacier Bay? | The Daily",
+   "score_qualite": 52,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-is-bad-art-friend-by-robert-kolker",
+   "titre": "Who is the Bad Art Friend Robert Kolker? | The Daily",
+   "score_qualite": 52,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-is-the-great-gatsby-beautiful-literature",
+   "titre": "Why is The Great Gatsby beautifully written? | The Daily",
+   "score_qualite": 48,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-does-audience-participation-work-in-every-brilliant-thing",
+   "titre": "How does audience participation work EBT? | The Daily",
+   "score_qualite": 48,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-inspired-olivia-rodrigos-sad-love-songs",
+   "titre": "What inspired Olivia Rodrigo sad love songs? | The Daily",
+   "score_qualite": 48,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-is-the-mantra-alice-chesler-abrams-told-people-about",
+   "titre": "What mantra did alice chesler abrams teach? | The Daily",
+   "score_qualite": 48,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-is-the-origin-story-of-love-on-the-spectrum",
+   "titre": "Who created Love on the Spectrum? | The Daily",
+   "score_qualite": 48,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-was-the-impact-of-the-great-recession-on-peak-millennials",
+   "titre": "Impact of Great Recession on millennials? | The Daily",
+   "score_qualite": 48,
    "source": "connu",
    "http": 200,
    "existante": true,
@@ -41,11 +111,5 @@
    "pret_pour_demande": true
   }
  ],
- "ecartees_sens_recherche": [
-  {
-   "cle": "the-daily-podcast/29e47fbbbe",
-   "titre": "Did Neanderthals have intelligence? | The Daily",
-   "raison": "titre trop court ou trop vague pour une recherche"
-  }
- ]
+ "ecartees_sens_recherche": []
 }

@@ -116147,7 +116147,7 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 5,
-"richesse": 3,
+"richesse": 15,
 "sujet": 5
 },
 "gate": false,
@@ -116155,8 +116155,8 @@
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "Why is The Great Gatsby considered a beautiful example of literary writing?",
-"score": 48,
-"score_final": 38,
+"score": 60,
+"score_final": 48,
 "t": 1292
 },
 "the-daily-podcast/02b448415f": {
@@ -116567,16 +116567,16 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 5,
-"richesse": 3,
-"sujet": 5
+"richesse": 20,
+"sujet": 25
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "Why did Disney retheme the Tower of Terror from Twilight Zone to Guardians of the Galaxy?",
-"score": 48,
-"score_final": 38,
+"score": 85,
+"score_final": 68,
 "t": 1079
 },
 "the-daily-podcast/2489f6916e": {
@@ -119407,16 +119407,16 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 5,
-"richesse": 6,
-"sujet": 5
+"richesse": 20,
+"sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "What is the Savannah Bananas' ticket waitlist size compared to major events like the Super Bowl and Taylor Swift concerts?",
-"score": 51,
-"score_final": 41,
+"score": 75,
+"score_final": 60,
 "t": 313
 },
 "the-daily-podcast/ebd7333e6b": {
@@ -119747,7 +119747,7 @@
 "credibilite": 15,
 "forme": 5,
 "maillage": 5,
-"richesse": 11,
+"richesse": 20,
 "sujet": 15
 },
 "gate": false,
@@ -119755,8 +119755,8 @@
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "What was the impact of the Great Recession on peak millennials' college enrollment and student debt?",
-"score": 51,
-"score_final": 41,
+"score": 60,
+"score_final": 48,
 "t": 517
 },
 "the-data-masterclass-podcast/60c1d8b32f": {

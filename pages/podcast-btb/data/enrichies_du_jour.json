@@ -6,11 +6,11 @@
   "the-daily-podcast/b3e3e1355b",
   "the-daily-podcast/b543e0066b",
   "the-daily-podcast/cfceacdccb",
-  "the-daily-podcast/a1265fc546",
   "the-daily-podcast/d1ae67ba84",
-  "the-daily-podcast/d92b6b692c",
-  "the-daily-podcast/e108a8e999",
-  "the-daily-podcast/eaad5e3fe4"
+  "the-daily-podcast/eb2429ed6e",
+  "the-daily-podcast/ff524a7069",
+  "the-daily-podcast/0278d37954",
+  "the-daily-podcast/243388a115"
  ],
  "rapport": [
   {
@@ -98,6 +98,13 @@
   },
   {
    "groupe": "connu",
+   "cle": "the-daily-podcast/d1ae67ba84",
+   "question": "What is the origin story of Love on the Spectrum and how did Keanu Cleary come to create it?",
+   "resultat": "ok",
+   "titre": "Who created Love on the Spectrum? | The Daily"
+  },
+  {
+   "groupe": "connu",
    "cle": "the-daily-podcast/1730fab0d2",
    "question": "What is the most viewed movie on Netflix of all time as of mid-August and what songs from it charted on Billboard?",
    "resultat": "transcription insuffisante"
@@ -122,41 +129,49 @@
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/a1265fc546",
-   "question": "What makes Renata Rensveij's performance in Sentimental Value a compelling alternative to Jesse Buckley for Best Actress despite being subtler?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
    "cle": "the-daily-podcast/c74e089df6",
    "question": "Why is the U.S. Open considered the most unpredictable of the Grand Slam tournaments?",
    "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/d1ae67ba84",
-   "question": "What is the origin story of Love on the Spectrum and how did Keanu Cleary come to create it?",
+   "cle": "the-daily-podcast/eb2429ed6e",
+   "question": "What is the Savannah Bananas' ticket waitlist size compared to major events like the Super Bowl and Taylor Swift concerts?",
    "resultat": "ok",
-   "titre": "Who created Love on the Spectrum? | The Daily"
+   "titre": "Savannah Bananas ticket waitlist size? | The Daily"
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/d92b6b692c",
-   "question": "What artistic concept did director Yuval Sharon add to the new Metropolitan Opera production of Tristan and Isolde to reflect Lisa Davidsson's motherhood?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/e108a8e999",
-   "question": "What advice does Alice Chesler Abrams give to mothers about parenting?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/eaad5e3fe4",
-   "question": "Why did Pete Wells leave his job as restaurant critic at The New York Times?",
+   "cle": "the-daily-podcast/ff524a7069",
+   "question": "What was the impact of the Great Recession on peak millennials' college enrollment and student debt?",
    "resultat": "ok",
-   "titre": "Why did Pete Wells leave New York Times? | The Daily"
+   "titre": "Impact of Great Recession on millennials? | The Daily"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/0278d37954",
+   "question": "Why is The Great Gatsby considered a beautiful example of literary writing?",
+   "resultat": "ok",
+   "titre": "Why is The Great Gatsby beautifully written? | The Daily"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/1dbbbe8c47",
+   "question": "Why did Taylor Swift appear on the New Heights podcast and what did she announce?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/22b283416f",
+   "question": "Which Nightmare on Elm Street film is considered the meta horror predecessor to Scream?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/243388a115",
+   "question": "Why did Disney retheme the Tower of Terror from Twilight Zone to Guardians of the Galaxy?",
+   "resultat": "ok",
+   "titre": "Why did Disney retheme Tower of Terror? | The Daily"
   }
  ]
 }
