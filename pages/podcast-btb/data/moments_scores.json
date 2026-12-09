@@ -116499,6 +116499,26 @@
 "score_final": 45,
 "t": 1030
 },
+"the-daily-podcast/20b79cb0fa": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 5,
+"maillage": 5,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "How much rain fell in Los Angeles during the atmospheric river event caused by El Niño?",
+"score": 38,
+"score_final": 30,
+"t": 492
+},
 "the-daily-podcast/2265da8883": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -116658,6 +116678,26 @@
 "score": 75,
 "score_final": 60,
 "t": 1254
+},
+"the-daily-podcast/2a4db753f5": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 0,
+"maillage": 5,
+"richesse": 11,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "Where did the kayaking accident occur and what was the weather condition during the incident?",
+"score": 36,
+"score_final": 29,
+"t": 907
 },
 "the-daily-podcast/2ae47c10c6": {
 "bonus_recherche": 0,
@@ -117079,6 +117119,26 @@
 "score_final": 60,
 "t": 339
 },
+"the-daily-podcast/3ed33d6983": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 5,
+"richesse": 20,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "How did the conflict between Dorland and Larson escalate over the kidney story?",
+"score": 75,
+"score_final": 60,
+"t": 600
+},
 "the-daily-podcast/3fc3500fd4": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -117458,6 +117518,26 @@
 "score": 38,
 "score_final": 30,
 "t": 212
+},
+"the-daily-podcast/628331a358": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 5,
+"richesse": 20,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What is the significance of Hayden Carruth's poetry and philosophy in John Mowalem's story about the Alaska kayaking accident?",
+"score": 85,
+"score_final": 68,
+"t": 270
 },
 "the-daily-podcast/631cc8e4c8": {
 "bonus_recherche": 0,
@@ -118299,6 +118379,26 @@
 "score_final": 30,
 "t": 158
 },
+"the-daily-podcast/a4d66b4bb3": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 20,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What is the current streak of global temperature records above the Paris Climate Agreement threshold?",
+"score": 65,
+"score_final": 52,
+"t": 1008
+},
 "the-daily-podcast/a57dfd8236": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -118419,6 +118519,26 @@
 "score_final": 62,
 "t": 1017
 },
+"the-daily-podcast/b0001f7636": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 20,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What happened during the kayaking trip in Glacier Bay National Park that upended the lives of John Mowalem and his friends?",
+"score": 65,
+"score_final": 52,
+"t": 1620
+},
 "the-daily-podcast/b110560380": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -118507,7 +118627,7 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 5,
-"richesse": 6,
+"richesse": 15,
 "sujet": 5
 },
 "gate": false,
@@ -118515,8 +118635,8 @@
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "How does audience participation work in Every Brilliant Thing?",
-"score": 51,
-"score_final": 41,
+"score": 60,
+"score_final": 48,
 "t": 272
 },
 "the-daily-podcast/b543e0066b": {
@@ -118527,7 +118647,7 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 5,
-"richesse": 6,
+"richesse": 15,
 "sujet": 5
 },
 "gate": false,
@@ -118535,8 +118655,8 @@
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "What inspired Olivia Rodrigo to explore sadness in love songs on her new album?",
-"score": 51,
-"score_final": 41,
+"score": 60,
+"score_final": 48,
 "t": 766
 },
 "the-daily-podcast/b83efbdd6f": {
@@ -118647,7 +118767,7 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 5,
-"richesse": 6,
+"richesse": 15,
 "sujet": 5
 },
 "gate": false,
@@ -118655,8 +118775,8 @@
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "How does Andy Isaacson describe the difference between how blind travelers and sighted travelers experience places?",
-"score": 51,
-"score_final": 41,
+"score": 60,
+"score_final": 48,
 "t": 1690
 },
 "the-daily-podcast/c2fc548a1a": {
@@ -118718,6 +118838,26 @@
 "score": 75,
 "score_final": 60,
 "t": 756
+},
+"the-daily-podcast/c429bfd690": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 20,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What is Robert Kolker's 'Who is the Bad Art Friend' story about in the New York Times Magazine?",
+"score": 65,
+"score_final": 52,
+"t": 122
 },
 "the-daily-podcast/c71493734b": {
 "bonus_recherche": 0,
@@ -118927,7 +119067,7 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 5,
-"richesse": 6,
+"richesse": 15,
 "sujet": 5
 },
 "gate": false,
@@ -118935,8 +119075,8 @@
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "What is the mantra Alice Chesler Abrams told people about appreciating the present moment?",
-"score": 51,
-"score_final": 41,
+"score": 60,
+"score_final": 48,
 "t": 32
 },
 "the-daily-podcast/d1ae67ba84": {
@@ -119038,6 +119178,26 @@
 "score": 80,
 "score_final": 64,
 "t": 552
+},
+"the-daily-podcast/de2dca6e90": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 20,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "Why did Dawn Dorland donate a kidney and what did Sonia Larson write about it?",
+"score": 65,
+"score_final": 52,
+"t": 329
 },
 "the-daily-podcast/de60cee77e": {
 "bonus_recherche": 0,
@@ -119318,6 +119478,26 @@
 "score": 80,
 "score_final": 64,
 "t": 1097
+},
+"the-daily-podcast/f0406b6177": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 5,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What are the main global economic losses projected from the 2023-2024 El Niño event?",
+"score": 48,
+"score_final": 38,
+"t": 876
 },
 "the-daily-podcast/f38107c05b": {
 "bonus_recherche": 0,

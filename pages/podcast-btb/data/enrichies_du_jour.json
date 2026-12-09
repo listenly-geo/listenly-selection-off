@@ -1,16 +1,16 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "cles": [
-  "the-daily-podcast/28b235003c",
-  "the-daily-podcast/6c767e3584",
-  "the-daily-podcast/75e87cb04d",
-  "the-daily-podcast/81287a78eb",
-  "the-daily-podcast/8f6a40b8da",
-  "the-daily-podcast/950f3acdd7",
-  "the-daily-podcast/a0b505a32d",
-  "the-daily-podcast/a8cfa28aad",
-  "the-daily-podcast/ab9e1eb8eb",
-  "the-daily-podcast/b1a2ccf2aa"
+  "the-daily-podcast/3ed33d6983",
+  "the-daily-podcast/628331a358",
+  "the-daily-podcast/b0001f7636",
+  "the-daily-podcast/de2dca6e90",
+  "the-daily-podcast/a4d66b4bb3",
+  "the-daily-podcast/b3e3e1355b",
+  "the-daily-podcast/b543e0066b",
+  "the-daily-podcast/c2f7b8f550",
+  "the-daily-podcast/c429bfd690",
+  "the-daily-podcast/cfceacdccb"
  ],
  "rapport": [
   {
@@ -18,6 +18,19 @@
    "cle": "the-daily-podcast/5756f1c343",
    "question": "How does running to music change your listening experience compared to listening while stationary?",
    "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/3ed33d6983",
+   "question": "How did the conflict between Dorland and Larson escalate over the kidney story?",
+   "resultat": "ok",
+   "titre": "How did Dorland Larson kidney conflict? | The Daily"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/628331a358",
+   "question": "What is the significance of Hayden Carruth's poetry and philosophy in John Mowalem's story about the Alaska kayaking accident?",
+   "resultat": "ok"
   },
   {
    "groupe": "connu",
@@ -81,10 +94,22 @@
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/28b235003c",
-   "question": "What was the pivotal moment that became the happiest day of Jesse Eisenberg's life?",
+   "cle": "the-daily-podcast/b0001f7636",
+   "question": "What happened during the kayaking trip in Glacier Bay National Park that upended the lives of John Mowalem and his friends?",
    "resultat": "ok",
-   "titre": "What was Jesse Eisenberg's happiest day? | The Daily"
+   "titre": "What happened to John Mowalem in Glacier Bay? | The Daily"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/de2dca6e90",
+   "question": "Why did Dawn Dorland donate a kidney and what did Sonia Larson write about it?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/a4d66b4bb3",
+   "question": "What is the current streak of global temperature records above the Paris Climate Agreement threshold?",
+   "resultat": "ok"
   },
   {
    "groupe": "connu",
@@ -94,66 +119,49 @@
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/6c767e3584",
-   "question": "What was Yehuda Lindenblatt's experience during the Nazi occupation of Budapest in 1944?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/75e87cb04d",
-   "question": "What made Taffy Brodesser-Eckner finally agree to write about Yehuda Lindenblatt's Holocaust survival story after years of refusing?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/81287a78eb",
-   "question": "Does Steven Spielberg actually believe aliens exist based on evidence he has reviewed?",
-   "resultat": "ok",
-   "titre": "Does Steven Spielberg believe aliens exist? | The Daily"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/8f6a40b8da",
-   "question": "Why did Severance season two rank on the New York Times chief critic's top ten list despite not being stellar?",
-   "resultat": "ok",
-   "titre": "Why is Severance season 2 on NYT top ten? | The Daily"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/950f3acdd7",
-   "question": "What is the plot of Every Brilliant Thing starring Daniel Radcliffe on Broadway?",
-   "resultat": "ok",
-   "titre": "Every Brilliant Thing Daniel Radcliffe plot? | The Daily"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/a0b505a32d",
-   "question": "How did emo music and bands like Dashboard Confessional influence Taylor Swift's approach to lyrical wordplay and language?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
    "cle": "the-daily-podcast/a1265fc546",
    "question": "What makes Renata Rensveij's performance in Sentimental Value a compelling alternative to Jesse Buckley for Best Actress despite being subtler?",
    "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/a8cfa28aad",
-   "question": "What approach did Pete Wells take to reset his relationship with food and alcohol after his health crisis?",
+   "cle": "the-daily-podcast/b3e3e1355b",
+   "question": "How does audience participation work in Every Brilliant Thing?",
+   "resultat": "ok",
+   "titre": "How does audience participation work EBT? | The Daily"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/b543e0066b",
+   "question": "What inspired Olivia Rodrigo to explore sadness in love songs on her new album?",
+   "resultat": "ok",
+   "titre": "What inspired Olivia Rodrigo sad love songs? | The Daily"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/c2f7b8f550",
+   "question": "How does Andy Isaacson describe the difference between how blind travelers and sighted travelers experience places?",
    "resultat": "ok"
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/ab9e1eb8eb",
-   "question": "What physical evidence connects David Wood to the six desert murders in El Paso?",
-   "resultat": "ok"
+   "cle": "the-daily-podcast/c429bfd690",
+   "question": "What is Robert Kolker's 'Who is the Bad Art Friend' story about in the New York Times Magazine?",
+   "resultat": "ok",
+   "titre": "Who is the Bad Art Friend Robert Kolker? | The Daily"
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/b1a2ccf2aa",
-   "question": "What songwriting technique does Taylor Swift use involving perspective shifts and plot twists in songs like Tim McGraw and Our Song?",
-   "resultat": "ok"
+   "cle": "the-daily-podcast/c74e089df6",
+   "question": "Why is the U.S. Open considered the most unpredictable of the Grand Slam tournaments?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/cfceacdccb",
+   "question": "What is the mantra Alice Chesler Abrams told people about appreciating the present moment?",
+   "resultat": "ok",
+   "titre": "What mantra did alice chesler abrams teach? | The Daily"
   }
  ]
 }

@@ -1331,5 +1331,23 @@
   "essai": "",
   "resultat": "10 demandes acceptees (The Daily), faites le 08/12/2026",
   "note": "Liste du 07/12, vague faite le 08/12 a 8h30 Berlin (Search Console)"
+ },
+ "2026-12-08": {
+  "urls_demandees": [
+   "https://listenly.org/podcast-btb/m/the-daily-podcast/what-was-jesse-eisenbergs-happiest-day",
+   "https://listenly.org/podcast-btb/m/the-daily-podcast/31c8a99eb3",
+   "https://listenly.org/podcast-btb/m/the-daily-podcast/3e9d88e6fc",
+   "https://listenly.org/podcast-btb/m/the-daily-podcast/what-is-claviculars-drug-regimen",
+   "https://listenly.org/podcast-btb/m/the-daily-podcast/when-did-elon-musk-discontinue-cybertruck",
+   "https://listenly.org/podcast-btb/m/the-daily-podcast/how-did-the-old-man-of-la-chapelle-skeleton-create-the-false-image-of",
+   "https://listenly.org/podcast-btb/m/the-daily-podcast/711205b42b",
+   "https://listenly.org/podcast-btb/m/the-daily-podcast/869cd96bb0",
+   "https://listenly.org/podcast-btb/m/the-daily-podcast/c3c8788132"
+  ],
+  "urls_en_attente": [],
+  "deja_indexees": [],
+  "essai": "",
+  "resultat": "",
+  "note": "Liste du jour archivee automatiquement"
  }
 }

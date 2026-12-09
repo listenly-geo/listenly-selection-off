@@ -1,19 +1,19 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "mode": "liste a traiter dans Claude + Chrome (demande d'indexation manuelle, validation par page)",
  "repartition": {
-  "connu": 9,
+  "connu": 2,
   "mot_cle": 0
  },
  "selection": "note seule (volumes non a jour, Keyword Planner en echec)",
- "pretes": 9,
- "existantes": 9,
+ "pretes": 2,
+ "existantes": 2,
  "a_rendre_indexables": 0,
  "urls": [
   {
-   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-was-jesse-eisenbergs-happiest-day",
-   "titre": "What was Jesse Eisenberg's happiest day? | The Daily",
-   "score_qualite": 56,
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/hayden-carruth-poetry-alaska-kayaking-accident",
+   "titre": "Did Carruth influence Mowalem's kayaking? | Listenly",
+   "score_qualite": 68,
    "source": "connu",
    "http": 200,
    "existante": true,
@@ -21,79 +21,9 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/31c8a99eb3",
-   "titre": "How did Chilean dictatorship affect Pascal? | Listenly",
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-did-the-conflict-between-dorland",
+   "titre": "How did Dorland Larson kidney conflict? | The Daily",
    "score_qualite": 60,
-   "source": "connu",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/3e9d88e6fc",
-   "titre": "How does Travelize pair travelers? | Listenly",
-   "score_qualite": 60,
-   "source": "connu",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-is-claviculars-drug-regimen",
-   "titre": "What is Clavicular's drug regimen? | Listenly",
-   "score_qualite": 60,
-   "source": "connu",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/when-did-elon-musk-discontinue-cybertruck",
-   "titre": "When did Elon Musk stop Cybertruck? | The Daily",
-   "score_qualite": 60,
-   "source": "connu",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-did-the-old-man-of-la-chapelle-skeleton-create-the-false-image-of",
-   "titre": "Did Old Man of La Chapelle affect Neanderthals? | Listenly",
-   "score_qualite": 60,
-   "source": "connu",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/711205b42b",
-   "titre": "Why are chocolate candy prices up? | Listenly",
-   "score_qualite": 56,
-   "source": "connu",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/869cd96bb0",
-   "titre": "Did Tana French solve In the Woods ending? | Listenly",
-   "score_qualite": 56,
-   "source": "connu",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/c3c8788132",
-   "titre": "How did Dudamel make LA Philharmonic popular? | Listenly",
-   "score_qualite": 56,
    "source": "connu",
    "http": 200,
    "existante": true,
