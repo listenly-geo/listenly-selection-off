@@ -3771,12 +3771,12 @@
  },
  "the-daily-podcast/28b235003c": {
   "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-was-jesse-eisenbergs-happiest-day",
-  "etat": "inconnue",
-  "couverture": "URL is unknown to Google",
-  "verdict": "NEUTRAL",
-  "derniere_exploration": "",
-  "canonique_google": "",
-  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "etat": "indexee",
+  "couverture": "Submitted and indexed",
+  "verdict": "PASS",
+  "derniere_exploration": "2026-12-09T08:18:50Z",
+  "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-was-jesse-eisenbergs-happiest-day",
+  "indexation": "INDEXING_ALLOWED",
   "controle": "2026-12-09"
  },
  "the-daily-podcast/c3c8788132": {
@@ -3807,6 +3807,106 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "controle": "2026-12-09"
+ },
+ "the-daily-podcast/c429bfd690": {
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-is-bad-art-friend-by-robert-kolker",
+  "etat": "indexee",
+  "couverture": "Submitted and indexed",
+  "verdict": "PASS",
+  "derniere_exploration": "2026-12-09T08:06:50Z",
+  "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-is-bad-art-friend-by-robert-kolker",
+  "indexation": "INDEXING_ALLOWED",
+  "controle": "2026-12-09"
+ },
+ "the-daily-podcast/ff524a7069": {
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-was-the-impact-of-the-great-recession-on-peak-millennials",
+  "etat": "indexee",
+  "couverture": "Submitted and indexed",
+  "verdict": "PASS",
+  "derniere_exploration": "2026-12-09T08:16:50Z",
+  "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-was-the-impact-of-the-great-recession-on-peak-millennials",
+  "indexation": "INDEXING_ALLOWED",
+  "controle": "2026-12-09"
+ },
+ "the-daily-podcast/d1ae67ba84": {
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-is-the-origin-story-of-love-on-the-spectrum",
+  "etat": "indexee",
+  "couverture": "Submitted and indexed",
+  "verdict": "PASS",
+  "derniere_exploration": "2026-12-09T08:14:49Z",
+  "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-is-the-origin-story-of-love-on-the-spectrum",
+  "indexation": "INDEXING_ALLOWED",
+  "controle": "2026-12-09"
+ },
+ "the-daily-podcast/cfceacdccb": {
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-is-the-mantra-alice-chesler-abrams-told-people-about",
+  "etat": "indexee",
+  "couverture": "Submitted and indexed",
+  "verdict": "PASS",
+  "derniere_exploration": "2026-12-09T08:12:48Z",
+  "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-is-the-mantra-alice-chesler-abrams-told-people-about",
+  "indexation": "INDEXING_ALLOWED",
+  "controle": "2026-12-09"
+ },
+ "the-daily-podcast/0278d37954": {
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-is-the-great-gatsby-beautiful-literature",
+  "etat": "indexee",
+  "couverture": "Submitted and indexed",
+  "verdict": "PASS",
+  "derniere_exploration": "2026-12-09T08:08:48Z",
+  "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-is-the-great-gatsby-beautiful-literature",
+  "indexation": "INDEXING_ALLOWED",
+  "controle": "2026-12-09"
+ },
+ "the-daily-podcast/b3e3e1355b": {
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-does-audience-participation-work-in-every-brilliant-thing",
+  "etat": "indexee",
+  "couverture": "Submitted and indexed",
+  "verdict": "PASS",
+  "derniere_exploration": "2026-12-09T08:10:48Z",
+  "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-does-audience-participation-work-in-every-brilliant-thing",
+  "indexation": "INDEXING_ALLOWED",
+  "controle": "2026-12-09"
+ },
+ "the-daily-podcast/b543e0066b": {
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-inspired-olivia-rodrigos-sad-love-songs",
+  "etat": "indexee",
+  "couverture": "Submitted and indexed",
+  "verdict": "PASS",
+  "derniere_exploration": "2026-12-09T08:10:49Z",
+  "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-inspired-olivia-rodrigos-sad-love-songs",
+  "indexation": "INDEXING_ALLOWED",
+  "controle": "2026-12-09"
+ },
+ "the-daily-podcast/243388a115": {
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-did-disney-retheme-tower-of-terror",
+  "etat": "indexee",
+  "couverture": "Submitted and indexed",
+  "verdict": "PASS",
+  "derniere_exploration": "2026-12-09T08:02:46Z",
+  "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-did-disney-retheme-tower-of-terror",
+  "indexation": "INDEXING_ALLOWED",
+  "controle": "2026-12-09"
+ },
+ "the-daily-podcast/b0001f7636": {
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-happened-to-john-mowalem-in-glacier-bay",
+  "etat": "indexee",
+  "couverture": "Submitted and indexed",
+  "verdict": "PASS",
+  "derniere_exploration": "2026-12-09T08:04:47Z",
+  "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-happened-to-john-mowalem-in-glacier-bay",
+  "indexation": "INDEXING_ALLOWED",
+  "controle": "2026-12-09"
+ },
+ "the-daily-podcast/eb2429ed6e": {
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/eb2429ed6e",
+  "etat": "indexee",
+  "couverture": "Submitted and indexed",
+  "verdict": "PASS",
+  "derniere_exploration": "2026-12-09T08:02:46Z",
+  "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/eb2429ed6e",
+  "indexation": "INDEXING_ALLOWED",
   "controle": "2026-12-09"
  }
 }
