@@ -1334,7 +1334,9 @@
  },
  "2026-12-08": {
   "urls_demandees": [
-   "https://listenly.org/podcast-btb/m/the-daily-podcast/what-was-jesse-eisenbergs-happiest-day",
+   "https://listenly.org/podcast-btb/m/the-daily-podcast/what-was-jesse-eisenbergs-happiest-day"
+  ],
+  "urls_en_attente": [
    "https://listenly.org/podcast-btb/m/the-daily-podcast/31c8a99eb3",
    "https://listenly.org/podcast-btb/m/the-daily-podcast/3e9d88e6fc",
    "https://listenly.org/podcast-btb/m/the-daily-podcast/what-is-claviculars-drug-regimen",
@@ -1344,10 +1346,29 @@
    "https://listenly.org/podcast-btb/m/the-daily-podcast/869cd96bb0",
    "https://listenly.org/podcast-btb/m/the-daily-podcast/c3c8788132"
   ],
-  "urls_en_attente": [],
   "deja_indexees": [],
   "essai": "",
-  "resultat": "",
-  "note": "Liste du jour archivee automatiquement"
+  "resultat": "1 demande acceptee (Jesse Eisenberg) le 09/12/2026, puis Quota depasse ; 8 fiches reportees (en attente)",
+  "note": "Vague du 08/12 faite le 09/12 apres celle du 09/12 ; les 8 fiches restantes passent en priorite le lendemain"
+ },
+ "2026-12-09": {
+  "urls_demandees": [
+   "https://listenly.org/podcast-btb/m/the-daily-podcast/why-did-disney-retheme-tower-of-terror",
+   "https://listenly.org/podcast-btb/m/the-daily-podcast/eb2429ed6e",
+   "https://listenly.org/podcast-btb/m/the-daily-podcast/what-happened-to-john-mowalem-in-glacier-bay",
+   "https://listenly.org/podcast-btb/m/the-daily-podcast/what-is-bad-art-friend-by-robert-kolker",
+   "https://listenly.org/podcast-btb/m/the-daily-podcast/why-is-the-great-gatsby-beautiful-literature",
+   "https://listenly.org/podcast-btb/m/the-daily-podcast/how-does-audience-participation-work-in-every-brilliant-thing",
+   "https://listenly.org/podcast-btb/m/the-daily-podcast/what-inspired-olivia-rodrigos-sad-love-songs",
+   "https://listenly.org/podcast-btb/m/the-daily-podcast/what-is-the-mantra-alice-chesler-abrams-told-people-about",
+   "https://listenly.org/podcast-btb/m/the-daily-podcast/what-is-the-origin-story-of-love-on-the-spectrum",
+   "https://listenly.org/podcast-btb/m/the-daily-podcast/what-was-the-impact-of-the-great-recession-on-peak-millennials"
+  ],
+  "urls_en_attente": [],
+  "deja_indexees": [],
+  "essai": "vague du jour (Claude in Chrome), 09/12/2026",
+  "resultat": "10 demandes acceptees sur 10 (The Daily), puis 1 acceptee du 08/12 ; Quota depasse a la 12e",
+  "date": "2026-12-09",
+  "note": "Vague faite a la demande d'Etienne"
  }
 }
