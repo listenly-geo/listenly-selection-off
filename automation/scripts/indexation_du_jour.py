@@ -149,8 +149,25 @@ def choisir():
         enrichies = set(json.load(open(f"{PAGES}/data/enrichies_du_jour.json", encoding="utf-8")).get("cles", []))
     except (OSError, json.JSONDecodeError):
         enrichies = set()
+    # 09/12/2026 (Etienne : « chaque jour mes 10 fiches pretes ») : la note (gate) est calculee AVANT la rallonge de la
+    # reponse. Une fiche dont la reponse est deja rallongee (>= 110 mots) et qui a son titre court est donc proposable
+    # meme si sa note d'avant rallonge est sous le seuil. Sans cela le stock de fiches « gate » The Daily est epuise.
+    _cache_longues = {}
+    def reponse_longue(key):
+        slug, mid = key.split("/", 1)
+        if slug not in _cache_longues:
+            try:
+                _cache_longues[slug] = json.load(open(f"{PAGES}/data/moments/{slug}.json", encoding="utf-8")).get("entries", {})
+            except (OSError, json.JSONDecodeError):
+                _cache_longues[slug] = {}
+        f = (_cache_longues[slug].get(mid) or {}).get("f")
+        if isinstance(f, list):
+            f = " ".join(x for x in f if isinstance(x, str))
+        return isinstance(f, str) and len(f.split()) >= 110
     for key, v in scores.items():
-        if not isinstance(v, dict) or not v.get("gate"):
+        if not isinstance(v, dict):
+            continue
+        if not v.get("gate") and not (titres.get(key) and reponse_longue(key)):
             continue
         if SEULS and key.split("/", 1)[0] not in SEULS:
             continue
