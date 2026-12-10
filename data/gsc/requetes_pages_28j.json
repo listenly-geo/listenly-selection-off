@@ -56,20 +56,20 @@
   "position": 80
  },
  {
-  "requete": "commercial real estate investor",
-  "page": "https://listenly.org/podcast-btb/the-commercial-real-estate-investor-podc-podcast.html",
-  "clics": 0,
-  "impressions": 4,
-  "ctr": 0,
-  "position": 68
- },
- {
   "requete": "business to business podcast",
   "page": "https://listenly.org/podcast-btb/the-business-development-podcast-podcast.html",
   "clics": 0,
   "impressions": 3,
   "ctr": 0,
   "position": 86.7
+ },
+ {
+  "requete": "commercial real estate investor",
+  "page": "https://listenly.org/podcast-btb/the-commercial-real-estate-investor-podc-podcast.html",
+  "clics": 0,
+  "impressions": 3,
+  "ctr": 0,
+  "position": 67.3
  },
  {
   "requete": "evaluate the music discovery platforms company spotify on steven bartlett",
@@ -102,14 +102,6 @@
   "impressions": 3,
   "ctr": 0,
   "position": 87
- },
- {
-  "requete": "we study billionaires",
-  "page": "https://listenly.org/podcast-btb/the-investor-s-podcast-we-study-billiona-podcast.html",
-  "clics": 0,
-  "impressions": 3,
-  "ctr": 0,
-  "position": 62.3
  },
  {
   "requete": "apac b2b agency",
@@ -542,6 +534,14 @@
   "impressions": 1,
   "ctr": 0,
   "position": 76
+ },
+ {
+  "requete": "we study billionaires",
+  "page": "https://listenly.org/podcast-btb/the-investor-s-podcast-we-study-billiona-podcast.html",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 63
  },
  {
   "requete": "what is a texas game warden",

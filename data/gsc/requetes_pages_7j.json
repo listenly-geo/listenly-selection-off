@@ -3,15 +3,15 @@
   "requete": "utilities of the future",
   "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html",
   "clics": 0,
-  "impressions": 21,
+  "impressions": 16,
   "ctr": 0,
-  "position": 75.1
+  "position": 79.6
  },
  {
   "requete": "commercial real estate podcast",
   "page": "https://listenly.org/podcast-btb/commercial-real-estate-mastery-podcast-podcast.html",
   "clics": 0,
-  "impressions": 13,
+  "impressions": 12,
   "ctr": 0,
   "position": 83.2
  },
@@ -22,46 +22,6 @@
   "impressions": 3,
   "ctr": 0,
   "position": 87
- },
- {
-  "requete": "utilities of the future",
-  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html#ep-how-batteries-can-reduce-fuel-poverty-and-limit-burgeoning-grid-costs",
-  "clics": 0,
-  "impressions": 2,
-  "ctr": 0,
-  "position": 8.5
- },
- {
-  "requete": "utilities of the future",
-  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html#ep-talking-gibberish-and-siloed-solutions-how-water-issues-can-learn-from",
-  "clics": 0,
-  "impressions": 2,
-  "ctr": 0,
-  "position": 8.5
- },
- {
-  "requete": "utilities of the future",
-  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html#ep-the-future-of-energy-security-the-role-of-gas-networks",
-  "clics": 0,
-  "impressions": 2,
-  "ctr": 0,
-  "position": 8.5
- },
- {
-  "requete": "utilities of the future",
-  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html#ep-the-intersection-of-behavioural-science-the-water-sector-and-utilities",
-  "clics": 0,
-  "impressions": 2,
-  "ctr": 0,
-  "position": 8.5
- },
- {
-  "requete": "we study markets",
-  "page": "https://listenly.org/podcast-btb/the-investor-s-podcast-we-study-billiona-podcast.html",
-  "clics": 0,
-  "impressions": 2,
-  "ctr": 0,
-  "position": 45
  },
  {
   "requete": "angela strushan",
@@ -136,28 +96,12 @@
   "position": 25
  },
  {
-  "requete": "inside the strategy room",
-  "page": "https://listenly.org/podcast-btb/inside-the-strategy-room-podcast.html",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 50
- },
- {
   "requete": "legal innovation forum",
   "page": "https://listenly.org/podcast-btb/the-legal-innovation-forum-podcast-podcast.html",
   "clics": 0,
   "impressions": 1,
   "ctr": 0,
   "position": 81
- },
- {
-  "requete": "medtech commercialization podcast",
-  "page": "https://listenly.org/podcast-btb/medtech-business-academy-podcast.html",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 79
  },
  {
   "requete": "mn hosa",
@@ -176,14 +120,6 @@
   "position": 96
  },
  {
-  "requete": "morning brew daily podcast hosts",
-  "page": "https://listenly.org/podcast-btb/morning-brew-daily-podcast.html",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 89
- },
- {
   "requete": "problem areas",
   "page": "https://listenly.org/podcast-btb/m/construction-genius-construction-leaders/critical-problem-areas-in-construction",
   "clics": 0,
@@ -200,20 +136,36 @@
   "position": 47
  },
  {
-  "requete": "the wealth exchange podcast",
-  "page": "https://listenly.org/podcast-btb/m/the-wealth-exchange/c368c5891e",
+  "requete": "utilities of the future",
+  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html#ep-how-batteries-can-reduce-fuel-poverty-and-limit-burgeoning-grid-costs",
   "clics": 0,
   "impressions": 1,
   "ctr": 0,
-  "position": 56
+  "position": 10
  },
  {
-  "requete": "we study billionaires",
-  "page": "https://listenly.org/podcast-btb/the-investor-s-podcast-we-study-billiona-podcast.html",
+  "requete": "utilities of the future",
+  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html#ep-talking-gibberish-and-siloed-solutions-how-water-issues-can-learn-from",
   "clics": 0,
   "impressions": 1,
   "ctr": 0,
-  "position": 63
+  "position": 10
+ },
+ {
+  "requete": "utilities of the future",
+  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html#ep-the-future-of-energy-security-the-role-of-gas-networks",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 10
+ },
+ {
+  "requete": "utilities of the future",
+  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html#ep-the-intersection-of-behavioural-science-the-water-sector-and-utilities",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 10
  },
  {
   "requete": "what is a texas game warden",
