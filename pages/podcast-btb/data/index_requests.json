@@ -1336,19 +1336,10 @@
   "urls_demandees": [
    "https://listenly.org/podcast-btb/m/the-daily-podcast/what-was-jesse-eisenbergs-happiest-day"
   ],
-  "urls_en_attente": [
-   "https://listenly.org/podcast-btb/m/the-daily-podcast/31c8a99eb3",
-   "https://listenly.org/podcast-btb/m/the-daily-podcast/3e9d88e6fc",
-   "https://listenly.org/podcast-btb/m/the-daily-podcast/what-is-claviculars-drug-regimen",
-   "https://listenly.org/podcast-btb/m/the-daily-podcast/when-did-elon-musk-discontinue-cybertruck",
-   "https://listenly.org/podcast-btb/m/the-daily-podcast/how-did-the-old-man-of-la-chapelle-skeleton-create-the-false-image-of",
-   "https://listenly.org/podcast-btb/m/the-daily-podcast/711205b42b",
-   "https://listenly.org/podcast-btb/m/the-daily-podcast/869cd96bb0",
-   "https://listenly.org/podcast-btb/m/the-daily-podcast/c3c8788132"
-  ],
+  "urls_en_attente": [],
   "deja_indexees": [],
   "essai": "",
-  "resultat": "1 demande acceptee (Jesse Eisenberg) le 09/12/2026, puis Quota depasse ; 8 fiches reportees (en attente)",
+  "resultat": "9 fiches : 1 demandee le 09/12 (Jesse Eisenberg), les 8 autres demandees le 10/12",
   "note": "Vague du 08/12 faite le 09/12 apres celle du 09/12 ; les 8 fiches restantes passent en priorite le lendemain"
  },
  "2026-12-09": {
@@ -1370,5 +1361,25 @@
   "resultat": "10 demandes acceptees sur 10 (The Daily), puis 1 acceptee du 08/12 ; Quota depasse a la 12e",
   "date": "2026-12-09",
   "note": "Vague faite a la demande d'Etienne"
+ },
+ "2026-12-10": {
+  "urls_demandees": [
+   "https://listenly.org/podcast-btb/m/the-daily-podcast/31c8a99eb3",
+   "https://listenly.org/podcast-btb/m/the-daily-podcast/3e9d88e6fc",
+   "https://listenly.org/podcast-btb/m/the-daily-podcast/what-is-claviculars-drug-regimen",
+   "https://listenly.org/podcast-btb/m/the-daily-podcast/when-did-elon-musk-discontinue-cybertruck",
+   "https://listenly.org/podcast-btb/m/the-daily-podcast/how-did-the-old-man-of-la-chapelle-skeleton-create-the-false-image-of",
+   "https://listenly.org/podcast-btb/m/the-daily-podcast/711205b42b",
+   "https://listenly.org/podcast-btb/m/the-daily-podcast/869cd96bb0",
+   "https://listenly.org/podcast-btb/m/the-daily-podcast/c3c8788132",
+   "https://listenly.org/podcast-btb/m/the-daily-podcast/dating-events-single-men-vs-women",
+   "https://listenly.org/podcast-btb/m/the-daily-podcast/30aadccf36"
+  ],
+  "urls_en_attente": [],
+  "deja_indexees": [],
+  "essai": "vague du jour (Claude in Chrome), 10/12/2026",
+  "resultat": "10 demandes acceptees sur 10 (The Daily), quota non atteint",
+  "date": "2026-12-10",
+  "note": "Vague faite a la demande d'Etienne ; inclut les 8 fiches du 08/12 restees en attente"
  }
 }
