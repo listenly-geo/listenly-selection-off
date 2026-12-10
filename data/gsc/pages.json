@@ -112,18 +112,18 @@
   "position": 9.8
  },
  {
+  "page": "https://listenly.org/podcast-btb/apac-s-b2b-growth-podcast-podcast.html",
+  "clics": 0,
+  "impressions": 32,
+  "ctr": 0,
+  "position": 42.9
+ },
+ {
   "page": "https://listenly.org/podcast-btb/commercial-real-estate-investment-confer-podcast.html",
   "clics": 0,
   "impressions": 32,
   "ctr": 0,
   "position": 42.8
- },
- {
-  "page": "https://listenly.org/podcast-btb/apac-s-b2b-growth-podcast-podcast.html",
-  "clics": 0,
-  "impressions": 31,
-  "ctr": 0,
-  "position": 42.3
  },
  {
   "page": "https://listenly.org/podcast-btb/risk-management-brick-by-brick-podcast.html",
@@ -154,6 +154,13 @@
   "position": 17.4
  },
  {
+  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html",
+  "clics": 0,
+  "impressions": 28,
+  "ctr": 0,
+  "position": 79.4
+ },
+ {
   "page": "https://listenly.org/podcast-btb/m/this-american-life/babdc7b374",
   "clics": 0,
   "impressions": 26,
@@ -166,13 +173,6 @@
   "impressions": 26,
   "ctr": 0,
   "position": 6.6
- },
- {
-  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html",
-  "clics": 0,
-  "impressions": 26,
-  "ctr": 0,
-  "position": 78.3
  },
  {
   "page": "https://listenly.org/podcast-btb/beyond-fulfillment-podcast-podcast.html",
@@ -273,6 +273,20 @@
   "position": 6.9
  },
  {
+  "page": "https://listenly.org/podcast-btb/commercial-real-estate-mastery-podcast-podcast.html",
+  "clics": 0,
+  "impressions": 18,
+  "ctr": 0,
+  "position": 74.7
+ },
+ {
+  "page": "https://listenly.org/podcast-btb/l-art-de-la-gestion-patrimoniale-podcast.html",
+  "clics": 0,
+  "impressions": 18,
+  "ctr": 0,
+  "position": 21.5
+ },
+ {
   "page": "https://listenly.org/podcast-btb/legal-innovation-spotlight-podcast.html",
   "clics": 0,
   "impressions": 18,
@@ -285,20 +299,6 @@
   "impressions": 18,
   "ctr": 0,
   "position": 16.6
- },
- {
-  "page": "https://listenly.org/podcast-btb/commercial-real-estate-mastery-podcast-podcast.html",
-  "clics": 0,
-  "impressions": 17,
-  "ctr": 0,
-  "position": 73.9
- },
- {
-  "page": "https://listenly.org/podcast-btb/l-art-de-la-gestion-patrimoniale-podcast.html",
-  "clics": 0,
-  "impressions": 17,
-  "ctr": 0,
-  "position": 17.2
  },
  {
   "page": "https://listenly.org/podcast-btb/talent-acquisition-leaders-podcast-recru-podcast.html",
@@ -665,6 +665,13 @@
   "position": 33.9
  },
  {
+  "page": "https://listenly.org/podcast-btb/medtech-business-academy-podcast.html",
+  "clics": 0,
+  "impressions": 9,
+  "ctr": 0,
+  "position": 68.3
+ },
+ {
   "page": "https://listenly.org/podcast-btb/the-distribution-by-juniper-square-podcast.html",
   "clics": 0,
   "impressions": 9,
@@ -924,13 +931,6 @@
   "position": 6.4
  },
  {
-  "page": "https://listenly.org/podcast-btb/medtech-business-academy-podcast.html",
-  "clics": 0,
-  "impressions": 7,
-  "ctr": 0,
-  "position": 68.4
- },
- {
   "page": "https://listenly.org/podcast-btb/renew-s-renewables-going-mainstream-podc-podcast.html",
   "clics": 0,
   "impressions": 7,
@@ -1155,6 +1155,13 @@
   "position": 4.5
  },
  {
+  "page": "https://listenly.org/podcast/show/two-irish-guys-discussing-software",
+  "clics": 1,
+  "impressions": 5,
+  "ctr": 0.2,
+  "position": 10.2
+ },
+ {
   "page": "https://listenly.org/podcast-btb/aon-at-the-top-interviewing-executives-o-podcast.html",
   "clics": 0,
   "impressions": 5,
@@ -1260,6 +1267,13 @@
   "position": 8
  },
  {
+  "page": "https://listenly.org/podcast/show/alpha-beta-launch-fintech-founder-stories",
+  "clics": 0,
+  "impressions": 5,
+  "ctr": 0,
+  "position": 8.8
+ },
+ {
   "page": "https://listenly.org/podcast/show/beyond-luxury",
   "clics": 0,
   "impressions": 5,
@@ -1314,13 +1328,6 @@
   "impressions": 4,
   "ctr": 0.25,
   "position": 18.8
- },
- {
-  "page": "https://listenly.org/podcast/show/two-irish-guys-discussing-software",
-  "clics": 1,
-  "impressions": 4,
-  "ctr": 0.25,
-  "position": 7.2
  },
  {
   "page": "https://listenly.org/podcast-btb/360-podcast-for-women-podcast.html",
@@ -1442,11 +1449,25 @@
   "position": 7.8
  },
  {
+  "page": "https://listenly.org/podcast-btb/m/the-single-source/secondary-equity-in-investment-portfolios",
+  "clics": 0,
+  "impressions": 4,
+  "ctr": 0,
+  "position": 87.8
+ },
+ {
   "page": "https://listenly.org/podcast-btb/m/wired-stories-of-impactful-women/1a223a9a9e",
   "clics": 0,
   "impressions": 4,
   "ctr": 0,
   "position": 8.8
+ },
+ {
+  "page": "https://listenly.org/podcast-btb/revenue-builders-podcast.html",
+  "clics": 0,
+  "impressions": 4,
+  "ctr": 0,
+  "position": 19.2
  },
  {
   "page": "https://listenly.org/podcast-btb/rock-your-money-rock-your-life-podcast.html",
@@ -1566,13 +1587,6 @@
   "impressions": 4,
   "ctr": 0,
   "position": 6.2
- },
- {
-  "page": "https://listenly.org/podcast/show/alpha-beta-launch-fintech-founder-stories",
-  "clics": 0,
-  "impressions": 4,
-  "ctr": 0,
-  "position": 10.5
  },
  {
   "page": "https://listenly.org/podcast/show/date-line-nbc",
@@ -1734,13 +1748,6 @@
   "impressions": 3,
   "ctr": 0,
   "position": 5.3
- },
- {
-  "page": "https://listenly.org/podcast-btb/m/the-single-source/secondary-equity-in-investment-portfolios",
-  "clics": 0,
-  "impressions": 3,
-  "ctr": 0,
-  "position": 87
  },
  {
   "page": "https://listenly.org/podcast-btb/mentors-collective-ceo-interviews-podcast.html",
@@ -2280,13 +2287,6 @@
   "impressions": 2,
   "ctr": 0,
   "position": 5.5
- },
- {
-  "page": "https://listenly.org/podcast-btb/revenue-builders-podcast.html",
-  "clics": 0,
-  "impressions": 2,
-  "ctr": 0,
-  "position": 28.5
  },
  {
   "page": "https://listenly.org/podcast-btb/shore-capital-podcast-network-podcast.html",
@@ -3190,6 +3190,13 @@
   "impressions": 1,
   "ctr": 0,
   "position": 3
+ },
+ {
+  "page": "https://listenly.org/podcast-btb/office-hour-podcast.html",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 9
  },
  {
   "page": "https://listenly.org/podcast-btb/pioneers-of-ai-podcast.html",

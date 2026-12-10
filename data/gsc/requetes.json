@@ -28,18 +28,18 @@
   "position": 9.9
  },
  {
+  "requete": "commercial real estate podcast",
+  "clics": 0,
+  "impressions": 38,
+  "ctr": 0,
+  "position": 76.0
+ },
+ {
   "requete": "commercial real estate investor",
   "clics": 0,
   "impressions": 37,
   "ctr": 0,
   "position": 48.8
- },
- {
-  "requete": "commercial real estate podcast",
-  "clics": 0,
-  "impressions": 37,
-  "ctr": 0,
-  "position": 75.7
  },
  {
   "requete": "b2b storytelling",
@@ -51,9 +51,9 @@
  {
   "requete": "utilities of the future",
   "clics": 0,
-  "impressions": 25,
+  "impressions": 27,
   "ctr": 0,
-  "position": 78.6
+  "position": 79.7
  },
  {
   "requete": "healthcare ai podcast",
@@ -329,6 +329,13 @@
   "position": 32.1
  },
  {
+  "requete": "apac b2b marketing",
+  "clics": 0,
+  "impressions": 6,
+  "ctr": 0,
+  "position": 64.5
+ },
+ {
   "requete": "big 4 accounting",
   "clics": 0,
   "impressions": 6,
@@ -399,13 +406,6 @@
   "position": 22.8
  },
  {
-  "requete": "apac b2b marketing",
-  "clics": 0,
-  "impressions": 5,
-  "ctr": 0,
-  "position": 64.8
- },
- {
   "requete": "b2b brand story",
   "clics": 0,
   "impressions": 5,
@@ -453,6 +453,13 @@
   "impressions": 5,
   "ctr": 0,
   "position": 18.2
+ },
+ {
+  "requete": "medtech commercialization podcast",
+  "clics": 0,
+  "impressions": 5,
+  "ctr": 0,
+  "position": 73.2
  },
  {
   "requete": "npr national public radio podcasts",
@@ -579,6 +586,13 @@
   "impressions": 4,
   "ctr": 0,
   "position": 9.8
+ },
+ {
+  "requete": "second placement",
+  "clics": 0,
+  "impressions": 4,
+  "ctr": 0,
+  "position": 87.8
  },
  {
   "requete": "semiconductor workforce education podcast episode 2026",
@@ -770,13 +784,6 @@
   "position": 48.7
  },
  {
-  "requete": "medtech commercialization podcast",
-  "clics": 0,
-  "impressions": 3,
-  "ctr": 0,
-  "position": 76.7
- },
- {
   "requete": "michael barbaro the daily",
   "clics": 0,
   "impressions": 3,
@@ -803,13 +810,6 @@
   "impressions": 3,
   "ctr": 0,
   "position": 37.3
- },
- {
-  "requete": "second placement",
-  "clics": 0,
-  "impressions": 3,
-  "ctr": 0,
-  "position": 87
  },
  {
   "requete": "tbpm",
@@ -1895,6 +1895,13 @@
   "impressions": 1,
   "ctr": 0,
   "position": 10
+ },
+ {
+  "requete": "journalisme financier qui examine les frais de la gestion de patrimoine",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 95
  },
  {
   "requete": "katrina mulligan",

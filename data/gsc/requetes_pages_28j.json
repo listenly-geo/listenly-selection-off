@@ -3,17 +3,17 @@
   "requete": "utilities of the future",
   "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html",
   "clics": 0,
-  "impressions": 25,
+  "impressions": 27,
   "ctr": 0,
-  "position": 78.6
+  "position": 79.7
  },
  {
   "requete": "commercial real estate podcast",
   "page": "https://listenly.org/podcast-btb/commercial-real-estate-mastery-podcast-podcast.html",
   "clics": 0,
-  "impressions": 13,
+  "impressions": 14,
   "ctr": 0,
-  "position": 83.2
+  "position": 83.5
  },
  {
   "requete": "commercial real estate podcast",
@@ -48,12 +48,36 @@
   "position": 67.8
  },
  {
+  "requete": "medtech commercialization podcast",
+  "page": "https://listenly.org/podcast-btb/medtech-business-academy-podcast.html",
+  "clics": 0,
+  "impressions": 5,
+  "ctr": 0,
+  "position": 73.2
+ },
+ {
   "requete": "b2b storytelling",
   "page": "https://listenly.org/podcast-btb/storydriven-marketing-the-b2b-brand-stor-podcast.html",
   "clics": 0,
   "impressions": 4,
   "ctr": 0,
   "position": 80
+ },
+ {
+  "requete": "second placement",
+  "page": "https://listenly.org/podcast-btb/m/the-single-source/secondary-equity-in-investment-portfolios",
+  "clics": 0,
+  "impressions": 4,
+  "ctr": 0,
+  "position": 87.8
+ },
+ {
+  "requete": "apac b2b marketing",
+  "page": "https://listenly.org/podcast-btb/apac-s-b2b-growth-podcast-podcast.html",
+  "clics": 0,
+  "impressions": 3,
+  "ctr": 0,
+  "position": 67
  },
  {
   "requete": "business to business podcast",
@@ -88,36 +112,12 @@
   "position": 24.3
  },
  {
-  "requete": "medtech commercialization podcast",
-  "page": "https://listenly.org/podcast-btb/medtech-business-academy-podcast.html",
-  "clics": 0,
-  "impressions": 3,
-  "ctr": 0,
-  "position": 76.7
- },
- {
-  "requete": "second placement",
-  "page": "https://listenly.org/podcast-btb/m/the-single-source/secondary-equity-in-investment-portfolios",
-  "clics": 0,
-  "impressions": 3,
-  "ctr": 0,
-  "position": 87
- },
- {
   "requete": "apac b2b agency",
   "page": "https://listenly.org/podcast-btb/apac-s-b2b-growth-podcast-podcast.html",
   "clics": 0,
   "impressions": 2,
   "ctr": 0,
   "position": 83.5
- },
- {
-  "requete": "apac b2b marketing",
-  "page": "https://listenly.org/podcast-btb/apac-s-b2b-growth-podcast-podcast.html",
-  "clics": 0,
-  "impressions": 2,
-  "ctr": 0,
-  "position": 69
  },
  {
   "requete": "b2b marketing apac",
@@ -326,6 +326,14 @@
   "impressions": 1,
   "ctr": 0,
   "position": 86
+ },
+ {
+  "requete": "journalisme financier qui examine les frais de la gestion de patrimoine",
+  "page": "https://listenly.org/podcast-btb/l-art-de-la-gestion-patrimoniale-podcast.html",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 95
  },
  {
   "requete": "legal innovation forum",
