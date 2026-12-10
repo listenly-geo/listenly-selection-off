@@ -116407,7 +116407,7 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 5,
-"richesse": 3,
+"richesse": 20,
 "sujet": 5
 },
 "gate": false,
@@ -116415,8 +116415,8 @@
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "Why did Taylor Swift appear on the New Heights podcast and what did she announce?",
-"score": 48,
-"score_final": 38,
+"score": 65,
+"score_final": 52,
 "t": 520
 },
 "the-daily-podcast/1dececa0d7": {
@@ -116587,7 +116587,7 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 5,
-"richesse": 3,
+"richesse": 20,
 "sujet": 5
 },
 "gate": false,
@@ -116595,8 +116595,8 @@
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "Why do editors at The New York Times Book Review recommend translated fiction and what makes translations valuable?",
-"score": 48,
-"score_final": 38,
+"score": 65,
+"score_final": 52,
 "t": 372
 },
 "the-daily-podcast/26605c2b6f": {
@@ -116747,7 +116747,7 @@
 "credibilite": 15,
 "forme": 0,
 "maillage": 5,
-"richesse": 11,
+"richesse": 20,
 "sujet": 15
 },
 "gate": false,
@@ -116755,8 +116755,8 @@
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "Who was Jules Bourglet and how did this origin story about the Old Leatherman spread?",
-"score": 46,
-"score_final": 37,
+"score": 55,
+"score_final": 44,
 "t": 641
 },
 "the-daily-podcast/2bf31d353a": {
@@ -116867,16 +116867,16 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 5,
-"richesse": 3,
-"sujet": 5
+"richesse": 15,
+"sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "What body parts did Yawande Komalafe have amputated after her sickle cell crisis and coma?",
-"score": 48,
-"score_final": 38,
+"score": 70,
+"score_final": 56,
 "t": 627
 },
 "the-daily-podcast/31c8a99eb3": {
@@ -117307,7 +117307,7 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 5,
-"richesse": 3,
+"richesse": 15,
 "sujet": 5
 },
 "gate": false,
@@ -117315,8 +117315,8 @@
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "What theory does Louis Sachar apply to writing books for young readers?",
-"score": 48,
-"score_final": 38,
+"score": 60,
+"score_final": 48,
 "t": 525
 },
 "the-daily-podcast/56a66ebc55": {
@@ -117767,16 +117767,16 @@
 "credibilite": 15,
 "forme": 15,
 "maillage": 5,
-"richesse": 8,
-"sujet": 5
+"richesse": 20,
+"sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "How much did the Tesla Cybertruck's range decrease when towing a heavy trailer?",
-"score": 48,
-"score_final": 38,
+"score": 70,
+"score_final": 56,
 "t": 1131
 },
 "the-daily-podcast/7c710728aa": {
@@ -117787,16 +117787,16 @@
 "credibilite": 15,
 "forme": 0,
 "maillage": 5,
-"richesse": 11,
-"sujet": 15
+"richesse": 20,
+"sujet": 25
 },
 "gate": false,
 "impressions": 0,
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "How much combined profit did Disney and Universal make from theme parks in 2024 compared to a decade earlier?",
-"score": 46,
-"score_final": 37,
+"score": 65,
+"score_final": 52,
 "t": 1130
 },
 "the-daily-podcast/7c74ac3fd6": {
@@ -119227,16 +119227,16 @@
 "credibilite": 15,
 "forme": 15,
 "maillage": 5,
-"richesse": 8,
-"sujet": 5
+"richesse": 20,
+"sujet": 25
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "What percentage of single men show up to in-person dating events compared to women?",
-"score": 48,
-"score_final": 38,
+"score": 80,
+"score_final": 64,
 "t": 1037
 },
 "the-daily-podcast/e05a0386c3": {
@@ -119487,16 +119487,16 @@
 "credibilite": 15,
 "forme": 15,
 "maillage": 5,
-"richesse": 8,
-"sujet": 5
+"richesse": 20,
+"sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "What are the main global economic losses projected from the 2023-2024 El Niño event?",
-"score": 48,
-"score_final": 38,
+"score": 70,
+"score_final": 56,
 "t": 876
 },
 "the-daily-podcast/f38107c05b": {
@@ -119547,7 +119547,7 @@
 "credibilite": 15,
 "forme": 15,
 "maillage": 5,
-"richesse": 8,
+"richesse": 20,
 "sujet": 5
 },
 "gate": false,
@@ -119555,8 +119555,8 @@
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "Which classic books are most commonly taught in middle and high schools in 2025?",
-"score": 48,
-"score_final": 38,
+"score": 60,
+"score_final": 48,
 "t": 696
 },
 "the-daily-podcast/f4580941ac": {

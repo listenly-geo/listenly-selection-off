@@ -1,5 +1,5 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "mode": "liste a traiter dans Claude + Chrome (demande d'indexation manuelle, validation par page)",
  "repartition": {
   "connu": 10,
@@ -11,18 +11,8 @@
  "a_rendre_indexables": 0,
  "urls": [
   {
-   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-did-disney-retheme-tower-of-terror",
-   "titre": "Why did Disney retheme Tower of Terror? | The Daily",
-   "score_qualite": 68,
-   "source": "connu",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/eb2429ed6e",
-   "titre": "Savannah Bananas ticket waitlist size? | The Daily",
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/31c8a99eb3",
+   "titre": "How did Chilean dictatorship affect Pascal? | Listenly",
    "score_qualite": 60,
    "source": "connu",
    "http": 200,
@@ -31,9 +21,9 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-happened-to-john-mowalem-in-glacier-bay",
-   "titre": "What happened to John Mowalem in Glacier Bay? | The Daily",
-   "score_qualite": 52,
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/3e9d88e6fc",
+   "titre": "How does Travelize pair travelers? | Listenly",
+   "score_qualite": 60,
    "source": "connu",
    "http": 200,
    "existante": true,
@@ -41,9 +31,9 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-is-bad-art-friend-by-robert-kolker",
-   "titre": "Who is the Bad Art Friend Robert Kolker? | The Daily",
-   "score_qualite": 52,
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-is-claviculars-drug-regimen",
+   "titre": "What is Clavicular's drug regimen? | Listenly",
+   "score_qualite": 60,
    "source": "connu",
    "http": 200,
    "existante": true,
@@ -51,9 +41,9 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-is-the-great-gatsby-beautiful-literature",
-   "titre": "Why is The Great Gatsby beautifully written? | The Daily",
-   "score_qualite": 48,
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/when-did-elon-musk-discontinue-cybertruck",
+   "titre": "When did Elon Musk stop Cybertruck? | The Daily",
+   "score_qualite": 60,
    "source": "connu",
    "http": 200,
    "existante": true,
@@ -61,9 +51,9 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-does-audience-participation-work-in-every-brilliant-thing",
-   "titre": "How does audience participation work EBT? | The Daily",
-   "score_qualite": 48,
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-did-the-old-man-of-la-chapelle-skeleton-create-the-false-image-of",
+   "titre": "Did Old Man of La Chapelle affect Neanderthals? | Listenly",
+   "score_qualite": 60,
    "source": "connu",
    "http": 200,
    "existante": true,
@@ -71,9 +61,9 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-inspired-olivia-rodrigos-sad-love-songs",
-   "titre": "What inspired Olivia Rodrigo sad love songs? | The Daily",
-   "score_qualite": 48,
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/711205b42b",
+   "titre": "Why are chocolate candy prices up? | Listenly",
+   "score_qualite": 56,
    "source": "connu",
    "http": 200,
    "existante": true,
@@ -81,9 +71,9 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-is-the-mantra-alice-chesler-abrams-told-people-about",
-   "titre": "What mantra did alice chesler abrams teach? | The Daily",
-   "score_qualite": 48,
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/869cd96bb0",
+   "titre": "Did Tana French solve In the Woods ending? | Listenly",
+   "score_qualite": 56,
    "source": "connu",
    "http": 200,
    "existante": true,
@@ -91,9 +81,9 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-is-the-origin-story-of-love-on-the-spectrum",
-   "titre": "Who created Love on the Spectrum? | The Daily",
-   "score_qualite": 48,
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/c3c8788132",
+   "titre": "How did Dudamel make LA Philharmonic popular? | Listenly",
+   "score_qualite": 56,
    "source": "connu",
    "http": 200,
    "existante": true,
@@ -101,9 +91,19 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-was-the-impact-of-the-great-recession-on-peak-millennials",
-   "titre": "Impact of Great Recession on millennials? | The Daily",
-   "score_qualite": 48,
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/dating-events-single-men-vs-women",
+   "titre": "What % of single men attend dating events? | The Daily",
+   "score_qualite": 64,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/30aadccf36",
+   "titre": "What body parts did Yawande have amputated? | Listenly",
+   "score_qualite": 56,
    "source": "connu",
    "http": 200,
    "existante": true,

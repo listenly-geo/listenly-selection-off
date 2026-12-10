@@ -1,16 +1,16 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "cles": [
-  "the-daily-podcast/b0001f7636",
-  "the-daily-podcast/c429bfd690",
-  "the-daily-podcast/b3e3e1355b",
-  "the-daily-podcast/b543e0066b",
-  "the-daily-podcast/cfceacdccb",
-  "the-daily-podcast/d1ae67ba84",
-  "the-daily-podcast/eb2429ed6e",
-  "the-daily-podcast/ff524a7069",
-  "the-daily-podcast/0278d37954",
-  "the-daily-podcast/243388a115"
+  "the-daily-podcast/1dbbbe8c47",
+  "the-daily-podcast/2489f6916e",
+  "the-daily-podcast/30aadccf36",
+  "the-daily-podcast/558a0bd3a7",
+  "the-daily-podcast/7c2f228225",
+  "the-daily-podcast/e03ae79667",
+  "the-daily-podcast/f0406b6177",
+  "the-daily-podcast/f3c780bd79",
+  "the-daily-podcast/2b8f7f483f",
+  "the-daily-podcast/7c710728aa"
  ],
  "rapport": [
   {
@@ -39,20 +39,6 @@
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/b0001f7636",
-   "question": "What happened during the kayaking trip in Glacier Bay National Park that upended the lives of John Mowalem and his friends?",
-   "resultat": "ok",
-   "titre": "What happened to John Mowalem in Glacier Bay? | The Daily"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/c429bfd690",
-   "question": "What is Robert Kolker's 'Who is the Bad Art Friend' story about in the New York Times Magazine?",
-   "resultat": "ok",
-   "titre": "Who is the Bad Art Friend Robert Kolker? | The Daily"
-  },
-  {
-   "groupe": "connu",
    "cle": "the-daily-podcast/840f06610a",
    "question": "How should you prepare a dry brine for turkey compared to a wet brine method?",
    "resultat": "transcription insuffisante"
@@ -74,34 +60,6 @@
    "cle": "the-daily-podcast/e05a0386c3",
    "question": "Why did Abdul El-Sayed back Chris Van Hollen to challenge Chuck Schumer for Senate Majority Leader?",
    "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/b3e3e1355b",
-   "question": "How does audience participation work in Every Brilliant Thing?",
-   "resultat": "ok",
-   "titre": "How does audience participation work EBT? | The Daily"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/b543e0066b",
-   "question": "What inspired Olivia Rodrigo to explore sadness in love songs on her new album?",
-   "resultat": "ok",
-   "titre": "What inspired Olivia Rodrigo sad love songs? | The Daily"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/cfceacdccb",
-   "question": "What is the mantra Alice Chesler Abrams told people about appreciating the present moment?",
-   "resultat": "ok",
-   "titre": "What mantra did alice chesler abrams teach? | The Daily"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/d1ae67ba84",
-   "question": "What is the origin story of Love on the Spectrum and how did Keanu Cleary come to create it?",
-   "resultat": "ok",
-   "titre": "Who created Love on the Spectrum? | The Daily"
   },
   {
    "groupe": "connu",
@@ -135,30 +93,10 @@
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/eb2429ed6e",
-   "question": "What is the Savannah Bananas' ticket waitlist size compared to major events like the Super Bowl and Taylor Swift concerts?",
-   "resultat": "ok",
-   "titre": "Savannah Bananas ticket waitlist size? | The Daily"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/ff524a7069",
-   "question": "What was the impact of the Great Recession on peak millennials' college enrollment and student debt?",
-   "resultat": "ok",
-   "titre": "Impact of Great Recession on millennials? | The Daily"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/0278d37954",
-   "question": "Why is The Great Gatsby considered a beautiful example of literary writing?",
-   "resultat": "ok",
-   "titre": "Why is The Great Gatsby beautifully written? | The Daily"
-  },
-  {
-   "groupe": "connu",
    "cle": "the-daily-podcast/1dbbbe8c47",
    "question": "Why did Taylor Swift appear on the New Heights podcast and what did she announce?",
-   "resultat": "transcription insuffisante"
+   "resultat": "ok",
+   "titre": "Why did Taylor Swift appear on New Heights? | The Daily"
   },
   {
    "groupe": "connu",
@@ -168,10 +106,68 @@
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/243388a115",
-   "question": "Why did Disney retheme the Tower of Terror from Twilight Zone to Guardians of the Galaxy?",
+   "cle": "the-daily-podcast/2489f6916e",
+   "question": "Why do editors at The New York Times Book Review recommend translated fiction and what makes translations valuable?",
    "resultat": "ok",
-   "titre": "Why did Disney retheme Tower of Terror? | The Daily"
+   "titre": "Why do editors recommend translated fiction? | The Daily"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/30aadccf36",
+   "question": "What body parts did Yawande Komalafe have amputated after her sickle cell crisis and coma?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/558a0bd3a7",
+   "question": "What theory does Louis Sachar apply to writing books for young readers?",
+   "resultat": "ok",
+   "titre": "What theory does Louis Sachar use in writing? | The Daily"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/7c2f228225",
+   "question": "How much did the Tesla Cybertruck's range decrease when towing a heavy trailer?",
+   "resultat": "ok",
+   "titre": "Tesla Cybertruck towing range decrease? | The Daily"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/e03ae79667",
+   "question": "What percentage of single men show up to in-person dating events compared to women?",
+   "resultat": "ok",
+   "titre": "What % of single men attend dating events? | The Daily"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/f0406b6177",
+   "question": "What are the main global economic losses projected from the 2023-2024 El Niño event?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/f3c780bd79",
+   "question": "Which classic books are most commonly taught in middle and high schools in 2025?",
+   "resultat": "ok",
+   "titre": "What classic books are taught in schools 2025? | The Daily"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/1aab18a5ba",
+   "question": "What is the current state of horror movie franchises in 2025 according to critics?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/2b8f7f483f",
+   "question": "Who was Jules Bourglet and how did this origin story about the Old Leatherman spread?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/7c710728aa",
+   "question": "How much combined profit did Disney and Universal make from theme parks in 2024 compared to a decade earlier?",
+   "resultat": "ok"
   }
  ]
 }
