@@ -9,9 +9,9 @@
  {
   "page": "https://listenly.org/podcast-btb/the-daily-podcast-podcast.html",
   "clics": 0,
-  "impressions": 67,
+  "impressions": 68,
   "ctr": 0,
-  "position": 48.7
+  "position": 48.6
  },
  {
   "page": "https://listenly.org/podcast-btb/m/3-take-away/4c372f45cd",
@@ -112,6 +112,13 @@
   "position": 9.8
  },
  {
+  "page": "https://listenly.org/podcast-btb/commercial-real-estate-investment-confer-podcast.html",
+  "clics": 0,
+  "impressions": 33,
+  "ctr": 0,
+  "position": 43.6
+ },
+ {
   "page": "https://listenly.org/podcast-btb/apac-s-b2b-growth-podcast-podcast.html",
   "clics": 0,
   "impressions": 32,
@@ -119,18 +126,18 @@
   "position": 42.9
  },
  {
-  "page": "https://listenly.org/podcast-btb/commercial-real-estate-investment-confer-podcast.html",
-  "clics": 0,
-  "impressions": 32,
-  "ctr": 0,
-  "position": 42.8
- },
- {
   "page": "https://listenly.org/podcast-btb/risk-management-brick-by-brick-podcast.html",
   "clics": 0,
   "impressions": 30,
   "ctr": 0,
   "position": 12.3
+ },
+ {
+  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html",
+  "clics": 0,
+  "impressions": 30,
+  "ctr": 0,
+  "position": 80.4
  },
  {
   "page": "https://listenly.org/podcast-btb/the-big-4-accounting-firms-podcast-podcast.html",
@@ -152,13 +159,6 @@
   "impressions": 28,
   "ctr": 0,
   "position": 17.4
- },
- {
-  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html",
-  "clics": 0,
-  "impressions": 28,
-  "ctr": 0,
-  "position": 79.4
  },
  {
   "page": "https://listenly.org/podcast-btb/m/this-american-life/babdc7b374",
@@ -189,18 +189,18 @@
   "position": 32.0
  },
  {
+  "page": "https://listenly.org/podcast/creator/npr",
+  "clics": 0,
+  "impressions": 25,
+  "ctr": 0,
+  "position": 56.2
+ },
+ {
   "page": "https://listenly.org/podcast-btb/cnbc-s-fast-money-podcast.html",
   "clics": 0,
   "impressions": 24,
   "ctr": 0,
   "position": 31.2
- },
- {
-  "page": "https://listenly.org/podcast/creator/npr",
-  "clics": 0,
-  "impressions": 24,
-  "ctr": 0,
-  "position": 54.8
  },
  {
   "page": "https://listenly.org/podcast-btb/speak-your-way-to-cash-podcast.html",
@@ -245,6 +245,13 @@
   "position": 24.8
  },
  {
+  "page": "https://listenly.org/podcast-btb/l-art-de-la-gestion-patrimoniale-podcast.html",
+  "clics": 0,
+  "impressions": 20,
+  "ctr": 0,
+  "position": 27.4
+ },
+ {
   "page": "https://listenly.org/podcast-btb/slow-marketing-le-podcast-des-cmo-a-impact-podcast.html",
   "clics": 0,
   "impressions": 20,
@@ -278,13 +285,6 @@
   "impressions": 18,
   "ctr": 0,
   "position": 74.7
- },
- {
-  "page": "https://listenly.org/podcast-btb/l-art-de-la-gestion-patrimoniale-podcast.html",
-  "clics": 0,
-  "impressions": 18,
-  "ctr": 0,
-  "position": 21.5
  },
  {
   "page": "https://listenly.org/podcast-btb/legal-innovation-spotlight-podcast.html",
@@ -1204,6 +1204,20 @@
   "position": 6.6
  },
  {
+  "page": "https://listenly.org/podcast-btb/m/southeast-texas-works/how-to-become-a-texas-game-warden",
+  "clics": 0,
+  "impressions": 5,
+  "ctr": 0,
+  "position": 87.2
+ },
+ {
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-did-clavicular-influence-looks-maxing",
+  "clics": 0,
+  "impressions": 5,
+  "ctr": 0,
+  "position": 69.2
+ },
+ {
   "page": "https://listenly.org/podcast-btb/mission-ctrl-podcast.html",
   "clics": 0,
   "impressions": 5,
@@ -1342,6 +1356,13 @@
   "impressions": 4,
   "ctr": 0,
   "position": 8.2
+ },
+ {
+  "page": "https://listenly.org/podcast-btb/beyond-barriers-an-accessibility-podcast-podcast.html",
+  "clics": 0,
+  "impressions": 4,
+  "ctr": 0,
+  "position": 35
  },
  {
   "page": "https://listenly.org/podcast-btb/black-tech-green-money-podcast.html",
@@ -1671,13 +1692,6 @@
   "impressions": 3,
   "ctr": 0,
   "position": 11.3
- },
- {
-  "page": "https://listenly.org/podcast-btb/beyond-barriers-an-accessibility-podcast-podcast.html",
-  "clics": 0,
-  "impressions": 3,
-  "ctr": 0,
-  "position": 15.3
  },
  {
   "page": "https://listenly.org/podcast-btb/beyond-engineering-podcast.html",
@@ -2205,13 +2219,6 @@
   "position": 9.5
  },
  {
-  "page": "https://listenly.org/podcast-btb/m/southeast-texas-works/how-to-become-a-texas-game-warden",
-  "clics": 0,
-  "impressions": 2,
-  "ctr": 0,
-  "position": 89
- },
- {
   "page": "https://listenly.org/podcast-btb/m/the-angel-next-door/f4eb2f8c72",
   "clics": 0,
   "impressions": 2,
@@ -2387,6 +2394,13 @@
   "position": 8.5
  },
  {
+  "page": "https://listenly.org/podcast-btb/the-legal-innovation-forum-podcast-podcast.html",
+  "clics": 0,
+  "impressions": 2,
+  "ctr": 0,
+  "position": 77.5
+ },
+ {
   "page": "https://listenly.org/podcast-btb/the-mastering-commercial-real-estate-pod-podcast.html",
   "clics": 0,
   "impressions": 2,
@@ -2399,6 +2413,13 @@
   "impressions": 2,
   "ctr": 0,
   "position": 5
+ },
+ {
+  "page": "https://listenly.org/podcast-btb/the-ramsey-show-podcast.html",
+  "clics": 0,
+  "impressions": 2,
+  "ctr": 0,
+  "position": 55
  },
  {
   "page": "https://listenly.org/podcast-btb/the-treppwire-podcast-a-commercial-real-podcast.html",
@@ -3073,6 +3094,13 @@
   "position": 17
  },
  {
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/justin-bieber-swag-album-dijon-producer",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 84
+ },
+ {
   "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/when-did-nvidia-block-megaspeed-shipping",
   "clics": 0,
   "impressions": 1,
@@ -3346,13 +3374,6 @@
   "position": 10
  },
  {
-  "page": "https://listenly.org/podcast-btb/the-legal-innovation-forum-podcast-podcast.html",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 81
- },
- {
   "page": "https://listenly.org/podcast-btb/the-managementos-podcast-scale-without-s-podcast.html",
   "clics": 0,
   "impressions": 1,
@@ -3379,13 +3400,6 @@
   "impressions": 1,
   "ctr": 0,
   "position": 5
- },
- {
-  "page": "https://listenly.org/podcast-btb/the-ramsey-show-podcast.html",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 11
  },
  {
   "page": "https://listenly.org/podcast-btb/the-road-to-care-podcast.html",

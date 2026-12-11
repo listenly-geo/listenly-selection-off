@@ -347,7 +347,7 @@
   "derniere_exploration": "2026-11-15T13:01:27Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/beyond-luxury/1a55291ad7",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-07"
+  "controle": "2026-12-11"
  },
  "freakonomics-radio/e7f243d0dd": {
   "page": "https://listenly.org/podcast-btb/m/freakonomics-radio/e7f243d0dd",
@@ -517,7 +517,7 @@
   "derniere_exploration": "2026-10-16T09:06:50Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/the-bob-lefsetz-podcast/5abe03b243",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-07"
+  "controle": "2026-12-11"
  },
  "the-diary-of-a-ceo-with-steven-bartlett/7c7f11fe02": {
   "page": "https://listenly.org/podcast-btb/m/the-diary-of-a-ceo-with-steven-bartlett/7c7f11fe02",
@@ -547,7 +547,7 @@
   "derniere_exploration": "2026-10-21T07:13:53Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/guy-kawasaki-s-remarkable-people/7df64452fa",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-07"
+  "controle": "2026-12-11"
  },
  "guy-kawasaki-s-remarkable-people/f9112357c4": {
   "page": "https://listenly.org/podcast-btb/m/guy-kawasaki-s-remarkable-people/f9112357c4",
@@ -577,7 +577,7 @@
   "derniere_exploration": "2026-10-16T13:44:32Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/c92c5017a4",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-07"
+  "controle": "2026-12-11"
  },
  "invest-like-the-best/6bab71d78e": {
   "page": "https://listenly.org/podcast-btb/m/invest-like-the-best/6bab71d78e",
@@ -1057,7 +1057,7 @@
   "derniere_exploration": "2026-11-02T10:02:20Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/freakonomics-radio/85bb20e157",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-07"
+  "controle": "2026-12-11"
  },
  "how-i-built-this-with-guy-raz/99a32c030b": {
   "page": "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/99a32c030b",
@@ -1457,7 +1457,7 @@
   "derniere_exploration": "2026-11-11T07:43:49Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/acq2-by-acquired/470cacac8c",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-07"
+  "controle": "2026-12-11"
  },
  "npte-clinical-files-physical-therapy/490629f1bb": {
   "page": "https://listenly.org/podcast-btb/m/npte-clinical-files-physical-therapy/490629f1bb",
@@ -1507,7 +1507,7 @@
   "derniere_exploration": "2026-11-11T07:37:44Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/wait-wait-dont-tell-me/490463c148",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-07"
+  "controle": "2026-12-11"
  },
  "young-and-profiting-with-hala-taha-entrepreneurship/ea2ef5e585": {
   "page": "https://listenly.org/podcast-btb/m/young-and-profiting-with-hala-taha-entrepreneurship/ea2ef5e585",
@@ -2131,8 +2131,12 @@
  },
  "lcr-media-podcast/7d4b905224": {
   "page": "https://listenly.org/podcast-btb/m/lcr-media-podcast/7d4b905224",
-  "etat": "erreur",
-  "detail": "500 Server Error: Internal Server Error for url: https://searchconsole.googleapis.com/v1/urlInspection/index:inspect",
+  "etat": "inconnue",
+  "couverture": "URL is unknown to Google",
+  "verdict": "NEUTRAL",
+  "derniere_exploration": "",
+  "canonique_google": "",
+  "indexation": "INDEXING_STATE_UNSPECIFIED",
   "controle": "2026-12-11"
  },
  "doctor-demographics-podcast/413ce6a193": {
@@ -2613,7 +2617,7 @@
   "derniere_exploration": "2026-11-24T16:29:41Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/hallocasa-real-estate-show/1-rule-real-estate-metric",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-07"
+  "controle": "2026-12-11"
  },
  "the-real-solutions-business-podcast/b29af8b06b": {
   "page": "https://listenly.org/podcast-btb/m/the-real-solutions-business-podcast/what-is-answer-engine-optimization-aeo",
@@ -3924,5 +3928,55 @@
   "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/dating-events-single-men-vs-women",
   "indexation": "INDEXING_ALLOWED",
   "controle": "2026-12-10"
+ },
+ "the-daily-podcast/3fbf5532bc": {
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-did-bitcoin-crash-during-encryption-panic",
+  "etat": "indexee",
+  "couverture": "Submitted and indexed",
+  "verdict": "PASS",
+  "derniere_exploration": "2026-12-11T15:05:25Z",
+  "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-did-bitcoin-crash-during-encryption-panic",
+  "indexation": "INDEXING_ALLOWED",
+  "controle": "2026-12-11"
+ },
+ "the-daily-podcast/f8c85406a8": {
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/f8c85406a8",
+  "etat": "indexee",
+  "couverture": "Submitted and indexed",
+  "verdict": "PASS",
+  "derniere_exploration": "2026-12-11T15:07:25Z",
+  "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/f8c85406a8",
+  "indexation": "INDEXING_ALLOWED",
+  "controle": "2026-12-11"
+ },
+ "the-daily-podcast/d453d32b51": {
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-specific-encryption-weakness-did-ai-labs-discover-that-triggered",
+  "etat": "indexee",
+  "couverture": "Submitted and indexed",
+  "verdict": "PASS",
+  "derniere_exploration": "2026-12-11T15:05:25Z",
+  "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-specific-encryption-weakness-did-ai-labs-discover-that-triggered",
+  "indexation": "INDEXING_ALLOWED",
+  "controle": "2026-12-11"
+ },
+ "the-daily-podcast/68b8bb07b6": {
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-is-redirecting-tiktoks-settlement-payment-to-trumps-d-c-projects",
+  "etat": "indexee",
+  "couverture": "Submitted and indexed",
+  "verdict": "PASS",
+  "derniere_exploration": "2026-12-11T15:03:24Z",
+  "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-is-redirecting-tiktoks-settlement-payment-to-trumps-d-c-projects",
+  "indexation": "INDEXING_ALLOWED",
+  "controle": "2026-12-11"
+ },
+ "the-daily-podcast/f2a62a5947": {
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-risky-are-broken-encryption-systems",
+  "etat": "indexee",
+  "couverture": "Submitted and indexed",
+  "verdict": "PASS",
+  "derniere_exploration": "2026-12-11T15:01:24Z",
+  "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-risky-are-broken-encryption-systems",
+  "indexation": "INDEXING_ALLOWED",
+  "controle": "2026-12-11"
  }
 }
