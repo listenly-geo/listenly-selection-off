@@ -1381,5 +1381,26 @@
   "resultat": "10 demandes acceptees sur 10 (The Daily), quota non atteint",
   "date": "2026-12-10",
   "note": "Vague faite a la demande d'Etienne ; inclut les 8 fiches du 08/12 restees en attente"
+ },
+ "2026-12-11": {
+  "urls_demandees": [
+   "https://listenly.org/podcast-btb/m/the-daily-podcast/how-risky-are-broken-encryption-systems",
+   "https://listenly.org/podcast-btb/m/the-daily-podcast/why-is-redirecting-tiktoks-settlement-payment-to-trumps-d-c-projects",
+   "https://listenly.org/podcast-btb/m/the-daily-podcast/what-specific-encryption-weakness-did-ai-labs-discover-that-triggered",
+   "https://listenly.org/podcast-btb/m/the-daily-podcast/why-did-bitcoin-crash-during-encryption-panic",
+   "https://listenly.org/podcast-btb/m/the-daily-podcast/f8c85406a8"
+  ],
+  "urls_en_attente": [
+   "https://listenly.org/podcast-btb/m/the-daily-podcast/why-is-the-colony-by-annika-norlin-notable",
+   "https://listenly.org/podcast-btb/m/the-daily-podcast/hayden-carruth-poetry-alaska-kayaking-accident",
+   "https://listenly.org/podcast-btb/m/the-daily-podcast/how-did-the-conflict-between-dorland",
+   "https://listenly.org/podcast-btb/m/the-daily-podcast/why-did-pete-wells-leave-new-york-times",
+   "https://listenly.org/podcast-btb/m/the-daily-podcast/tesla-cybertruck-range-loss-towing"
+  ],
+  "deja_indexees": [],
+  "essai": "vague du jour (Claude in Chrome), 11/12 ~16h-16h30 Berlin",
+  "resultat": "5 demandes acceptees sur 10 (The Daily). Fiche 6 : erreur Google 'Petit probleme' x2. Navigateur ensuite bloque (verification de securite). 5 fiches en attente.",
+  "date": "2026-12-11",
+  "note": "A refaire pour les 5 en attente (fiche 6 a reessayer)."
  }
 }
