@@ -237,7 +237,7 @@
   "derniere_exploration": "2026-11-04T00:53:54Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/acq2-by-acquired/5befe269b3",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-07"
+  "controle": "2026-12-11"
  },
  "ai-a16z/de75aa3c5b": {
   "page": "https://listenly.org/podcast-btb/m/ai-a16z/de75aa3c5b",
@@ -287,7 +287,7 @@
   "derniere_exploration": "2026-10-23T12:22:40Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/34addf4256",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-07"
+  "controle": "2026-12-11"
  },
  "the-single-source/0f600a27af": {
   "page": "https://listenly.org/podcast-btb/m/the-single-source/0f600a27af",
@@ -527,7 +527,7 @@
   "derniere_exploration": "2026-11-28T02:32:03Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/the-diary-of-a-ceo-with-steven-bartlett/7c7f11fe02",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-07"
+  "controle": "2026-12-11"
  },
  "guy-kawasaki-s-remarkable-people/6243c3f645": {
   "page": "https://listenly.org/podcast-btb/m/guy-kawasaki-s-remarkable-people/6243c3f645",
@@ -837,7 +837,7 @@
   "derniere_exploration": "2026-10-22T09:37:56Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/guy-kawasaki-s-remarkable-people/d75b2dbf48",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-07"
+  "controle": "2026-12-11"
  },
  "morning-brew-daily/6587148dcf": {
   "page": "https://listenly.org/podcast-btb/m/morning-brew-daily/6587148dcf",
@@ -877,7 +877,7 @@
   "derniere_exploration": "2026-10-16T19:09:34Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/founders/20937c140b",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-07"
+  "controle": "2026-12-11"
  },
  "commercially-speaking-podcast-commercial/70cb367c6d": {
   "page": "https://listenly.org/podcast-btb/m/commercially-speaking-podcast-commercial/70cb367c6d",
@@ -1617,7 +1617,7 @@
   "derniere_exploration": "2026-11-14T10:43:28Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/world-war-2-podcast/d81690aae3",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-07"
+  "controle": "2026-12-11"
  },
  "wait-wait-dont-tell-me/31cce4ce8b": {
   "page": "https://listenly.org/podcast-btb/m/wait-wait-dont-tell-me/31cce4ce8b",
@@ -1647,7 +1647,7 @@
   "derniere_exploration": "2026-11-13T11:16:59Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/acq2-by-acquired/8083488071",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-07"
+  "controle": "2026-12-11"
  },
  "the-tim-ferriss-show/3b284c628b": {
   "page": "https://listenly.org/podcast-btb/m/the-tim-ferriss-show/3b284c628b",
@@ -1817,7 +1817,7 @@
   "derniere_exploration": "2026-11-16T16:32:30Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/82fc328808",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-07"
+  "controle": "2026-12-11"
  },
  "beyond-luxury/c27f0614f9": {
   "page": "https://listenly.org/podcast-btb/m/beyond-luxury/c27f0614f9",
@@ -2131,12 +2131,8 @@
  },
  "lcr-media-podcast/7d4b905224": {
   "page": "https://listenly.org/podcast-btb/m/lcr-media-podcast/7d4b905224",
-  "etat": "inconnue",
-  "couverture": "URL is unknown to Google",
-  "verdict": "NEUTRAL",
-  "derniere_exploration": "",
-  "canonique_google": "",
-  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "etat": "erreur",
+  "detail": "500 Server Error: Internal Server Error for url: https://searchconsole.googleapis.com/v1/urlInspection/index:inspect",
   "controle": "2026-12-11"
  },
  "doctor-demographics-podcast/413ce6a193": {
@@ -2667,7 +2663,7 @@
   "derniere_exploration": "2026-11-24T16:27:39Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/creative-genius-podcast/metal-vs-plexiglass-for-fine-art-photos",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-07"
+  "controle": "2026-12-11"
  },
  "the-cro-spotlight-podcast/dcf51c1c0c": {
   "page": "https://listenly.org/podcast-btb/m/the-cro-spotlight-podcast/why-do-top-salespeople-fail-as-managers",
@@ -3067,7 +3063,7 @@
   "derniere_exploration": "2026-11-29T16:33:08Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/gabfocus-self-storage-podcast/826ef4c6bf",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-06"
+  "controle": "2026-12-11"
  },
  "what-the-frac-your-fractional-executives/0faec68c7b": {
   "page": "https://listenly.org/podcast-btb/m/what-the-frac-your-fractional-executives/how-should-leaders-navigate-ai-adoption",
@@ -3197,7 +3193,7 @@
   "derniere_exploration": "2026-12-02T09:23:15Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/the-treppwire-podcast-a-commercial-real/897e80e073",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-07"
+  "controle": "2026-12-11"
  },
  "builders-by-proxify/37173584f6": {
   "page": "https://listenly.org/podcast-btb/m/builders-by-proxify/37173584f6",
@@ -3477,7 +3473,7 @@
   "derniere_exploration": "2026-12-05T10:47:40Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-does-ibogaine-work-in-the-brain",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-07"
+  "controle": "2026-12-11"
  },
  "the-daily-podcast/5c06fa85de": {
   "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/when-did-nvidia-block-megaspeed-shipping",
@@ -3617,7 +3613,7 @@
   "derniere_exploration": "2026-12-06T13:58:56Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-techniques-do-looks-maxers-use",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-06"
+  "controle": "2026-12-11"
  },
  "the-daily-podcast/c71493734b": {
   "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-was-cybertrucks-original-vs-actual-price",
