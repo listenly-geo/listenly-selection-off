@@ -1,16 +1,16 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "cles": [
-  "the-daily-podcast/1dbbbe8c47",
-  "the-daily-podcast/2489f6916e",
-  "the-daily-podcast/30aadccf36",
-  "the-daily-podcast/558a0bd3a7",
-  "the-daily-podcast/7c2f228225",
-  "the-daily-podcast/e03ae79667",
-  "the-daily-podcast/f0406b6177",
-  "the-daily-podcast/f3c780bd79",
-  "the-daily-podcast/2b8f7f483f",
-  "the-daily-podcast/7c710728aa"
+  "the-daily-podcast/f2a62a5947",
+  "the-daily-podcast/d453d32b51",
+  "the-daily-podcast/68b8bb07b6",
+  "the-daily-podcast/3fbf5532bc",
+  "the-daily-podcast/a035fb709c",
+  "the-daily-podcast/f8c85406a8",
+  "the-daily-podcast/fc99daaf87",
+  "the-daily-podcast/371f729f8d",
+  "the-daily-podcast/6c205ba13d",
+  "the-daily-podcast/9087e7ae42"
  ],
  "rapport": [
   {
@@ -18,6 +18,26 @@
    "cle": "the-daily-podcast/5756f1c343",
    "question": "How does running to music change your listening experience compared to listening while stationary?",
    "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/f2a62a5947",
+   "question": "What is the scale of risk if encryption systems are broken, and how should the average person respond?",
+   "resultat": "ok",
+   "titre": "What happens if encryption is broken? | The Daily"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/d453d32b51",
+   "question": "What specific encryption weakness did AI labs discover that triggered the NSA and major tech companies' coordinated warning in December?",
+   "resultat": "ok",
+   "titre": "AI encryption weakness NSA warning December? | The Daily"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/68b8bb07b6",
+   "question": "Why is redirecting TikTok's settlement payment to Trump's D.C. projects constitutionally problematic?",
+   "resultat": "ok"
   },
   {
    "groupe": "connu",
@@ -69,6 +89,13 @@
   },
   {
    "groupe": "connu",
+   "cle": "the-daily-podcast/3fbf5532bc",
+   "question": "Why did Bitcoin and cryptocurrencies plunge in value during the encryption panic despite it being highly theoretical?",
+   "resultat": "ok",
+   "titre": "Why did crypto crash during encryption panic? | The Daily"
+  },
+  {
+   "groupe": "connu",
    "cle": "the-daily-podcast/e921d8819b",
    "question": "Why did Lady Gaga's Mayhem album initially receive negative reception before becoming critically reassessed?",
    "resultat": "transcription insuffisante"
@@ -93,63 +120,9 @@
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/1dbbbe8c47",
-   "question": "Why did Taylor Swift appear on the New Heights podcast and what did she announce?",
-   "resultat": "ok",
-   "titre": "Why did Taylor Swift appear on New Heights? | The Daily"
-  },
-  {
-   "groupe": "connu",
    "cle": "the-daily-podcast/22b283416f",
    "question": "Which Nightmare on Elm Street film is considered the meta horror predecessor to Scream?",
    "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/2489f6916e",
-   "question": "Why do editors at The New York Times Book Review recommend translated fiction and what makes translations valuable?",
-   "resultat": "ok",
-   "titre": "Why do editors recommend translated fiction? | The Daily"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/30aadccf36",
-   "question": "What body parts did Yawande Komalafe have amputated after her sickle cell crisis and coma?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/558a0bd3a7",
-   "question": "What theory does Louis Sachar apply to writing books for young readers?",
-   "resultat": "ok",
-   "titre": "What theory does Louis Sachar use in writing? | The Daily"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/7c2f228225",
-   "question": "How much did the Tesla Cybertruck's range decrease when towing a heavy trailer?",
-   "resultat": "ok",
-   "titre": "Tesla Cybertruck towing range decrease? | The Daily"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/e03ae79667",
-   "question": "What percentage of single men show up to in-person dating events compared to women?",
-   "resultat": "ok",
-   "titre": "What % of single men attend dating events? | The Daily"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/f0406b6177",
-   "question": "What are the main global economic losses projected from the 2023-2024 El Niño event?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/f3c780bd79",
-   "question": "Which classic books are most commonly taught in middle and high schools in 2025?",
-   "resultat": "ok",
-   "titre": "What classic books are taught in schools 2025? | The Daily"
   },
   {
    "groupe": "connu",
@@ -159,15 +132,71 @@
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/2b8f7f483f",
-   "question": "Who was Jules Bourglet and how did this origin story about the Old Leatherman spread?",
+   "cle": "the-daily-podcast/2cd9c7e344",
+   "question": "Where did the $300 million funding for Trump's Washington D.C. renovation projects come from?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/a035fb709c",
+   "question": "How did the crowd at the 2026 Milan Olympic opening ceremony differentiate between American athletes and American leadership when the U.S. delegation entered?",
    "resultat": "ok"
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/7c710728aa",
-   "question": "How much combined profit did Disney and Universal make from theme parks in 2024 compared to a decade earlier?",
+   "cle": "the-daily-podcast/d9b71191d8",
+   "question": "Why are 2026 World Cup ticket prices so extraordinarily high compared to previous tournaments?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/f8c85406a8",
+   "question": "How did Spain defeat France 2-0 in the World Cup semifinal despite France being the favorite",
+   "resultat": "ok",
+   "titre": "Spain vs France World Cup semifinal 2-0? | The Daily"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/fc99daaf87",
+   "question": "Why did Italian officials and citizens express concern about ICE agents accompanying the U.S. diplomatic delegation to the 2026 Winter Olympics?",
    "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/371f729f8d",
+   "question": "What happened to Janet Johnson and John Cooper on the 1973 Aconcagua expedition?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/41f80f2234",
+   "question": "What made Grand Theft Auto 3 a cultural turning point compared to earlier GTA games?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/496ddcd10a",
+   "question": "How does the National Park Service account TAFS-014-8037-X allow secret donations to federal projects?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/5d45f16e92",
+   "question": "What was Cape Verde's historic achievement at the 2026 World Cup against Argentina",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/6c205ba13d",
+   "question": "What happened when Sam Anderson walked the Old Leatherman's 365-mile loop in 2024?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/9087e7ae42",
+   "question": "What is The Colony by Annika Norlin about and why was it included in The New York Times Book Review's 100 Notable Books?",
+   "resultat": "ok",
+   "titre": "What is The Colony by Annika Norlin about? | The Daily"
   }
  ]
 }
