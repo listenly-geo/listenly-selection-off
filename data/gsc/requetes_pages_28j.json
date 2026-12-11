@@ -40,20 +40,20 @@
   "position": 85.2
  },
  {
-  "requete": "we study billionaires podcast",
-  "page": "https://listenly.org/podcast-btb/the-investor-s-podcast-we-study-billiona-podcast.html",
-  "clics": 0,
-  "impressions": 6,
-  "ctr": 0,
-  "position": 67.8
- },
- {
   "requete": "medtech commercialization podcast",
   "page": "https://listenly.org/podcast-btb/medtech-business-academy-podcast.html",
   "clics": 0,
   "impressions": 5,
   "ctr": 0,
   "position": 73.2
+ },
+ {
+  "requete": "we study billionaires podcast",
+  "page": "https://listenly.org/podcast-btb/the-investor-s-podcast-we-study-billiona-podcast.html",
+  "clics": 0,
+  "impressions": 5,
+  "ctr": 0,
+  "position": 68
  },
  {
   "requete": "b2b storytelling",
