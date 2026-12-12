@@ -1,7 +1,35 @@
 {
-  "note": "02/12/2026 (Etienne) : pour le moment The Daily seulement. Vider podcasts_seuls ([]) pour revenir a la selection normale.",
+  "note": "12/12/2026 (Etienne) : selection sur les 26 podcasts connus (niveau A), 100 fiches rallongees par jour, max 3 fiches indexees par podcast. Vider podcasts_seuls ([]) pour revenir a la selection normale. 02/12 : The Daily seulement.",
   "podcasts_seuls": [
-    "the-daily-podcast"
+    "up-first-from-npr",
+    "the-angel-next-door",
+    "the-tim-ferriss-show",
+    "young-and-profiting-with-hala-taha-entrepreneurship",
+    "the-ramsey-show",
+    "3-take-away",
+    "the-diary-of-a-ceo-with-steven-bartlett",
+    "freakonomics-radio",
+    "wait-wait-dont-tell-me",
+    "the-daily-podcast",
+    "pod-save-america",
+    "the-rest-is-history",
+    "b2b-vault-the-biz-to-biz-podcast",
+    "how-i-built-this-with-guy-raz",
+    "this-american-life",
+    "the-bob-lefsetz-podcast",
+    "world-war-2-podcast",
+    "the-mel-robbins-podcast",
+    "masters-of-scale",
+    "morning-brew-daily",
+    "the-toddle-about-show",
+    "guy-kawasaki-s-remarkable-people",
+    "acq2-by-acquired",
+    "money-guy-show",
+    "date-line-nbc",
+    "invest-like-the-best"
   ],
-  "max_par_podcast": 10
+  "max_par_podcast": 3,
+  "rallonges_par_jour": 100,
+  "reserve": 20,
+  "max_rallonge_par_podcast": 6
 }

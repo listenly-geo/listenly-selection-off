@@ -1,6 +1,11 @@
 name: Selection du jour - 10 fiches moment (sans Search Console)
 on:
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      enrichir_seulement:
+        description: 'true = rallonge les reponses et re-note les moments, SANS refaire la liste du jour (12/12/2026)'
+        required: false
+        default: 'false'
   schedule:
     # 26/11/2026 : GitHub rate parfois les crons (rien ne s'est lance le 26/11). On declenche 4 fois ; la garde ci-dessous
     # saute les passages suivants des que la liste du jour existe deja.
@@ -44,7 +49,7 @@ jobs:
         if: steps.garde.outputs.skip != 'true'
         run: python3 automation/scripts/moteur_autonome_moments.py
       - name: Liste du jour (sans verification Search Console)
-        if: steps.garde.outputs.skip != 'true'
+        if: steps.garde.outputs.skip != 'true' && github.event.inputs.enrichir_seulement != 'true'
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python3 automation/scripts/indexation_du_jour.py
