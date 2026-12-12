@@ -1,5 +1,5 @@
 {
-  "note": "12/12/2026 (Etienne) : selection sur les 26 podcasts connus (niveau A), 100 fiches rallongees par jour, max 3 fiches indexees par podcast. Vider podcasts_seuls ([]) pour revenir a la selection normale. 02/12 : The Daily seulement.",
+  "note": "12/12/2026 (Etienne) : selection sur les 26 podcasts connus (niveau A), 40 fiches rallongees par jour (palier de depart 30 creees/jour, 12/12/2026), max 3 fiches indexees par podcast. Vider podcasts_seuls ([]) pour revenir a la selection normale. 02/12 : The Daily seulement.",
   "podcasts_seuls": [
     "up-first-from-npr",
     "the-angel-next-door",
@@ -29,7 +29,7 @@
     "invest-like-the-best"
   ],
   "max_par_podcast": 3,
-  "rallonges_par_jour": 100,
-  "reserve": 20,
+  "rallonges_par_jour": 40,
+  "reserve": 15,
   "max_rallonge_par_podcast": 6
 }
