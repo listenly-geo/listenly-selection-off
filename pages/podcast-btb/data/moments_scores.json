@@ -1267,7 +1267,7 @@
 "credibilite": 15,
 "forme": 15,
 "maillage": 10,
-"richesse": 3,
+"richesse": 15,
 "sujet": 5
 },
 "gate": false,
@@ -1275,8 +1275,8 @@
 "nom": "3 Takeaways™",
 "podcast": "3-take-away",
 "question": "Why do people spend hundreds of hours mastering difficult video games but struggle to spend 20 minutes doing things that would improve their real lives?",
-"score": 48,
-"score_final": 38,
+"score": 60,
+"score_final": 48,
 "t": 182
 },
 "3-take-away/d3a31a399c": {
@@ -1307,7 +1307,7 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 10,
-"richesse": 6,
+"richesse": 15,
 "sujet": 5
 },
 "gate": false,
@@ -1315,8 +1315,8 @@
 "nom": "3 Takeaways™",
 "podcast": "3-take-away",
 "question": "Why are chores and mundane tasks fun in video games like The Sims but feel like burdens in real life?",
-"score": 56,
-"score_final": 45,
+"score": 65,
+"score_final": 52,
 "t": 425
 },
 "3-take-away/ebb311cf70": {
@@ -3387,16 +3387,16 @@
 "credibilite": 15,
 "forme": 15,
 "maillage": 10,
-"richesse": 11,
-"sujet": 15
+"richesse": 20,
+"sujet": 25
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "ACQ2 by Acquired",
 "podcast": "acq2-by-acquired",
 "question": "Why did Plaid terminate the Visa acquisition deal for $5.3 billion?",
-"score": 66,
-"score_final": 53,
+"score": 85,
+"score_final": 68,
 "t": 675
 },
 "acq2-by-acquired/24b5fd099e": {
@@ -3687,16 +3687,16 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 10,
-"richesse": 8,
-"sujet": 5
+"richesse": 20,
+"sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "ACQ2 by Acquired",
 "podcast": "acq2-by-acquired",
 "question": "What are the main rules of Banana Ball that differentiate it from traditional baseball?",
-"score": 58,
-"score_final": 46,
+"score": 80,
+"score_final": 64,
 "t": 36
 },
 "acq2-by-acquired/8083488071": {
@@ -3907,16 +3907,16 @@
 "credibilite": 15,
 "forme": 15,
 "maillage": 10,
-"richesse": 6,
-"sujet": 15
+"richesse": 20,
+"sujet": 25
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "ACQ2 by Acquired",
 "podcast": "acq2-by-acquired",
 "question": "How did Plaid's business perform during the pending Visa acquisition in 2020?",
-"score": 61,
-"score_final": 49,
+"score": 85,
+"score_final": 68,
 "t": 540
 },
 "acq2-by-acquired/e10aefaee8": {
@@ -3927,16 +3927,16 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 10,
-"richesse": 11,
+"richesse": 16,
 "sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "ACQ2 by Acquired",
 "podcast": "acq2-by-acquired",
 "question": "Why did the Savannah Bananas choose the name 'Bananas' after running a naming contest?",
-"score": 71,
-"score_final": 57,
+"score": 76,
+"score_final": 61,
 "t": 1002
 },
 "acq2-by-acquired/ec3fa9d7b0": {
@@ -3967,16 +3967,16 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 10,
-"richesse": 11,
-"sujet": 15
+"richesse": 20,
+"sujet": 25
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "ACQ2 by Acquired",
 "podcast": "acq2-by-acquired",
 "question": "What financial deal did the Savannah Bananas negotiate to operate at the historic Grayson Stadium?",
-"score": 71,
-"score_final": 57,
+"score": 90,
+"score_final": 72,
 "t": 582
 },
 "acq2-by-acquired/f61673fc50": {
@@ -4007,16 +4007,16 @@
 "credibilite": 15,
 "forme": 30,
 "maillage": 10,
-"richesse": 6,
-"sujet": 5
+"richesse": 20,
+"sujet": 25
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "ACQ2 by Acquired",
 "podcast": "acq2-by-acquired",
 "question": "What was Plaid's original business model before pivoting to the bank linking API?",
-"score": 66,
-"score_final": 53,
+"score": 100,
+"score_final": 80,
 "t": 1146
 },
 "acq2-by-acquired/f9555169bd": {
@@ -11087,16 +11087,16 @@
 "credibilite": 15,
 "forme": 15,
 "maillage": 10,
-"richesse": 11,
-"sujet": 5
+"richesse": 16,
+"sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "B2B Vault: The Biz To Biz Podcast",
 "podcast": "b2b-vault-the-biz-to-biz-podcast",
 "question": "How many experiences does Tingley offer and what is the price range?",
-"score": 56,
-"score_final": 45,
+"score": 71,
+"score_final": 57,
 "t": 569
 },
 "b2b-vault-the-biz-to-biz-podcast/4c914b6710": {
@@ -35927,7 +35927,7 @@
 "credibilite": 15,
 "forme": 0,
 "maillage": 10,
-"richesse": 8,
+"richesse": 20,
 "sujet": 5
 },
 "gate": false,
@@ -35935,8 +35935,8 @@
 "nom": "Dateline NBC",
 "podcast": "date-line-nbc",
 "question": "What was the verdict in the Maya Miliete murder case after trial in 2024?",
-"score": 38,
-"score_final": 30,
+"score": 50,
+"score_final": 40,
 "t": 229
 },
 "date-line-nbc/866c3b77fc": {
@@ -36067,7 +36067,7 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 10,
-"richesse": 6,
+"richesse": 15,
 "sujet": 5
 },
 "gate": false,
@@ -36075,8 +36075,8 @@
 "nom": "Dateline NBC",
 "podcast": "date-line-nbc",
 "question": "What did Luigi Mangione write in his personal letter to the federal judge in his sentencing memorandum?",
-"score": 56,
-"score_final": 45,
+"score": 65,
+"score_final": 52,
 "t": 607
 },
 "dave-lukas-the-misfit-entrepreneur-break/06acebdc72": {
@@ -51487,7 +51487,7 @@
 "credibilite": 15,
 "forme": 15,
 "maillage": 10,
-"richesse": 8,
+"richesse": 16,
 "sujet": 5
 },
 "gate": false,
@@ -51495,8 +51495,8 @@
 "nom": "Freakonomics Radio",
 "podcast": "freakonomics-radio",
 "question": "What is the average response rate for depression therapy when measured by 50% symptom reduction?",
-"score": 53,
-"score_final": 42,
+"score": 61,
+"score_final": 49,
 "t": 1279
 },
 "freakonomics-radio/392778e6b4": {
@@ -51547,16 +51547,16 @@
 "credibilite": 15,
 "forme": 15,
 "maillage": 10,
-"richesse": 8,
-"sujet": 5
+"richesse": 20,
+"sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "Freakonomics Radio",
 "podcast": "freakonomics-radio",
 "question": "How many randomized controlled trials on psychological treatments of mental disorders have been analyzed in research?",
-"score": 53,
-"score_final": 42,
+"score": 75,
+"score_final": 60,
 "t": 1146
 },
 "freakonomics-radio/678b468d57": {
@@ -51707,7 +51707,7 @@
 "credibilite": 15,
 "forme": 15,
 "maillage": 10,
-"richesse": 8,
+"richesse": 20,
 "sujet": 5
 },
 "gate": false,
@@ -51715,8 +51715,8 @@
 "nom": "Freakonomics Radio",
 "podcast": "freakonomics-radio",
 "question": "How have effect sizes of psychological therapies for mental disorders changed since the 1970s?",
-"score": 53,
-"score_final": 42,
+"score": 65,
+"score_final": 52,
 "t": 1355
 },
 "freakonomics-radio/be457e3004": {
@@ -56867,16 +56867,16 @@
 "credibilite": 15,
 "forme": 30,
 "maillage": 10,
-"richesse": 6,
+"richesse": 15,
 "sujet": 5
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "Guy Kawasaki's Remarkable People",
 "podcast": "guy-kawasaki-s-remarkable-people",
 "question": "What are Harlan Coben's three factors that define a writer: inspiration, perspiration, and desperation?",
-"score": 66,
-"score_final": 53,
+"score": 75,
+"score_final": 60,
 "t": 433
 },
 "guy-kawasaki-s-remarkable-people/0a39f2a7ed": {
@@ -56887,16 +56887,16 @@
 "credibilite": 15,
 "forme": 5,
 "maillage": 10,
-"richesse": 11,
-"sujet": 15
+"richesse": 20,
+"sujet": 5
 },
 "gate": false,
 "impressions": 0,
 "nom": "Guy Kawasaki's Remarkable People",
 "podcast": "guy-kawasaki-s-remarkable-people",
 "question": "Why did Detroit Police Department take 45 minutes to respond to the violent mob at Jocelyn Benson's house in December 2020?",
-"score": 56,
-"score_final": 45,
+"score": 55,
+"score_final": 44,
 "t": 120
 },
 "guy-kawasaki-s-remarkable-people/127c551d12": {
@@ -56947,16 +56947,16 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 10,
-"richesse": 6,
+"richesse": 20,
 "sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "Guy Kawasaki's Remarkable People",
 "podcast": "guy-kawasaki-s-remarkable-people",
 "question": "What does Jocelyn Benson define as a purposeful warrior?",
-"score": 66,
-"score_final": 53,
+"score": 80,
+"score_final": 64,
 "t": 732
 },
 "guy-kawasaki-s-remarkable-people/2557c54462": {
@@ -57087,7 +57087,7 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 10,
-"richesse": 8,
+"richesse": 16,
 "sujet": 5
 },
 "gate": false,
@@ -57095,8 +57095,8 @@
 "nom": "Guy Kawasaki's Remarkable People",
 "podcast": "guy-kawasaki-s-remarkable-people",
 "question": "What did Katie Fahey accomplish through the Voters, Not Politicians organization?",
-"score": 58,
-"score_final": 46,
+"score": 66,
+"score_final": 53,
 "t": 840
 },
 "guy-kawasaki-s-remarkable-people/6150c7b187": {
@@ -57247,16 +57247,16 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 10,
-"richesse": 6,
+"richesse": 15,
 "sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "Guy Kawasaki's Remarkable People",
 "podcast": "guy-kawasaki-s-remarkable-people",
 "question": "What does Vivienne Ming mean by 'robot-proof' in her book?",
-"score": 66,
-"score_final": 53,
+"score": 75,
+"score_final": 60,
 "t": 664
 },
 "guy-kawasaki-s-remarkable-people/94069356e1": {
@@ -57387,16 +57387,16 @@
 "credibilite": 15,
 "forme": 30,
 "maillage": 10,
-"richesse": 6,
+"richesse": 20,
 "sujet": 5
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "Guy Kawasaki's Remarkable People",
 "podcast": "guy-kawasaki-s-remarkable-people",
 "question": "What does Harlan Coben's new book 'Plot Twist' cover, and why is it titled that?",
-"score": 66,
-"score_final": 53,
+"score": 80,
+"score_final": 64,
 "t": 119
 },
 "guy-kawasaki-s-remarkable-people/d75b2dbf48": {
@@ -62247,16 +62247,16 @@
 "credibilite": 15,
 "forme": 5,
 "maillage": 10,
-"richesse": 3,
-"sujet": 15
+"richesse": 20,
+"sujet": 25
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "How I Built This with Guy Raz",
 "podcast": "how-i-built-this-with-guy-raz",
 "question": "What was the lifetime guarantee promise that became central to Darn Tough Socks?",
-"score": 48,
-"score_final": 38,
+"score": 75,
+"score_final": 60,
 "t": 43
 },
 "how-i-built-this-with-guy-raz/4c0330f93f": {
@@ -62587,16 +62587,16 @@
 "credibilite": 15,
 "forme": 5,
 "maillage": 10,
-"richesse": 11,
-"sujet": 15
+"richesse": 20,
+"sujet": 25
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "How I Built This with Guy Raz",
 "podcast": "how-i-built-this-with-guy-raz",
 "question": "What happened to Cabot Hosiery Mills' revenue after NAFTA and Chinese competition in the 1990s and 2000s?",
-"score": 56,
-"score_final": 45,
+"score": 75,
+"score_final": 60,
 "t": 955
 },
 "how-i-built-this-with-guy-raz/d332353a39": {
@@ -70067,16 +70067,16 @@
 "credibilite": 15,
 "forme": 15,
 "maillage": 10,
-"richesse": 11,
-"sujet": 15
+"richesse": 20,
+"sujet": 25
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "Invest Like The Best",
 "podcast": "invest-like-the-best",
 "question": "What is driving GPU rental price increases despite expectations they would decline in 2024-2025?",
-"score": 66,
-"score_final": 53,
+"score": 85,
+"score_final": 68,
 "t": 38
 },
 "invest-like-the-best/996130088c": {
@@ -70167,16 +70167,16 @@
 "credibilite": 15,
 "forme": 15,
 "maillage": 10,
-"richesse": 11,
-"sujet": 15
+"richesse": 20,
+"sujet": 25
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "Invest Like The Best",
 "podcast": "invest-like-the-best",
 "question": "What does the comparison between cloud adoption timelines and current AI adoption reveal about enterprise readiness in 2025?",
-"score": 66,
-"score_final": 53,
+"score": 85,
+"score_final": 68,
 "t": 430
 },
 "invest-like-the-best/df45ccf6ed": {
@@ -82947,7 +82947,7 @@
 "credibilite": 15,
 "forme": 5,
 "maillage": 10,
-"richesse": 11,
+"richesse": 15,
 "sujet": 15
 },
 "gate": false,
@@ -82955,8 +82955,8 @@
 "nom": "Masters of Scale",
 "podcast": "masters-of-scale",
 "question": "What was the greatest risk Tope Awatona faced when leaving EMC to start Calendly?",
-"score": 56,
-"score_final": 45,
+"score": 60,
+"score_final": 48,
 "t": 905
 },
 "masters-of-scale/cdfc5eb74b": {
@@ -110447,7 +110447,7 @@
 "credibilite": 15,
 "forme": 15,
 "maillage": 10,
-"richesse": 11,
+"richesse": 16,
 "sujet": 5
 },
 "gate": false,
@@ -110455,8 +110455,8 @@
 "nom": "The Angel Next Door",
 "podcast": "the-angel-next-door",
 "question": "What is Rule 506 under Regulation D and what filing requirements does it impose on private securities offerings?",
-"score": 56,
-"score_final": 45,
+"score": 61,
+"score_final": 49,
 "t": 1079
 },
 "the-angel-next-door/54ec6560d3": {
@@ -110807,16 +110807,16 @@
 "credibilite": 15,
 "forme": 15,
 "maillage": 10,
-"richesse": 11,
+"richesse": 16,
 "sujet": 25
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "The Angel Next Door",
 "podcast": "the-angel-next-door",
 "question": "What is a 409A valuation and why do startup founders need one before issuing stock options?",
-"score": 76,
-"score_final": 61,
+"score": 81,
+"score_final": 65,
 "t": 678
 },
 "the-angel-next-door/ccecaf4d22": {
@@ -113107,7 +113107,7 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 10,
-"richesse": 6,
+"richesse": 15,
 "sujet": 5
 },
 "gate": false,
@@ -113115,8 +113115,8 @@
 "nom": "The Bob Lefsetz Podcast",
 "podcast": "the-bob-lefsetz-podcast",
 "question": "How did Sylvia Massey come up with experimental recording techniques using vegetables and household items in circuits?",
-"score": 56,
-"score_final": 45,
+"score": 65,
+"score_final": 52,
 "t": 443
 },
 "the-bob-lefsetz-podcast/8933d078bb": {
@@ -113167,7 +113167,7 @@
 "credibilite": 15,
 "forme": 5,
 "maillage": 10,
-"richesse": 8,
+"richesse": 16,
 "sujet": 5
 },
 "gate": false,
@@ -113175,8 +113175,8 @@
 "nom": "The Bob Lefsetz Podcast",
 "podcast": "the-bob-lefsetz-podcast",
 "question": "What was the Bobby Gray Trio's significance in Val Garay's musical education?",
-"score": 43,
-"score_final": 34,
+"score": 51,
+"score_final": 41,
 "t": 895
 },
 "the-bob-lefsetz-podcast/9ade621574": {
@@ -113407,16 +113407,16 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 10,
-"richesse": 6,
+"richesse": 20,
 "sujet": 5
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "The Bob Lefsetz Podcast",
 "podcast": "the-bob-lefsetz-podcast",
 "question": "What is the main focus and content of Recording Unhinged by Sylvia Massey and Chris Johnson?",
-"score": 56,
-"score_final": 45,
+"score": 70,
+"score_final": 56,
 "t": 226
 },
 "the-bob-lefsetz-podcast/f170dd5327": {
@@ -117827,7 +117827,7 @@
 "credibilite": 15,
 "forme": 5,
 "maillage": 5,
-"richesse": 8,
+"richesse": 20,
 "sujet": 5
 },
 "gate": false,
@@ -117835,8 +117835,8 @@
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "What was the timeline of Jensen Huang's sexual relationship with Alice Wong, the CEO of Megaspeed?",
-"score": 38,
-"score_final": 30,
+"score": 50,
+"score_final": 40,
 "t": 392
 },
 "the-daily-podcast/371f729f8d": {
@@ -121687,16 +121687,16 @@
 "credibilite": 15,
 "forme": 5,
 "maillage": 10,
-"richesse": 11,
-"sujet": 5
+"richesse": 20,
+"sujet": 15
 },
 "gate": false,
 "impressions": 0,
 "nom": "The Diary Of A CEO with Steven Bartlett",
 "podcast": "the-diary-of-a-ceo-with-steven-bartlett",
 "question": "What role did Martin, Spotify's co-founder, play in keeping Daniel Ek motivated during the 18-month negotiation period with record labels?",
-"score": 46,
-"score_final": 37,
+"score": 65,
+"score_final": 52,
 "t": 483
 },
 "the-diary-of-a-ceo-with-steven-bartlett/9ed9bf7833": {
@@ -130067,7 +130067,7 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 10,
-"richesse": 6,
+"richesse": 15,
 "sujet": 5
 },
 "gate": false,
@@ -130075,8 +130075,8 @@
 "nom": "The Mel Robbins Podcast",
 "podcast": "the-mel-robbins-podcast",
 "question": "What are the four parts of the brain according to Dr. Jill Bolte-Taylor and why is understanding them important?",
-"score": 56,
-"score_final": 45,
+"score": 65,
+"score_final": 52,
 "t": 213
 },
 "the-mel-robbins-podcast/1314f5f41e": {
@@ -130087,16 +130087,16 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 10,
-"richesse": 3,
-"sujet": 5
+"richesse": 15,
+"sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "The Mel Robbins Podcast",
 "podcast": "the-mel-robbins-podcast",
 "question": "How long did Dr. Jill Bolte-Taylor take to recover from her stroke and what was she unable to do?",
-"score": 53,
-"score_final": 42,
+"score": 75,
+"score_final": 60,
 "t": 1254
 },
 "the-mel-robbins-podcast/14b11f049c": {
@@ -130107,16 +130107,16 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 10,
-"richesse": 6,
-"sujet": 5
+"richesse": 15,
+"sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "The Mel Robbins Podcast",
 "podcast": "the-mel-robbins-podcast",
 "question": "How did Dr. Jill Bolte-Taylor manage to call for help while experiencing her stroke without language or the ability to read?",
-"score": 56,
-"score_final": 45,
+"score": 75,
+"score_final": 60,
 "t": 673
 },
 "the-mel-robbins-podcast/26ac28c9d0": {
@@ -130547,16 +130547,16 @@
 "credibilite": 15,
 "forme": 5,
 "maillage": 10,
-"richesse": 11,
-"sujet": 5
+"richesse": 20,
+"sujet": 15
 },
 "gate": false,
 "impressions": 0,
 "nom": "The Mel Robbins Podcast",
 "podcast": "the-mel-robbins-podcast",
 "question": "What happened to Dr. Jill Bolte-Taylor on December 10, 1996, and how did she recognize she was having a stroke?",
-"score": 46,
-"score_final": 37,
+"score": 65,
+"score_final": 52,
 "t": 448
 },
 "the-mel-robbins-podcast/e86eb12ca4": {
@@ -138867,7 +138867,7 @@
 "credibilite": 15,
 "forme": 15,
 "maillage": 10,
-"richesse": 8,
+"richesse": 20,
 "sujet": 5
 },
 "gate": false,
@@ -138875,8 +138875,8 @@
 "nom": "The Toddle About Show",
 "podcast": "the-toddle-about-show",
 "question": "What was Bill Clapson's experience with NCT (National Childbirth Trust) classes as a first-time parent?",
-"score": 53,
-"score_final": 42,
+"score": 65,
+"score_final": 52,
 "t": 361
 },
 "the-toddle-about-show/03aef22abc": {
@@ -138947,16 +138947,16 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 10,
-"richesse": 6,
-"sujet": 5
+"richesse": 15,
+"sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "The Toddle About Show",
 "podcast": "the-toddle-about-show",
 "question": "What are the top three things partners should know to support pregnant women according to The Toddle About Show?",
-"score": 56,
-"score_final": 45,
+"score": 75,
+"score_final": 60,
 "t": 387
 },
 "the-toddle-about-show/281a1996b0": {
@@ -139167,7 +139167,7 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 10,
-"richesse": 3,
+"richesse": 15,
 "sujet": 5
 },
 "gate": false,
@@ -139175,8 +139175,8 @@
 "nom": "The Toddle About Show",
 "podcast": "the-toddle-about-show",
 "question": "What is The Toddle About website used for in building parenting support networks?",
-"score": 53,
-"score_final": 42,
+"score": 65,
+"score_final": 52,
 "t": 420
 },
 "the-toddle-about-show/7e69c2397d": {
@@ -139187,7 +139187,7 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 10,
-"richesse": 6,
+"richesse": 15,
 "sujet": 5
 },
 "gate": false,
@@ -139195,8 +139195,8 @@
 "nom": "The Toddle About Show",
 "podcast": "the-toddle-about-show",
 "question": "What should partners do to support their pregnant wife during labor and delivery according to The Toddle About Show?",
-"score": 56,
-"score_final": 45,
+"score": 65,
+"score_final": 52,
 "t": 555
 },
 "the-toddle-about-show/82b2582035": {
@@ -139267,7 +139267,7 @@
 "credibilite": 15,
 "forme": 15,
 "maillage": 10,
-"richesse": 3,
+"richesse": 15,
 "sujet": 5
 },
 "gate": false,
@@ -139275,8 +139275,8 @@
 "nom": "The Toddle About Show",
 "podcast": "the-toddle-about-show",
 "question": "How long does it typically take for school parent friendships to progress from knowing only a child's name to learning the parent's first name?",
-"score": 48,
-"score_final": 38,
+"score": 60,
+"score_final": 48,
 "t": 603
 },
 "the-toddle-about-show/8be16379e0": {
@@ -141727,16 +141727,16 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 10,
-"richesse": 11,
+"richesse": 20,
 "sujet": 5
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "This American Life",
 "podcast": "this-american-life",
 "question": "How did Abe Resnick propose to handle Hitler's yacht in Miami Harbor?",
-"score": 61,
-"score_final": 49,
+"score": 70,
+"score_final": 56,
 "t": 1557
 },
 "this-american-life/1d2513cf4e": {
@@ -141747,16 +141747,16 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 10,
-"richesse": 8,
-"sujet": 5
+"richesse": 16,
+"sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "This American Life",
 "podcast": "this-american-life",
 "question": "What financial cost did Horace Glass incur attempting to restore the Ostwind as a floating museum?",
-"score": 58,
-"score_final": 46,
+"score": 76,
+"score_final": 61,
 "t": 718
 },
 "this-american-life/3b2ecaba7d": {
@@ -141947,16 +141947,16 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 10,
-"richesse": 8,
+"richesse": 20,
 "sujet": 5
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "This American Life",
 "podcast": "this-american-life",
 "question": "What happened when Charles Sanderson attempted to display Hitler's yacht near Plymouth Rock in Massachusetts?",
-"score": 58,
-"score_final": 46,
+"score": 70,
+"score_final": 56,
 "t": 921
 },
 "this-american-life/d542b2645b": {
@@ -141987,7 +141987,7 @@
 "credibilite": 15,
 "forme": 15,
 "maillage": 10,
-"richesse": 8,
+"richesse": 20,
 "sujet": 5
 },
 "gate": false,
@@ -141995,8 +141995,8 @@
 "nom": "This American Life",
 "podcast": "this-american-life",
 "question": "What was the original cost and construction timeline of Hitler's yacht the Ostwind?",
-"score": 53,
-"score_final": 42,
+"score": 65,
+"score_final": 52,
 "t": 241
 },
 "this-american-life/efb18bad33": {
@@ -145327,7 +145327,7 @@
 "credibilite": 15,
 "forme": 5,
 "maillage": 10,
-"richesse": 8,
+"richesse": 20,
 "sujet": 5
 },
 "gate": false,
@@ -145335,8 +145335,8 @@
 "nom": "Up First from NPR",
 "podcast": "up-first-from-npr",
 "question": "What does Stephen A. Smith do on First Take and how many hours of live content does he produce weekly?",
-"score": 43,
-"score_final": 34,
+"score": 55,
+"score_final": 44,
 "t": 133
 },
 "up-first-from-npr/6683d83238": {
@@ -145447,7 +145447,7 @@
 "credibilite": 15,
 "forme": 5,
 "maillage": 10,
-"richesse": 8,
+"richesse": 16,
 "sujet": 5
 },
 "gate": false,
@@ -145455,8 +145455,8 @@
 "nom": "Up First from NPR",
 "podcast": "up-first-from-npr",
 "question": "How much money has Stephen A. Smith's HBCU Week initiative generated for scholarships?",
-"score": 43,
-"score_final": 34,
+"score": 51,
+"score_final": 41,
 "t": 1068
 },
 "us-homebuilding-the-masters-series/28fc42a14c": {
@@ -146587,7 +146587,7 @@
 "credibilite": 15,
 "forme": 0,
 "maillage": 10,
-"richesse": 8,
+"richesse": 20,
 "sujet": 5
 },
 "gate": false,
@@ -146595,8 +146595,8 @@
 "nom": "Wait Wait... Don't Tell Me!",
 "podcast": "wait-wait-dont-tell-me",
 "question": "At what age did Billie Jean King decide she wanted to change the world?",
-"score": 38,
-"score_final": 30,
+"score": 50,
+"score_final": 40,
 "t": 1236
 },
 "wait-wait-dont-tell-me/59e6c926f6": {
@@ -146607,7 +146607,7 @@
 "credibilite": 15,
 "forme": 0,
 "maillage": 10,
-"richesse": 8,
+"richesse": 16,
 "sujet": 5
 },
 "gate": false,
@@ -146615,8 +146615,8 @@
 "nom": "Wait Wait... Don't Tell Me!",
 "podcast": "wait-wait-dont-tell-me",
 "question": "How many people watched the 1973 Battle of the Sexes tennis match between Billie Jean King and Bobby Riggs?",
-"score": 38,
-"score_final": 30,
+"score": 46,
+"score_final": 37,
 "t": 1414
 },
 "wait-wait-dont-tell-me/6cf420c957": {
@@ -146747,7 +146747,7 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 5,
-"richesse": 3,
+"richesse": 15,
 "sujet": 5
 },
 "gate": false,
@@ -146755,8 +146755,8 @@
 "nom": "Wait Wait... Don't Tell Me!",
 "podcast": "wait-wait-dont-tell-me",
 "question": "What is the premise of Leslie Jones' HGTV show Roast My Rental?",
-"score": 48,
-"score_final": 38,
+"score": 60,
+"score_final": 48,
 "t": 290
 },
 "wait-wait-dont-tell-me/a1edf22d2a": {
