@@ -96,14 +96,6 @@
   "position": 86.7
  },
  {
-  "requete": "commercial real estate investor",
-  "page": "https://listenly.org/podcast-btb/the-commercial-real-estate-investor-podc-podcast.html",
-  "clics": 0,
-  "impressions": 3,
-  "ctr": 0,
-  "position": 67.3
- },
- {
   "requete": "evaluate the music discovery platforms company spotify on steven bartlett",
   "page": "https://listenly.org/podcast-btb/m/the-diary-of-a-ceo-with-steven-bartlett/9ed9bf7833",
   "clics": 0,
@@ -142,6 +134,14 @@
   "impressions": 2,
   "ctr": 0,
   "position": 86.5
+ },
+ {
+  "requete": "commercial real estate investor",
+  "page": "https://listenly.org/podcast-btb/the-commercial-real-estate-investor-podc-podcast.html",
+  "clics": 0,
+  "impressions": 2,
+  "ctr": 0,
+  "position": 68
  },
  {
   "requete": "executive connect",
@@ -368,14 +368,6 @@
   "position": 81
  },
  {
-  "requete": "mina stein dsr network",
-  "page": "https://listenly.org/podcast-btb/the-dsr-network-podcast.html",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 55
- },
- {
   "requete": "mn hosa",
   "page": "https://listenly.org/podcast-btb/hospital-matters-from-the-minnesota-hosp-podcast.html",
   "clics": 0,
@@ -486,14 +478,6 @@
   "impressions": 1,
   "ctr": 0,
   "position": 72
- },
- {
-  "requete": "rtm engineering bowen",
-  "page": "https://listenly.org/podcast-btb/beyond-engineering-podcast.html",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 53
  },
  {
   "requete": "site:www.beyondbarriers.org.uk",
