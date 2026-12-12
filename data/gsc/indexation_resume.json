@@ -3,9 +3,9 @@
  "pages_proposees": 88,
  "inspectees_ce_jour": 66,
  "par_etat": {
-  "indexee": 350,
-  "explorée_non_indexee": 22,
-  "inconnue": 40,
+  "indexee": 359,
+  "explorée_non_indexee": 15,
+  "inconnue": 38,
   "noindex": 1
  }
 }

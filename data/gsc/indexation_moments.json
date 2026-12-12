@@ -167,7 +167,7 @@
   "derniere_exploration": "2026-10-15T19:04:49Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/building-pa-podcast/bf9714b1db",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-08"
+  "controle": "2026-12-12"
  },
  "bulkloads-podcast/7d1cf46492": {
   "page": "https://listenly.org/podcast-btb/m/bulkloads-podcast/7d1cf46492",
@@ -537,7 +537,7 @@
   "derniere_exploration": "2026-10-21T07:14:35Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/guy-kawasaki-s-remarkable-people/6243c3f645",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-08"
+  "controle": "2026-12-12"
  },
  "guy-kawasaki-s-remarkable-people/7df64452fa": {
   "page": "https://listenly.org/podcast-btb/m/guy-kawasaki-s-remarkable-people/7df64452fa",
@@ -2597,7 +2597,7 @@
   "derniere_exploration": "2026-11-24T16:29:40Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/nerding-out-with-viktor/black-hat-white-hat-grey-hat-hackers",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-08"
+  "controle": "2026-12-12"
  },
  "the-cro-spotlight-podcast/3bb9b8597a": {
   "page": "https://listenly.org/podcast-btb/m/the-cro-spotlight-podcast/why-did-yahoo-fail-customer-acquisition",
@@ -4031,32 +4031,32 @@
  },
  "the-daily-podcast/c74e089df6": {
   "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/c74e089df6",
-  "etat": "explorée_non_indexee",
-  "couverture": "Crawled - currently not indexed",
-  "verdict": "NEUTRAL",
+  "etat": "indexee",
+  "couverture": "Submitted and indexed",
+  "verdict": "PASS",
   "derniere_exploration": "2026-12-12T19:11:18Z",
-  "canonique_google": "",
-  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/c74e089df6",
+  "indexation": "INDEXING_ALLOWED",
   "controle": "2026-12-12"
  },
  "the-daily-podcast/2489f6916e": {
   "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-do-editors-at-the-new-york-times-book-review-recommend-translated",
-  "etat": "explorée_non_indexee",
-  "couverture": "Crawled - currently not indexed",
-  "verdict": "NEUTRAL",
+  "etat": "indexee",
+  "couverture": "Submitted and indexed",
+  "verdict": "PASS",
   "derniere_exploration": "2026-12-12T19:15:18Z",
-  "canonique_google": "",
-  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-do-editors-at-the-new-york-times-book-review-recommend-translated",
+  "indexation": "INDEXING_ALLOWED",
   "controle": "2026-12-12"
  },
  "the-daily-podcast/5ae04e4ba1": {
   "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-is-ethan-hawkes-performance-as-lorenz-hart-in-blue-moon",
-  "etat": "inconnue",
-  "couverture": "URL is unknown to Google",
-  "verdict": "NEUTRAL",
-  "derniere_exploration": "",
-  "canonique_google": "",
-  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "etat": "indexee",
+  "couverture": "Submitted and indexed",
+  "verdict": "PASS",
+  "derniere_exploration": "2026-12-12T19:19:19Z",
+  "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-is-ethan-hawkes-performance-as-lorenz-hart-in-blue-moon",
+  "indexation": "INDEXING_ALLOWED",
   "controle": "2026-12-12"
  },
  "the-daily-podcast/2e4d27569a": {
@@ -4071,62 +4071,62 @@
  },
  "the-daily-podcast/975050c6ef": {
   "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-did-epic-universe-cost-7-billion",
-  "etat": "explorée_non_indexee",
-  "couverture": "Crawled - currently not indexed",
-  "verdict": "NEUTRAL",
+  "etat": "indexee",
+  "couverture": "Submitted and indexed",
+  "verdict": "PASS",
   "derniere_exploration": "2026-12-12T19:09:17Z",
-  "canonique_google": "",
-  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-did-epic-universe-cost-7-billion",
+  "indexation": "INDEXING_ALLOWED",
   "controle": "2026-12-12"
  },
  "the-daily-podcast/f0406b6177": {
   "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/el-nino-2023-2024-economic-losses",
-  "etat": "explorée_non_indexee",
-  "couverture": "Crawled - currently not indexed",
-  "verdict": "NEUTRAL",
+  "etat": "indexee",
+  "couverture": "Submitted and indexed",
+  "verdict": "PASS",
   "derniere_exploration": "2026-12-12T19:13:18Z",
-  "canonique_google": "",
-  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/el-nino-2023-2024-economic-losses",
+  "indexation": "INDEXING_ALLOWED",
   "controle": "2026-12-12"
  },
  "the-daily-podcast/1bbd019d69": {
   "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-much-neanderthal-dna-do-humans-have",
-  "etat": "inconnue",
-  "couverture": "URL is unknown to Google",
-  "verdict": "NEUTRAL",
-  "derniere_exploration": "",
-  "canonique_google": "",
-  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "etat": "indexee",
+  "couverture": "Submitted and indexed",
+  "verdict": "PASS",
+  "derniere_exploration": "2026-12-12T19:19:19Z",
+  "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-much-neanderthal-dna-do-humans-have",
+  "indexation": "INDEXING_ALLOWED",
   "controle": "2026-12-12"
  },
  "the-daily-podcast/20b79cb0fa": {
   "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-much-rain-did-los-angeles-get-from-el-nino",
-  "etat": "explorée_non_indexee",
-  "couverture": "Crawled - currently not indexed",
-  "verdict": "NEUTRAL",
+  "etat": "indexee",
+  "couverture": "Submitted and indexed",
+  "verdict": "PASS",
   "derniere_exploration": "2026-12-12T19:11:18Z",
-  "canonique_google": "",
-  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-much-rain-did-los-angeles-get-from-el-nino",
+  "indexation": "INDEXING_ALLOWED",
   "controle": "2026-12-12"
  },
  "the-daily-podcast/1dbbbe8c47": {
   "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-did-taylor-swift-announce-on-new-heights",
-  "etat": "explorée_non_indexee",
-  "couverture": "Crawled - currently not indexed",
-  "verdict": "NEUTRAL",
+  "etat": "indexee",
+  "couverture": "Submitted and indexed",
+  "verdict": "PASS",
   "derniere_exploration": "2026-12-12T19:15:18Z",
-  "canonique_google": "",
-  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-did-taylor-swift-announce-on-new-heights",
+  "indexation": "INDEXING_ALLOWED",
   "controle": "2026-12-12"
  },
  "the-daily-podcast/0ab459295d": {
   "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-is-dhs-v-dvd-supreme-court-case",
-  "etat": "explorée_non_indexee",
-  "couverture": "Crawled - currently not indexed",
-  "verdict": "NEUTRAL",
+  "etat": "indexee",
+  "couverture": "Submitted and indexed",
+  "verdict": "PASS",
   "derniere_exploration": "2026-12-12T19:05:17Z",
-  "canonique_google": "",
-  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-is-dhs-v-dvd-supreme-court-case",
+  "indexation": "INDEXING_ALLOWED",
   "controle": "2026-12-12"
  }
 }
