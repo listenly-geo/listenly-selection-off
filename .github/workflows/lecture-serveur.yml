@@ -1,0 +1,20 @@
+name: Lecture serveur Listenly (lecture seule)
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'automation/lecture-serveur-now.txt'
+permissions:
+  contents: read
+jobs:
+  lecture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Lecture du code publicitaire sur l'hebergement (aucune ecriture)
+        env:
+          CPANEL_USER: ${{ secrets.CPANEL_USER }}
+          CPANEL_TOKEN: ${{ secrets.CPANEL_TOKEN }}
+          CPANEL_HOST: ${{ secrets.CPANEL_HOST }}
+        run: python3 automation/scripts/lecture_serveur.py
