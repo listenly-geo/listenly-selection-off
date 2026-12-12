@@ -21,18 +21,18 @@
   "position": 43.0
  },
  {
+  "requete": "commercial real estate podcast",
+  "clics": 0,
+  "impressions": 40,
+  "ctr": 0,
+  "position": 75.8
+ },
+ {
   "requete": "angela duckworth husband",
   "clics": 0,
   "impressions": 39,
   "ctr": 0,
   "position": 9.9
- },
- {
-  "requete": "commercial real estate podcast",
-  "clics": 0,
-  "impressions": 39,
-  "ctr": 0,
-  "position": 75.9
  },
  {
   "requete": "commercial real estate investor",
@@ -51,9 +51,9 @@
  {
   "requete": "utilities of the future",
   "clics": 0,
-  "impressions": 29,
+  "impressions": 30,
   "ctr": 0,
-  "position": 80.7
+  "position": 81.3
  },
  {
   "requete": "healthcare ai podcast",
@@ -1807,6 +1807,13 @@
  },
  {
   "requete": "how to be a game warden",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 99
+ },
+ {
+  "requete": "how to be a game warden in texas",
   "clics": 0,
   "impressions": 1,
   "ctr": 0,

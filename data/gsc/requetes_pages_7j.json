@@ -3,9 +3,9 @@
   "requete": "utilities of the future",
   "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html",
   "clics": 0,
-  "impressions": 15,
+  "impressions": 16,
   "ctr": 0,
-  "position": 83.5
+  "position": 84.4
  },
  {
   "requete": "commercial real estate podcast",
@@ -30,6 +30,14 @@
   "impressions": 4,
   "ctr": 0,
   "position": 87.8
+ },
+ {
+  "requete": "commercial real estate podcast",
+  "page": "https://listenly.org/podcast-btb/commercial-real-estate-investment-confer-podcast.html",
+  "clics": 0,
+  "impressions": 2,
+  "ctr": 0,
+  "position": 70.5
  },
  {
   "requete": "journalisme financier qui examine les frais de la gestion de patrimoine",
@@ -96,14 +104,6 @@
   "position": 32
  },
  {
-  "requete": "commercial real estate podcast",
-  "page": "https://listenly.org/podcast-btb/commercial-real-estate-investment-confer-podcast.html",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 70
- },
- {
   "requete": "dsr network",
   "page": "https://listenly.org/podcast-btb/the-dsr-network-podcast.html",
   "clics": 0,
@@ -134,6 +134,14 @@
   "impressions": 1,
   "ctr": 0,
   "position": 25
+ },
+ {
+  "requete": "how to be a game warden in texas",
+  "page": "https://listenly.org/podcast-btb/m/southeast-texas-works/how-to-become-a-texas-game-warden",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 99
  },
  {
   "requete": "l'art de la gestion patrimoniale",

@@ -3,9 +3,17 @@
   "requete": "utilities of the future",
   "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html",
   "clics": 0,
-  "impressions": 29,
+  "impressions": 30,
   "ctr": 0,
-  "position": 80.7
+  "position": 81.3
+ },
+ {
+  "requete": "commercial real estate podcast",
+  "page": "https://listenly.org/podcast-btb/commercial-real-estate-investment-confer-podcast.html",
+  "clics": 0,
+  "impressions": 14,
+  "ctr": 0,
+  "position": 79.8
  },
  {
   "requete": "commercial real estate podcast",
@@ -14,14 +22,6 @@
   "impressions": 14,
   "ctr": 0,
   "position": 83.5
- },
- {
-  "requete": "commercial real estate podcast",
-  "page": "https://listenly.org/podcast-btb/commercial-real-estate-investment-confer-podcast.html",
-  "clics": 0,
-  "impressions": 13,
-  "ctr": 0,
-  "position": 80.5
  },
  {
   "requete": "office of the cfo",
@@ -313,6 +313,14 @@
  },
  {
   "requete": "how to be a game warden",
+  "page": "https://listenly.org/podcast-btb/m/southeast-texas-works/how-to-become-a-texas-game-warden",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 99
+ },
+ {
+  "requete": "how to be a game warden in texas",
   "page": "https://listenly.org/podcast-btb/m/southeast-texas-works/how-to-become-a-texas-game-warden",
   "clics": 0,
   "impressions": 1,
