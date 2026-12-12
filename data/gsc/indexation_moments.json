@@ -657,7 +657,7 @@
   "derniere_exploration": "2026-10-22T09:39:52Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/the-diary-of-a-ceo-with-steven-bartlett/d6bbf30692",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-08"
+  "controle": "2026-12-12"
  },
  "b2b-vault-the-biz-to-biz-podcast/9e927e8ebe": {
   "page": "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/9e927e8ebe",
@@ -1547,7 +1547,7 @@
   "derniere_exploration": "2026-11-12T14:04:11Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/pod-save-america/74bd7cf51b",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-08"
+  "controle": "2026-12-12"
  },
  "the-bob-lefsetz-podcast/6892ad417f": {
   "page": "https://listenly.org/podcast-btb/m/the-bob-lefsetz-podcast/6892ad417f",
@@ -3187,7 +3187,7 @@
   "derniere_exploration": "2026-12-02T09:29:04Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/sorry-we-re-closed-with-pat-light/9a0b5335b5",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-08"
+  "controle": "2026-12-12"
  },
  "the-treppwire-podcast-a-commercial-real/897e80e073": {
   "page": "https://listenly.org/podcast-btb/m/the-treppwire-podcast-a-commercial-real/897e80e073",
@@ -4028,5 +4028,105 @@
   "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/tesla-cybertruck-range-loss-towing",
   "indexation": "INDEXING_ALLOWED",
   "controle": "2026-12-11"
+ },
+ "the-daily-podcast/c74e089df6": {
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/c74e089df6",
+  "etat": "explorée_non_indexee",
+  "couverture": "Crawled - currently not indexed",
+  "verdict": "NEUTRAL",
+  "derniere_exploration": "2026-12-12T19:11:18Z",
+  "canonique_google": "",
+  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "controle": "2026-12-12"
+ },
+ "the-daily-podcast/2489f6916e": {
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-do-editors-at-the-new-york-times-book-review-recommend-translated",
+  "etat": "explorée_non_indexee",
+  "couverture": "Crawled - currently not indexed",
+  "verdict": "NEUTRAL",
+  "derniere_exploration": "2026-12-12T19:15:18Z",
+  "canonique_google": "",
+  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "controle": "2026-12-12"
+ },
+ "the-daily-podcast/5ae04e4ba1": {
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-is-ethan-hawkes-performance-as-lorenz-hart-in-blue-moon",
+  "etat": "inconnue",
+  "couverture": "URL is unknown to Google",
+  "verdict": "NEUTRAL",
+  "derniere_exploration": "",
+  "canonique_google": "",
+  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "controle": "2026-12-12"
+ },
+ "the-daily-podcast/2e4d27569a": {
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/the-daily-mothers-day-special-episode",
+  "etat": "inconnue",
+  "couverture": "URL is unknown to Google",
+  "verdict": "NEUTRAL",
+  "derniere_exploration": "",
+  "canonique_google": "",
+  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "controle": "2026-12-12"
+ },
+ "the-daily-podcast/975050c6ef": {
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-did-epic-universe-cost-7-billion",
+  "etat": "explorée_non_indexee",
+  "couverture": "Crawled - currently not indexed",
+  "verdict": "NEUTRAL",
+  "derniere_exploration": "2026-12-12T19:09:17Z",
+  "canonique_google": "",
+  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "controle": "2026-12-12"
+ },
+ "the-daily-podcast/f0406b6177": {
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/el-nino-2023-2024-economic-losses",
+  "etat": "explorée_non_indexee",
+  "couverture": "Crawled - currently not indexed",
+  "verdict": "NEUTRAL",
+  "derniere_exploration": "2026-12-12T19:13:18Z",
+  "canonique_google": "",
+  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "controle": "2026-12-12"
+ },
+ "the-daily-podcast/1bbd019d69": {
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-much-neanderthal-dna-do-humans-have",
+  "etat": "inconnue",
+  "couverture": "URL is unknown to Google",
+  "verdict": "NEUTRAL",
+  "derniere_exploration": "",
+  "canonique_google": "",
+  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "controle": "2026-12-12"
+ },
+ "the-daily-podcast/20b79cb0fa": {
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-much-rain-did-los-angeles-get-from-el-nino",
+  "etat": "explorée_non_indexee",
+  "couverture": "Crawled - currently not indexed",
+  "verdict": "NEUTRAL",
+  "derniere_exploration": "2026-12-12T19:11:18Z",
+  "canonique_google": "",
+  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "controle": "2026-12-12"
+ },
+ "the-daily-podcast/1dbbbe8c47": {
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-did-taylor-swift-announce-on-new-heights",
+  "etat": "explorée_non_indexee",
+  "couverture": "Crawled - currently not indexed",
+  "verdict": "NEUTRAL",
+  "derniere_exploration": "2026-12-12T19:15:18Z",
+  "canonique_google": "",
+  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "controle": "2026-12-12"
+ },
+ "the-daily-podcast/0ab459295d": {
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-is-dhs-v-dvd-supreme-court-case",
+  "etat": "explorée_non_indexee",
+  "couverture": "Crawled - currently not indexed",
+  "verdict": "NEUTRAL",
+  "derniere_exploration": "2026-12-12T19:05:17Z",
+  "canonique_google": "",
+  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "controle": "2026-12-12"
  }
 }
