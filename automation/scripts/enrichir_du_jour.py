@@ -194,6 +194,9 @@ def main():
                         done.append(k); par_podcast[slug] = par_podcast.get(slug, 0) + 1; ok += 1
                         rapport.append({"groupe": groupe, "cle": k, "question": e["q"], "resultat": "ok", "titre": tit[k]})
                 continue
+            # 12/12/2026 : sans transcription dans ce depot, on saute la fiche tout de suite (elle ne consomme ni place ni appel IA)
+            if not transcript(slug, e.get("e")):
+                continue
             # 19/11/2026 : filtre « sens dans la recherche » AVANT de payer la reecriture
             try:
                 import sens_recherche as sr
