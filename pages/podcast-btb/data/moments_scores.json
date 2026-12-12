@@ -747,16 +747,16 @@
 "credibilite": 15,
 "forme": 15,
 "maillage": 10,
-"richesse": 6,
+"richesse": 15,
 "sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "3 Takeaways™",
 "podcast": "3-take-away",
 "question": "Why does failing 100 times in a video game feel rewarding while failing once at school or work feels catastrophic?",
-"score": 61,
-"score_final": 49,
+"score": 70,
+"score_final": 56,
 "t": 499
 },
 "3-take-away/048eb1b15b": {
@@ -807,16 +807,16 @@
 "credibilite": 15,
 "forme": 30,
 "maillage": 10,
-"richesse": 11,
+"richesse": 20,
 "sujet": 5
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "3 Takeaways™",
 "podcast": "3-take-away",
 "question": "What is the biggest mistake parents, teachers, and managers make when trying to motivate people?",
-"score": 71,
-"score_final": 57,
+"score": 80,
+"score_final": 64,
 "t": 576
 },
 "3-take-away/0fd7c7a50a": {
@@ -3487,16 +3487,16 @@
 "credibilite": 15,
 "forme": 30,
 "maillage": 10,
-"richesse": 3,
-"sujet": 15
+"richesse": 15,
+"sujet": 25
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "ACQ2 by Acquired",
 "podcast": "acq2-by-acquired",
 "question": "What is the SPIN sales methodology that Xerox taught its sales trainees and how did it influence enterprise sales approaches?",
-"score": 73,
-"score_final": 58,
+"score": 95,
+"score_final": 76,
 "t": 482
 },
 "acq2-by-acquired/42daf3010a": {
@@ -3567,16 +3567,16 @@
 "credibilite": 15,
 "forme": 30,
 "maillage": 10,
-"richesse": 6,
-"sujet": 15
+"richesse": 20,
+"sujet": 25
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "ACQ2 by Acquired",
 "podcast": "acq2-by-acquired",
 "question": "How did Scott Cook's advice influence Zach Perret's decision on the Visa acquisition?",
-"score": 76,
-"score_final": 61,
+"score": 100,
+"score_final": 80,
 "t": 948
 },
 "acq2-by-acquired/4c17688d02": {
@@ -3587,16 +3587,16 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 10,
-"richesse": 11,
+"richesse": 20,
 "sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "ACQ2 by Acquired",
 "podcast": "acq2-by-acquired",
 "question": "What happened when the Savannah Bananas launched and why did Jesse Cole sell his house within three months?",
-"score": 71,
-"score_final": 57,
+"score": 80,
+"score_final": 64,
 "t": 762
 },
 "acq2-by-acquired/51b1c950e9": {
@@ -3607,16 +3607,16 @@
 "credibilite": 15,
 "forme": 30,
 "maillage": 10,
-"richesse": 11,
+"richesse": 20,
 "sujet": 25
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "ACQ2 by Acquired",
 "podcast": "acq2-by-acquired",
 "question": "What is the Savannah Bananas' current business scale and ticket pricing model?",
-"score": 91,
-"score_final": 73,
+"score": 100,
+"score_final": 80,
 "t": 60
 },
 "acq2-by-acquired/5831e8daee": {
@@ -3747,16 +3747,16 @@
 "credibilite": 15,
 "forme": 30,
 "maillage": 10,
-"richesse": 11,
-"sujet": 15
+"richesse": 20,
+"sujet": 25
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "ACQ2 by Acquired",
 "podcast": "acq2-by-acquired",
 "question": "What was Plaid's valuation trajectory after walking away from the Visa deal?",
-"score": 81,
-"score_final": 65,
+"score": 100,
+"score_final": 80,
 "t": 810
 },
 "acq2-by-acquired/892521d257": {
@@ -3787,16 +3787,16 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 10,
-"richesse": 8,
-"sujet": 15
+"richesse": 20,
+"sujet": 25
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "ACQ2 by Acquired",
 "podcast": "acq2-by-acquired",
 "question": "How did Bill McDermott grow ServiceNow's revenue and what was his starting point as CEO?",
-"score": 68,
-"score_final": 54,
+"score": 90,
+"score_final": 72,
 "t": 7
 },
 "acq2-by-acquired/8e466e532e": {
@@ -11007,16 +11007,16 @@
 "credibilite": 15,
 "forme": 30,
 "maillage": 10,
-"richesse": 6,
-"sujet": 5
+"richesse": 20,
+"sujet": 25
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "B2B Vault: The Biz To Biz Podcast",
 "podcast": "b2b-vault-the-biz-to-biz-podcast",
 "question": "What is Tingley and how does experiential gifting differ from traditional corporate gifts?",
-"score": 66,
-"score_final": 53,
+"score": 100,
+"score_final": 80,
 "t": 162
 },
 "b2b-vault-the-biz-to-biz-podcast/34c3acb6b4": {
@@ -11327,16 +11327,16 @@
 "credibilite": 15,
 "forme": 30,
 "maillage": 10,
-"richesse": 6,
+"richesse": 15,
 "sujet": 5
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "B2B Vault: The Biz To Biz Podcast",
 "podcast": "b2b-vault-the-biz-to-biz-podcast",
 "question": "What are the top-rated experiences redeemed through Tingley's platform?",
-"score": 66,
-"score_final": 53,
+"score": 75,
+"score_final": 60,
 "t": 1291
 },
 "b2b-vault-the-biz-to-biz-podcast/b5552bb34f": {
@@ -11527,16 +11527,16 @@
 "credibilite": 15,
 "forme": 15,
 "maillage": 10,
-"richesse": 11,
+"richesse": 20,
 "sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "B2B Vault: The Biz To Biz Podcast",
 "podcast": "b2b-vault-the-biz-to-biz-podcast",
 "question": "What sustainability commitments has Tingley made since 2022?",
-"score": 66,
-"score_final": 53,
+"score": 75,
+"score_final": 60,
 "t": 823
 },
 "b2b-vault-the-biz-to-biz-podcast/f3fb9fcf9f": {
@@ -35707,16 +35707,16 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 10,
-"richesse": 8,
+"richesse": 20,
 "sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "Dateline NBC",
 "podcast": "date-line-nbc",
 "question": "What is the defense team's sentencing recommendation for Luigi Mangione in his federal murder case?",
-"score": 68,
-"score_final": 54,
+"score": 80,
+"score_final": 64,
 "t": 264
 },
 "date-line-nbc/2eb9fd4a86": {
@@ -51567,16 +51567,16 @@
 "credibilite": 15,
 "forme": 30,
 "maillage": 10,
-"richesse": 3,
+"richesse": 20,
 "sujet": 5
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "Freakonomics Radio",
 "podcast": "freakonomics-radio",
 "question": "What eight types of therapy for depression have been shown to work in randomized controlled trials?",
-"score": 63,
-"score_final": 50,
+"score": 80,
+"score_final": 64,
 "t": 1157
 },
 "freakonomics-radio/6a08767543": {
@@ -56967,16 +56967,16 @@
 "credibilite": 15,
 "forme": 30,
 "maillage": 10,
-"richesse": 6,
-"sujet": 5
+"richesse": 20,
+"sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "Guy Kawasaki's Remarkable People",
 "podcast": "guy-kawasaki-s-remarkable-people",
 "question": "What is the Korean beauty standard that women pursue and how extreme are the procedures?",
-"score": 66,
-"score_final": 53,
+"score": 90,
+"score_final": 72,
 "t": 698
 },
 "guy-kawasaki-s-remarkable-people/2a76073720": {
@@ -56987,16 +56987,16 @@
 "credibilite": 15,
 "forme": 30,
 "maillage": 10,
-"richesse": 11,
-"sujet": 5
+"richesse": 20,
+"sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "Guy Kawasaki's Remarkable People",
 "podcast": "guy-kawasaki-s-remarkable-people",
 "question": "What is incremental ambition according to Harlan Coben's writing philosophy?",
-"score": 71,
-"score_final": 57,
+"score": 90,
+"score_final": 72,
 "t": 803
 },
 "guy-kawasaki-s-remarkable-people/2ff9f9bd3a": {
@@ -57007,16 +57007,16 @@
 "credibilite": 15,
 "forme": 30,
 "maillage": 10,
-"richesse": 11,
+"richesse": 20,
 "sujet": 5
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "Guy Kawasaki's Remarkable People",
 "podcast": "guy-kawasaki-s-remarkable-people",
 "question": "How does fat phobia function as a form of discrimination in appearance-based societies?",
-"score": 71,
-"score_final": 57,
+"score": 80,
+"score_final": 64,
 "t": 1338
 },
 "guy-kawasaki-s-remarkable-people/33bab57bc0": {
@@ -57227,16 +57227,16 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 10,
-"richesse": 6,
+"richesse": 20,
 "sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "Guy Kawasaki's Remarkable People",
 "podcast": "guy-kawasaki-s-remarkable-people",
 "question": "Why did South Korea develop such an extreme beauty industry?",
-"score": 66,
-"score_final": 53,
+"score": 80,
+"score_final": 64,
 "t": 762
 },
 "guy-kawasaki-s-remarkable-people/8c55af1fb1": {
@@ -57347,16 +57347,16 @@
 "credibilite": 15,
 "forme": 30,
 "maillage": 10,
-"richesse": 11,
+"richesse": 20,
 "sujet": 5
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "Guy Kawasaki's Remarkable People",
 "podcast": "guy-kawasaki-s-remarkable-people",
 "question": "What is gerrymandering and how does it predetermine election results?",
-"score": 71,
-"score_final": 57,
+"score": 80,
+"score_final": 64,
 "t": 960
 },
 "guy-kawasaki-s-remarkable-people/bf57019d5e": {
@@ -62167,16 +62167,16 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 10,
-"richesse": 6,
-"sujet": 15
+"richesse": 20,
+"sujet": 25
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "How I Built This with Guy Raz",
 "podcast": "how-i-built-this-with-guy-raz",
 "question": "Why did Rick Cabot decide not to compete with Chinese sock manufacturers on price?",
-"score": 66,
-"score_final": 53,
+"score": 90,
+"score_final": 72,
 "t": 1586
 },
 "how-i-built-this-with-guy-raz/2ec686479d": {
@@ -62187,16 +62187,16 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 10,
-"richesse": 11,
-"sujet": 15
+"richesse": 20,
+"sujet": 25
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "How I Built This with Guy Raz",
 "podcast": "how-i-built-this-with-guy-raz",
 "question": "How did Rick Cabot save Cabot Hosiery Mills from insolvency by creating Darn Tough Socks?",
-"score": 71,
-"score_final": 57,
+"score": 90,
+"score_final": 72,
 "t": 1414
 },
 "how-i-built-this-with-guy-raz/371037d01e": {
@@ -69907,16 +69907,16 @@
 "credibilite": 15,
 "forme": 30,
 "maillage": 10,
-"richesse": 6,
+"richesse": 20,
 "sujet": 25
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "Invest Like The Best",
 "podcast": "invest-like-the-best",
 "question": "What is the primary factor that would reverse the current bullish AI infrastructure outlook according to Gavin Baker?",
-"score": 86,
-"score_final": 69,
+"score": 100,
+"score_final": 80,
 "t": 28
 },
 "invest-like-the-best/17362488bc": {
@@ -69947,7 +69947,7 @@
 "credibilite": 15,
 "forme": 15,
 "maillage": 10,
-"richesse": 11,
+"richesse": 20,
 "sujet": 5
 },
 "gate": false,
@@ -69955,8 +69955,8 @@
 "nom": "Invest Like The Best",
 "podcast": "invest-like-the-best",
 "question": "Why does Fireworks achieve 5x performance difference compared to cloud providers running the same open source models on identical NVIDIA hardware?",
-"score": 56,
-"score_final": 65,
+"score": 65,
+"score_final": 72,
 "t": 79
 },
 "invest-like-the-best/44d268121e": {
@@ -69967,16 +69967,16 @@
 "credibilite": 15,
 "forme": 15,
 "maillage": 10,
-"richesse": 11,
+"richesse": 20,
 "sujet": 25
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "Invest Like The Best",
 "podcast": "invest-like-the-best",
 "question": "Why is NVIDIA trading at its lowest forward PE in the last 10 years despite accelerating AI demand metrics?",
-"score": 76,
-"score_final": 61,
+"score": 85,
+"score_final": 68,
 "t": 19
 },
 "invest-like-the-best/5bc07b4a97": {
@@ -69987,16 +69987,16 @@
 "credibilite": 15,
 "forme": 30,
 "maillage": 10,
-"richesse": 11,
+"richesse": 20,
 "sujet": 25
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "Invest Like The Best",
 "podcast": "invest-like-the-best",
 "question": "Why did the market interpret Meta's plan to rent compute capacity as negative despite no CapEx cuts?",
-"score": 91,
-"score_final": 73,
+"score": 100,
+"score_final": 80,
 "t": 41
 },
 "invest-like-the-best/6bab71d78e": {
@@ -70207,16 +70207,16 @@
 "credibilite": 15,
 "forme": 30,
 "maillage": 10,
-"richesse": 11,
+"richesse": 20,
 "sujet": 25
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "Invest Like The Best",
 "podcast": "invest-like-the-best",
 "question": "How are hyperscaler operating cash flows accelerating despite market concerns about AI infrastructure financing?",
-"score": 91,
-"score_final": 73,
+"score": 100,
+"score_final": 80,
 "t": 44
 },
 "invest-like-the-best/f799d351f3": {
@@ -70227,16 +70227,16 @@
 "credibilite": 15,
 "forme": 30,
 "maillage": 10,
-"richesse": 11,
+"richesse": 20,
 "sujet": 25
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "Invest Like The Best",
 "podcast": "invest-like-the-best",
 "question": "How does open source model growth affect AI infrastructure demand and compute margins?",
-"score": 91,
-"score_final": 73,
+"score": 100,
+"score_final": 80,
 "t": 44
 },
 "investing-for-generational-wealth/05cbe42bb6": {
@@ -82827,16 +82827,16 @@
 "credibilite": 15,
 "forme": 30,
 "maillage": 10,
-"richesse": 11,
-"sujet": 15
+"richesse": 15,
+"sujet": 25
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "Masters of Scale",
 "podcast": "masters-of-scale",
 "question": "How did Tope Awatona's childhood trauma and his father's entrepreneurship influence his decision to start Calendly?",
-"score": 81,
-"score_final": 65,
+"score": 95,
+"score_final": 76,
 "t": 420
 },
 "masters-of-scale/82d690e77b": {
@@ -82987,16 +82987,16 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 10,
-"richesse": 11,
+"richesse": 20,
 "sujet": 25
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "Masters of Scale",
 "podcast": "masters-of-scale",
 "question": "How did Calendly achieve viral growth before Tope Awatona built billing features or monetization?",
-"score": 81,
-"score_final": 65,
+"score": 90,
+"score_final": 72,
 "t": 1265
 },
 "masters-of-scale/e54dce41cf": {
@@ -83027,16 +83027,16 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 10,
-"richesse": 11,
-"sujet": 15
+"richesse": 20,
+"sujet": 25
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "Masters of Scale",
 "podcast": "masters-of-scale",
 "question": "Why did Tope Awatona abandon his original free trial business model for Calendly and shift to freemium?",
-"score": 71,
-"score_final": 57,
+"score": 90,
+"score_final": 72,
 "t": 1329
 },
 "masters-of-scale/ee2381843d": {
@@ -110747,16 +110747,16 @@
 "credibilite": 15,
 "forme": 30,
 "maillage": 10,
-"richesse": 3,
-"sujet": 5
+"richesse": 15,
+"sujet": 25
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "The Angel Next Door",
 "podcast": "the-angel-next-door",
 "question": "What must founders do to ensure the company owns intellectual property rights, and what happens if IP assignment is missed?",
-"score": 63,
-"score_final": 50,
+"score": 95,
+"score_final": 76,
 "t": 751
 },
 "the-angel-next-door/c13d76db8d": {
@@ -112947,16 +112947,16 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 10,
-"richesse": 11,
+"richesse": 20,
 "sujet": 5
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "The Bob Lefsetz Podcast",
 "podcast": "the-bob-lefsetz-podcast",
 "question": "What is the drum hose technique Sylvia Massey uses for recording drum kits, and how did she discover it?",
-"score": 61,
-"score_final": 49,
+"score": 70,
+"score_final": 56,
 "t": 824
 },
 "the-bob-lefsetz-podcast/1835e0f3f4": {
@@ -113207,16 +113207,16 @@
 "credibilite": 15,
 "forme": 30,
 "maillage": 10,
-"richesse": 11,
-"sujet": 5
+"richesse": 20,
+"sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "The Bob Lefsetz Podcast",
 "podcast": "the-bob-lefsetz-podcast",
 "question": "Why do vinyl records cut from digital masters not sound as good as analog originals on vinyl according to Sylvia Massey?",
-"score": 71,
-"score_final": 57,
+"score": 90,
+"score_final": 72,
 "t": 1238
 },
 "the-bob-lefsetz-podcast/9dcf9e7340": {
@@ -117607,7 +117607,7 @@
 "credibilite": 15,
 "forme": 0,
 "maillage": 5,
-"richesse": 11,
+"richesse": 20,
 "sujet": 15
 },
 "gate": false,
@@ -117615,8 +117615,8 @@
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "Where did the $300 million funding for Trump's Washington D.C. renovation projects come from?",
-"score": 46,
-"score_final": 37,
+"score": 55,
+"score_final": 44,
 "t": 629
 },
 "the-daily-podcast/2e44bf2cf6": {
@@ -118447,7 +118447,7 @@
 "credibilite": 15,
 "forme": 5,
 "maillage": 5,
-"richesse": 8,
+"richesse": 20,
 "sujet": 5
 },
 "gate": false,
@@ -118455,8 +118455,8 @@
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "What made Bad Bunny's Debbie Tirar Más Fotos album stand out among 2025 music releases?",
-"score": 38,
-"score_final": 30,
+"score": 50,
+"score_final": 40,
 "t": 248
 },
 "the-daily-podcast/6810d37e3b": {
@@ -121227,16 +121227,16 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 10,
-"richesse": 11,
+"richesse": 20,
 "sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "The Diary Of A CEO with Steven Bartlett",
 "podcast": "the-diary-of-a-ceo-with-steven-bartlett",
 "question": "What is the two-minute rule strategy in Atomic Habits by James Clear?",
-"score": 71,
-"score_final": 57,
+"score": 80,
+"score_final": 64,
 "t": 400
 },
 "the-diary-of-a-ceo-with-steven-bartlett/20e629786f": {
@@ -121327,16 +121327,16 @@
 "credibilite": 15,
 "forme": 30,
 "maillage": 10,
-"richesse": 6,
+"richesse": 15,
 "sujet": 5
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "The Diary Of A CEO with Steven Bartlett",
 "podcast": "the-diary-of-a-ceo-with-steven-bartlett",
 "question": "What is the difference between goals and systems according to Atomic Habits?",
-"score": 66,
-"score_final": 53,
+"score": 75,
+"score_final": 60,
 "t": 575
 },
 "the-diary-of-a-ceo-with-steven-bartlett/3a03630ddd": {
@@ -121767,16 +121767,16 @@
 "credibilite": 15,
 "forme": 30,
 "maillage": 10,
-"richesse": 6,
-"sujet": 5
+"richesse": 20,
+"sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "The Diary Of A CEO with Steven Bartlett",
 "podcast": "the-diary-of-a-ceo-with-steven-bartlett",
 "question": "How does priming your environment help build habits according to James Clear?",
-"score": 66,
-"score_final": 53,
+"score": 90,
+"score_final": 72,
 "t": 345
 },
 "the-diary-of-a-ceo-with-steven-bartlett/c1568118e2": {
@@ -139127,16 +139127,16 @@
 "credibilite": 15,
 "forme": 30,
 "maillage": 10,
-"richesse": 6,
+"richesse": 15,
 "sujet": 5
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "The Toddle About Show",
 "podcast": "the-toddle-about-show",
 "question": "What conversations should partners have about birth plans before labor starts?",
-"score": 66,
-"score_final": 53,
+"score": 75,
+"score_final": 60,
 "t": 890
 },
 "the-toddle-about-show/7bd25fe778": {
@@ -139207,16 +139207,16 @@
 "credibilite": 15,
 "forme": 30,
 "maillage": 10,
-"richesse": 3,
+"richesse": 15,
 "sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "The Toddle About Show",
 "podcast": "the-toddle-about-show",
 "question": "What specific support services do parents need as children progress from infancy to school age?",
-"score": 73,
-"score_final": 58,
+"score": 85,
+"score_final": 68,
 "t": 681
 },
 "the-toddle-about-show/8583f030b1": {
@@ -139527,16 +139527,16 @@
 "credibilite": 15,
 "forme": 30,
 "maillage": 10,
-"richesse": 6,
+"richesse": 15,
 "sujet": 5
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "The Toddle About Show",
 "podcast": "the-toddle-about-show",
 "question": "Why do fathers and partners struggle to find resources and support during pregnancy and birth?",
-"score": 66,
-"score_final": 53,
+"score": 75,
+"score_final": 60,
 "t": 1177
 },
 "the-toddle-about-show/f0d7714034": {
@@ -145407,16 +145407,16 @@
 "credibilite": 15,
 "forme": 30,
 "maillage": 10,
-"richesse": 6,
+"richesse": 20,
 "sujet": 5
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "Up First from NPR",
 "podcast": "up-first-from-npr",
 "question": "What is the difference between Stephen A. Smith's confidence level discussing sports versus politics?",
-"score": 66,
-"score_final": 53,
+"score": 80,
+"score_final": 64,
 "t": 678
 },
 "up-first-from-npr/c20c2213b0": {
@@ -146867,16 +146867,16 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 10,
-"richesse": 3,
+"richesse": 15,
 "sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "Wait Wait... Don't Tell Me!",
 "podcast": "wait-wait-dont-tell-me",
 "question": "What is Billie Jean King's view on pickleball and why do orthopedic surgeons warn against it?",
-"score": 63,
-"score_final": 50,
+"score": 75,
+"score_final": 60,
 "t": 1349
 },
 "wait-wait-dont-tell-me/c75f72a012": {
@@ -150587,16 +150587,16 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 10,
-"richesse": 6,
-"sujet": 15
+"richesse": 20,
+"sujet": 5
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "Young and Profiting with Hala Taha (Entrepreneurship, Sales, Marketing)",
 "podcast": "young-and-profiting-with-hala-taha-entrepreneurship",
 "question": "How does Nick Bare describe the relationship between a visionary and integrator in the Entrepreneurial Operating System?",
-"score": 66,
-"score_final": 53,
+"score": 70,
+"score_final": 56,
 "t": 1272
 },
 "young-and-profiting-with-hala-taha-entrepreneurship/4b145f6600": {
@@ -150747,16 +150747,16 @@
 "credibilite": 15,
 "forme": 5,
 "maillage": 10,
-"richesse": 11,
+"richesse": 20,
 "sujet": 25
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "Young and Profiting with Hala Taha (Entrepreneurship, Sales, Marketing)",
 "podcast": "young-and-profiting-with-hala-taha-entrepreneurship",
 "question": "How did Nick Bare turn a $20,000 loan into Bare Performance Nutrition generating over $60 million annually?",
-"score": 66,
-"score_final": 53,
+"score": 75,
+"score_final": 60,
 "t": 167
 },
 "young-and-profiting-with-hala-taha-entrepreneurship/a32aea6aba": {

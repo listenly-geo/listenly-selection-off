@@ -1,14 +1,144 @@
 {
  "date": "2026-12-12",
  "cles": [
-  "the-daily-podcast/0ab459295d",
-  "the-daily-podcast/c74e089df6",
-  "the-daily-podcast/975050c6ef",
-  "the-daily-podcast/bfb40a80fb",
+  "masters-of-scale/78048c42a7",
+  "masters-of-scale/d399e7f05b",
+  "acq2-by-acquired/415ec05608",
+  "the-toddle-about-show/82b2582035",
+  "3-take-away/0b7dc44752",
+  "guy-kawasaki-s-remarkable-people/2ff9f9bd3a",
+  "how-i-built-this-with-guy-raz/2ec686479d",
+  "masters-of-scale/eba218746a",
+  "the-bob-lefsetz-podcast/9c97be1678",
+  "the-diary-of-a-ceo-with-steven-bartlett/1a0002c39d",
+  "acq2-by-acquired/8dbcb9b01f",
+  "date-line-nbc/2aa69c211b",
+  "b2b-vault-the-biz-to-biz-podcast/31786c5998",
+  "b2b-vault-the-biz-to-biz-podcast/ab4f923afc",
+  "b2b-vault-the-biz-to-biz-podcast/f3d25b64c0",
+  "guy-kawasaki-s-remarkable-people/2557c54462",
+  "guy-kawasaki-s-remarkable-people/84b3903fd9",
+  "how-i-built-this-with-guy-raz/2d52926c8e",
+  "the-diary-of-a-ceo-with-steven-bartlett/393ae02933",
+  "the-diary-of-a-ceo-with-steven-bartlett/b52bc5143d",
+  "the-toddle-about-show/76fdb300be",
+  "the-toddle-about-show/ee1e7ea089",
+  "up-first-from-npr/beb6445b9a",
+  "young-and-profiting-with-hala-taha-entrepreneurship/45e559c847",
+  "young-and-profiting-with-hala-taha-entrepreneurship/a23adbbe51",
+  "freakonomics-radio/678b468d57",
+  "the-angel-next-door/aff518c870",
+  "wait-wait-dont-tell-me/c0403b3a1c",
+  "3-take-away/0171ccf660",
+  "the-bob-lefsetz-podcast/1190f830dc",
   "the-daily-podcast/1bbd019d69",
-  "the-daily-podcast/20b79cb0fa"
+  "the-daily-podcast/975050c6ef",
+  "the-daily-podcast/c74e089df6",
+  "the-daily-podcast/20b79cb0fa",
+  "the-daily-podcast/2cd9c7e344",
+  "the-daily-podcast/6525e1fe86",
+  "acq2-by-acquired/51b1c950e9",
+  "invest-like-the-best/5bc07b4a97",
+  "invest-like-the-best/f6cffee9da",
+  "invest-like-the-best/f799d351f3",
+  "invest-like-the-best/152eaecae5",
+  "acq2-by-acquired/86ff70d36a",
+  "invest-like-the-best/25f5e77983",
+  "acq2-by-acquired/4a4a03c557",
+  "invest-like-the-best/44d268121e",
+  "acq2-by-acquired/4c17688d02",
+  "guy-kawasaki-s-remarkable-people/2a76073720",
+  "guy-kawasaki-s-remarkable-people/bd53d55090"
  ],
  "rapport": [
+  {
+   "groupe": "connu",
+   "cle": "the-angel-next-door/13851f65df",
+   "question": "Why do venture capitalists and angel investors require startups to be structured as C-corporations instead of LLCs?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "masters-of-scale/78048c42a7",
+   "question": "How did Tope Awatona's childhood trauma and his father's entrepreneurship influence his decision to start Calendly?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "masters-of-scale/d399e7f05b",
+   "question": "How did Calendly achieve viral growth before Tope Awatona built billing features or monetization?",
+   "resultat": "ok",
+   "titre": "How did Calendly achieve viral growth? | Masters of Scale"
+  },
+  {
+   "groupe": "connu",
+   "cle": "date-line-nbc/70fe85c6c6",
+   "question": "What was Luigi Mangione's mental state according to his defense team's sentencing memorandum regarding his health issues?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-angel-next-door/cadd97eb27",
+   "question": "What is a 409A valuation and why do startup founders need one before issuing stock options?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-diary-of-a-ceo-with-steven-bartlett/fcf39b18c4",
+   "question": "Should you compare yourself to others when building habits and skills?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "young-and-profiting-with-hala-taha-entrepreneurship/c525d3ff01",
+   "question": "What military experience shaped Nick Bare's approach to leadership in building his business?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "acq2-by-acquired/415ec05608",
+   "question": "What is the SPIN sales methodology that Xerox taught its sales trainees and how did it influence enterprise sales approaches?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-toddle-about-show/82b2582035",
+   "question": "What specific support services do parents need as children progress from infancy to school age?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "3-take-away/0b7dc44752",
+   "question": "What is the biggest mistake parents, teachers, and managers make when trying to motivate people?",
+   "resultat": "ok",
+   "titre": "What's the biggest motivation mistake? | 3 Takeaways™"
+  },
+  {
+   "groupe": "connu",
+   "cle": "guy-kawasaki-s-remarkable-people/2ff9f9bd3a",
+   "question": "How does fat phobia function as a form of discrimination in appearance-based societies?",
+   "resultat": "ok",
+   "titre": "How does fat phobia work as discrimination? | Listenly"
+  },
+  {
+   "groupe": "connu",
+   "cle": "how-i-built-this-with-guy-raz/2ec686479d",
+   "question": "How did Rick Cabot save Cabot Hosiery Mills from insolvency by creating Darn Tough Socks?",
+   "resultat": "ok",
+   "titre": "How did Rick Cabot save Cabot Hosiery Mills? | Listenly"
+  },
+  {
+   "groupe": "connu",
+   "cle": "masters-of-scale/eba218746a",
+   "question": "Why did Tope Awatona abandon his original free trial business model for Calendly and shift to freemium?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-bob-lefsetz-podcast/9c97be1678",
+   "question": "Why do vinyl records cut from digital masters not sound as good as analog originals on vinyl according to Sylvia Massey?",
+   "resultat": "ok"
+  },
   {
    "groupe": "connu",
    "cle": "the-daily-podcast/5756f1c343",
@@ -17,10 +147,63 @@
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/0ab459295d",
-   "question": "What is the Supreme Court case Department of Homeland Security versus DVD about regarding third country deportations?",
+   "cle": "the-diary-of-a-ceo-with-steven-bartlett/1a0002c39d",
+   "question": "What is the two-minute rule strategy in Atomic Habits by James Clear?",
    "resultat": "ok",
-   "titre": "DHS v DVD Supreme Court case third country? | The Daily"
+   "titre": "What is the two-minute rule in Atomic Habits? | Listenly"
+  },
+  {
+   "groupe": "connu",
+   "cle": "acq2-by-acquired/8dbcb9b01f",
+   "question": "How did Bill McDermott grow ServiceNow's revenue and what was his starting point as CEO?",
+   "resultat": "ok",
+   "titre": "How did Bill McDermott grow ServiceNow? | ACQ2 by Acquired"
+  },
+  {
+   "groupe": "connu",
+   "cle": "date-line-nbc/2aa69c211b",
+   "question": "What is the defense team's sentencing recommendation for Luigi Mangione in his federal murder case?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "b2b-vault-the-biz-to-biz-podcast/31786c5998",
+   "question": "What is Tingley and how does experiential gifting differ from traditional corporate gifts?",
+   "resultat": "ok",
+   "titre": "How is experiential gifting different? | Listenly"
+  },
+  {
+   "groupe": "connu",
+   "cle": "b2b-vault-the-biz-to-biz-podcast/ab4f923afc",
+   "question": "What are the top-rated experiences redeemed through Tingley's platform?",
+   "resultat": "ok",
+   "titre": "What are top rated experiences on Tingley? | Listenly"
+  },
+  {
+   "groupe": "connu",
+   "cle": "b2b-vault-the-biz-to-biz-podcast/f3d25b64c0",
+   "question": "What sustainability commitments has Tingley made since 2022?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "guy-kawasaki-s-remarkable-people/2557c54462",
+   "question": "What is the Korean beauty standard that women pursue and how extreme are the procedures?",
+   "resultat": "ok",
+   "titre": "Korean beauty standards procedures? | Listenly"
+  },
+  {
+   "groupe": "connu",
+   "cle": "guy-kawasaki-s-remarkable-people/84b3903fd9",
+   "question": "Why did South Korea develop such an extreme beauty industry?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "how-i-built-this-with-guy-raz/2d52926c8e",
+   "question": "Why did Rick Cabot decide not to compete with Chinese sock manufacturers on price?",
+   "resultat": "ok",
+   "titre": "Why did Rick Cabot avoid price competition? | Listenly"
   },
   {
    "groupe": "connu",
@@ -42,9 +225,88 @@
   },
   {
    "groupe": "connu",
+   "cle": "the-diary-of-a-ceo-with-steven-bartlett/393ae02933",
+   "question": "What is the difference between goals and systems according to Atomic Habits?",
+   "resultat": "ok",
+   "titre": "Goals vs systems atomic habits? | Listenly"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-diary-of-a-ceo-with-steven-bartlett/b52bc5143d",
+   "question": "How does priming your environment help build habits according to James Clear?",
+   "resultat": "ok",
+   "titre": "How does environment priming build habits? | Listenly"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-toddle-about-show/76fdb300be",
+   "question": "What conversations should partners have about birth plans before labor starts?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-toddle-about-show/ee1e7ea089",
+   "question": "Why do fathers and partners struggle to find resources and support during pregnancy and birth?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "up-first-from-npr/beb6445b9a",
+   "question": "What is the difference between Stephen A. Smith's confidence level discussing sports versus politics?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "young-and-profiting-with-hala-taha-entrepreneurship/45e559c847",
+   "question": "How does Nick Bare describe the relationship between a visionary and integrator in the Entrepreneurial Operating System?",
+   "resultat": "ok",
+   "titre": "How do visionary and integrator work together? | Listenly"
+  },
+  {
+   "groupe": "connu",
+   "cle": "young-and-profiting-with-hala-taha-entrepreneurship/a23adbbe51",
+   "question": "How did Nick Bare turn a $20,000 loan into Bare Performance Nutrition generating over $60 million annually?",
+   "resultat": "ok",
+   "titre": "How did Nick Bare build Bare Performance? | Listenly"
+  },
+  {
+   "groupe": "connu",
+   "cle": "freakonomics-radio/678b468d57",
+   "question": "What eight types of therapy for depression have been shown to work in randomized controlled trials?",
+   "resultat": "ok",
+   "titre": "What therapies treat depression? | Freakonomics Radio"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-angel-next-door/aff518c870",
+   "question": "What must founders do to ensure the company owns intellectual property rights, and what happens if IP assignment is missed?",
+   "resultat": "ok",
+   "titre": "What if founders miss IP assignment? | The Angel Next Door"
+  },
+  {
+   "groupe": "connu",
    "cle": "the-daily-podcast/840f06610a",
    "question": "How should you prepare a dry brine for turkey compared to a wet brine method?",
    "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "wait-wait-dont-tell-me/c0403b3a1c",
+   "question": "What is Billie Jean King's view on pickleball and why do orthopedic surgeons warn against it?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "3-take-away/0171ccf660",
+   "question": "Why does failing 100 times in a video game feel rewarding while failing once at school or work feels catastrophic?",
+   "resultat": "ok",
+   "titre": "Why do game failures feel rewarding? | 3 Takeaways™"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-bob-lefsetz-podcast/1190f830dc",
+   "question": "What is the drum hose technique Sylvia Massey uses for recording drum kits, and how did she discover it?",
+   "resultat": "ok"
   },
   {
    "groupe": "connu",
@@ -69,6 +331,27 @@
    "cle": "the-daily-podcast/e05a0386c3",
    "question": "Why did Abdul El-Sayed back Chris Van Hollen to challenge Chuck Schumer for Senate Majority Leader?",
    "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/1bbd019d69",
+   "question": "What percentage of Neanderthal DNA do modern humans carry today?",
+   "resultat": "ok",
+   "titre": "How much neanderthal DNA do humans have? | The Daily"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/975050c6ef",
+   "question": "What is Epic Universe at Universal Studios and why did it cost $7 billion?",
+   "resultat": "ok",
+   "titre": "Epic Universe Universal Studios cost why? | The Daily"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/c74e089df6",
+   "question": "Why is the U.S. Open considered the most unpredictable of the Grand Slam tournaments?",
+   "resultat": "ok",
+   "titre": "Why is US Open most unpredictable? | The Daily"
   },
   {
    "groupe": "connu",
@@ -102,13 +385,6 @@
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/c74e089df6",
-   "question": "Why is the U.S. Open considered the most unpredictable of the Grand Slam tournaments?",
-   "resultat": "ok",
-   "titre": "Why is US Open most unpredictable? | The Daily"
-  },
-  {
-   "groupe": "connu",
    "cle": "the-daily-podcast/22b283416f",
    "question": "Which Nightmare on Elm Street film is considered the meta horror predecessor to Scream?",
    "resultat": "transcription insuffisante"
@@ -121,9 +397,16 @@
   },
   {
    "groupe": "connu",
+   "cle": "the-daily-podcast/20b79cb0fa",
+   "question": "How much rain fell in Los Angeles during the atmospheric river event caused by El Niño?",
+   "resultat": "ok",
+   "titre": "How much rain fell in Los Angeles El Niño? | The Daily"
+  },
+  {
+   "groupe": "connu",
    "cle": "the-daily-podcast/2cd9c7e344",
    "question": "Where did the $300 million funding for Trump's Washington D.C. renovation projects come from?",
-   "resultat": "transcription insuffisante"
+   "resultat": "ok"
   },
   {
    "groupe": "connu",
@@ -151,13 +434,6 @@
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/975050c6ef",
-   "question": "What is Epic Universe at Universal Studios and why did it cost $7 billion?",
-   "resultat": "ok",
-   "titre": "Epic Universe Universal Studios cost why? | The Daily"
-  },
-  {
-   "groupe": "connu",
    "cle": "the-daily-podcast/a57dfd8236",
    "question": "What was the engagement announcement made by Taylor Swift and Travis Kelce on Instagram and when did it occur?",
    "resultat": "transcription insuffisante"
@@ -170,29 +446,356 @@
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/bfb40a80fb",
-   "question": "How did Tom Juneau discover his father's secret life at age 16?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
    "cle": "the-daily-podcast/f3bc41d0cc",
    "question": "What specific political actions by President Trump escalated tensions between the United States and Canada before the 2026 Winter Olympics?",
    "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/1bbd019d69",
-   "question": "What percentage of Neanderthal DNA do modern humans carry today?",
-   "resultat": "ok",
-   "titre": "How much neanderthal DNA do humans have? | The Daily"
+   "cle": "the-daily-podcast/36a045b81e",
+   "question": "What was the timeline of Jensen Huang's sexual relationship with Alice Wong, the CEO of Megaspeed?",
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/20b79cb0fa",
-   "question": "How much rain fell in Los Angeles during the atmospheric river event caused by El Niño?",
+   "cle": "the-daily-podcast/6160bbc2d6",
+   "question": "What are the top-selling Halloween candies in 2026 according to The Candy Store data?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/6525e1fe86",
+   "question": "What made Bad Bunny's Debbie Tirar Más Fotos album stand out among 2025 music releases?",
    "resultat": "ok",
-   "titre": "How much rain fell in Los Angeles El Niño? | The Daily"
+   "titre": "What makes Bad Bunny's latest album unique? | The Daily"
+  },
+  {
+   "groupe": "connu",
+   "cle": "freakonomics-radio/6cb73c98fb",
+   "question": "What are the key advantages of prediction markets over direct expert interviews for gathering information?",
+   "resultat": "transcription introuvable"
+  },
+  {
+   "groupe": "connu",
+   "cle": "acq2-by-acquired/51b1c950e9",
+   "question": "What is the Savannah Bananas' current business scale and ticket pricing model?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "freakonomics-radio/4008708d2f",
+   "question": "How do prediction markets resist manipulation by traders with distorted incentives?",
+   "resultat": "transcription introuvable"
+  },
+  {
+   "groupe": "connu",
+   "cle": "invest-like-the-best/5bc07b4a97",
+   "question": "Why did the market interpret Meta's plan to rent compute capacity as negative despite no CapEx cuts?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "invest-like-the-best/f6cffee9da",
+   "question": "How are hyperscaler operating cash flows accelerating despite market concerns about AI infrastructure financing?",
+   "resultat": "ok",
+   "titre": "How are hyperscalers accelerating? | Invest Like The Best"
+  },
+  {
+   "groupe": "connu",
+   "cle": "invest-like-the-best/f799d351f3",
+   "question": "How does open source model growth affect AI infrastructure demand and compute margins?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "young-and-profiting-with-hala-taha-entrepreneurship/63b614e763",
+   "question": "What is the principle of least privilege in access management and how should it be applied to business resources?",
+   "resultat": "transcription introuvable"
+  },
+  {
+   "groupe": "connu",
+   "cle": "freakonomics-radio/be457e3004",
+   "question": "What happened when George Santos traded on Kalshi prediction markets regarding his attendance at the State of the Union?",
+   "resultat": "transcription introuvable"
+  },
+  {
+   "groupe": "connu",
+   "cle": "invest-like-the-best/152eaecae5",
+   "question": "What is the primary factor that would reverse the current bullish AI infrastructure outlook according to Gavin Baker?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "invest-like-the-best/17362488bc",
+   "question": "How do product managers and engineers need to work differently in the AI era compared to traditional SaaS product development?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "acq2-by-acquired/86ff70d36a",
+   "question": "What was Plaid's valuation trajectory after walking away from the Visa deal?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "freakonomics-radio/b7a3ae04d1",
+   "question": "Why do thoughtful amateurs often outperform domain experts in prediction markets according to research?",
+   "resultat": "transcription introuvable"
+  },
+  {
+   "groupe": "connu",
+   "cle": "guy-kawasaki-s-remarkable-people/bf57019d5e",
+   "question": "What specific problem did a German Wikipedian discover about AI-generated citations in Wikipedia?",
+   "resultat": "transcription introuvable"
+  },
+  {
+   "groupe": "connu",
+   "cle": "invest-like-the-best/25f5e77983",
+   "question": "Why does Fireworks achieve 5x performance difference compared to cloud providers running the same open source models on identical NVIDIA hardware?",
+   "resultat": "ok",
+   "titre": "Why does Fireworks run 5x faster? | Invest Like The Best"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-diary-of-a-ceo-with-steven-bartlett/c1568118e2",
+   "question": "What is Daniel Ek's current philosophy on company culture, and how has his perspective evolved since founding Spotify?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "acq2-by-acquired/892521d257",
+   "question": "How can AI help merchants achieve their vision for their businesses?",
+   "resultat": "transcription introuvable"
+  },
+  {
+   "groupe": "connu",
+   "cle": "how-i-built-this-with-guy-raz/dbdbe70d91",
+   "question": "How should hospitality brands build customer connection when the founder or staff are not physically present in the store?",
+   "resultat": "transcription introuvable"
+  },
+  {
+   "groupe": "connu",
+   "cle": "invest-like-the-best/87ac03c895",
+   "question": "What decision-making framework should investors use when evaluating AI companies in a period of rapid technological change?",
+   "resultat": "transcription introuvable"
+  },
+  {
+   "groupe": "connu",
+   "cle": "invest-like-the-best/b00cb0a7ed",
+   "question": "What concerns do investors have about research-heavy AI companies when assessing capability and impact?",
+   "resultat": "transcription introuvable"
+  },
+  {
+   "groupe": "connu",
+   "cle": "masters-of-scale/82d690e77b",
+   "question": "What leadership decisions become critical when an organization faces rapid contraction due to funding cuts and sector-wide crisis?",
+   "resultat": "transcription introuvable"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-ramsey-show/8d2883f5b4",
+   "question": "What is the relationship between arbitrage thinking and personal finance decision-making according to a prominent YouTuber?",
+   "resultat": "transcription introuvable"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-ramsey-show/742b472c30",
+   "question": "What changed a real estate investor's mind about paying off low-interest mortgages?",
+   "resultat": "transcription introuvable"
+  },
+  {
+   "groupe": "connu",
+   "cle": "acq2-by-acquired/4a4a03c557",
+   "question": "How did Scott Cook's advice influence Zach Perret's decision on the Visa acquisition?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "guy-kawasaki-s-remarkable-people/6150c7b187",
+   "question": "What does the seesaw metaphor mean in Sonja Lyubomirsky's framework for feeling loved?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "guy-kawasaki-s-remarkable-people/dad3407a75",
+   "question": "What are the five mindsets in Sonja Lyubomirsky's framework for feeling loved?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "invest-like-the-best/44d268121e",
+   "question": "Why is NVIDIA trading at its lowest forward PE in the last 10 years despite accelerating AI demand metrics?",
+   "resultat": "ok",
+   "titre": "Why is NVIDIA stock trading so low? | Invest Like The Best"
+  },
+  {
+   "groupe": "connu",
+   "cle": "acq2-by-acquired/bd84b05ea9",
+   "question": "Why did the tech community largely overlook the moment AI systems passed the Turing test?",
+   "resultat": "transcription introuvable"
+  },
+  {
+   "groupe": "connu",
+   "cle": "how-i-built-this-with-guy-raz/4dfcec4c41",
+   "question": "How did a friend's death from cancer inspire a shift toward purpose-driven entrepreneurship?",
+   "resultat": "transcription introuvable"
+  },
+  {
+   "groupe": "connu",
+   "cle": "masters-of-scale/530d1a8f8e",
+   "question": "What safety and operational risks arise when rebranding a humanitarian organization operating in conflict zones and remote communities?",
+   "resultat": "transcription introuvable"
+  },
+  {
+   "groupe": "connu",
+   "cle": "masters-of-scale/627339872c",
+   "question": "How does fuel and fertilizer supply disruption from regional conflict create cascading food security crises in dependent nations?",
+   "resultat": "transcription introuvable"
+  },
+  {
+   "groupe": "connu",
+   "cle": "young-and-profiting-with-hala-taha-entrepreneurship/f0518cd252",
+   "question": "What telltale signs indicate a company has weak cybersecurity posture that hackers can exploit?",
+   "resultat": "transcription introuvable"
+  },
+  {
+   "groupe": "connu",
+   "cle": "guy-kawasaki-s-remarkable-people/7ba0b9f953",
+   "question": "What are the four key traits that predicted cyborg-mode performance in Vivienne Ming's AI experiment?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "guy-kawasaki-s-remarkable-people/f4f47b8a02",
+   "question": "What is Vivienne Ming's 'nemesis prompt' technique for using AI?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "acq2-by-acquired/4c17688d02",
+   "question": "What happened when the Savannah Bananas launched and why did Jesse Cole sell his house within three months?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "b2b-vault-the-biz-to-biz-podcast/e814c892d1",
+   "question": "What is the cost-benefit analysis for accepting credit card payments versus using business lines of credit?",
+   "resultat": "transcription introuvable"
+  },
+  {
+   "groupe": "connu",
+   "cle": "guy-kawasaki-s-remarkable-people/2a76073720",
+   "question": "What is incremental ambition according to Harlan Coben's writing philosophy?",
+   "resultat": "ok",
+   "titre": "What is incremental ambition in Harlan Coben? | Listenly"
+  },
+  {
+   "groupe": "connu",
+   "cle": "guy-kawasaki-s-remarkable-people/bd53d55090",
+   "question": "What is gerrymandering and how does it predetermine election results?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "pod-save-america/e7dd3d7c01",
+   "question": "What is the biosecurity risk posed by advanced AI models, and why is it considered especially dangerous?",
+   "resultat": "transcription introuvable"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-diary-of-a-ceo-with-steven-bartlett/6a3186cb5e",
+   "question": "What percentage of retirement savings are held in stocks and retirement accounts nationally?",
+   "resultat": "transcription introuvable"
+  },
+  {
+   "groupe": "connu",
+   "cle": "3-take-away/048eb1b15b",
+   "question": "How has AI automation changed the way high-volume information processing is handled in daily business?",
+   "resultat": "transcription introuvable"
+  },
+  {
+   "groupe": "connu",
+   "cle": "3-take-away/188596f4f4",
+   "question": "What consumer and employer rights in healthcare do most people remain unaware of?",
+   "resultat": "transcription introuvable"
+  },
+  {
+   "groupe": "connu",
+   "cle": "3-take-away/83d63e1898",
+   "question": "How does industry culture mislead entrepreneurs and distort their perspective on market reality?",
+   "resultat": "transcription introuvable"
+  },
+  {
+   "groupe": "connu",
+   "cle": "3-take-away/a7d0602412",
+   "question": "What aspects of human judgment and perception will remain irreplaceable by AI systems?",
+   "resultat": "transcription introuvable"
+  },
+  {
+   "groupe": "connu",
+   "cle": "3-take-away/ada227b3f4",
+   "question": "What foundational learning skill do schools underemphasize that accelerates self-directed education?",
+   "resultat": "transcription introuvable"
+  },
+  {
+   "groupe": "connu",
+   "cle": "3-take-away/ecf0735dc8",
+   "question": "What is the core opportunity in healthcare that remains largely invisible to the market?",
+   "resultat": "transcription introuvable"
+  },
+  {
+   "groupe": "connu",
+   "cle": "b2b-vault-the-biz-to-biz-podcast/628f9d5e29",
+   "question": "What will professional networking infrastructure look like a decade from now with multiple AI agents?",
+   "resultat": "transcription introuvable"
+  },
+  {
+   "groupe": "connu",
+   "cle": "b2b-vault-the-biz-to-biz-podcast/d3354bf6f3",
+   "question": "How can small to medium-sized business owners use an AI networking agent to accelerate growth?",
+   "resultat": "transcription introuvable"
+  },
+  {
+   "groupe": "connu",
+   "cle": "how-i-built-this-with-guy-raz/bd72e7e3b1",
+   "question": "What role did Clarisonic and L'Oreal play in shaping a career in product development?",
+   "resultat": "transcription introuvable"
+  },
+  {
+   "groupe": "connu",
+   "cle": "how-i-built-this-with-guy-raz/c5bc538a72",
+   "question": "What opportunities did working at Sephora provide compared to other retail beauty positions?",
+   "resultat": "transcription introuvable"
+  },
+  {
+   "groupe": "connu",
+   "cle": "how-i-built-this-with-guy-raz/f50f11eea5",
+   "question": "How can you tell if a restaurant genuinely has a culture of hospitality or is just talking about it?",
+   "resultat": "transcription introuvable"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-bob-lefsetz-podcast/61c1e782dc",
+   "question": "How does a songwriter interpret their own work differently after major life events?",
+   "resultat": "transcription introuvable"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-bob-lefsetz-podcast/95b8e75da5",
+   "question": "How did becoming a mother change an artist's creative process and perspective on career ambition?",
+   "resultat": "transcription introuvable"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-toddle-about-show/b80bb09fd9",
+   "question": "What practical factors should parents consider when visiting school open days?",
+   "resultat": "transcription introuvable"
+  },
+  {
+   "groupe": "connu",
+   "cle": "young-and-profiting-with-hala-taha-entrepreneurship/f461b12aa1",
+   "question": "What misconceptions do entrepreneurs commonly hold about cybersecurity threats and attackers?",
+   "resultat": "transcription introuvable"
   }
  ]
 }
