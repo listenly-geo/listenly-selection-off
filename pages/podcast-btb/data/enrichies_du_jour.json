@@ -1,16 +1,12 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "cles": [
-  "the-daily-podcast/f2a62a5947",
-  "the-daily-podcast/d453d32b51",
-  "the-daily-podcast/68b8bb07b6",
-  "the-daily-podcast/3fbf5532bc",
-  "the-daily-podcast/a035fb709c",
-  "the-daily-podcast/f8c85406a8",
-  "the-daily-podcast/fc99daaf87",
-  "the-daily-podcast/371f729f8d",
-  "the-daily-podcast/6c205ba13d",
-  "the-daily-podcast/9087e7ae42"
+  "the-daily-podcast/0ab459295d",
+  "the-daily-podcast/c74e089df6",
+  "the-daily-podcast/975050c6ef",
+  "the-daily-podcast/bfb40a80fb",
+  "the-daily-podcast/1bbd019d69",
+  "the-daily-podcast/20b79cb0fa"
  ],
  "rapport": [
   {
@@ -21,23 +17,10 @@
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/f2a62a5947",
-   "question": "What is the scale of risk if encryption systems are broken, and how should the average person respond?",
+   "cle": "the-daily-podcast/0ab459295d",
+   "question": "What is the Supreme Court case Department of Homeland Security versus DVD about regarding third country deportations?",
    "resultat": "ok",
-   "titre": "What happens if encryption is broken? | The Daily"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/d453d32b51",
-   "question": "What specific encryption weakness did AI labs discover that triggered the NSA and major tech companies' coordinated warning in December?",
-   "resultat": "ok",
-   "titre": "AI encryption weakness NSA warning December? | The Daily"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/68b8bb07b6",
-   "question": "Why is redirecting TikTok's settlement payment to Trump's D.C. projects constitutionally problematic?",
-   "resultat": "ok"
+   "titre": "DHS v DVD Supreme Court case third country? | The Daily"
   },
   {
    "groupe": "connu",
@@ -71,6 +54,12 @@
   },
   {
    "groupe": "connu",
+   "cle": "the-daily-podcast/906dbf03d6",
+   "question": "What is the legal question about the Supreme Court's authority to intervene in third country deportations under section 1252 of immigration law?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
    "cle": "the-daily-podcast/9591d95e9c",
    "question": "What specific qualities make Grease 2 a good-bad movie example?",
    "resultat": "transcription insuffisante"
@@ -86,13 +75,6 @@
    "cle": "the-daily-podcast/1730fab0d2",
    "question": "What is the most viewed movie on Netflix of all time as of mid-August and what songs from it charted on Billboard?",
    "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/3fbf5532bc",
-   "question": "Why did Bitcoin and cryptocurrencies plunge in value during the encryption panic despite it being highly theoretical?",
-   "resultat": "ok",
-   "titre": "Why did crypto crash during encryption panic? | The Daily"
   },
   {
    "groupe": "connu",
@@ -114,9 +96,16 @@
   },
   {
    "groupe": "connu",
+   "cle": "the-daily-podcast/7f0a05196e",
+   "question": "How did the Supreme Court justices question the 24-hour notice requirement for third country deportations during oral arguments?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
    "cle": "the-daily-podcast/c74e089df6",
    "question": "Why is the U.S. Open considered the most unpredictable of the Grand Slam tournaments?",
-   "resultat": "transcription insuffisante"
+   "resultat": "ok",
+   "titre": "Why is US Open most unpredictable? | The Daily"
   },
   {
    "groupe": "connu",
@@ -138,34 +127,9 @@
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/a035fb709c",
-   "question": "How did the crowd at the 2026 Milan Olympic opening ceremony differentiate between American athletes and American leadership when the U.S. delegation entered?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
    "cle": "the-daily-podcast/d9b71191d8",
    "question": "Why are 2026 World Cup ticket prices so extraordinarily high compared to previous tournaments?",
    "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/f8c85406a8",
-   "question": "How did Spain defeat France 2-0 in the World Cup semifinal despite France being the favorite",
-   "resultat": "ok",
-   "titre": "Spain vs France World Cup semifinal 2-0? | The Daily"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/fc99daaf87",
-   "question": "Why did Italian officials and citizens express concern about ICE agents accompanying the U.S. diplomatic delegation to the 2026 Winter Olympics?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/371f729f8d",
-   "question": "What happened to Janet Johnson and John Cooper on the 1973 Aconcagua expedition?",
-   "resultat": "ok"
   },
   {
    "groupe": "connu",
@@ -187,16 +151,48 @@
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/6c205ba13d",
-   "question": "What happened when Sam Anderson walked the Old Leatherman's 365-mile loop in 2024?",
+   "cle": "the-daily-podcast/975050c6ef",
+   "question": "What is Epic Universe at Universal Studios and why did it cost $7 billion?",
+   "resultat": "ok",
+   "titre": "Epic Universe Universal Studios cost why? | The Daily"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/a57dfd8236",
+   "question": "What was the engagement announcement made by Taylor Swift and Travis Kelce on Instagram and when did it occur?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/a6740df2a9",
+   "question": "What made Carolyn Bessette Kennedy's fashion style from the 1990s become a major cultural trend after Love Story aired?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/bfb40a80fb",
+   "question": "How did Tom Juneau discover his father's secret life at age 16?",
    "resultat": "ok"
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/9087e7ae42",
-   "question": "What is The Colony by Annika Norlin about and why was it included in The New York Times Book Review's 100 Notable Books?",
+   "cle": "the-daily-podcast/f3bc41d0cc",
+   "question": "What specific political actions by President Trump escalated tensions between the United States and Canada before the 2026 Winter Olympics?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/1bbd019d69",
+   "question": "What percentage of Neanderthal DNA do modern humans carry today?",
    "resultat": "ok",
-   "titre": "What is The Colony by Annika Norlin about? | The Daily"
+   "titre": "How much neanderthal DNA do humans have? | The Daily"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/20b79cb0fa",
+   "question": "How much rain fell in Los Angeles during the atmospheric river event caused by El Niño?",
+   "resultat": "ok",
+   "titre": "How much rain fell in Los Angeles El Niño? | The Daily"
   }
  ]
 }

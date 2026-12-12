@@ -739,6 +739,26 @@
 "score_final": 58,
 "t": 1586
 },
+"3-take-away/0171ccf660": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 6,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "3 Takeaways™",
+"podcast": "3-take-away",
+"question": "Why does failing 100 times in a video game feel rewarding while failing once at school or work feels catastrophic?",
+"score": 61,
+"score_final": 49,
+"t": 499
+},
 "3-take-away/048eb1b15b": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -778,6 +798,26 @@
 "score": 75,
 "score_final": 60,
 "t": 475
+},
+"3-take-away/0b7dc44752": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 11,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "3 Takeaways™",
+"podcast": "3-take-away",
+"question": "What is the biggest mistake parents, teachers, and managers make when trying to motivate people?",
+"score": 71,
+"score_final": 57,
+"t": 576
 },
 "3-take-away/0fd7c7a50a": {
 "bonus_recherche": 0,
@@ -1219,6 +1259,26 @@
 "score_final": 66,
 "t": 81
 },
+"3-take-away/c4c2f2b60d": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "3 Takeaways™",
+"podcast": "3-take-away",
+"question": "Why do people spend hundreds of hours mastering difficult video games but struggle to spend 20 minutes doing things that would improve their real lives?",
+"score": 48,
+"score_final": 38,
+"t": 182
+},
 "3-take-away/d3a31a399c": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -1238,6 +1298,26 @@
 "score": 75,
 "score_final": 60,
 "t": 546
+},
+"3-take-away/e588683243": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "3 Takeaways™",
+"podcast": "3-take-away",
+"question": "Why are chores and mundane tasks fun in video games like The Sims but feel like burdens in real life?",
+"score": 56,
+"score_final": 45,
+"t": 425
 },
 "3-take-away/ebb311cf70": {
 "bonus_recherche": 0,
@@ -3359,6 +3439,26 @@
 "score_final": 45,
 "t": 138
 },
+"acq2-by-acquired/34bdd024d8": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 5,
+"maillage": 10,
+"richesse": 8,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "ACQ2 by Acquired",
+"podcast": "acq2-by-acquired",
+"question": "What team management philosophy did Bill McDermott implement at Xerox that required all 17 sales representatives to achieve President's Club status?",
+"score": 53,
+"score_final": 42,
+"t": 1011
+},
 "acq2-by-acquired/3d6c6453c7": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -3379,6 +3479,26 @@
 "score_final": 72,
 "t": 1164
 },
+"acq2-by-acquired/415ec05608": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 3,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "ACQ2 by Acquired",
+"podcast": "acq2-by-acquired",
+"question": "What is the SPIN sales methodology that Xerox taught its sales trainees and how did it influence enterprise sales approaches?",
+"score": 73,
+"score_final": 58,
+"t": 482
+},
 "acq2-by-acquired/42daf3010a": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -3398,6 +3518,26 @@
 "score": 59,
 "score_final": 47,
 "t": 280
+},
+"acq2-by-acquired/442d0cd0a6": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 5,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "ACQ2 by Acquired",
+"podcast": "acq2-by-acquired",
+"question": "What was Xerox's competitive advantage and business model when Bill McDermott joined as a salesman in 1983?",
+"score": 41,
+"score_final": 33,
+"t": 328
 },
 "acq2-by-acquired/470cacac8c": {
 "bonus_recherche": 0,
@@ -3638,6 +3778,26 @@
 "score": 79,
 "score_final": 63,
 "t": 960
+},
+"acq2-by-acquired/8dbcb9b01f": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 8,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "ACQ2 by Acquired",
+"podcast": "acq2-by-acquired",
+"question": "How did Bill McDermott grow ServiceNow's revenue and what was his starting point as CEO?",
+"score": 68,
+"score_final": 54,
+"t": 7
 },
 "acq2-by-acquired/8e466e532e": {
 "bonus_recherche": 0,
@@ -10839,6 +10999,26 @@
 "score_final": 45,
 "t": 651
 },
+"b2b-vault-the-biz-to-biz-podcast/31786c5998": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "B2B Vault: The Biz To Biz Podcast",
+"podcast": "b2b-vault-the-biz-to-biz-podcast",
+"question": "What is Tingley and how does experiential gifting differ from traditional corporate gifts?",
+"score": 66,
+"score_final": 53,
+"t": 162
+},
 "b2b-vault-the-biz-to-biz-podcast/34c3acb6b4": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -10898,6 +11078,26 @@
 "score": 93,
 "score_final": 74,
 "t": 956
+},
+"b2b-vault-the-biz-to-biz-podcast/4ab500dc76": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 11,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "B2B Vault: The Biz To Biz Podcast",
+"podcast": "b2b-vault-the-biz-to-biz-podcast",
+"question": "How many experiences does Tingley offer and what is the price range?",
+"score": 56,
+"score_final": 45,
+"t": 569
 },
 "b2b-vault-the-biz-to-biz-podcast/4c914b6710": {
 "bonus_recherche": 0,
@@ -11119,6 +11319,26 @@
 "score_final": 74,
 "t": 180
 },
+"b2b-vault-the-biz-to-biz-podcast/ab4f923afc": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "B2B Vault: The Biz To Biz Podcast",
+"podcast": "b2b-vault-the-biz-to-biz-podcast",
+"question": "What are the top-rated experiences redeemed through Tingley's platform?",
+"score": 66,
+"score_final": 53,
+"t": 1291
+},
 "b2b-vault-the-biz-to-biz-podcast/b5552bb34f": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -11298,6 +11518,26 @@
 "score": 93,
 "score_final": 94,
 "t": 329
+},
+"b2b-vault-the-biz-to-biz-podcast/f3d25b64c0": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 11,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "B2B Vault: The Biz To Biz Podcast",
+"podcast": "b2b-vault-the-biz-to-biz-podcast",
+"question": "What sustainability commitments has Tingley made since 2022?",
+"score": 66,
+"score_final": 53,
+"t": 823
 },
 "b2b-vault-the-biz-to-biz-podcast/f3fb9fcf9f": {
 "bonus_recherche": 0,
@@ -35459,6 +35699,26 @@
 "score_final": 37,
 "t": 451
 },
+"date-line-nbc/2aa69c211b": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 8,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "Dateline NBC",
+"podcast": "date-line-nbc",
+"question": "What is the defense team's sentencing recommendation for Luigi Mangione in his federal murder case?",
+"score": 68,
+"score_final": 54,
+"t": 264
+},
 "date-line-nbc/2eb9fd4a86": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -35518,6 +35778,26 @@
 "score": 58,
 "score_final": 46,
 "t": 305
+},
+"date-line-nbc/52d6fefedc": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Dateline NBC",
+"podcast": "date-line-nbc",
+"question": "What countries did Luigi Mangione travel to while off the grid before returning to plan Brian Thompson's murder?",
+"score": 53,
+"score_final": 42,
+"t": 429
 },
 "date-line-nbc/5b114d786a": {
 "bonus_recherche": 0,
@@ -35618,6 +35898,26 @@
 "score": 70,
 "score_final": 56,
 "t": 1259
+},
+"date-line-nbc/70fe85c6c6": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "Dateline NBC",
+"podcast": "date-line-nbc",
+"question": "What was Luigi Mangione's mental state according to his defense team's sentencing memorandum regarding his health issues?",
+"score": 76,
+"score_final": 61,
+"t": 399
 },
 "date-line-nbc/802c1416e0": {
 "bonus_recherche": 0,
@@ -35758,6 +36058,26 @@
 "score": 66,
 "score_final": 53,
 "t": 361
+},
+"date-line-nbc/f343b47116": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Dateline NBC",
+"podcast": "date-line-nbc",
+"question": "What did Luigi Mangione write in his personal letter to the federal judge in his sentencing memorandum?",
+"score": 56,
+"score_final": 45,
+"t": 607
 },
 "dave-lukas-the-misfit-entrepreneur-break/06acebdc72": {
 "bonus_recherche": 0,
@@ -51159,6 +51479,26 @@
 "score_final": 68,
 "t": 975
 },
+"freakonomics-radio/0aa31b3d91": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Freakonomics Radio",
+"podcast": "freakonomics-radio",
+"question": "What is the average response rate for depression therapy when measured by 50% symptom reduction?",
+"score": 53,
+"score_final": 42,
+"t": 1279
+},
 "freakonomics-radio/392778e6b4": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -51198,6 +51538,46 @@
 "score": 66,
 "score_final": 73,
 "t": 1323
+},
+"freakonomics-radio/565ba2dd71": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Freakonomics Radio",
+"podcast": "freakonomics-radio",
+"question": "How many randomized controlled trials on psychological treatments of mental disorders have been analyzed in research?",
+"score": 53,
+"score_final": 42,
+"t": 1146
+},
+"freakonomics-radio/678b468d57": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Freakonomics Radio",
+"podcast": "freakonomics-radio",
+"question": "What eight types of therapy for depression have been shown to work in randomized controlled trials?",
+"score": 63,
+"score_final": 50,
+"t": 1157
 },
 "freakonomics-radio/6a08767543": {
 "bonus_recherche": 0,
@@ -51318,6 +51698,26 @@
 "score": 56,
 "score_final": 65,
 "t": 1500
+},
+"freakonomics-radio/b7e3ead706": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Freakonomics Radio",
+"podcast": "freakonomics-radio",
+"question": "How have effect sizes of psychological therapies for mental disorders changed since the 1970s?",
+"score": 53,
+"score_final": 42,
+"t": 1355
 },
 "freakonomics-radio/be457e3004": {
 "bonus_recherche": 0,
@@ -56559,6 +56959,26 @@
 "score_final": 53,
 "t": 732
 },
+"guy-kawasaki-s-remarkable-people/2557c54462": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Guy Kawasaki's Remarkable People",
+"podcast": "guy-kawasaki-s-remarkable-people",
+"question": "What is the Korean beauty standard that women pursue and how extreme are the procedures?",
+"score": 66,
+"score_final": 53,
+"t": 698
+},
 "guy-kawasaki-s-remarkable-people/2a76073720": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -56578,6 +56998,26 @@
 "score": 71,
 "score_final": 57,
 "t": 803
+},
+"guy-kawasaki-s-remarkable-people/2ff9f9bd3a": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 11,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Guy Kawasaki's Remarkable People",
+"podcast": "guy-kawasaki-s-remarkable-people",
+"question": "How does fat phobia function as a form of discrimination in appearance-based societies?",
+"score": 71,
+"score_final": 57,
+"t": 1338
 },
 "guy-kawasaki-s-remarkable-people/33bab57bc0": {
 "bonus_recherche": 0,
@@ -56779,6 +57219,26 @@
 "score_final": 86,
 "t": 1440
 },
+"guy-kawasaki-s-remarkable-people/84b3903fd9": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 6,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "Guy Kawasaki's Remarkable People",
+"podcast": "guy-kawasaki-s-remarkable-people",
+"question": "Why did South Korea develop such an extreme beauty industry?",
+"score": 66,
+"score_final": 53,
+"t": 762
+},
 "guy-kawasaki-s-remarkable-people/8c55af1fb1": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -56978,6 +57438,26 @@
 "score": 76,
 "score_final": 61,
 "t": 1341
+},
+"guy-kawasaki-s-remarkable-people/e30da9e090": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Guy Kawasaki's Remarkable People",
+"podcast": "guy-kawasaki-s-remarkable-people",
+"question": "What is the Freedom Swimmers movement and how does it connect to Elise Hu's father?",
+"score": 56,
+"score_final": 45,
+"t": 394
 },
 "guy-kawasaki-s-remarkable-people/e4bfd8763c": {
 "bonus_recherche": 0,
@@ -61679,6 +62159,46 @@
 "score_final": 72,
 "t": 936
 },
+"how-i-built-this-with-guy-raz/2d52926c8e": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 6,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "How I Built This with Guy Raz",
+"podcast": "how-i-built-this-with-guy-raz",
+"question": "Why did Rick Cabot decide not to compete with Chinese sock manufacturers on price?",
+"score": 66,
+"score_final": 53,
+"t": 1586
+},
+"how-i-built-this-with-guy-raz/2ec686479d": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 11,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "How I Built This with Guy Raz",
+"podcast": "how-i-built-this-with-guy-raz",
+"question": "How did Rick Cabot save Cabot Hosiery Mills from insolvency by creating Darn Tough Socks?",
+"score": 71,
+"score_final": 57,
+"t": 1414
+},
 "how-i-built-this-with-guy-raz/371037d01e": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -61718,6 +62238,26 @@
 "score": 68,
 "score_final": 54,
 "t": 322
+},
+"how-i-built-this-with-guy-raz/4a03cff088": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 5,
+"maillage": 10,
+"richesse": 3,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "How I Built This with Guy Raz",
+"podcast": "how-i-built-this-with-guy-raz",
+"question": "What was the lifetime guarantee promise that became central to Darn Tough Socks?",
+"score": 48,
+"score_final": 38,
+"t": 43
 },
 "how-i-built-this-with-guy-raz/4c0330f93f": {
 "bonus_recherche": 0,
@@ -62038,6 +62578,26 @@
 "score": 75,
 "score_final": 60,
 "t": 1130
+},
+"how-i-built-this-with-guy-raz/d2b426f778": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 5,
+"maillage": 10,
+"richesse": 11,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "How I Built This with Guy Raz",
+"podcast": "how-i-built-this-with-guy-raz",
+"question": "What happened to Cabot Hosiery Mills' revenue after NAFTA and Chinese competition in the 1990s and 2000s?",
+"score": 56,
+"score_final": 45,
+"t": 955
 },
 "how-i-built-this-with-guy-raz/d332353a39": {
 "bonus_recherche": 0,
@@ -82259,6 +82819,26 @@
 "score_final": 62,
 "t": 388
 },
+"masters-of-scale/78048c42a7": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 11,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "Masters of Scale",
+"podcast": "masters-of-scale",
+"question": "How did Tope Awatona's childhood trauma and his father's entrepreneurship influence his decision to start Calendly?",
+"score": 81,
+"score_final": 65,
+"t": 420
+},
 "masters-of-scale/82d690e77b": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -82359,6 +82939,26 @@
 "score_final": 72,
 "t": 261
 },
+"masters-of-scale/c5df8ef579": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 5,
+"maillage": 10,
+"richesse": 11,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "Masters of Scale",
+"podcast": "masters-of-scale",
+"question": "What was the greatest risk Tope Awatona faced when leaving EMC to start Calendly?",
+"score": 56,
+"score_final": 45,
+"t": 905
+},
 "masters-of-scale/cdfc5eb74b": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -82379,6 +82979,26 @@
 "score_final": 72,
 "t": 268
 },
+"masters-of-scale/d399e7f05b": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 11,
+"sujet": 25
+},
+"gate": false,
+"impressions": 0,
+"nom": "Masters of Scale",
+"podcast": "masters-of-scale",
+"question": "How did Calendly achieve viral growth before Tope Awatona built billing features or monetization?",
+"score": 81,
+"score_final": 65,
+"t": 1265
+},
 "masters-of-scale/e54dce41cf": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -82398,6 +83018,26 @@
 "score": 93,
 "score_final": 88,
 "t": 588
+},
+"masters-of-scale/eba218746a": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 11,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "Masters of Scale",
+"podcast": "masters-of-scale",
+"question": "Why did Tope Awatona abandon his original free trial business model for Calendly and shift to freemium?",
+"score": 71,
+"score_final": 57,
+"t": 1329
 },
 "masters-of-scale/ee2381843d": {
 "bonus_recherche": 0,
@@ -109559,6 +110199,26 @@
 "score_final": 62,
 "t": 390
 },
+"the-angel-next-door/13851f65df": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 3,
+"sujet": 25
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Angel Next Door",
+"podcast": "the-angel-next-door",
+"question": "Why do venture capitalists and angel investors require startups to be structured as C-corporations instead of LLCs?",
+"score": 83,
+"score_final": 66,
+"t": 284
+},
 "the-angel-next-door/170bf8b900": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -109778,6 +110438,26 @@
 "score": 83,
 "score_final": 66,
 "t": 738
+},
+"the-angel-next-door/54638e5cd2": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 11,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Angel Next Door",
+"podcast": "the-angel-next-door",
+"question": "What is Rule 506 under Regulation D and what filing requirements does it impose on private securities offerings?",
+"score": 56,
+"score_final": 45,
+"t": 1079
 },
 "the-angel-next-door/54ec6560d3": {
 "bonus_recherche": 0,
@@ -110059,6 +110739,26 @@
 "score_final": 52,
 "t": 76
 },
+"the-angel-next-door/aff518c870": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Angel Next Door",
+"podcast": "the-angel-next-door",
+"question": "What must founders do to ensure the company owns intellectual property rights, and what happens if IP assignment is missed?",
+"score": 63,
+"score_final": 50,
+"t": 751
+},
 "the-angel-next-door/c13d76db8d": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -110098,6 +110798,26 @@
 "score": 78,
 "score_final": 62,
 "t": 960
+},
+"the-angel-next-door/cadd97eb27": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 11,
+"sujet": 25
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Angel Next Door",
+"podcast": "the-angel-next-door",
+"question": "What is a 409A valuation and why do startup founders need one before issuing stock options?",
+"score": 76,
+"score_final": 61,
+"t": 678
 },
 "the-angel-next-door/ccecaf4d22": {
 "bonus_recherche": 0,
@@ -112219,6 +112939,26 @@
 "score_final": 30,
 "t": 1370
 },
+"the-bob-lefsetz-podcast/1190f830dc": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 11,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Bob Lefsetz Podcast",
+"podcast": "the-bob-lefsetz-podcast",
+"question": "What is the drum hose technique Sylvia Massey uses for recording drum kits, and how did she discover it?",
+"score": 61,
+"score_final": 49,
+"t": 824
+},
 "the-bob-lefsetz-podcast/1835e0f3f4": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -112359,6 +113099,26 @@
 "score_final": 58,
 "t": 268
 },
+"the-bob-lefsetz-podcast/823936d2ef": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Bob Lefsetz Podcast",
+"podcast": "the-bob-lefsetz-podcast",
+"question": "How did Sylvia Massey come up with experimental recording techniques using vegetables and household items in circuits?",
+"score": 56,
+"score_final": 45,
+"t": 443
+},
 "the-bob-lefsetz-podcast/8933d078bb": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -112438,6 +113198,26 @@
 "score": 36,
 "score_final": 29,
 "t": 504
+},
+"the-bob-lefsetz-podcast/9c97be1678": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 11,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Bob Lefsetz Podcast",
+"podcast": "the-bob-lefsetz-podcast",
+"question": "Why do vinyl records cut from digital masters not sound as good as analog originals on vinyl according to Sylvia Massey?",
+"score": 71,
+"score_final": 57,
+"t": 1238
 },
 "the-bob-lefsetz-podcast/9dcf9e7340": {
 "bonus_recherche": 0,
@@ -112618,6 +113398,26 @@
 "score": 54,
 "score_final": 43,
 "t": 477
+},
+"the-bob-lefsetz-podcast/eadd7e9454": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Bob Lefsetz Podcast",
+"podcast": "the-bob-lefsetz-podcast",
+"question": "What is the main focus and content of Recording Unhinged by Sylvia Massey and Chris Johnson?",
+"score": 56,
+"score_final": 45,
+"t": 226
 },
 "the-bob-lefsetz-podcast/f170dd5327": {
 "bonus_recherche": 0,
@@ -116239,6 +117039,26 @@
 "score_final": 56,
 "t": 365
 },
+"the-daily-podcast/0ab459295d": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 20,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What is the Supreme Court case Department of Homeland Security versus DVD about regarding third country deportations?",
+"score": 75,
+"score_final": 60,
+"t": 161
+},
 "the-daily-podcast/0d4722019b": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -116387,16 +117207,16 @@
 "credibilite": 15,
 "forme": 5,
 "maillage": 5,
-"richesse": 8,
-"sujet": 5
+"richesse": 20,
+"sujet": 15
 },
 "gate": false,
 "impressions": 0,
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "What percentage of Neanderthal DNA do modern humans carry today?",
-"score": 38,
-"score_final": 30,
+"score": 60,
+"score_final": 48,
 "t": 993
 },
 "the-daily-podcast/1dbbbe8c47": {
@@ -116507,7 +117327,7 @@
 "credibilite": 15,
 "forme": 5,
 "maillage": 5,
-"richesse": 8,
+"richesse": 16,
 "sujet": 5
 },
 "gate": false,
@@ -116515,8 +117335,8 @@
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "How much rain fell in Los Angeles during the atmospheric river event caused by El Niño?",
-"score": 38,
-"score_final": 30,
+"score": 46,
+"score_final": 37,
 "t": 492
 },
 "the-daily-podcast/2265da8883": {
@@ -117899,6 +118719,26 @@
 "score_final": 64,
 "t": 885
 },
+"the-daily-podcast/7f0a05196e": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 5,
+"maillage": 5,
+"richesse": 11,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "How did the Supreme Court justices question the 24-hour notice requirement for third country deportations during oral arguments?",
+"score": 51,
+"score_final": 41,
+"t": 398
+},
 "the-daily-podcast/81287a78eb": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -118159,6 +118999,26 @@
 "score_final": 60,
 "t": 1331
 },
+"the-daily-podcast/906dbf03d6": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 5,
+"richesse": 11,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What is the legal question about the Supreme Court's authority to intervene in third country deportations under section 1252 of immigration law?",
+"score": 61,
+"score_final": 49,
+"t": 674
+},
 "the-daily-podcast/9087e7ae42": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -118267,16 +119127,16 @@
 "credibilite": 15,
 "forme": 5,
 "maillage": 5,
-"richesse": 11,
-"sujet": 5
+"richesse": 20,
+"sujet": 15
 },
 "gate": false,
 "impressions": 0,
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "What is Epic Universe at Universal Studios and why did it cost $7 billion?",
-"score": 41,
-"score_final": 33,
+"score": 60,
+"score_final": 48,
 "t": 598
 },
 "the-daily-podcast/9b960d516e": {
@@ -118807,7 +119667,7 @@
 "credibilite": 15,
 "forme": 5,
 "maillage": 5,
-"richesse": 11,
+"richesse": 20,
 "sujet": 5
 },
 "gate": false,
@@ -118815,8 +119675,8 @@
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "How did Tom Juneau discover his father's secret life at age 16?",
-"score": 41,
-"score_final": 33,
+"score": 50,
+"score_final": 40,
 "t": 1039
 },
 "the-daily-podcast/c03154b13d": {
@@ -118967,7 +119827,7 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 5,
-"richesse": 6,
+"richesse": 15,
 "sujet": 5
 },
 "gate": false,
@@ -118975,8 +119835,8 @@
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "Why is the U.S. Open considered the most unpredictable of the Grand Slam tournaments?",
-"score": 51,
-"score_final": 41,
+"score": 60,
+"score_final": 48,
 "t": 541
 },
 "the-daily-podcast/c790a2fa36": {
@@ -120359,6 +121219,26 @@
 "score_final": 25,
 "t": 1006
 },
+"the-diary-of-a-ceo-with-steven-bartlett/1a0002c39d": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 11,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Diary Of A CEO with Steven Bartlett",
+"podcast": "the-diary-of-a-ceo-with-steven-bartlett",
+"question": "What is the two-minute rule strategy in Atomic Habits by James Clear?",
+"score": 71,
+"score_final": 57,
+"t": 400
+},
 "the-diary-of-a-ceo-with-steven-bartlett/20e629786f": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -120438,6 +121318,26 @@
 "score": 93,
 "score_final": 74,
 "t": 360
+},
+"the-diary-of-a-ceo-with-steven-bartlett/393ae02933": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Diary Of A CEO with Steven Bartlett",
+"podcast": "the-diary-of-a-ceo-with-steven-bartlett",
+"question": "What is the difference between goals and systems according to Atomic Habits?",
+"score": 66,
+"score_final": 53,
+"t": 575
 },
 "the-diary-of-a-ceo-with-steven-bartlett/3a03630ddd": {
 "bonus_recherche": 0,
@@ -120859,6 +121759,26 @@
 "score_final": 37,
 "t": 986
 },
+"the-diary-of-a-ceo-with-steven-bartlett/b52bc5143d": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Diary Of A CEO with Steven Bartlett",
+"podcast": "the-diary-of-a-ceo-with-steven-bartlett",
+"question": "How does priming your environment help build habits according to James Clear?",
+"score": 66,
+"score_final": 53,
+"t": 345
+},
 "the-diary-of-a-ceo-with-steven-bartlett/c1568118e2": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -120998,6 +121918,26 @@
 "score": 83,
 "score_final": 66,
 "t": 1650
+},
+"the-diary-of-a-ceo-with-steven-bartlett/fcf39b18c4": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Diary Of A CEO with Steven Bartlett",
+"podcast": "the-diary-of-a-ceo-with-steven-bartlett",
+"question": "Should you compare yourself to others when building habits and skills?",
+"score": 76,
+"score_final": 61,
+"t": 1088
 },
 "the-digital-accessibility-podcast/137075cb4f": {
 "bonus_recherche": 0,
@@ -129119,6 +130059,66 @@
 "score_final": 66,
 "t": 1344
 },
+"the-mel-robbins-podcast/12f00fd0a9": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Mel Robbins Podcast",
+"podcast": "the-mel-robbins-podcast",
+"question": "What are the four parts of the brain according to Dr. Jill Bolte-Taylor and why is understanding them important?",
+"score": 56,
+"score_final": 45,
+"t": 213
+},
+"the-mel-robbins-podcast/1314f5f41e": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Mel Robbins Podcast",
+"podcast": "the-mel-robbins-podcast",
+"question": "How long did Dr. Jill Bolte-Taylor take to recover from her stroke and what was she unable to do?",
+"score": 53,
+"score_final": 42,
+"t": 1254
+},
+"the-mel-robbins-podcast/14b11f049c": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Mel Robbins Podcast",
+"podcast": "the-mel-robbins-podcast",
+"question": "How did Dr. Jill Bolte-Taylor manage to call for help while experiencing her stroke without language or the ability to read?",
+"score": 56,
+"score_final": 45,
+"t": 673
+},
 "the-mel-robbins-podcast/26ac28c9d0": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -129538,6 +130538,26 @@
 "score": 65,
 "score_final": 52,
 "t": 1096
+},
+"the-mel-robbins-podcast/e5012c3740": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 5,
+"maillage": 10,
+"richesse": 11,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Mel Robbins Podcast",
+"podcast": "the-mel-robbins-podcast",
+"question": "What happened to Dr. Jill Bolte-Taylor on December 10, 1996, and how did she recognize she was having a stroke?",
+"score": 46,
+"score_final": 37,
+"t": 448
 },
 "the-mel-robbins-podcast/e86eb12ca4": {
 "bonus_recherche": 0,
@@ -137839,6 +138859,26 @@
 "score_final": 54,
 "t": 255
 },
+"the-toddle-about-show/02bbbf2a2e": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Toddle About Show",
+"podcast": "the-toddle-about-show",
+"question": "What was Bill Clapson's experience with NCT (National Childbirth Trust) classes as a first-time parent?",
+"score": 53,
+"score_final": 42,
+"t": 361
+},
 "the-toddle-about-show/03aef22abc": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -137898,6 +138938,26 @@
 "score": 56,
 "score_final": 45,
 "t": 1488
+},
+"the-toddle-about-show/2623ccc23f": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Toddle About Show",
+"podcast": "the-toddle-about-show",
+"question": "What are the top three things partners should know to support pregnant women according to The Toddle About Show?",
+"score": 56,
+"score_final": 45,
+"t": 387
 },
 "the-toddle-about-show/281a1996b0": {
 "bonus_recherche": 0,
@@ -138059,6 +139119,26 @@
 "score_final": 45,
 "t": 839
 },
+"the-toddle-about-show/76fdb300be": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Toddle About Show",
+"podcast": "the-toddle-about-show",
+"question": "What conversations should partners have about birth plans before labor starts?",
+"score": 66,
+"score_final": 53,
+"t": 890
+},
 "the-toddle-about-show/7bd25fe778": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -138078,6 +139158,66 @@
 "score": 56,
 "score_final": 45,
 "t": 576
+},
+"the-toddle-about-show/7c23a116c5": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Toddle About Show",
+"podcast": "the-toddle-about-show",
+"question": "What is The Toddle About website used for in building parenting support networks?",
+"score": 53,
+"score_final": 42,
+"t": 420
+},
+"the-toddle-about-show/7e69c2397d": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Toddle About Show",
+"podcast": "the-toddle-about-show",
+"question": "What should partners do to support their pregnant wife during labor and delivery according to The Toddle About Show?",
+"score": 56,
+"score_final": 45,
+"t": 555
+},
+"the-toddle-about-show/82b2582035": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 3,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Toddle About Show",
+"podcast": "the-toddle-about-show",
+"question": "What specific support services do parents need as children progress from infancy to school age?",
+"score": 73,
+"score_final": 58,
+"t": 681
 },
 "the-toddle-about-show/8583f030b1": {
 "bonus_recherche": 0,
@@ -138118,6 +139258,26 @@
 "score": 56,
 "score_final": 45,
 "t": 192
+},
+"the-toddle-about-show/8b882b07e5": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Toddle About Show",
+"podcast": "the-toddle-about-show",
+"question": "How long does it typically take for school parent friendships to progress from knowing only a child's name to learning the parent's first name?",
+"score": 48,
+"score_final": 38,
+"t": 603
 },
 "the-toddle-about-show/8be16379e0": {
 "bonus_recherche": 0,
@@ -138358,6 +139518,26 @@
 "score": 61,
 "score_final": 49,
 "t": 1347
+},
+"the-toddle-about-show/ee1e7ea089": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Toddle About Show",
+"podcast": "the-toddle-about-show",
+"question": "Why do fathers and partners struggle to find resources and support during pregnancy and birth?",
+"score": 66,
+"score_final": 53,
+"t": 1177
 },
 "the-toddle-about-show/f0d7714034": {
 "bonus_recherche": 0,
@@ -140539,6 +141719,46 @@
 "score_final": 57,
 "t": 981
 },
+"this-american-life/0c2d98c2c5": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 11,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "This American Life",
+"podcast": "this-american-life",
+"question": "How did Abe Resnick propose to handle Hitler's yacht in Miami Harbor?",
+"score": 61,
+"score_final": 49,
+"t": 1557
+},
+"this-american-life/1d2513cf4e": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "This American Life",
+"podcast": "this-american-life",
+"question": "What financial cost did Horace Glass incur attempting to restore the Ostwind as a floating museum?",
+"score": 58,
+"score_final": 46,
+"t": 718
+},
 "this-american-life/3b2ecaba7d": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -140719,6 +141939,26 @@
 "score_final": 45,
 "t": 779
 },
+"this-american-life/cf0423d2d4": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "This American Life",
+"podcast": "this-american-life",
+"question": "What happened when Charles Sanderson attempted to display Hitler's yacht near Plymouth Rock in Massachusetts?",
+"score": 58,
+"score_final": 46,
+"t": 921
+},
 "this-american-life/d542b2645b": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -140738,6 +141978,26 @@
 "score": 73,
 "score_final": 58,
 "t": 1415
+},
+"this-american-life/de871c6d9b": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "This American Life",
+"podcast": "this-american-life",
+"question": "What was the original cost and construction timeline of Hitler's yacht the Ostwind?",
+"score": 53,
+"score_final": 42,
+"t": 241
 },
 "this-american-life/efb18bad33": {
 "bonus_recherche": 0,
@@ -144059,6 +145319,46 @@
 "score_final": 45,
 "t": 605
 },
+"up-first-from-npr/4442cb3266": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 5,
+"maillage": 10,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Up First from NPR",
+"podcast": "up-first-from-npr",
+"question": "What does Stephen A. Smith do on First Take and how many hours of live content does he produce weekly?",
+"score": 43,
+"score_final": 34,
+"t": 133
+},
+"up-first-from-npr/6683d83238": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 5,
+"maillage": 10,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Up First from NPR",
+"podcast": "up-first-from-npr",
+"question": "Why did Stephen A. Smith say Donald Trump might have run for president in 2014?",
+"score": 43,
+"score_final": 34,
+"t": 1401
+},
 "up-first-from-npr/6adcfb5945": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -144099,6 +145399,26 @@
 "score_final": 47,
 "t": 441
 },
+"up-first-from-npr/beb6445b9a": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Up First from NPR",
+"podcast": "up-first-from-npr",
+"question": "What is the difference between Stephen A. Smith's confidence level discussing sports versus politics?",
+"score": 66,
+"score_final": 53,
+"t": 678
+},
 "up-first-from-npr/c20c2213b0": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -144118,6 +145438,26 @@
 "score": 61,
 "score_final": 49,
 "t": 325
+},
+"up-first-from-npr/cb076cdd65": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 5,
+"maillage": 10,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Up First from NPR",
+"podcast": "up-first-from-npr",
+"question": "How much money has Stephen A. Smith's HBCU Week initiative generated for scholarships?",
+"score": 43,
+"score_final": 34,
+"t": 1068
 },
 "us-homebuilding-the-masters-series/28fc42a14c": {
 "bonus_recherche": 0,
@@ -145239,6 +146579,46 @@
 "score_final": 37,
 "t": 1306
 },
+"wait-wait-dont-tell-me/56aef621e9": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 0,
+"maillage": 10,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Wait Wait... Don't Tell Me!",
+"podcast": "wait-wait-dont-tell-me",
+"question": "At what age did Billie Jean King decide she wanted to change the world?",
+"score": 38,
+"score_final": 30,
+"t": 1236
+},
+"wait-wait-dont-tell-me/59e6c926f6": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 0,
+"maillage": 10,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Wait Wait... Don't Tell Me!",
+"podcast": "wait-wait-dont-tell-me",
+"question": "How many people watched the 1973 Battle of the Sexes tennis match between Billie Jean King and Bobby Riggs?",
+"score": 38,
+"score_final": 30,
+"t": 1414
+},
 "wait-wait-dont-tell-me/6cf420c957": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -145278,6 +146658,26 @@
 "score": 26,
 "score_final": 21,
 "t": 1483
+},
+"wait-wait-dont-tell-me/6f0f6732e0": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Wait Wait... Don't Tell Me!",
+"podcast": "wait-wait-dont-tell-me",
+"question": "What is the worst condition Leslie Jones encountered in a rental property on Roast My Rental?",
+"score": 48,
+"score_final": 38,
+"t": 392
 },
 "wait-wait-dont-tell-me/790c60cb4b": {
 "bonus_recherche": 0,
@@ -145339,6 +146739,26 @@
 "score_final": 45,
 "t": 1166
 },
+"wait-wait-dont-tell-me/a154b497d4": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Wait Wait... Don't Tell Me!",
+"podcast": "wait-wait-dont-tell-me",
+"question": "What is the premise of Leslie Jones' HGTV show Roast My Rental?",
+"score": 48,
+"score_final": 38,
+"t": 290
+},
 "wait-wait-dont-tell-me/a1edf22d2a": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -145399,6 +146819,26 @@
 "score_final": 21,
 "t": 753
 },
+"wait-wait-dont-tell-me/b6a08b4f34": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Wait Wait... Don't Tell Me!",
+"podcast": "wait-wait-dont-tell-me",
+"question": "How did Leslie Jones launch her comedy career starting at Colorado State University?",
+"score": 53,
+"score_final": 42,
+"t": 81
+},
 "wait-wait-dont-tell-me/ba071d9aa4": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -145418,6 +146858,26 @@
 "score": 73,
 "score_final": 58,
 "t": 1530
+},
+"wait-wait-dont-tell-me/c0403b3a1c": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 3,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "Wait Wait... Don't Tell Me!",
+"podcast": "wait-wait-dont-tell-me",
+"question": "What is Billie Jean King's view on pickleball and why do orthopedic surgeons warn against it?",
+"score": 63,
+"score_final": 50,
+"t": 1349
 },
 "wait-wait-dont-tell-me/c75f72a012": {
 "bonus_recherche": 0,
@@ -149119,6 +150579,26 @@
 "score_final": 58,
 "t": 1193
 },
+"young-and-profiting-with-hala-taha-entrepreneurship/45e559c847": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 6,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "Young and Profiting with Hala Taha (Entrepreneurship, Sales, Marketing)",
+"podcast": "young-and-profiting-with-hala-taha-entrepreneurship",
+"question": "How does Nick Bare describe the relationship between a visionary and integrator in the Entrepreneurial Operating System?",
+"score": 66,
+"score_final": 53,
+"t": 1272
+},
 "young-and-profiting-with-hala-taha-entrepreneurship/4b145f6600": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -149258,6 +150738,26 @@
 "score": 56,
 "score_final": 45,
 "t": 1080
+},
+"young-and-profiting-with-hala-taha-entrepreneurship/a23adbbe51": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 5,
+"maillage": 10,
+"richesse": 11,
+"sujet": 25
+},
+"gate": false,
+"impressions": 0,
+"nom": "Young and Profiting with Hala Taha (Entrepreneurship, Sales, Marketing)",
+"podcast": "young-and-profiting-with-hala-taha-entrepreneurship",
+"question": "How did Nick Bare turn a $20,000 loan into Bare Performance Nutrition generating over $60 million annually?",
+"score": 66,
+"score_final": 53,
+"t": 167
 },
 "young-and-profiting-with-hala-taha-entrepreneurship/a32aea6aba": {
 "bonus_recherche": 0,
@@ -149439,6 +150939,26 @@
 "score_final": 25,
 "t": 240
 },
+"young-and-profiting-with-hala-taha-entrepreneurship/c525d3ff01": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "Young and Profiting with Hala Taha (Entrepreneurship, Sales, Marketing)",
+"podcast": "young-and-profiting-with-hala-taha-entrepreneurship",
+"question": "What military experience shaped Nick Bare's approach to leadership in building his business?",
+"score": 76,
+"score_final": 61,
+"t": 1055
+},
 "young-and-profiting-with-hala-taha-entrepreneurship/c96dd7a467": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -149518,6 +151038,26 @@
 "score": 66,
 "score_final": 53,
 "t": 1368
+},
+"young-and-profiting-with-hala-taha-entrepreneurship/e28c2c307e": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 5,
+"maillage": 10,
+"richesse": 11,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "Young and Profiting with Hala Taha (Entrepreneurship, Sales, Marketing)",
+"podcast": "young-and-profiting-with-hala-taha-entrepreneurship",
+"question": "What were the biggest mistakes Nick Bare made in building Bare Performance Nutrition during its first decade?",
+"score": 56,
+"score_final": 45,
+"t": 1492
 },
 "young-and-profiting-with-hala-taha-entrepreneurship/ea2ef5e585": {
 "bonus_recherche": 0,
