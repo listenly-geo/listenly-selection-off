@@ -3,17 +3,17 @@
   "requete": "utilities of the future",
   "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html",
   "clics": 0,
-  "impressions": 30,
+  "impressions": 31,
   "ctr": 0,
-  "position": 81.3
+  "position": 78.9
  },
  {
   "requete": "commercial real estate podcast",
   "page": "https://listenly.org/podcast-btb/commercial-real-estate-investment-confer-podcast.html",
   "clics": 0,
-  "impressions": 14,
+  "impressions": 15,
   "ctr": 0,
-  "position": 79.8
+  "position": 79.2
  },
  {
   "requete": "commercial real estate podcast",
@@ -112,6 +112,38 @@
   "position": 24.3
  },
  {
+  "requete": "utilities of the future",
+  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html#ep-how-batteries-can-reduce-fuel-poverty-and-limit-burgeoning-grid-costs",
+  "clics": 0,
+  "impressions": 3,
+  "ctr": 0,
+  "position": 7.7
+ },
+ {
+  "requete": "utilities of the future",
+  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html#ep-talking-gibberish-and-siloed-solutions-how-water-issues-can-learn-from",
+  "clics": 0,
+  "impressions": 3,
+  "ctr": 0,
+  "position": 7.7
+ },
+ {
+  "requete": "utilities of the future",
+  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html#ep-the-future-of-energy-security-the-role-of-gas-networks",
+  "clics": 0,
+  "impressions": 3,
+  "ctr": 0,
+  "position": 7.7
+ },
+ {
+  "requete": "utilities of the future",
+  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html#ep-the-intersection-of-behavioural-science-the-water-sector-and-utilities",
+  "clics": 0,
+  "impressions": 3,
+  "ctr": 0,
+  "position": 7.7
+ },
+ {
   "requete": "apac b2b agency",
   "page": "https://listenly.org/podcast-btb/apac-s-b2b-growth-podcast-podcast.html",
   "clics": 0,
@@ -134,14 +166,6 @@
   "impressions": 2,
   "ctr": 0,
   "position": 86.5
- },
- {
-  "requete": "commercial real estate investor",
-  "page": "https://listenly.org/podcast-btb/the-commercial-real-estate-investor-podc-podcast.html",
-  "clics": 0,
-  "impressions": 2,
-  "ctr": 0,
-  "position": 68
  },
  {
   "requete": "executive connect",
@@ -184,38 +208,6 @@
   "position": 93.5
  },
  {
-  "requete": "utilities of the future",
-  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html#ep-how-batteries-can-reduce-fuel-poverty-and-limit-burgeoning-grid-costs",
-  "clics": 0,
-  "impressions": 2,
-  "ctr": 0,
-  "position": 8.5
- },
- {
-  "requete": "utilities of the future",
-  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html#ep-talking-gibberish-and-siloed-solutions-how-water-issues-can-learn-from",
-  "clics": 0,
-  "impressions": 2,
-  "ctr": 0,
-  "position": 8.5
- },
- {
-  "requete": "utilities of the future",
-  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html#ep-the-future-of-energy-security-the-role-of-gas-networks",
-  "clics": 0,
-  "impressions": 2,
-  "ctr": 0,
-  "position": 8.5
- },
- {
-  "requete": "utilities of the future",
-  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html#ep-the-intersection-of-behavioural-science-the-water-sector-and-utilities",
-  "clics": 0,
-  "impressions": 2,
-  "ctr": 0,
-  "position": 8.5
- },
- {
   "requete": "we study markets",
   "page": "https://listenly.org/podcast-btb/the-investor-s-podcast-we-study-billiona-podcast.html",
   "clics": 0,
@@ -230,14 +222,6 @@
   "impressions": 1,
   "ctr": 0,
   "position": 2
- },
- {
-  "requete": "acq2",
-  "page": "https://listenly.org/podcast-btb/m/acq2-by-acquired/470cacac8c",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 37
  },
  {
   "requete": "angela strushan",
@@ -360,6 +344,14 @@
   "position": 86
  },
  {
+  "requete": "kelly kennedy podcast",
+  "page": "https://listenly.org/podcast-btb/the-business-development-podcast-podcast.html",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 13
+ },
+ {
   "requete": "l'art de la gestion patrimoniale",
   "page": "https://listenly.org/podcast-btb/l-art-de-la-gestion-patrimoniale-podcast.html",
   "clics": 0,
@@ -440,6 +432,14 @@
   "position": 83
  },
  {
+  "requete": "old man of la chapelle",
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-did-the-old-man-of-la-chapelle-skeleton-create-the-false-image-of",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 72
+ },
+ {
   "requete": "podsmart marketing for manufacturing",
   "page": "https://listenly.org/podcast-btb/made-to-grow-the-sme-manufacturing-podca-podcast.html",
   "clics": 0,
@@ -504,12 +504,28 @@
   "position": 71
  },
  {
+  "requete": "the bad art friend",
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-is-bad-art-friend-by-robert-kolker",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 84
+ },
+ {
   "requete": "the cfo office",
   "page": "https://listenly.org/podcast-btb/inside-the-cfo-office-podcast.html",
   "clics": 0,
   "impressions": 1,
   "ctr": 0,
   "position": 63
+ },
+ {
+  "requete": "the daily host michael barbaro",
+  "page": "https://listenly.org/podcast-btb/the-daily-podcast-podcast.html",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 84
  },
  {
   "requete": "the daily new york times podcast",

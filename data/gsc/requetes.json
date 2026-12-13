@@ -23,9 +23,9 @@
  {
   "requete": "commercial real estate podcast",
   "clics": 0,
-  "impressions": 40,
+  "impressions": 41,
   "ctr": 0,
-  "position": 75.8
+  "position": 75.6
  },
  {
   "requete": "angela duckworth husband",
@@ -51,9 +51,9 @@
  {
   "requete": "utilities of the future",
   "clics": 0,
-  "impressions": 30,
+  "impressions": 31,
   "ctr": 0,
-  "position": 81.3
+  "position": 78.9
  },
  {
   "requete": "healthcare ai podcast",
@@ -1939,6 +1939,13 @@
   "position": 38
  },
  {
+  "requete": "kelly kennedy podcast",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 13
+ },
+ {
   "requete": "la boussole du manager",
   "clics": 0,
   "impressions": 1,
@@ -2140,6 +2147,13 @@
   "impressions": 1,
   "ctr": 0,
   "position": 92
+ },
+ {
+  "requete": "old man of la chapelle",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 72
  },
  {
   "requete": "optimal sleeping temperature for toddlers",
@@ -2401,6 +2415,13 @@
   "position": 45
  },
  {
+  "requete": "the bad art friend",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 84
+ },
+ {
   "requete": "the big 4 accounting",
   "clics": 0,
   "impressions": 1,
@@ -2420,6 +2441,13 @@
   "impressions": 1,
   "ctr": 0,
   "position": 63
+ },
+ {
+  "requete": "the daily host michael barbaro",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 84
  },
  {
   "requete": "the daily michael barbaro",

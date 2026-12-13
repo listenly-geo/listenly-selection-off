@@ -9,9 +9,9 @@
  {
   "page": "https://listenly.org/podcast-btb/the-daily-podcast-podcast.html",
   "clics": 0,
-  "impressions": 68,
+  "impressions": 70,
   "ctr": 0,
-  "position": 48.6
+  "position": 49.3
  },
  {
   "page": "https://listenly.org/podcast-btb/the-investor-s-podcast-we-study-billiona-podcast.html",
@@ -105,18 +105,18 @@
   "position": 21.3
  },
  {
+  "page": "https://listenly.org/podcast-btb/commercial-real-estate-investment-confer-podcast.html",
+  "clics": 0,
+  "impressions": 35,
+  "ctr": 0,
+  "position": 45.2
+ },
+ {
   "page": "https://listenly.org/podcast-btb/the-cro-spotlight-podcast-podcast.html",
   "clics": 0,
   "impressions": 35,
   "ctr": 0,
   "position": 9.8
- },
- {
-  "page": "https://listenly.org/podcast-btb/commercial-real-estate-investment-confer-podcast.html",
-  "clics": 0,
-  "impressions": 34,
-  "ctr": 0,
-  "position": 44.4
  },
  {
   "page": "https://listenly.org/podcast-btb/apac-s-b2b-growth-podcast-podcast.html",
@@ -128,9 +128,9 @@
  {
   "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html",
   "clics": 0,
-  "impressions": 31,
+  "impressions": 32,
   "ctr": 0,
-  "position": 81.0
+  "position": 78.6
  },
  {
   "page": "https://listenly.org/podcast-btb/risk-management-brick-by-brick-podcast.html",
@@ -154,18 +154,18 @@
   "position": 36.9
  },
  {
+  "page": "https://listenly.org/podcast-btb/inside-the-strategy-room-podcast.html",
+  "clics": 0,
+  "impressions": 28,
+  "ctr": 0,
+  "position": 36.1
+ },
+ {
   "page": "https://listenly.org/podcast-btb/the-dsr-network-podcast.html",
   "clics": 0,
   "impressions": 28,
   "ctr": 0,
   "position": 17.4
- },
- {
-  "page": "https://listenly.org/podcast-btb/inside-the-strategy-room-podcast.html",
-  "clics": 0,
-  "impressions": 27,
-  "ctr": 0,
-  "position": 35
  },
  {
   "page": "https://listenly.org/podcast-btb/m/this-american-life/babdc7b374",
@@ -378,6 +378,13 @@
   "position": 7.7
  },
  {
+  "page": "https://listenly.org/podcast-btb/hearts-mines-podcast.html",
+  "clics": 0,
+  "impressions": 14,
+  "ctr": 0,
+  "position": 15
+ },
+ {
   "page": "https://listenly.org/podcast-btb/japan-s-top-business-interviews-podcast-podcast.html",
   "clics": 0,
   "impressions": 14,
@@ -420,18 +427,18 @@
   "position": 6.5
  },
  {
-  "page": "https://listenly.org/podcast-btb/hearts-mines-podcast.html",
-  "clics": 0,
-  "impressions": 13,
-  "ctr": 0,
-  "position": 10.5
- },
- {
   "page": "https://listenly.org/podcast-btb/secrets-of-staffing-success-podcast.html",
   "clics": 0,
   "impressions": 13,
   "ctr": 0,
   "position": 34.6
+ },
+ {
+  "page": "https://listenly.org/podcast-btb/the-business-development-podcast-podcast.html",
+  "clics": 0,
+  "impressions": 13,
+  "ctr": 0,
+  "position": 43.5
  },
  {
   "page": "https://listenly.org/podcast-btb/vivlio-health-improving-the-medical-reco-podcast.html",
@@ -460,13 +467,6 @@
   "impressions": 12,
   "ctr": 0,
   "position": 7.7
- },
- {
-  "page": "https://listenly.org/podcast-btb/the-business-development-podcast-podcast.html",
-  "clics": 0,
-  "impressions": 12,
-  "ctr": 0,
-  "position": 46.1
  },
  {
   "page": "https://listenly.org/podcast-btb/the-rev-up-podcast.html",
@@ -1827,6 +1827,34 @@
   "position": 7.7
  },
  {
+  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html#ep-how-batteries-can-reduce-fuel-poverty-and-limit-burgeoning-grid-costs",
+  "clics": 0,
+  "impressions": 3,
+  "ctr": 0,
+  "position": 7.7
+ },
+ {
+  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html#ep-talking-gibberish-and-siloed-solutions-how-water-issues-can-learn-from",
+  "clics": 0,
+  "impressions": 3,
+  "ctr": 0,
+  "position": 7.7
+ },
+ {
+  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html#ep-the-future-of-energy-security-the-role-of-gas-networks",
+  "clics": 0,
+  "impressions": 3,
+  "ctr": 0,
+  "position": 7.7
+ },
+ {
+  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html#ep-the-intersection-of-behavioural-science-the-water-sector-and-utilities",
+  "clics": 0,
+  "impressions": 3,
+  "ctr": 0,
+  "position": 7.7
+ },
+ {
   "page": "https://listenly.org/podcast-btb/the-goal-digger-podcast-top-business-and-podcast.html",
   "clics": 0,
   "impressions": 3,
@@ -2247,6 +2275,13 @@
   "position": 6.5
  },
  {
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/justin-bieber-swag-album-dijon-producer",
+  "clics": 0,
+  "impressions": 2,
+  "ctr": 0,
+  "position": 89.5
+ },
+ {
   "page": "https://listenly.org/podcast-btb/m/the-diary-of-a-ceo-with-steven-bartlett/ee247c4acc",
   "clics": 0,
   "impressions": 2,
@@ -2378,34 +2413,6 @@
   "impressions": 2,
   "ctr": 0,
   "position": 8
- },
- {
-  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html#ep-how-batteries-can-reduce-fuel-poverty-and-limit-burgeoning-grid-costs",
-  "clics": 0,
-  "impressions": 2,
-  "ctr": 0,
-  "position": 8.5
- },
- {
-  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html#ep-talking-gibberish-and-siloed-solutions-how-water-issues-can-learn-from",
-  "clics": 0,
-  "impressions": 2,
-  "ctr": 0,
-  "position": 8.5
- },
- {
-  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html#ep-the-future-of-energy-security-the-role-of-gas-networks",
-  "clics": 0,
-  "impressions": 2,
-  "ctr": 0,
-  "position": 8.5
- },
- {
-  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html#ep-the-intersection-of-behavioural-science-the-water-sector-and-utilities",
-  "clics": 0,
-  "impressions": 2,
-  "ctr": 0,
-  "position": 8.5
  },
  {
   "page": "https://listenly.org/podcast-btb/the-legal-innovation-forum-podcast-podcast.html",
@@ -3108,7 +3115,14 @@
   "position": 17
  },
  {
-  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/justin-bieber-swag-album-dijon-producer",
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-did-the-old-man-of-la-chapelle-skeleton-create-the-false-image-of",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 72
+ },
+ {
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-is-bad-art-friend-by-robert-kolker",
   "clics": 0,
   "impressions": 1,
   "ctr": 0,
@@ -3206,6 +3220,13 @@
   "position": 6
  },
  {
+  "page": "https://listenly.org/podcast-btb/money-guy-show-podcast.html",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 93
+ },
+ {
   "page": "https://listenly.org/podcast-btb/morning-brew-daily-podcast.html",
   "clics": 0,
   "impressions": 1,
@@ -3232,6 +3253,13 @@
   "impressions": 1,
   "ctr": 0,
   "position": 24
+ },
+ {
+  "page": "https://listenly.org/podcast-btb/planet-new-jersey-podcast.html",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 75
  },
  {
   "page": "https://listenly.org/podcast-btb/plugged-in-the-energy-news-podcast-podcast.html",
