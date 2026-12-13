@@ -1,62 +1,17 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "cles": [
-  "the-angel-next-door/cadd97eb27",
-  "this-american-life/0c2d98c2c5",
-  "the-daily-podcast/1bbd019d69",
-  "the-daily-podcast/975050c6ef",
-  "the-daily-podcast/c74e089df6",
-  "the-daily-podcast/6525e1fe86",
-  "the-daily-podcast/20b79cb0fa",
-  "the-daily-podcast/36a045b81e",
-  "invest-like-the-best/25f5e77983",
-  "acq2-by-acquired/e10aefaee8",
-  "acq2-by-acquired/f13add4dff",
-  "acq2-by-acquired/22949a1381",
-  "acq2-by-acquired/f7fb3fbeef",
-  "guy-kawasaki-s-remarkable-people/03c2452d20",
-  "guy-kawasaki-s-remarkable-people/23fafc8dea",
-  "guy-kawasaki-s-remarkable-people/8c55af1fb1",
-  "guy-kawasaki-s-remarkable-people/d508318816",
-  "invest-like-the-best/985e472235",
-  "invest-like-the-best/d8ac43f2aa",
-  "acq2-by-acquired/cfc856aa31",
-  "the-diary-of-a-ceo-with-steven-bartlett/9ac330b04c",
-  "the-bob-lefsetz-podcast/96826938c8",
-  "date-line-nbc/802c1416e0",
-  "acq2-by-acquired/745dc3694c",
-  "guy-kawasaki-s-remarkable-people/54d4bfd637",
-  "this-american-life/1d2513cf4e",
-  "this-american-life/cf0423d2d4",
-  "3-take-away/e588683243",
-  "b2b-vault-the-biz-to-biz-podcast/4ab500dc76",
-  "date-line-nbc/f343b47116",
-  "guy-kawasaki-s-remarkable-people/0a39f2a7ed",
-  "how-i-built-this-with-guy-raz/d2b426f778",
-  "masters-of-scale/c5df8ef579",
-  "the-angel-next-door/54638e5cd2",
-  "the-bob-lefsetz-podcast/823936d2ef",
-  "the-bob-lefsetz-podcast/eadd7e9454",
-  "the-mel-robbins-podcast/12f00fd0a9",
-  "the-mel-robbins-podcast/14b11f049c",
-  "the-toddle-about-show/2623ccc23f",
-  "the-toddle-about-show/7e69c2397d",
-  "freakonomics-radio/0aa31b3d91",
-  "freakonomics-radio/565ba2dd71",
-  "freakonomics-radio/b7e3ead706",
-  "the-mel-robbins-podcast/1314f5f41e",
-  "the-toddle-about-show/02bbbf2a2e",
-  "the-toddle-about-show/7c23a116c5",
-  "this-american-life/de871c6d9b",
-  "3-take-away/c4c2f2b60d",
-  "how-i-built-this-with-guy-raz/4a03cff088",
-  "the-toddle-about-show/8b882b07e5",
-  "wait-wait-dont-tell-me/a154b497d4",
-  "the-mel-robbins-podcast/e5012c3740",
-  "up-first-from-npr/4442cb3266",
-  "up-first-from-npr/cb076cdd65",
-  "wait-wait-dont-tell-me/56aef621e9",
-  "wait-wait-dont-tell-me/59e6c926f6"
+  "the-diary-of-a-ceo-with-steven-bartlett/fcf39b18c4",
+  "guy-kawasaki-s-remarkable-people/af7bc3707f",
+  "acq2-by-acquired/2acc5f3263",
+  "acq2-by-acquired/f61673fc50",
+  "guy-kawasaki-s-remarkable-people/33bab57bc0",
+  "guy-kawasaki-s-remarkable-people/487cf7e1dd",
+  "guy-kawasaki-s-remarkable-people/96e01a3d7f",
+  "guy-kawasaki-s-remarkable-people/e30da9e090",
+  "acq2-by-acquired/34bdd024d8",
+  "guy-kawasaki-s-remarkable-people/6c0985e823",
+  "wait-wait-dont-tell-me/b6a08b4f34"
  ],
  "rapport": [
   {
@@ -73,16 +28,9 @@
   },
   {
    "groupe": "connu",
-   "cle": "the-angel-next-door/cadd97eb27",
-   "question": "What is a 409A valuation and why do startup founders need one before issuing stock options?",
-   "resultat": "ok",
-   "titre": "What is 409A valuation? | The Angel Next Door"
-  },
-  {
-   "groupe": "connu",
    "cle": "the-diary-of-a-ceo-with-steven-bartlett/fcf39b18c4",
    "question": "Should you compare yourself to others when building habits and skills?",
-   "resultat": "transcription insuffisante"
+   "resultat": "ok"
   },
   {
    "groupe": "connu",
@@ -146,30 +94,100 @@
   },
   {
    "groupe": "connu",
-   "cle": "this-american-life/0c2d98c2c5",
-   "question": "How did Abe Resnick propose to handle Hitler's yacht in Miami Harbor?",
-   "resultat": "ok"
+   "cle": "the-diary-of-a-ceo-with-steven-bartlett/c1568118e2",
+   "question": "What is Daniel Ek's current philosophy on company culture, and how has his perspective evolved since founding Spotify?",
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/1bbd019d69",
-   "question": "What percentage of Neanderthal DNA do modern humans carry today?",
-   "resultat": "ok",
-   "titre": "How much neanderthal DNA do humans have? | The Daily"
+   "cle": "guy-kawasaki-s-remarkable-people/6150c7b187",
+   "question": "What does the seesaw metaphor mean in Sonja Lyubomirsky's framework for feeling loved?",
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/975050c6ef",
-   "question": "What is Epic Universe at Universal Studios and why did it cost $7 billion?",
-   "resultat": "ok",
-   "titre": "Epic Universe Universal Studios cost why? | The Daily"
+   "cle": "guy-kawasaki-s-remarkable-people/dad3407a75",
+   "question": "What are the five mindsets in Sonja Lyubomirsky's framework for feeling loved?",
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/c74e089df6",
-   "question": "Why is the U.S. Open considered the most unpredictable of the Grand Slam tournaments?",
+   "cle": "guy-kawasaki-s-remarkable-people/7ba0b9f953",
+   "question": "What are the four key traits that predicted cyborg-mode performance in Vivienne Ming's AI experiment?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "guy-kawasaki-s-remarkable-people/f4f47b8a02",
+   "question": "What is Vivienne Ming's 'nemesis prompt' technique for using AI?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "guy-kawasaki-s-remarkable-people/af7bc3707f",
+   "question": "What is Harlan Coben's main writing ritual or routine for producing pages?",
    "resultat": "ok",
-   "titre": "Why is US Open most unpredictable? | The Daily"
+   "titre": "How does Harlan Coben write daily? | Listenly"
+  },
+  {
+   "groupe": "connu",
+   "cle": "guy-kawasaki-s-remarkable-people/792d98cc62",
+   "question": "What percentage of students became 'cyborgs' when using AI in Vivienne Ming's experiment?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "guy-kawasaki-s-remarkable-people/e4bfd8763c",
+   "question": "How does the anterior cingulate cortex contribute to learning from mistakes according to neuroscience?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-bob-lefsetz-podcast/e6810db1d5",
+   "question": "When did Val Garay leave Stanford School of Medicine to pursue music?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/c790a2fa36",
+   "question": "What specific policy priorities will Governor-Elect Keisha Lance Bottoms pursue in her first days in office in Georgia?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/797063edb0",
+   "question": "Why did Keisha Lance Bottoms win the Georgia governor's race despite being outspent by Republican rival Rick Jackson?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "date-line-nbc/447c70e748",
+   "question": "Why did Larry Miliete purchase spells from an online spellcaster according to prosecution testimony?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "masters-of-scale/a989439e86",
+   "question": "Why did Chase Bank block Meta's Muse agent specifically?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "how-i-built-this-with-guy-raz/4c0330f93f",
+   "question": "What was the key difference between Dell computers and IBM computers in the mid-1980s?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "freakonomics-radio/b0b058ace4",
+   "question": "What did James Madison say about the motives behind representative appointments in 1787?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-bob-lefsetz-podcast/1190d3c92f",
+   "question": "What was the Autumn Records label and its connection to early San Francisco rock bands?",
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
@@ -185,9 +203,80 @@
   },
   {
    "groupe": "connu",
+   "cle": "acq2-by-acquired/2acc5f3263",
+   "question": "How did Jesse Cole transform the Gastonia Grizzlies from losing $150,000 annually to becoming fourth in the country in attendance?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "acq2-by-acquired/f61673fc50",
+   "question": "Were Plaid and Visa direct competitors in the payments market?",
+   "resultat": "ok",
+   "titre": "Were plaid and visa competitors? | ACQ2 by Acquired"
+  },
+  {
+   "groupe": "connu",
+   "cle": "guy-kawasaki-s-remarkable-people/33bab57bc0",
+   "question": "How does Harlan Coben explain the difference between fiction rules and reality in storytelling?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "guy-kawasaki-s-remarkable-people/487cf7e1dd",
+   "question": "Why did Jocelyn Benson work undercover investigating the Ku Klux Klan for the Southern Poverty Law Center?",
+   "resultat": "ok",
+   "titre": "Why did Jocelyn Benson investigate the KKK? | Listenly"
+  },
+  {
+   "groupe": "connu",
+   "cle": "guy-kawasaki-s-remarkable-people/96e01a3d7f",
+   "question": "What happened when Jocelyn Benson stood up to bullies and threats to her life?",
+   "resultat": "ok",
+   "titre": "What happened to jocelyn benson? | Listenly"
+  },
+  {
+   "groupe": "connu",
+   "cle": "guy-kawasaki-s-remarkable-people/e30da9e090",
+   "question": "What is the Freedom Swimmers movement and how does it connect to Elise Hu's father?",
+   "resultat": "ok",
+   "titre": "What is the Freedom Swimmers movement? | Listenly"
+  },
+  {
+   "groupe": "connu",
    "cle": "the-daily-podcast/26605c2b6f",
    "question": "Why did Jason Blum say the era of cheap horror movies is over?",
    "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "young-and-profiting-with-hala-taha-entrepreneurship/e28c2c307e",
+   "question": "What were the biggest mistakes Nick Bare made in building Bare Performance Nutrition during its first decade?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "acq2-by-acquired/34bdd024d8",
+   "question": "What team management philosophy did Bill McDermott implement at Xerox that required all 17 sales representatives to achieve President's Club status?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "date-line-nbc/52d6fefedc",
+   "question": "What countries did Luigi Mangione travel to while off the grid before returning to plan Brian Thompson's murder?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "guy-kawasaki-s-remarkable-people/6c0985e823",
+   "question": "Does Harlan Coben outline his books before writing them, or does he write by the seat of his pants?",
+   "resultat": "ok",
+   "titre": "Does Harlan Coben outline before writing? | Listenly"
+  },
+  {
+   "groupe": "connu",
+   "cle": "wait-wait-dont-tell-me/b6a08b4f34",
+   "question": "How did Leslie Jones launch her comedy career starting at Colorado State University?",
+   "resultat": "ok"
   },
   {
    "groupe": "connu",
@@ -203,15 +292,14 @@
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/6525e1fe86",
-   "question": "What made Bad Bunny's Debbie Tirar Más Fotos album stand out among 2025 music releases?",
-   "resultat": "ok",
-   "titre": "What makes Bad Bunny's latest album unique? | The Daily"
+   "cle": "the-daily-podcast/22b283416f",
+   "question": "Which Nightmare on Elm Street film is considered the meta horror predecessor to Scream?",
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/22b283416f",
-   "question": "Which Nightmare on Elm Street film is considered the meta horror predecessor to Scream?",
+   "cle": "wait-wait-dont-tell-me/6f0f6732e0",
+   "question": "What is the worst condition Leslie Jones encountered in a rental property on Roast My Rental?",
    "resultat": "transcription insuffisante"
   },
   {
@@ -222,15 +310,20 @@
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/20b79cb0fa",
-   "question": "How much rain fell in Los Angeles during the atmospheric river event caused by El Niño?",
-   "resultat": "ok",
-   "titre": "How much rain fell in Los Angeles El Niño? | The Daily"
+   "cle": "the-daily-podcast/d9b71191d8",
+   "question": "Why are 2026 World Cup ticket prices so extraordinarily high compared to previous tournaments?",
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/d9b71191d8",
-   "question": "Why are 2026 World Cup ticket prices so extraordinarily high compared to previous tournaments?",
+   "cle": "up-first-from-npr/6683d83238",
+   "question": "Why did Stephen A. Smith say Donald Trump might have run for president in 2014?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "acq2-by-acquired/442d0cd0a6",
+   "question": "What was Xerox's competitive advantage and business model when Bill McDermott joined as a salesman in 1983?",
    "resultat": "transcription insuffisante"
   },
   {
@@ -256,469 +349,6 @@
    "cle": "the-daily-podcast/a57dfd8236",
    "question": "What was the engagement announcement made by Taylor Swift and Travis Kelce on Instagram and when did it occur?",
    "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/a6740df2a9",
-   "question": "What made Carolyn Bessette Kennedy's fashion style from the 1990s become a major cultural trend after Love Story aired?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/f3bc41d0cc",
-   "question": "What specific political actions by President Trump escalated tensions between the United States and Canada before the 2026 Winter Olympics?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/36a045b81e",
-   "question": "What was the timeline of Jensen Huang's sexual relationship with Alice Wong, the CEO of Megaspeed?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "invest-like-the-best/25f5e77983",
-   "question": "Why does Fireworks achieve 5x performance difference compared to cloud providers running the same open source models on identical NVIDIA hardware?",
-   "resultat": "ok",
-   "titre": "Why does Fireworks run 5x faster? | Invest Like The Best"
-  },
-  {
-   "groupe": "connu",
-   "cle": "invest-like-the-best/17362488bc",
-   "question": "How do product managers and engineers need to work differently in the AI era compared to traditional SaaS product development?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-diary-of-a-ceo-with-steven-bartlett/c1568118e2",
-   "question": "What is Daniel Ek's current philosophy on company culture, and how has his perspective evolved since founding Spotify?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "guy-kawasaki-s-remarkable-people/6150c7b187",
-   "question": "What does the seesaw metaphor mean in Sonja Lyubomirsky's framework for feeling loved?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "guy-kawasaki-s-remarkable-people/dad3407a75",
-   "question": "What are the five mindsets in Sonja Lyubomirsky's framework for feeling loved?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "invest-like-the-best/afe900f1d4",
-   "question": "How did the market size for cloud infrastructure prove wrong the 2014 narrative that AWS would consume all enterprise software opportunities?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "guy-kawasaki-s-remarkable-people/7ba0b9f953",
-   "question": "What are the four key traits that predicted cyborg-mode performance in Vivienne Ming's AI experiment?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "guy-kawasaki-s-remarkable-people/f4f47b8a02",
-   "question": "What is Vivienne Ming's 'nemesis prompt' technique for using AI?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "acq2-by-acquired/e10aefaee8",
-   "question": "Why did the Savannah Bananas choose the name 'Bananas' after running a naming contest?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "acq2-by-acquired/f13add4dff",
-   "question": "What financial deal did the Savannah Bananas negotiate to operate at the historic Grayson Stadium?",
-   "resultat": "ok",
-   "titre": "Savannah Bananas Grayson Stadium deal? | ACQ2 by Acquired"
-  },
-  {
-   "groupe": "connu",
-   "cle": "acq2-by-acquired/22949a1381",
-   "question": "Why did Plaid terminate the Visa acquisition deal for $5.3 billion?",
-   "resultat": "ok",
-   "titre": "Why did Plaid cancel Visa deal? | ACQ2 by Acquired"
-  },
-  {
-   "groupe": "connu",
-   "cle": "acq2-by-acquired/f7fb3fbeef",
-   "question": "What was Plaid's original business model before pivoting to the bank linking API?",
-   "resultat": "ok",
-   "titre": "What was Plaid's original business? | ACQ2 by Acquired"
-  },
-  {
-   "groupe": "connu",
-   "cle": "guy-kawasaki-s-remarkable-people/03c2452d20",
-   "question": "What are Harlan Coben's three factors that define a writer: inspiration, perspiration, and desperation?",
-   "resultat": "ok",
-   "titre": "What are Harlan Coben's three writing factors? | Listenly"
-  },
-  {
-   "groupe": "connu",
-   "cle": "guy-kawasaki-s-remarkable-people/23fafc8dea",
-   "question": "What does Jocelyn Benson define as a purposeful warrior?",
-   "resultat": "ok",
-   "titre": "What is a purposeful warrior Jocelyn Benson? | Listenly"
-  },
-  {
-   "groupe": "connu",
-   "cle": "guy-kawasaki-s-remarkable-people/8c55af1fb1",
-   "question": "What does Vivienne Ming mean by 'robot-proof' in her book?",
-   "resultat": "ok",
-   "titre": "What does robot proof mean Vivienne Ming? | Listenly"
-  },
-  {
-   "groupe": "connu",
-   "cle": "guy-kawasaki-s-remarkable-people/af7bc3707f",
-   "question": "What is Harlan Coben's main writing ritual or routine for producing pages?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "guy-kawasaki-s-remarkable-people/d508318816",
-   "question": "What does Harlan Coben's new book 'Plot Twist' cover, and why is it titled that?",
-   "resultat": "ok",
-   "titre": "What is harlan coben plot twist about? | Listenly"
-  },
-  {
-   "groupe": "connu",
-   "cle": "invest-like-the-best/051fbeb540",
-   "question": "What did AWS investor sentiment reveal about predicting long-term margin sustainability in infrastructure businesses in 2007?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "invest-like-the-best/985e472235",
-   "question": "What is driving GPU rental price increases despite expectations they would decline in 2024-2025?",
-   "resultat": "ok",
-   "titre": "Why are GPU rental prices rising? | Invest Like The Best"
-  },
-  {
-   "groupe": "connu",
-   "cle": "invest-like-the-best/d8ac43f2aa",
-   "question": "What does the comparison between cloud adoption timelines and current AI adoption reveal about enterprise readiness in 2025?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "guy-kawasaki-s-remarkable-people/792d98cc62",
-   "question": "What percentage of students became 'cyborgs' when using AI in Vivienne Ming's experiment?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "guy-kawasaki-s-remarkable-people/e4bfd8763c",
-   "question": "How does the anterior cingulate cortex contribute to learning from mistakes according to neuroscience?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "acq2-by-acquired/cfc856aa31",
-   "question": "How did Plaid's business perform during the pending Visa acquisition in 2020?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-bob-lefsetz-podcast/e6810db1d5",
-   "question": "When did Val Garay leave Stanford School of Medicine to pursue music?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "date-line-nbc/447c70e748",
-   "question": "Why did Larry Miliete purchase spells from an online spellcaster according to prosecution testimony?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "masters-of-scale/a989439e86",
-   "question": "Why did Chase Bank block Meta's Muse agent specifically?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "how-i-built-this-with-guy-raz/4c0330f93f",
-   "question": "What was the key difference between Dell computers and IBM computers in the mid-1980s?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-diary-of-a-ceo-with-steven-bartlett/9ac330b04c",
-   "question": "What role did Martin, Spotify's co-founder, play in keeping Daniel Ek motivated during the 18-month negotiation period with record labels?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "freakonomics-radio/b0b058ace4",
-   "question": "What did James Madison say about the motives behind representative appointments in 1787?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-bob-lefsetz-podcast/96826938c8",
-   "question": "What was the Bobby Gray Trio's significance in Val Garay's musical education?",
-   "resultat": "ok",
-   "titre": "Bobby Gray Trio Val Garay? | The Bob Lefsetz Podcast"
-  },
-  {
-   "groupe": "connu",
-   "cle": "date-line-nbc/802c1416e0",
-   "question": "What was the verdict in the Maya Miliete murder case after trial in 2024?",
-   "resultat": "ok",
-   "titre": "Maya Millete murder case verdict 2024? | Dateline NBC"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-bob-lefsetz-podcast/1190d3c92f",
-   "question": "What was the Autumn Records label and its connection to early San Francisco rock bands?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "acq2-by-acquired/745dc3694c",
-   "question": "What are the main rules of Banana Ball that differentiate it from traditional baseball?",
-   "resultat": "ok",
-   "titre": "What are Banana Ball's rules? | ACQ2 by Acquired"
-  },
-  {
-   "groupe": "connu",
-   "cle": "guy-kawasaki-s-remarkable-people/54d4bfd637",
-   "question": "What did Katie Fahey accomplish through the Voters, Not Politicians organization?",
-   "resultat": "ok",
-   "titre": "What did Katie Fahey accomplish voters? | Listenly"
-  },
-  {
-   "groupe": "connu",
-   "cle": "this-american-life/1d2513cf4e",
-   "question": "What financial cost did Horace Glass incur attempting to restore the Ostwind as a floating museum?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "this-american-life/cf0423d2d4",
-   "question": "What happened when Charles Sanderson attempted to display Hitler's yacht near Plymouth Rock in Massachusetts?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "3-take-away/e588683243",
-   "question": "Why are chores and mundane tasks fun in video games like The Sims but feel like burdens in real life?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "b2b-vault-the-biz-to-biz-podcast/4ab500dc76",
-   "question": "How many experiences does Tingley offer and what is the price range?",
-   "resultat": "ok",
-   "titre": "Tingley experiences price range how many? | Listenly"
-  },
-  {
-   "groupe": "connu",
-   "cle": "date-line-nbc/f343b47116",
-   "question": "What did Luigi Mangione write in his personal letter to the federal judge in his sentencing memorandum?",
-   "resultat": "ok",
-   "titre": "What did Luigi Mangione write to the judge? | Dateline NBC"
-  },
-  {
-   "groupe": "connu",
-   "cle": "guy-kawasaki-s-remarkable-people/0a39f2a7ed",
-   "question": "Why did Detroit Police Department take 45 minutes to respond to the violent mob at Jocelyn Benson's house in December 2020?",
-   "resultat": "ok",
-   "titre": "Why did Detroit Police take 45 mins? | Listenly"
-  },
-  {
-   "groupe": "connu",
-   "cle": "how-i-built-this-with-guy-raz/d2b426f778",
-   "question": "What happened to Cabot Hosiery Mills' revenue after NAFTA and Chinese competition in the 1990s and 2000s?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "masters-of-scale/c5df8ef579",
-   "question": "What was the greatest risk Tope Awatona faced when leaving EMC to start Calendly?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-angel-next-door/54638e5cd2",
-   "question": "What is Rule 506 under Regulation D and what filing requirements does it impose on private securities offerings?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-bob-lefsetz-podcast/823936d2ef",
-   "question": "How did Sylvia Massey come up with experimental recording techniques using vegetables and household items in circuits?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-bob-lefsetz-podcast/eadd7e9454",
-   "question": "What is the main focus and content of Recording Unhinged by Sylvia Massey and Chris Johnson?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-mel-robbins-podcast/12f00fd0a9",
-   "question": "What are the four parts of the brain according to Dr. Jill Bolte-Taylor and why is understanding them important?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-mel-robbins-podcast/14b11f049c",
-   "question": "How did Dr. Jill Bolte-Taylor manage to call for help while experiencing her stroke without language or the ability to read?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-toddle-about-show/2623ccc23f",
-   "question": "What are the top three things partners should know to support pregnant women according to The Toddle About Show?",
-   "resultat": "ok",
-   "titre": "How to support pregnant women? | The Toddle About Show"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-toddle-about-show/7e69c2397d",
-   "question": "What should partners do to support their pregnant wife during labor and delivery according to The Toddle About Show?",
-   "resultat": "ok",
-   "titre": "How to support wife during labor? | The Toddle About Show"
-  },
-  {
-   "groupe": "connu",
-   "cle": "young-and-profiting-with-hala-taha-entrepreneurship/e28c2c307e",
-   "question": "What were the biggest mistakes Nick Bare made in building Bare Performance Nutrition during its first decade?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "date-line-nbc/52d6fefedc",
-   "question": "What countries did Luigi Mangione travel to while off the grid before returning to plan Brian Thompson's murder?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "freakonomics-radio/0aa31b3d91",
-   "question": "What is the average response rate for depression therapy when measured by 50% symptom reduction?",
-   "resultat": "ok",
-   "titre": "Depression therapy response rate 50%? | Freakonomics Radio"
-  },
-  {
-   "groupe": "connu",
-   "cle": "freakonomics-radio/565ba2dd71",
-   "question": "How many randomized controlled trials on psychological treatments of mental disorders have been analyzed in research?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "freakonomics-radio/b7e3ead706",
-   "question": "How have effect sizes of psychological therapies for mental disorders changed since the 1970s?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-mel-robbins-podcast/1314f5f41e",
-   "question": "How long did Dr. Jill Bolte-Taylor take to recover from her stroke and what was she unable to do?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-toddle-about-show/02bbbf2a2e",
-   "question": "What was Bill Clapson's experience with NCT (National Childbirth Trust) classes as a first-time parent?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-toddle-about-show/7c23a116c5",
-   "question": "What is The Toddle About website used for in building parenting support networks?",
-   "resultat": "ok",
-   "titre": "What is toddle about website for? | The Toddle About Show"
-  },
-  {
-   "groupe": "connu",
-   "cle": "this-american-life/de871c6d9b",
-   "question": "What was the original cost and construction timeline of Hitler's yacht the Ostwind?",
-   "resultat": "ok",
-   "titre": "Ostwind yacht Hitler cost timeline? | This American Life"
-  },
-  {
-   "groupe": "connu",
-   "cle": "wait-wait-dont-tell-me/b6a08b4f34",
-   "question": "How did Leslie Jones launch her comedy career starting at Colorado State University?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "3-take-away/c4c2f2b60d",
-   "question": "Why do people spend hundreds of hours mastering difficult video games but struggle to spend 20 minutes doing things that would improve their real lives?",
-   "resultat": "ok",
-   "titre": "Why do people game more than self improve? | 3 Takeaways™"
-  },
-  {
-   "groupe": "connu",
-   "cle": "how-i-built-this-with-guy-raz/4a03cff088",
-   "question": "What was the lifetime guarantee promise that became central to Darn Tough Socks?",
-   "resultat": "ok",
-   "titre": "What is Darn Tough Socks lifetime guarantee? | Listenly"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-toddle-about-show/8b882b07e5",
-   "question": "How long does it typically take for school parent friendships to progress from knowing only a child's name to learning the parent's first name?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "wait-wait-dont-tell-me/6f0f6732e0",
-   "question": "What is the worst condition Leslie Jones encountered in a rental property on Roast My Rental?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "wait-wait-dont-tell-me/a154b497d4",
-   "question": "What is the premise of Leslie Jones' HGTV show Roast My Rental?",
-   "resultat": "ok",
-   "titre": "What is Roast My Rental? | Wait Wait... Don't Tell Me!"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-mel-robbins-podcast/e5012c3740",
-   "question": "What happened to Dr. Jill Bolte-Taylor on December 10, 1996, and how did she recognize she was having a stroke?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "up-first-from-npr/4442cb3266",
-   "question": "What does Stephen A. Smith do on First Take and how many hours of live content does he produce weekly?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "up-first-from-npr/6683d83238",
-   "question": "Why did Stephen A. Smith say Donald Trump might have run for president in 2014?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "up-first-from-npr/cb076cdd65",
-   "question": "How much money has Stephen A. Smith's HBCU Week initiative generated for scholarships?",
-   "resultat": "ok",
-   "titre": "How much money did HBCU Week raise? | Up First from NPR"
-  },
-  {
-   "groupe": "connu",
-   "cle": "wait-wait-dont-tell-me/56aef621e9",
-   "question": "At what age did Billie Jean King decide she wanted to change the world?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "wait-wait-dont-tell-me/59e6c926f6",
-   "question": "How many people watched the 1973 Battle of the Sexes tennis match between Billie Jean King and Bobby Riggs?",
-   "resultat": "ok"
   }
  ]
 }

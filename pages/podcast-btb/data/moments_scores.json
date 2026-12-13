@@ -3427,7 +3427,7 @@
 "credibilite": 15,
 "forme": 5,
 "maillage": 10,
-"richesse": 11,
+"richesse": 20,
 "sujet": 15
 },
 "gate": false,
@@ -3435,8 +3435,8 @@
 "nom": "ACQ2 by Acquired",
 "podcast": "acq2-by-acquired",
 "question": "How did Jesse Cole transform the Gastonia Grizzlies from losing $150,000 annually to becoming fourth in the country in attendance?",
-"score": 56,
-"score_final": 45,
+"score": 65,
+"score_final": 52,
 "t": 138
 },
 "acq2-by-acquired/34bdd024d8": {
@@ -3447,7 +3447,7 @@
 "credibilite": 15,
 "forme": 5,
 "maillage": 10,
-"richesse": 8,
+"richesse": 20,
 "sujet": 15
 },
 "gate": false,
@@ -3455,8 +3455,8 @@
 "nom": "ACQ2 by Acquired",
 "podcast": "acq2-by-acquired",
 "question": "What team management philosophy did Bill McDermott implement at Xerox that required all 17 sales representatives to achieve President's Club status?",
-"score": 53,
-"score_final": 42,
+"score": 65,
+"score_final": 52,
 "t": 1011
 },
 "acq2-by-acquired/3d6c6453c7": {
@@ -3987,16 +3987,16 @@
 "credibilite": 15,
 "forme": 10,
 "maillage": 10,
-"richesse": 6,
-"sujet": 15
+"richesse": 15,
+"sujet": 25
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "ACQ2 by Acquired",
 "podcast": "acq2-by-acquired",
 "question": "Were Plaid and Visa direct competitors in the payments market?",
-"score": 56,
-"score_final": 45,
+"score": 75,
+"score_final": 60,
 "t": 330
 },
 "acq2-by-acquired/f7fb3fbeef": {
@@ -57027,7 +57027,7 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 10,
-"richesse": 6,
+"richesse": 15,
 "sujet": 5
 },
 "gate": false,
@@ -57035,8 +57035,8 @@
 "nom": "Guy Kawasaki's Remarkable People",
 "podcast": "guy-kawasaki-s-remarkable-people",
 "question": "How does Harlan Coben explain the difference between fiction rules and reality in storytelling?",
-"score": 56,
-"score_final": 45,
+"score": 65,
+"score_final": 52,
 "t": 1126
 },
 "guy-kawasaki-s-remarkable-people/4217cf28f7": {
@@ -57067,7 +57067,7 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 10,
-"richesse": 6,
+"richesse": 15,
 "sujet": 5
 },
 "gate": false,
@@ -57075,8 +57075,8 @@
 "nom": "Guy Kawasaki's Remarkable People",
 "podcast": "guy-kawasaki-s-remarkable-people",
 "question": "Why did Jocelyn Benson work undercover investigating the Ku Klux Klan for the Southern Poverty Law Center?",
-"score": 56,
-"score_final": 45,
+"score": 65,
+"score_final": 52,
 "t": 420
 },
 "guy-kawasaki-s-remarkable-people/54d4bfd637": {
@@ -57147,7 +57147,7 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 10,
-"richesse": 3,
+"richesse": 15,
 "sujet": 5
 },
 "gate": false,
@@ -57155,8 +57155,8 @@
 "nom": "Guy Kawasaki's Remarkable People",
 "podcast": "guy-kawasaki-s-remarkable-people",
 "question": "Does Harlan Coben outline his books before writing them, or does he write by the seat of his pants?",
-"score": 53,
-"score_final": 42,
+"score": 65,
+"score_final": 52,
 "t": 1479
 },
 "guy-kawasaki-s-remarkable-people/792d98cc62": {
@@ -57287,16 +57287,16 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 10,
-"richesse": 6,
+"richesse": 20,
 "sujet": 5
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "Guy Kawasaki's Remarkable People",
 "podcast": "guy-kawasaki-s-remarkable-people",
 "question": "What happened when Jocelyn Benson stood up to bullies and threats to her life?",
-"score": 56,
-"score_final": 45,
+"score": 70,
+"score_final": 56,
 "t": 1560
 },
 "guy-kawasaki-s-remarkable-people/9b9a111980": {
@@ -57327,16 +57327,16 @@
 "credibilite": 15,
 "forme": 30,
 "maillage": 10,
-"richesse": 6,
+"richesse": 15,
 "sujet": 5
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "Guy Kawasaki's Remarkable People",
 "podcast": "guy-kawasaki-s-remarkable-people",
 "question": "What is Harlan Coben's main writing ritual or routine for producing pages?",
-"score": 66,
-"score_final": 53,
+"score": 75,
+"score_final": 60,
 "t": 1343
 },
 "guy-kawasaki-s-remarkable-people/bd53d55090": {
@@ -57447,7 +57447,7 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 10,
-"richesse": 6,
+"richesse": 15,
 "sujet": 5
 },
 "gate": false,
@@ -57455,8 +57455,8 @@
 "nom": "Guy Kawasaki's Remarkable People",
 "podcast": "guy-kawasaki-s-remarkable-people",
 "question": "What is the Freedom Swimmers movement and how does it connect to Elise Hu's father?",
-"score": 56,
-"score_final": 45,
+"score": 65,
+"score_final": 52,
 "t": 394
 },
 "guy-kawasaki-s-remarkable-people/e4bfd8763c": {
@@ -121927,16 +121927,16 @@
 "credibilite": 15,
 "forme": 30,
 "maillage": 10,
-"richesse": 6,
+"richesse": 20,
 "sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "The Diary Of A CEO with Steven Bartlett",
 "podcast": "the-diary-of-a-ceo-with-steven-bartlett",
 "question": "Should you compare yourself to others when building habits and skills?",
-"score": 76,
-"score_final": 61,
+"score": 90,
+"score_final": 72,
 "t": 1088
 },
 "the-digital-accessibility-podcast/137075cb4f": {
@@ -146827,7 +146827,7 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 5,
-"richesse": 8,
+"richesse": 20,
 "sujet": 5
 },
 "gate": false,
@@ -146835,8 +146835,8 @@
 "nom": "Wait Wait... Don't Tell Me!",
 "podcast": "wait-wait-dont-tell-me",
 "question": "How did Leslie Jones launch her comedy career starting at Colorado State University?",
-"score": 53,
-"score_final": 42,
+"score": 65,
+"score_final": 52,
 "t": 81
 },
 "wait-wait-dont-tell-me/ba071d9aa4": {

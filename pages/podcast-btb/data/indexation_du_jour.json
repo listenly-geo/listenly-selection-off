@@ -1,5 +1,5 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "mode": "liste a traiter dans Claude + Chrome (demande d'indexation manuelle, validation par page)",
  "repartition": {
   "connu": 10,
@@ -11,9 +11,9 @@
  "a_rendre_indexables": 0,
  "urls": [
   {
-   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-is-dhs-v-dvd-supreme-court-case",
-   "titre": "DHS v DVD Supreme Court case third country? | The Daily",
-   "score_qualite": 60,
+   "url": "https://listenly.org/podcast-btb/m/the-diary-of-a-ceo-with-steven-bartlett/compare-yourself-to-others-building-habits",
+   "titre": "Is it good to compare yourself to others? | Listenly",
+   "score_qualite": 72,
    "source": "connu",
    "http": 200,
    "existante": true,
@@ -21,58 +21,8 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-much-neanderthal-dna-do-humans-have",
-   "titre": "How much neanderthal DNA do humans have? | The Daily",
-   "score_qualite": 48,
-   "source": "connu",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-did-epic-universe-cost-7-billion",
-   "titre": "Epic Universe Universal Studios cost why? | The Daily",
-   "score_qualite": 48,
-   "source": "connu",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/c74e089df6",
-   "titre": "Why is US Open most unpredictable? | The Daily",
-   "score_qualite": 48,
-   "source": "connu",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-much-rain-did-los-angeles-get-from-el-nino",
-   "titre": "How much rain fell in Los Angeles El Niño? | The Daily",
-   "score_qualite": 37,
-   "source": "connu",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/el-nino-2023-2024-economic-losses",
-   "titre": "El Niño 2023-2024 global economic losses? | Listenly",
-   "score_qualite": 56,
-   "source": "connu",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-did-taylor-swift-announce-on-new-heights",
-   "titre": "Why did Taylor Swift appear on New Heights? | The Daily",
+   "url": "https://listenly.org/podcast-btb/m/guy-kawasaki-s-remarkable-people/what-is-the-freedom-swimmers-movement",
+   "titre": "What is the Freedom Swimmers movement? | Listenly",
    "score_qualite": 52,
    "source": "connu",
    "http": 200,
@@ -81,9 +31,9 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-do-editors-at-the-new-york-times-book-review-recommend-translated",
-   "titre": "Why do editors recommend translated fiction? | The Daily",
-   "score_qualite": 52,
+   "url": "https://listenly.org/podcast-btb/m/acq2-by-acquired/f7fb3fbeef",
+   "titre": "What was Plaid's original business? | ACQ2 by Acquired",
+   "score_qualite": 80,
    "source": "connu",
    "http": 200,
    "existante": true,
@@ -91,9 +41,9 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/the-daily-mothers-day-special-episode",
-   "titre": "Mother's Day Daily podcast mom mantras? | The Daily",
-   "score_qualite": 52,
+   "url": "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/how-does-tingley-differ-from-traditional-gifts",
+   "titre": "How is experiential gifting different? | Listenly",
+   "score_qualite": 80,
    "source": "connu",
    "http": 200,
    "existante": true,
@@ -101,9 +51,59 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-is-ethan-hawkes-performance-as-lorenz-hart-in-blue-moon",
-   "titre": "Why is ethan hawke oscar worthy in blue moon? | The Daily",
-   "score_qualite": 52,
+   "url": "https://listenly.org/podcast-btb/m/acq2-by-acquired/spin-sales-methodology-xerox-impact",
+   "titre": "How did SPIN methodology influence sales? | Listenly",
+   "score_qualite": 76,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/masters-of-scale/how-did-tope-awatonas-childhood-trauma",
+   "titre": "How did Awotona's childhood influence Calendly? | Listenly",
+   "score_qualite": 76,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/the-angel-next-door/do-founders-need-ip-assignment-agreements",
+   "titre": "What if founders miss IP assignment? | The Angel Next Door",
+   "score_qualite": 76,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/acq2-by-acquired/how-did-bill-mcdermott-grow-servicenow",
+   "titre": "How did Bill McDermott grow ServiceNow? | ACQ2 by Acquired",
+   "score_qualite": 72,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/guy-kawasaki-s-remarkable-people/2a76073720",
+   "titre": "What is incremental ambition in Harlan Coben? | Listenly",
+   "score_qualite": 72,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/why-did-rick-cabot-decide-not-to-compete-with-chinese-sock",
+   "titre": "Why did Rick Cabot avoid price competition? | Listenly",
+   "score_qualite": 72,
    "source": "connu",
    "http": 200,
    "existante": true,
@@ -113,8 +113,8 @@
  ],
  "ecartees_sens_recherche": [
   {
-   "cle": "the-daily-podcast/29e47fbbbe",
-   "titre": "Did Neanderthals have intelligence? | The Daily",
+   "cle": "guy-kawasaki-s-remarkable-people/2557c54462",
+   "titre": "Korean beauty standards procedures? | Listenly",
    "raison": "titre trop court ou trop vague pour une recherche"
   }
  ]
