@@ -1297,7 +1297,7 @@
   "derniere_exploration": "2026-10-18T13:42:17Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/purpose-people-podcast/a384c821fb",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-09"
+  "controle": "2026-12-13"
  },
  "the-tim-ferriss-show/3f570157d7": {
   "page": "https://listenly.org/podcast-btb/m/the-tim-ferriss-show/3f570157d7",
@@ -2007,7 +2007,7 @@
   "derniere_exploration": "2026-11-17T17:54:04Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/3-take-away/04e659d6fa",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-09"
+  "controle": "2026-12-13"
  },
  "acq2-by-acquired/c9d9cac743": {
   "page": "https://listenly.org/podcast-btb/m/acq2-by-acquired/c9d9cac743",
@@ -2061,13 +2061,9 @@
  },
  "the-diary-of-a-ceo-with-steven-bartlett/9ed9bf7833": {
   "page": "https://listenly.org/podcast-btb/m/the-diary-of-a-ceo-with-steven-bartlett/9ed9bf7833",
-  "etat": "indexee",
-  "couverture": "Submitted and indexed",
-  "verdict": "PASS",
-  "derniere_exploration": "2026-11-17T17:52:03Z",
-  "canonique_google": "https://listenly.org/podcast-btb/m/the-diary-of-a-ceo-with-steven-bartlett/9ed9bf7833",
-  "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-09"
+  "etat": "erreur",
+  "detail": "HTTPSConnectionPool(host='searchconsole.googleapis.com', port=443): Read timed out. (read timeout=20)",
+  "controle": "2026-12-13"
  },
  "freakonomics-radio/0105efef43": {
   "page": "https://listenly.org/podcast-btb/m/freakonomics-radio/0105efef43",
@@ -2777,7 +2773,7 @@
   "derniere_exploration": "2026-11-27T11:12:03Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/lcr-media-podcast/b5d5d43569",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-09"
+  "controle": "2026-12-13"
  },
  "insight-out-big-ideas-decoded/4385eb892a": {
   "page": "https://listenly.org/podcast-btb/m/insight-out-big-ideas-decoded/heart-rate-variability-and-stress",
@@ -3167,7 +3163,7 @@
   "derniere_exploration": "2026-12-02T08:36:54Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/sorry-we-re-closed-with-pat-light/68542b8000",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-09"
+  "controle": "2026-12-13"
  },
  "state-of-customer-storytelling/c51a93a9ab": {
   "page": "https://listenly.org/podcast-btb/m/state-of-customer-storytelling/c51a93a9ab",
@@ -3377,7 +3373,7 @@
   "derniere_exploration": "2026-12-04T10:21:21Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/56a66ebc55",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-09"
+  "controle": "2026-12-13"
  },
  "the-daily-podcast/3be239877f": {
   "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/3be239877f",
@@ -3867,7 +3863,7 @@
   "derniere_exploration": "2026-12-09T08:10:48Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-does-audience-participation-work-in-every-brilliant-thing",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-09"
+  "controle": "2026-12-13"
  },
  "the-daily-podcast/b543e0066b": {
   "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-inspired-olivia-rodrigos-sad-love-songs",
@@ -3887,7 +3883,7 @@
   "derniere_exploration": "2026-12-09T08:02:46Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-did-disney-retheme-tower-of-terror",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-09"
+  "controle": "2026-12-13"
  },
  "the-daily-podcast/b0001f7636": {
   "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-happened-to-john-mowalem-in-glacier-bay",
@@ -4171,12 +4167,12 @@
  },
  "how-i-built-this-with-guy-raz/2d52926c8e": {
   "page": "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/why-did-rick-cabot-decide-not-to-compete-with-chinese-sock",
-  "etat": "explorée_non_indexee",
-  "couverture": "Crawled - currently not indexed",
-  "verdict": "NEUTRAL",
+  "etat": "indexee",
+  "couverture": "Submitted and indexed",
+  "verdict": "PASS",
   "derniere_exploration": "2026-12-13T20:14:20Z",
-  "canonique_google": "",
-  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "canonique_google": "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/why-did-rick-cabot-decide-not-to-compete-with-chinese-sock",
+  "indexation": "INDEXING_ALLOWED",
   "controle": "2026-12-13"
  },
  "masters-of-scale/78048c42a7": {
