@@ -1416,5 +1416,19 @@
       "https://listenly.org/podcast-btb/m/the-daily-podcast/why-is-ethan-hawkes-performance-as-lorenz-hart-in-blue-moon"
     ],
     "resultat": "10 demandes acceptees sur 10 (The Daily). Premier essai refuse (404 : table des adresses supprimee du serveur par Moments connus), repare puis relance"
+  },
+  "2026-12-13": {
+    "urls_demandees": [
+      "https://listenly.org/podcast-btb/m/the-diary-of-a-ceo-with-steven-bartlett/compare-yourself-to-others-building-habits",
+      "https://listenly.org/podcast-btb/m/acq2-by-acquired/f7fb3fbeef",
+      "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/how-does-tingley-differ-from-traditional-gifts",
+      "https://listenly.org/podcast-btb/m/acq2-by-acquired/spin-sales-methodology-xerox-impact",
+      "https://listenly.org/podcast-btb/m/masters-of-scale/how-did-tope-awatonas-childhood-trauma",
+      "https://listenly.org/podcast-btb/m/the-angel-next-door/do-founders-need-ip-assignment-agreements",
+      "https://listenly.org/podcast-btb/m/acq2-by-acquired/how-did-bill-mcdermott-grow-servicenow",
+      "https://listenly.org/podcast-btb/m/guy-kawasaki-s-remarkable-people/2a76073720",
+      "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/why-did-rick-cabot-decide-not-to-compete-with-chinese-sock"
+    ],
+    "resultat": "9 demandes acceptees sur 10. Fiche 2 (Freedom Swimmers) refusee par Google : page en noindex (version courte de 85 mots, non rallongee sur le serveur), ecartee"
   }
 }
