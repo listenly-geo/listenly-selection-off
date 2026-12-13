@@ -257,7 +257,7 @@
   "derniere_exploration": "2026-10-21T07:15:17Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/freakonomics-radio/d99c42589a",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-09"
+  "controle": "2026-12-13"
  },
  "the-angel-next-door/264b2917f4": {
   "page": "https://listenly.org/podcast-btb/m/the-angel-next-door/264b2917f4",
@@ -897,7 +897,7 @@
   "derniere_exploration": "2026-10-28T10:13:57Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/invest-like-the-best/c7be54a849",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-09"
+  "controle": "2026-12-13"
  },
  "the-diary-of-a-ceo-with-steven-bartlett/498e253701": {
   "page": "https://listenly.org/podcast-btb/m/the-diary-of-a-ceo-with-steven-bartlett/498e253701",
@@ -1007,7 +1007,7 @@
   "derniere_exploration": "2026-10-16T06:21:15Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/ede582f8e0",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-09"
+  "controle": "2026-12-13"
  },
  "freakonomics-radio/e5f2823dde": {
   "page": "https://listenly.org/podcast-btb/m/freakonomics-radio/e5f2823dde",
@@ -1307,7 +1307,7 @@
   "derniere_exploration": "2026-11-10T06:57:23Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/the-tim-ferriss-show/3f570157d7",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-09"
+  "controle": "2026-12-13"
  },
  "masters-of-scale/cdfc5eb74b": {
   "page": "https://listenly.org/podcast-btb/m/masters-of-scale/cdfc5eb74b",
@@ -1467,7 +1467,7 @@
   "derniere_exploration": "2026-11-11T07:39:48Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/npte-clinical-files-physical-therapy/490629f1bb",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-09"
+  "controle": "2026-12-13"
  },
  "b2b-vault-the-biz-to-biz-podcast/3c65cb5ff6": {
   "page": "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/3c65cb5ff6",
@@ -1877,7 +1877,7 @@
   "derniere_exploration": "2026-10-23T12:24:40Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/f38107c05b",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-09"
+  "controle": "2026-12-13"
  },
  "the-angel-next-door/3f4ed0a520": {
   "page": "https://listenly.org/podcast-btb/m/the-angel-next-door/3f4ed0a520",
@@ -1987,7 +1987,7 @@
   "derniere_exploration": "2026-11-18T18:01:14Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/date-line-nbc/049baba10b",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-09"
+  "controle": "2026-12-13"
  },
  "3-take-away/d3a31a399c": {
   "page": "https://listenly.org/podcast-btb/m/3-take-away/d3a31a399c",
@@ -2061,8 +2061,12 @@
  },
  "the-diary-of-a-ceo-with-steven-bartlett/9ed9bf7833": {
   "page": "https://listenly.org/podcast-btb/m/the-diary-of-a-ceo-with-steven-bartlett/9ed9bf7833",
-  "etat": "erreur",
-  "detail": "HTTPSConnectionPool(host='searchconsole.googleapis.com', port=443): Read timed out. (read timeout=20)",
+  "etat": "indexee",
+  "couverture": "Submitted and indexed",
+  "verdict": "PASS",
+  "derniere_exploration": "2026-11-17T17:52:03Z",
+  "canonique_google": "https://listenly.org/podcast-btb/m/the-diary-of-a-ceo-with-steven-bartlett/9ed9bf7833",
+  "indexation": "INDEXING_ALLOWED",
   "controle": "2026-12-13"
  },
  "freakonomics-radio/0105efef43": {
@@ -2443,7 +2447,7 @@
   "derniere_exploration": "2026-11-22T13:50:28Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/federal-tech-podcast-for-innovators-entr/how-should-cisos-prioritize-vulnerabilities",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-09"
+  "controle": "2026-12-13"
  },
  "how-i-built-this-with-guy-raz/ce9098db00": {
   "page": "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/ce9098db00",
@@ -3383,7 +3387,7 @@
   "derniere_exploration": "2026-12-04T10:17:20Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/3be239877f",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-09"
+  "controle": "2026-12-13"
  },
  "the-daily-podcast/9d54c38426": {
   "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/9d54c38426",
@@ -3463,7 +3467,7 @@
   "derniere_exploration": "2026-12-05T10:49:41Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/3d7e5bc3dd",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-09"
+  "controle": "2026-12-13"
  },
  "the-daily-podcast/955a2bfde8": {
   "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-does-ibogaine-work-in-the-brain",
