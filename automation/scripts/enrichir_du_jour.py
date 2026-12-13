@@ -49,7 +49,7 @@ def reecrire(question, extrait, texte):
         "Never add facts that are not in the transcript. Write 2 paragraphs (150 to 220 words in total), plain prose, "
         "third person, concrete details and figures when the transcript has them, no filler, no mention of 'the transcript'. "
         "If the transcript does not contain enough to answer the question, reply exactly NONE.\n\n"
-        f"QUESTION: {question}\n\nSHORT EXCERPT ALREADY KNOWN: {extrait}\n\nTRANSCRIPT:\n{texte[:20000]}\n\n"
+        f"QUESTION: {question}\n\nSHORT EXCERPT ALREADY KNOWN: {extrait}\n\nTRANSCRIPT:\n{texte[:70000]}\n\n"
         "Reply with the two paragraphs separated by a blank line, nothing else.")
     body = json.dumps({"model": MODEL, "max_tokens": 700, "messages": [{"role": "user", "content": prompt}]}).encode()
     req = urllib.request.Request("https://api.anthropic.com/v1/messages", data=body, method="POST", headers={
