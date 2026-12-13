@@ -1957,7 +1957,7 @@
   "derniere_exploration": "2026-10-24T16:24:28Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/the-diary-of-a-ceo-with-steven-bartlett/40c3eee48b",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-09"
+  "controle": "2026-12-13"
  },
  "young-and-profiting-with-hala-taha-entrepreneurship/a32aea6aba": {
   "page": "https://listenly.org/podcast-btb/m/young-and-profiting-with-hala-taha-entrepreneurship/a32aea6aba",
@@ -3897,7 +3897,7 @@
   "derniere_exploration": "2026-12-09T08:04:47Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-happened-to-john-mowalem-in-glacier-bay",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-09"
+  "controle": "2026-12-13"
  },
  "the-daily-podcast/eb2429ed6e": {
   "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/eb2429ed6e",
@@ -4128,5 +4128,95 @@
   "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-is-dhs-v-dvd-supreme-court-case",
   "indexation": "INDEXING_ALLOWED",
   "controle": "2026-12-12"
+ },
+ "acq2-by-acquired/415ec05608": {
+  "page": "https://listenly.org/podcast-btb/m/acq2-by-acquired/spin-sales-methodology-xerox-impact",
+  "etat": "indexee",
+  "couverture": "Submitted and indexed",
+  "verdict": "PASS",
+  "derniere_exploration": "2026-12-13T20:08:11Z",
+  "canonique_google": "https://listenly.org/podcast-btb/m/acq2-by-acquired/spin-sales-methodology-xerox-impact",
+  "indexation": "INDEXING_ALLOWED",
+  "controle": "2026-12-13"
+ },
+ "the-angel-next-door/aff518c870": {
+  "page": "https://listenly.org/podcast-btb/m/the-angel-next-door/do-founders-need-ip-assignment-agreements",
+  "etat": "indexee",
+  "couverture": "Submitted and indexed",
+  "verdict": "PASS",
+  "derniere_exploration": "2026-12-13T20:10:08Z",
+  "canonique_google": "https://listenly.org/podcast-btb/m/the-angel-next-door/do-founders-need-ip-assignment-agreements",
+  "indexation": "INDEXING_ALLOWED",
+  "controle": "2026-12-13"
+ },
+ "b2b-vault-the-biz-to-biz-podcast/31786c5998": {
+  "page": "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/how-does-tingley-differ-from-traditional-gifts",
+  "etat": "indexee",
+  "couverture": "Submitted and indexed",
+  "verdict": "PASS",
+  "derniere_exploration": "2026-12-13T20:06:14Z",
+  "canonique_google": "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/how-does-tingley-differ-from-traditional-gifts",
+  "indexation": "INDEXING_ALLOWED",
+  "controle": "2026-12-13"
+ },
+ "acq2-by-acquired/8dbcb9b01f": {
+  "page": "https://listenly.org/podcast-btb/m/acq2-by-acquired/how-did-bill-mcdermott-grow-servicenow",
+  "etat": "inconnue",
+  "couverture": "URL is unknown to Google",
+  "verdict": "NEUTRAL",
+  "derniere_exploration": "",
+  "canonique_google": "",
+  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "controle": "2026-12-13"
+ },
+ "how-i-built-this-with-guy-raz/2d52926c8e": {
+  "page": "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/why-did-rick-cabot-decide-not-to-compete-with-chinese-sock",
+  "etat": "explorée_non_indexee",
+  "couverture": "Crawled - currently not indexed",
+  "verdict": "NEUTRAL",
+  "derniere_exploration": "2026-12-13T20:14:20Z",
+  "canonique_google": "",
+  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "controle": "2026-12-13"
+ },
+ "masters-of-scale/78048c42a7": {
+  "page": "https://listenly.org/podcast-btb/m/masters-of-scale/how-did-tope-awatonas-childhood-trauma",
+  "etat": "indexee",
+  "couverture": "Submitted and indexed",
+  "verdict": "PASS",
+  "derniere_exploration": "2026-12-13T20:10:26Z",
+  "canonique_google": "https://listenly.org/podcast-btb/m/masters-of-scale/how-did-tope-awatonas-childhood-trauma",
+  "indexation": "INDEXING_ALLOWED",
+  "controle": "2026-12-13"
+ },
+ "acq2-by-acquired/f7fb3fbeef": {
+  "page": "https://listenly.org/podcast-btb/m/acq2-by-acquired/f7fb3fbeef",
+  "etat": "indexee",
+  "couverture": "Submitted and indexed",
+  "verdict": "PASS",
+  "derniere_exploration": "2026-12-13T20:06:47Z",
+  "canonique_google": "https://listenly.org/podcast-btb/m/acq2-by-acquired/f7fb3fbeef",
+  "indexation": "INDEXING_ALLOWED",
+  "controle": "2026-12-13"
+ },
+ "guy-kawasaki-s-remarkable-people/2a76073720": {
+  "page": "https://listenly.org/podcast-btb/m/guy-kawasaki-s-remarkable-people/2a76073720",
+  "etat": "indexee",
+  "couverture": "Submitted and indexed",
+  "verdict": "PASS",
+  "derniere_exploration": "2026-12-13T20:14:10Z",
+  "canonique_google": "https://listenly.org/podcast-btb/m/guy-kawasaki-s-remarkable-people/2a76073720",
+  "indexation": "INDEXING_ALLOWED",
+  "controle": "2026-12-13"
+ },
+ "the-diary-of-a-ceo-with-steven-bartlett/fcf39b18c4": {
+  "page": "https://listenly.org/podcast-btb/m/the-diary-of-a-ceo-with-steven-bartlett/compare-yourself-to-others-building-habits",
+  "etat": "indexee",
+  "couverture": "Submitted and indexed",
+  "verdict": "PASS",
+  "derniere_exploration": "2026-12-13T19:52:06Z",
+  "canonique_google": "https://listenly.org/podcast-btb/m/the-diary-of-a-ceo-with-steven-bartlett/compare-yourself-to-others-building-habits",
+  "indexation": "INDEXING_ALLOWED",
+  "controle": "2026-12-13"
  }
 }
