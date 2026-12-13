@@ -919,6 +919,26 @@
 "score_final": 62,
 "t": 433
 },
+"3-take-away/290fabe531": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 5,
+"maillage": 10,
+"richesse": 11,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "3 Takeaways™",
+"podcast": "3-take-away",
+"question": "What did Vladimir Peschnik reveal to British intelligence about Soviet biological weapons capabilities in 1989?",
+"score": 46,
+"score_final": 37,
+"t": 264
+},
 "3-take-away/30dd4db554": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -1139,6 +1159,46 @@
 "score_final": 55,
 "t": 602
 },
+"3-take-away/842be099be": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 0,
+"maillage": 10,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "3 Takeaways™",
+"podcast": "3-take-away",
+"question": "According to Pentagon assessments, what percentage of Americans could a genetically modified biological weapon realistically kill?",
+"score": 38,
+"score_final": 30,
+"t": 921
+},
+"3-take-away/8f471d790b": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 0,
+"maillage": 10,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "3 Takeaways™",
+"podcast": "3-take-away",
+"question": "How many biosafety level 3 labs exist worldwide that work with dangerous pathogens like plague and anthrax?",
+"score": 38,
+"score_final": 30,
+"t": 350
+},
 "3-take-away/9061adb151": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -1178,6 +1238,26 @@
 "score": 71,
 "score_final": 57,
 "t": 100
+},
+"3-take-away/a501253e08": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "3 Takeaways™",
+"podcast": "3-take-away",
+"question": "What genetic modification did Soviet biological weapons engineers make to pneumonic plague to increase its spread?",
+"score": 75,
+"score_final": 60,
+"t": 156
 },
 "3-take-away/a7d0602412": {
 "bonus_recherche": 0,
@@ -3339,6 +3419,26 @@
 "score_final": 68,
 "t": 976
 },
+"acq2-by-acquired/0a07e7d0a6": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 20,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "ACQ2 by Acquired",
+"podcast": "acq2-by-acquired",
+"question": "What is V0 and how has it disrupted web application development?",
+"score": 75,
+"score_final": 60,
+"t": 1227
+},
 "acq2-by-acquired/0e531f7012": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -3439,6 +3539,26 @@
 "score_final": 52,
 "t": 138
 },
+"acq2-by-acquired/343aea85ed": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "ACQ2 by Acquired",
+"podcast": "acq2-by-acquired",
+"question": "How does Vercel's preview environment feature solve collaboration challenges in software development?",
+"score": 90,
+"score_final": 72,
+"t": 978
+},
 "acq2-by-acquired/34bdd024d8": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -3518,6 +3638,26 @@
 "score": 59,
 "score_final": 47,
 "t": 280
+},
+"acq2-by-acquired/43441f491b": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "ACQ2 by Acquired",
+"podcast": "acq2-by-acquired",
+"question": "How did Next.js and Vercel emerge as responses to the complexity of deploying web applications?",
+"score": 85,
+"score_final": 68,
+"t": 374
 },
 "acq2-by-acquired/442d0cd0a6": {
 "bonus_recherche": 0,
@@ -3838,6 +3978,26 @@
 "score": 93,
 "score_final": 74,
 "t": 83
+},
+"acq2-by-acquired/aeda0005ec": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "ACQ2 by Acquired",
+"podcast": "acq2-by-acquired",
+"question": "What is Vercel and how does it describe its core functionality?",
+"score": 100,
+"score_final": 80,
+"t": 24
 },
 "acq2-by-acquired/bbe407319a": {
 "bonus_recherche": 0,
@@ -11259,6 +11419,46 @@
 "score_final": 57,
 "t": 1151
 },
+"b2b-vault-the-biz-to-biz-podcast/96a31210ad": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 15,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "B2B Vault: The Biz To Biz Podcast",
+"podcast": "b2b-vault-the-biz-to-biz-podcast",
+"question": "How important is claiming and optimizing a Google Business Profile for online visibility and customer decision-making?",
+"score": 85,
+"score_final": 68,
+"t": 274
+},
+"b2b-vault-the-biz-to-biz-podcast/9c555fdf09": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "B2B Vault: The Biz To Biz Podcast",
+"podcast": "b2b-vault-the-biz-to-biz-podcast",
+"question": "What domain extension should a small business prioritize to appear professional and competitive?",
+"score": 85,
+"score_final": 68,
+"t": 1119
+},
 "b2b-vault-the-biz-to-biz-podcast/9e927e8ebe": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -11419,6 +11619,26 @@
 "score_final": 45,
 "t": 555
 },
+"b2b-vault-the-biz-to-biz-podcast/d28123c2f9": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 15,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "B2B Vault: The Biz To Biz Podcast",
+"podcast": "b2b-vault-the-biz-to-biz-podcast",
+"question": "What is the single most effective action a business can take on its Google Business Profile that costs nothing?",
+"score": 75,
+"score_final": 60,
+"t": 316
+},
 "b2b-vault-the-biz-to-biz-podcast/d3354bf6f3": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -11558,6 +11778,26 @@
 "score": 78,
 "score_final": 62,
 "t": 752
+},
+"b2b-vault-the-biz-to-biz-podcast/f4e221db9e": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "B2B Vault: The Biz To Biz Podcast",
+"podcast": "b2b-vault-the-biz-to-biz-podcast",
+"question": "Why has search engine optimization become much harder and slower compared to when it started?",
+"score": 90,
+"score_final": 72,
+"t": 686
 },
 "b2b-vault-the-biz-to-biz-podcast/f500a01525": {
 "bonus_recherche": 0,
@@ -35859,6 +36099,26 @@
 "score_final": 34,
 "t": 246
 },
+"date-line-nbc/667ecf7153": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 6,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "Dateline NBC",
+"podcast": "date-line-nbc",
+"question": "Why did the terrorist organization Abu Sayyaf specifically target Jerifa and Kevin during their Philippines vacation?",
+"score": 66,
+"score_final": 53,
+"t": 737
+},
 "date-line-nbc/6ad40daf53": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -35918,6 +36178,26 @@
 "score": 76,
 "score_final": 61,
 "t": 399
+},
+"date-line-nbc/7f39189f94": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 5,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Dateline NBC",
+"podcast": "date-line-nbc",
+"question": "How did Kevin, a 14-year-old American teenager, escape from Abu Sayyaf captivity in the Philippine jungle?",
+"score": 41,
+"score_final": 33,
+"t": 1499
 },
 "date-line-nbc/802c1416e0": {
 "bonus_recherche": 0,
@@ -36019,6 +36299,26 @@
 "score_final": 54,
 "t": 569
 },
+"date-line-nbc/a54e75eb63": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 20,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "Dateline NBC",
+"podcast": "date-line-nbc",
+"question": "What is the Heart of Darkness Dateline episode about and what makes its investigative approach unique?",
+"score": 80,
+"score_final": 64,
+"t": 140
+},
 "date-line-nbc/b8de6c7945": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -36038,6 +36338,26 @@
 "score": 56,
 "score_final": 45,
 "t": 993
+},
+"date-line-nbc/c9b51c04cc": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Dateline NBC",
+"podcast": "date-line-nbc",
+"question": "What role did FBI hostage negotiator Daniel Gersh play in the kidnapping negotiations with Abu Sayyaf?",
+"score": 56,
+"score_final": 45,
+"t": 62
 },
 "date-line-nbc/d34eebf204": {
 "bonus_recherche": 0,
@@ -51479,6 +51799,26 @@
 "score_final": 68,
 "t": 975
 },
+"freakonomics-radio/0a1f9a47a2": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 16,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Freakonomics Radio",
+"podcast": "freakonomics-radio",
+"question": "What are meta-emotions and how do they contribute to human suffering according to George Loewenstein",
+"score": 66,
+"score_final": 53,
+"t": 1281
+},
 "freakonomics-radio/0aa31b3d91": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -51619,6 +51959,46 @@
 "score_final": 75,
 "t": 1020
 },
+"freakonomics-radio/6d9c7b3bb6": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 1,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "Freakonomics Radio",
+"podcast": "freakonomics-radio",
+"question": "What is George Loewenstein's critique of behavioral economics and why does he believe the movement has failed",
+"score": 85,
+"score_final": 69,
+"t": 97
+},
+"freakonomics-radio/7e69359b4b": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "Freakonomics Radio",
+"podcast": "freakonomics-radio",
+"question": "What does George Loewenstein's research on the hot-cold empathy gap reveal about human behavior in emotional versus non-emotional states",
+"score": 75,
+"score_final": 60,
+"t": 480
+},
 "freakonomics-radio/85bb20e157": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -51738,6 +52118,26 @@
 "score": 64,
 "score_final": 71,
 "t": 300
+},
+"freakonomics-radio/d955a601e6": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Freakonomics Radio",
+"podcast": "freakonomics-radio",
+"question": "What is the sociometer theory of self-esteem according to George Loewenstein",
+"score": 56,
+"score_final": 45,
+"t": 969
 },
 "freakonomics-radio/d99c42589a": {
 "bonus_recherche": 0,
@@ -56859,6 +57259,26 @@
 "score_final": 57,
 "t": 488
 },
+"guy-kawasaki-s-remarkable-people/025802408d": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "Guy Kawasaki's Remarkable People",
+"podcast": "guy-kawasaki-s-remarkable-people",
+"question": "What did the Department of Justice reveal about using generative AI software Everlaw to redact the Epstein files?",
+"score": 76,
+"score_final": 61,
+"t": 1430
+},
 "guy-kawasaki-s-remarkable-people/03c2452d20": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -56958,6 +57378,26 @@
 "score": 80,
 "score_final": 64,
 "t": 732
+},
+"guy-kawasaki-s-remarkable-people/2434ea6696": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 15,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "Guy Kawasaki's Remarkable People",
+"podcast": "guy-kawasaki-s-remarkable-people",
+"question": "What is the theme of Katie Phang's lawsuit against Todd Blanche and the Department of Justice?",
+"score": 75,
+"score_final": 60,
+"t": 937
 },
 "guy-kawasaki-s-remarkable-people/2557c54462": {
 "bonus_recherche": 0,
@@ -57219,6 +57659,26 @@
 "score_final": 86,
 "t": 1440
 },
+"guy-kawasaki-s-remarkable-people/82651f6626": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 6,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "Guy Kawasaki's Remarkable People",
+"podcast": "guy-kawasaki-s-remarkable-people",
+"question": "What legal strategy did Katie Phang use to sue the Department of Justice under the Epstein Files Transparency Act?",
+"score": 66,
+"score_final": 53,
+"t": 1321
+},
 "guy-kawasaki-s-remarkable-people/84b3903fd9": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -57278,6 +57738,26 @@
 "score": 93,
 "score_final": 94,
 "t": 945
+},
+"guy-kawasaki-s-remarkable-people/944dacd36a": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 10,
+"maillage": 10,
+"richesse": 6,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "Guy Kawasaki's Remarkable People",
+"podcast": "guy-kawasaki-s-remarkable-people",
+"question": "Where are trials really won: before jury selection, during jury selection, or in courtroom arguments?",
+"score": 56,
+"score_final": 45,
+"t": 873
 },
 "guy-kawasaki-s-remarkable-people/96e01a3d7f": {
 "bonus_recherche": 0,
@@ -62099,6 +62579,26 @@
 "score_final": 65,
 "t": 1339
 },
+"how-i-built-this-with-guy-raz/0cb77022e6": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "How I Built This with Guy Raz",
+"podcast": "how-i-built-this-with-guy-raz",
+"question": "What was Troy Carter's early music industry experience before becoming a manager?",
+"score": 80,
+"score_final": 64,
+"t": 332
+},
 "how-i-built-this-with-guy-raz/14b407be74": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -62319,6 +62819,26 @@
 "score_final": 67,
 "t": 1431
 },
+"how-i-built-this-with-guy-raz/80362fa8eb": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 5,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "How I Built This with Guy Raz",
+"podcast": "how-i-built-this-with-guy-raz",
+"question": "How did Troy Carter discover Lady Gaga and what was her status when he first met her?",
+"score": 41,
+"score_final": 33,
+"t": 1798
+},
 "how-i-built-this-with-guy-raz/80c27cbef8": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -62358,6 +62878,26 @@
 "score": 70,
 "score_final": 56,
 "t": 1694
+},
+"how-i-built-this-with-guy-raz/823062ec8b": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "How I Built This with Guy Raz",
+"podcast": "how-i-built-this-with-guy-raz",
+"question": "What financial catastrophe did Troy Carter face before managing Lady Gaga?",
+"score": 56,
+"score_final": 45,
+"t": 27
 },
 "how-i-built-this-with-guy-raz/85922c0b75": {
 "bonus_recherche": 0,
@@ -62678,6 +63218,26 @@
 "score": 93,
 "score_final": 75,
 "t": 1522
+},
+"how-i-built-this-with-guy-raz/f431bf304a": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 5,
+"maillage": 10,
+"richesse": 11,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "How I Built This with Guy Raz",
+"podcast": "how-i-built-this-with-guy-raz",
+"question": "Why did Troy Carter sell Irving Wonder to The Sanctuary Group in 2004?",
+"score": 56,
+"score_final": 45,
+"t": 1044
 },
 "how-i-built-this-with-guy-raz/f50f11eea5": {
 "bonus_recherche": 0,
@@ -150639,6 +151199,46 @@
 "score_final": 49,
 "t": 231
 },
+"young-and-profiting-with-hala-taha-entrepreneurship/6183b56e6c": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 0,
+"maillage": 10,
+"richesse": 11,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "Young and Profiting with Hala Taha (Entrepreneurship, Sales, Marketing)",
+"podcast": "young-and-profiting-with-hala-taha-entrepreneurship",
+"question": "How much revenue did Katie Lee's frozen pizza business generate through 2026, and what was its growth trajectory from 2 million to 24 million?",
+"score": 51,
+"score_final": 41,
+"t": 110
+},
+"young-and-profiting-with-hala-taha-entrepreneurship/639feba7f1": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "Young and Profiting with Hala Taha (Entrepreneurship, Sales, Marketing)",
+"podcast": "young-and-profiting-with-hala-taha-entrepreneurship",
+"question": "What is the profit margin on Katie Lee's restaurant business, and how does it compare to the packaged goods segment?",
+"score": 100,
+"score_final": 80,
+"t": 179
+},
 "young-and-profiting-with-hala-taha-entrepreneurship/63b614e763": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -150979,6 +151579,26 @@
 "score_final": 74,
 "t": 1338
 },
+"young-and-profiting-with-hala-taha-entrepreneurship/d5eafe9f52": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 5,
+"maillage": 10,
+"richesse": 8,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "Young and Profiting with Hala Taha (Entrepreneurship, Sales, Marketing)",
+"podcast": "young-and-profiting-with-hala-taha-entrepreneurship",
+"question": "How much did Katie Lee raise through her Kickstarter campaign and crowdfunding to open her first restaurant?",
+"score": 53,
+"score_final": 42,
+"t": 1032
+},
 "young-and-profiting-with-hala-taha-entrepreneurship/d946c98f20": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -151078,6 +151698,26 @@
 "score": 78,
 "score_final": 62,
 "t": 1368
+},
+"young-and-profiting-with-hala-taha-entrepreneurship/eff956fd29": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 5,
+"maillage": 10,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Young and Profiting with Hala Taha (Entrepreneurship, Sales, Marketing)",
+"podcast": "young-and-profiting-with-hala-taha-entrepreneurship",
+"question": "How much did Target's purchase order cost Katie Lee to fulfill, and how quickly did she need to produce it?",
+"score": 43,
+"score_final": 34,
+"t": 123
 },
 "young-and-profiting-with-hala-taha-entrepreneurship/f0518cd252": {
 "bonus_recherche": 0,
