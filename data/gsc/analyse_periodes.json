@@ -1,16 +1,16 @@
 {
- "date": "2026-12-13",
- "fin": "2026-12-11",
+ "date": "2026-12-14",
+ "fin": "2026-12-12",
  "7j": {
-  "debut": "2026-12-04",
-  "impressions": 65,
+  "debut": "2026-12-05",
+  "impressions": 61,
   "clics": 0,
-  "lignes": 31
+  "lignes": 33
  },
  "28j": {
-  "debut": "2026-11-13",
-  "impressions": 188,
+  "debut": "2026-11-14",
+  "impressions": 186,
   "clics": 0,
-  "lignes": 77
+  "lignes": 78
  }
 }

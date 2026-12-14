@@ -1309,6 +1309,13 @@
   "position": 73
  },
  {
+  "requete": "accessibility podcast",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 96
+ },
+ {
   "requete": "acq2",
   "clics": 0,
   "impressions": 1,
@@ -1713,6 +1720,13 @@
   "impressions": 1,
   "ctr": 0,
   "position": 36
+ },
+ {
+  "requete": "foundr podcast",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 64
  },
  {
   "requete": "freeing energy",

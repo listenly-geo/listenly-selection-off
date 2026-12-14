@@ -205,9 +205,9 @@
  {
   "page": "https://listenly.org/podcast-btb/speak-your-way-to-cash-podcast.html",
   "clics": 0,
-  "impressions": 23,
+  "impressions": 24,
   "ctr": 0,
-  "position": 13.9
+  "position": 16.5
  },
  {
   "page": "https://listenly.org/podcast-btb/women-in-utilities-podcast.html",
@@ -231,18 +231,18 @@
   "position": 42.8
  },
  {
+  "page": "https://listenly.org/podcast-btb/the-foundr-podcast-with-nathan-chan-podcast.html",
+  "clics": 0,
+  "impressions": 22,
+  "ctr": 0,
+  "position": 26.5
+ },
+ {
   "page": "https://listenly.org/podcast-btb/the-insurance-coffee-house-with-nick-hoa-podcast.html",
   "clics": 1,
   "impressions": 21,
   "ctr": 0.0476,
   "position": 9.3
- },
- {
-  "page": "https://listenly.org/podcast-btb/the-foundr-podcast-with-nathan-chan-podcast.html",
-  "clics": 0,
-  "impressions": 21,
-  "ctr": 0,
-  "position": 24.8
  },
  {
   "page": "https://listenly.org/podcast-btb/l-art-de-la-gestion-patrimoniale-podcast.html",
@@ -1183,6 +1183,13 @@
   "position": 28.2
  },
  {
+  "page": "https://listenly.org/podcast-btb/beyond-barriers-an-accessibility-podcast-podcast.html",
+  "clics": 0,
+  "impressions": 5,
+  "ctr": 0,
+  "position": 47.2
+ },
+ {
   "page": "https://listenly.org/podcast-btb/caption-podcast-podcast.html",
   "clics": 0,
   "impressions": 5,
@@ -1356,13 +1363,6 @@
   "impressions": 4,
   "ctr": 0,
   "position": 8.2
- },
- {
-  "page": "https://listenly.org/podcast-btb/beyond-barriers-an-accessibility-podcast-podcast.html",
-  "clics": 0,
-  "impressions": 4,
-  "ctr": 0,
-  "position": 35
  },
  {
   "page": "https://listenly.org/podcast-btb/black-tech-green-money-podcast.html",
@@ -2275,6 +2275,13 @@
   "position": 6.5
  },
  {
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-did-the-old-man-of-la-chapelle-skeleton-create-the-false-image-of",
+  "clics": 0,
+  "impressions": 2,
+  "ctr": 0,
+  "position": 60.5
+ },
+ {
   "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/justin-bieber-swag-album-dijon-producer",
   "clics": 0,
   "impressions": 2,
@@ -2814,6 +2821,13 @@
   "position": 9
  },
  {
+  "page": "https://listenly.org/podcast-btb/growthitect-podcast.html",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 89
+ },
+ {
   "page": "https://listenly.org/podcast-btb/how-i-built-this-small-business-l-podcast.html",
   "clics": 0,
   "impressions": 1,
@@ -3113,13 +3127,6 @@
   "impressions": 1,
   "ctr": 0,
   "position": 17
- },
- {
-  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-did-the-old-man-of-la-chapelle-skeleton-create-the-false-image-of",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 72
  },
  {
   "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-is-bad-art-friend-by-robert-kolker",
