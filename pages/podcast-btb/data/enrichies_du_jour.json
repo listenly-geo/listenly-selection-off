@@ -1,27 +1,17 @@
 {
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "cles": [
-  "acq2-by-acquired/34bdd024d8",
-  "guy-kawasaki-s-remarkable-people/e30da9e090",
-  "guy-kawasaki-s-remarkable-people/33bab57bc0",
-  "guy-kawasaki-s-remarkable-people/487cf7e1dd",
-  "guy-kawasaki-s-remarkable-people/6c0985e823",
-  "b2b-vault-the-biz-to-biz-podcast/f4e221db9e",
-  "young-and-profiting-with-hala-taha-entrepreneurship/639feba7f1",
-  "b2b-vault-the-biz-to-biz-podcast/9c555fdf09",
-  "acq2-by-acquired/343aea85ed",
-  "how-i-built-this-with-guy-raz/0cb77022e6",
-  "freakonomics-radio/6d9c7b3bb6",
-  "acq2-by-acquired/0a07e7d0a6",
-  "acq2-by-acquired/43441f491b",
-  "b2b-vault-the-biz-to-biz-podcast/96a31210ad",
-  "b2b-vault-the-biz-to-biz-podcast/d28123c2f9",
-  "freakonomics-radio/7e69359b4b",
-  "3-take-away/a501253e08",
-  "acq2-by-acquired/aeda0005ec",
-  "guy-kawasaki-s-remarkable-people/2434ea6696",
-  "date-line-nbc/a54e75eb63",
-  "freakonomics-radio/0a1f9a47a2"
+  "date-line-nbc/447c70e748",
+  "guy-kawasaki-s-remarkable-people/944dacd36a",
+  "how-i-built-this-with-guy-raz/823062ec8b",
+  "how-i-built-this-with-guy-raz/f431bf304a",
+  "young-and-profiting-with-hala-taha-entrepreneurship/d5eafe9f52",
+  "young-and-profiting-with-hala-taha-entrepreneurship/6183b56e6c",
+  "wait-wait-dont-tell-me/6f0f6732e0",
+  "3-take-away/290fabe531",
+  "young-and-profiting-with-hala-taha-entrepreneurship/eff956fd29",
+  "acq2-by-acquired/442d0cd0a6",
+  "how-i-built-this-with-guy-raz/80362fa8eb"
  ],
  "rapport": [
   {
@@ -38,6 +28,12 @@
   },
   {
    "groupe": "connu",
+   "cle": "guy-kawasaki-s-remarkable-people/025802408d",
+   "question": "What did the Department of Justice reveal about using generative AI software Everlaw to redact the Epstein files?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
    "cle": "young-and-profiting-with-hala-taha-entrepreneurship/c525d3ff01",
    "question": "What military experience shaped Nick Bare's approach to leadership in building his business?",
    "resultat": "transcription insuffisante"
@@ -46,6 +42,18 @@
    "groupe": "connu",
    "cle": "the-daily-podcast/5756f1c343",
    "question": "How does running to music change your listening experience compared to listening while stationary?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "date-line-nbc/667ecf7153",
+   "question": "Why did the terrorist organization Abu Sayyaf specifically target Jerifa and Kevin during their Philippines vacation?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "guy-kawasaki-s-remarkable-people/82651f6626",
+   "question": "What legal strategy did Katie Phang use to sue the Department of Justice under the Epstein Files Transparency Act?",
    "resultat": "transcription insuffisante"
   },
   {
@@ -65,20 +73,6 @@
    "cle": "the-daily-podcast/eafa1f83e2",
    "question": "How did Bad Bunny use his new album tour to make a political statement against Trump's immigration enforcement?",
    "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "acq2-by-acquired/34bdd024d8",
-   "question": "What team management philosophy did Bill McDermott implement at Xerox that required all 17 sales representatives to achieve President's Club status?",
-   "resultat": "ok",
-   "titre": "Bill mcdermott xerox president's club? | ACQ2 by Acquired"
-  },
-  {
-   "groupe": "connu",
-   "cle": "guy-kawasaki-s-remarkable-people/e30da9e090",
-   "question": "What is the Freedom Swimmers movement and how does it connect to Elise Hu's father?",
-   "resultat": "ok",
-   "titre": "What is the Freedom Swimmers movement? | Listenly"
   },
   {
    "groupe": "connu",
@@ -142,27 +136,6 @@
   },
   {
    "groupe": "connu",
-   "cle": "guy-kawasaki-s-remarkable-people/33bab57bc0",
-   "question": "How does Harlan Coben explain the difference between fiction rules and reality in storytelling?",
-   "resultat": "ok",
-   "titre": "How do fiction rules differ from reality? | Listenly"
-  },
-  {
-   "groupe": "connu",
-   "cle": "guy-kawasaki-s-remarkable-people/487cf7e1dd",
-   "question": "Why did Jocelyn Benson work undercover investigating the Ku Klux Klan for the Southern Poverty Law Center?",
-   "resultat": "ok",
-   "titre": "Why did Jocelyn Benson investigate the KKK? | Listenly"
-  },
-  {
-   "groupe": "connu",
-   "cle": "guy-kawasaki-s-remarkable-people/6c0985e823",
-   "question": "Does Harlan Coben outline his books before writing them, or does he write by the seat of his pants?",
-   "resultat": "ok",
-   "titre": "Does Harlan Coben outline before writing? | Listenly"
-  },
-  {
-   "groupe": "connu",
    "cle": "guy-kawasaki-s-remarkable-people/792d98cc62",
    "question": "What percentage of students became 'cyborgs' when using AI in Vivienne Ming's experiment?",
    "resultat": "transcription insuffisante"
@@ -195,7 +168,8 @@
    "groupe": "connu",
    "cle": "date-line-nbc/447c70e748",
    "question": "Why did Larry Miliete purchase spells from an online spellcaster according to prosecution testimony?",
-   "resultat": "transcription insuffisante"
+   "resultat": "ok",
+   "titre": "Why did Larry Miliete buy spells online? | Dateline NBC"
   },
   {
    "groupe": "connu",
@@ -223,125 +197,6 @@
   },
   {
    "groupe": "connu",
-   "cle": "b2b-vault-the-biz-to-biz-podcast/f4e221db9e",
-   "question": "Why has search engine optimization become much harder and slower compared to when it started?",
-   "resultat": "ok",
-   "titre": "Why has SEO become harder over time? | Listenly"
-  },
-  {
-   "groupe": "connu",
-   "cle": "young-and-profiting-with-hala-taha-entrepreneurship/639feba7f1",
-   "question": "What is the profit margin on Katie Lee's restaurant business, and how does it compare to the packaged goods segment?",
-   "resultat": "ok",
-   "titre": "What is katie lee restaurant profit margin? | Listenly"
-  },
-  {
-   "groupe": "connu",
-   "cle": "b2b-vault-the-biz-to-biz-podcast/9c555fdf09",
-   "question": "What domain extension should a small business prioritize to appear professional and competitive?",
-   "resultat": "ok",
-   "titre": "What domain extension for small business? | Listenly"
-  },
-  {
-   "groupe": "connu",
-   "cle": "guy-kawasaki-s-remarkable-people/025802408d",
-   "question": "What did the Department of Justice reveal about using generative AI software Everlaw to redact the Epstein files?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "acq2-by-acquired/343aea85ed",
-   "question": "How does Vercel's preview environment feature solve collaboration challenges in software development?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "how-i-built-this-with-guy-raz/0cb77022e6",
-   "question": "What was Troy Carter's early music industry experience before becoming a manager?",
-   "resultat": "ok",
-   "titre": "What was Troy Carter's early music career? | Listenly"
-  },
-  {
-   "groupe": "connu",
-   "cle": "freakonomics-radio/6d9c7b3bb6",
-   "question": "What is George Loewenstein's critique of behavioral economics and why does he believe the movement has failed",
-   "resultat": "ok",
-   "titre": "Why did behavioral economics fail? | Freakonomics Radio"
-  },
-  {
-   "groupe": "connu",
-   "cle": "acq2-by-acquired/0a07e7d0a6",
-   "question": "What is V0 and how has it disrupted web application development?",
-   "resultat": "ok",
-   "titre": "How did V0 disrupt web development? | ACQ2 by Acquired"
-  },
-  {
-   "groupe": "connu",
-   "cle": "acq2-by-acquired/43441f491b",
-   "question": "How did Next.js and Vercel emerge as responses to the complexity of deploying web applications?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "b2b-vault-the-biz-to-biz-podcast/96a31210ad",
-   "question": "How important is claiming and optimizing a Google Business Profile for online visibility and customer decision-making?",
-   "resultat": "ok",
-   "titre": "How important is google business profile? | Listenly"
-  },
-  {
-   "groupe": "connu",
-   "cle": "b2b-vault-the-biz-to-biz-podcast/d28123c2f9",
-   "question": "What is the single most effective action a business can take on its Google Business Profile that costs nothing?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "date-line-nbc/667ecf7153",
-   "question": "Why did the terrorist organization Abu Sayyaf specifically target Jerifa and Kevin during their Philippines vacation?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "freakonomics-radio/7e69359b4b",
-   "question": "What does George Loewenstein's research on the hot-cold empathy gap reveal about human behavior in emotional versus non-emotional states",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "guy-kawasaki-s-remarkable-people/82651f6626",
-   "question": "What legal strategy did Katie Phang use to sue the Department of Justice under the Epstein Files Transparency Act?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "3-take-away/a501253e08",
-   "question": "What genetic modification did Soviet biological weapons engineers make to pneumonic plague to increase its spread?",
-   "resultat": "ok",
-   "titre": "How did soviets modify plague bacteria? | 3 Takeaways™"
-  },
-  {
-   "groupe": "connu",
-   "cle": "acq2-by-acquired/aeda0005ec",
-   "question": "What is Vercel and how does it describe its core functionality?",
-   "resultat": "ok",
-   "titre": "What does Vercel do? | ACQ2 by Acquired"
-  },
-  {
-   "groupe": "connu",
-   "cle": "guy-kawasaki-s-remarkable-people/2434ea6696",
-   "question": "What is the theme of Katie Phang's lawsuit against Todd Blanche and the Department of Justice?",
-   "resultat": "ok",
-   "titre": "What is Katie Phang's lawsuit about? | Listenly"
-  },
-  {
-   "groupe": "connu",
-   "cle": "date-line-nbc/a54e75eb63",
-   "question": "What is the Heart of Darkness Dateline episode about and what makes its investigative approach unique?",
-   "resultat": "ok",
-   "titre": "What is Heart of Darkness Dateline about? | Dateline NBC"
-  },
-  {
-   "groupe": "connu",
    "cle": "the-daily-podcast/1730fab0d2",
    "question": "What is the most viewed movie on Netflix of all time as of mid-August and what songs from it charted on Billboard?",
    "resultat": "transcription insuffisante"
@@ -360,15 +215,140 @@
   },
   {
    "groupe": "connu",
-   "cle": "freakonomics-radio/0a1f9a47a2",
-   "question": "What are meta-emotions and how do they contribute to human suffering according to George Loewenstein",
-   "resultat": "ok",
-   "titre": "What are meta-emotions and suffering? | Freakonomics Radio"
+   "cle": "freakonomics-radio/d955a601e6",
+   "question": "What is the sociometer theory of self-esteem according to George Loewenstein",
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
-   "cle": "freakonomics-radio/d955a601e6",
-   "question": "What is the sociometer theory of self-esteem according to George Loewenstein",
+   "cle": "guy-kawasaki-s-remarkable-people/944dacd36a",
+   "question": "Where are trials really won: before jury selection, during jury selection, or in courtroom arguments?",
+   "resultat": "ok",
+   "titre": "Where are trials really won jury selection? | Listenly"
+  },
+  {
+   "groupe": "connu",
+   "cle": "how-i-built-this-with-guy-raz/823062ec8b",
+   "question": "What financial catastrophe did Troy Carter face before managing Lady Gaga?",
+   "resultat": "ok",
+   "titre": "What financial problems did Troy Carter face? | Listenly"
+  },
+  {
+   "groupe": "connu",
+   "cle": "how-i-built-this-with-guy-raz/f431bf304a",
+   "question": "Why did Troy Carter sell Irving Wonder to The Sanctuary Group in 2004?",
+   "resultat": "ok",
+   "titre": "Why did Troy Carter sell Irving Wonder? | Listenly"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/26605c2b6f",
+   "question": "Why did Jason Blum say the era of cheap horror movies is over?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "young-and-profiting-with-hala-taha-entrepreneurship/e28c2c307e",
+   "question": "What were the biggest mistakes Nick Bare made in building Bare Performance Nutrition during its first decade?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "date-line-nbc/52d6fefedc",
+   "question": "What countries did Luigi Mangione travel to while off the grid before returning to plan Brian Thompson's murder?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "young-and-profiting-with-hala-taha-entrepreneurship/d5eafe9f52",
+   "question": "How much did Katie Lee raise through her Kickstarter campaign and crowdfunding to open her first restaurant?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/3fc3500fd4",
+   "question": "How did Ryan Murphy respond to Jack Schlossberg's criticism that Love Story exploits the Kennedy family without authorization?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/7f0a05196e",
+   "question": "How did the Supreme Court justices question the 24-hour notice requirement for third country deportations during oral arguments?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "young-and-profiting-with-hala-taha-entrepreneurship/6183b56e6c",
+   "question": "How much revenue did Katie Lee's frozen pizza business generate through 2026, and what was its growth trajectory from 2 million to 24 million?",
+   "resultat": "ok",
+   "titre": "Katie Lee frozen pizza revenue 2026 growth? | Listenly"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/22b283416f",
+   "question": "Which Nightmare on Elm Street film is considered the meta horror predecessor to Scream?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "wait-wait-dont-tell-me/6f0f6732e0",
+   "question": "What is the worst condition Leslie Jones encountered in a rental property on Roast My Rental?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "3-take-away/290fabe531",
+   "question": "What did Vladimir Peschnik reveal to British intelligence about Soviet biological weapons capabilities in 1989?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/1aab18a5ba",
+   "question": "What is the current state of horror movie franchises in 2025 according to critics?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/d9b71191d8",
+   "question": "Why are 2026 World Cup ticket prices so extraordinarily high compared to previous tournaments?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "up-first-from-npr/6683d83238",
+   "question": "Why did Stephen A. Smith say Donald Trump might have run for president in 2014?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "young-and-profiting-with-hala-taha-entrepreneurship/eff956fd29",
+   "question": "How much did Target's purchase order cost Katie Lee to fulfill, and how quickly did she need to produce it?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "acq2-by-acquired/442d0cd0a6",
+   "question": "What was Xerox's competitive advantage and business model when Bill McDermott joined as a salesman in 1983?",
+   "resultat": "ok",
+   "titre": "Xerox business model 1983 McDermott? | ACQ2 by Acquired"
+  },
+  {
+   "groupe": "connu",
+   "cle": "date-line-nbc/7f39189f94",
+   "question": "How did Kevin, a 14-year-old American teenager, escape from Abu Sayyaf captivity in the Philippine jungle?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "how-i-built-this-with-guy-raz/80362fa8eb",
+   "question": "How did Troy Carter discover Lady Gaga and what was her status when he first met her?",
+   "resultat": "ok",
+   "titre": "How did Troy Carter discover Lady Gaga? | Listenly"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/41f80f2234",
+   "question": "What made Grand Theft Auto 3 a cultural turning point compared to earlier GTA games?",
    "resultat": "transcription insuffisante"
   }
  ]

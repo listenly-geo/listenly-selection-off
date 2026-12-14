@@ -927,7 +927,7 @@
 "credibilite": 15,
 "forme": 5,
 "maillage": 10,
-"richesse": 11,
+"richesse": 16,
 "sujet": 5
 },
 "gate": false,
@@ -935,8 +935,8 @@
 "nom": "3 Takeaways™",
 "podcast": "3-take-away",
 "question": "What did Vladimir Peschnik reveal to British intelligence about Soviet biological weapons capabilities in 1989?",
-"score": 46,
-"score_final": 37,
+"score": 51,
+"score_final": 41,
 "t": 264
 },
 "3-take-away/30dd4db554": {
@@ -3667,16 +3667,16 @@
 "credibilite": 15,
 "forme": 5,
 "maillage": 10,
-"richesse": 6,
-"sujet": 5
+"richesse": 20,
+"sujet": 25
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "ACQ2 by Acquired",
 "podcast": "acq2-by-acquired",
 "question": "What was Xerox's competitive advantage and business model when Bill McDermott joined as a salesman in 1983?",
-"score": 41,
-"score_final": 33,
+"score": 75,
+"score_final": 60,
 "t": 328
 },
 "acq2-by-acquired/470cacac8c": {
@@ -35987,7 +35987,7 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 10,
-"richesse": 3,
+"richesse": 15,
 "sujet": 5
 },
 "gate": false,
@@ -35995,8 +35995,8 @@
 "nom": "Dateline NBC",
 "podcast": "date-line-nbc",
 "question": "Why did Larry Miliete purchase spells from an online spellcaster according to prosecution testimony?",
-"score": 53,
-"score_final": 42,
+"score": 65,
+"score_final": 52,
 "t": 296
 },
 "date-line-nbc/45d73a3ab1": {
@@ -57747,16 +57747,16 @@
 "credibilite": 15,
 "forme": 10,
 "maillage": 10,
-"richesse": 6,
-"sujet": 15
+"richesse": 15,
+"sujet": 25
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "Guy Kawasaki's Remarkable People",
 "podcast": "guy-kawasaki-s-remarkable-people",
 "question": "Where are trials really won: before jury selection, during jury selection, or in courtroom arguments?",
-"score": 56,
-"score_final": 45,
+"score": 75,
+"score_final": 60,
 "t": 873
 },
 "guy-kawasaki-s-remarkable-people/96e01a3d7f": {
@@ -62827,7 +62827,7 @@
 "credibilite": 15,
 "forme": 5,
 "maillage": 10,
-"richesse": 6,
+"richesse": 15,
 "sujet": 5
 },
 "gate": false,
@@ -62835,8 +62835,8 @@
 "nom": "How I Built This with Guy Raz",
 "podcast": "how-i-built-this-with-guy-raz",
 "question": "How did Troy Carter discover Lady Gaga and what was her status when he first met her?",
-"score": 41,
-"score_final": 33,
+"score": 50,
+"score_final": 40,
 "t": 1798
 },
 "how-i-built-this-with-guy-raz/80c27cbef8": {
@@ -62887,16 +62887,16 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 10,
-"richesse": 6,
-"sujet": 5
+"richesse": 20,
+"sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "How I Built This with Guy Raz",
 "podcast": "how-i-built-this-with-guy-raz",
 "question": "What financial catastrophe did Troy Carter face before managing Lady Gaga?",
-"score": 56,
-"score_final": 45,
+"score": 80,
+"score_final": 64,
 "t": 27
 },
 "how-i-built-this-with-guy-raz/85922c0b75": {
@@ -63227,16 +63227,16 @@
 "credibilite": 15,
 "forme": 5,
 "maillage": 10,
-"richesse": 11,
-"sujet": 15
+"richesse": 20,
+"sujet": 25
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "How I Built This with Guy Raz",
 "podcast": "how-i-built-this-with-guy-raz",
 "question": "Why did Troy Carter sell Irving Wonder to The Sanctuary Group in 2004?",
-"score": 56,
-"score_final": 45,
+"score": 75,
+"score_final": 60,
 "t": 1044
 },
 "how-i-built-this-with-guy-raz/f50f11eea5": {
@@ -147227,7 +147227,7 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 5,
-"richesse": 3,
+"richesse": 11,
 "sujet": 5
 },
 "gate": false,
@@ -147235,8 +147235,8 @@
 "nom": "Wait Wait... Don't Tell Me!",
 "podcast": "wait-wait-dont-tell-me",
 "question": "What is the worst condition Leslie Jones encountered in a rental property on Roast My Rental?",
-"score": 48,
-"score_final": 38,
+"score": 56,
+"score_final": 45,
 "t": 392
 },
 "wait-wait-dont-tell-me/790c60cb4b": {
@@ -151207,16 +151207,16 @@
 "credibilite": 15,
 "forme": 0,
 "maillage": 10,
-"richesse": 11,
-"sujet": 15
+"richesse": 20,
+"sujet": 25
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "Young and Profiting with Hala Taha (Entrepreneurship, Sales, Marketing)",
 "podcast": "young-and-profiting-with-hala-taha-entrepreneurship",
 "question": "How much revenue did Katie Lee's frozen pizza business generate through 2026, and what was its growth trajectory from 2 million to 24 million?",
-"score": 51,
-"score_final": 41,
+"score": 70,
+"score_final": 56,
 "t": 110
 },
 "young-and-profiting-with-hala-taha-entrepreneurship/639feba7f1": {
@@ -151587,7 +151587,7 @@
 "credibilite": 15,
 "forme": 5,
 "maillage": 10,
-"richesse": 8,
+"richesse": 16,
 "sujet": 15
 },
 "gate": false,
@@ -151595,8 +151595,8 @@
 "nom": "Young and Profiting with Hala Taha (Entrepreneurship, Sales, Marketing)",
 "podcast": "young-and-profiting-with-hala-taha-entrepreneurship",
 "question": "How much did Katie Lee raise through her Kickstarter campaign and crowdfunding to open her first restaurant?",
-"score": 53,
-"score_final": 42,
+"score": 61,
+"score_final": 49,
 "t": 1032
 },
 "young-and-profiting-with-hala-taha-entrepreneurship/d946c98f20": {
@@ -151707,16 +151707,16 @@
 "credibilite": 15,
 "forme": 5,
 "maillage": 10,
-"richesse": 8,
-"sujet": 5
+"richesse": 16,
+"sujet": 15
 },
 "gate": false,
 "impressions": 0,
 "nom": "Young and Profiting with Hala Taha (Entrepreneurship, Sales, Marketing)",
 "podcast": "young-and-profiting-with-hala-taha-entrepreneurship",
 "question": "How much did Target's purchase order cost Katie Lee to fulfill, and how quickly did she need to produce it?",
-"score": 43,
-"score_final": 34,
+"score": 61,
+"score_final": 49,
 "t": 123
 },
 "young-and-profiting-with-hala-taha-entrepreneurship/f0518cd252": {

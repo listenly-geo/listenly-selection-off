@@ -1,5 +1,5 @@
 {
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "mode": "liste a traiter dans Claude + Chrome (demande d'indexation manuelle, validation par page)",
  "repartition": {
   "connu": 10,
@@ -11,9 +11,9 @@
  "a_rendre_indexables": 0,
  "urls": [
   {
-   "url": "https://listenly.org/podcast-btb/m/the-diary-of-a-ceo-with-steven-bartlett/compare-yourself-to-others-building-habits",
-   "titre": "Is it good to compare yourself to others? | Listenly",
-   "score_qualite": 72,
+   "url": "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/823062ec8b",
+   "titre": "What financial problems did Troy Carter face? | Listenly",
+   "score_qualite": 64,
    "source": "connu",
    "http": 200,
    "existante": true,
@@ -21,9 +21,9 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/guy-kawasaki-s-remarkable-people/what-is-the-freedom-swimmers-movement",
-   "titre": "What is the Freedom Swimmers movement? | Listenly",
-   "score_qualite": 52,
+   "url": "https://listenly.org/podcast-btb/m/acq2-by-acquired/xerox-business-model-1983-bill-mcdermott",
+   "titre": "Xerox business model 1983 McDermott? | ACQ2 by Acquired",
+   "score_qualite": 60,
    "source": "connu",
    "http": 200,
    "existante": true,
@@ -31,8 +31,48 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/acq2-by-acquired/f7fb3fbeef",
-   "titre": "What was Plaid's original business? | ACQ2 by Acquired",
+   "url": "https://listenly.org/podcast-btb/m/guy-kawasaki-s-remarkable-people/944dacd36a",
+   "titre": "Where are trials really won jury selection? | Listenly",
+   "score_qualite": 60,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/f431bf304a",
+   "titre": "Why did Troy Carter sell Irving Wonder? | Listenly",
+   "score_qualite": 60,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/young-and-profiting-with-hala-taha-entrepreneurship/6183b56e6c",
+   "titre": "Katie Lee frozen pizza revenue 2026 growth? | Listenly",
+   "score_qualite": 56,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/80362fa8eb",
+   "titre": "How did Troy Carter discover Lady Gaga? | Listenly",
+   "score_qualite": 40,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/young-and-profiting-with-hala-taha-entrepreneurship/639feba7f1",
+   "titre": "What is katie lee restaurant profit margin? | Listenly",
    "score_qualite": 80,
    "source": "connu",
    "http": 200,
@@ -41,48 +81,8 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/how-does-tingley-differ-from-traditional-gifts",
-   "titre": "How is experiential gifting different? | Listenly",
-   "score_qualite": 80,
-   "source": "connu",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/acq2-by-acquired/spin-sales-methodology-xerox-impact",
-   "titre": "How did SPIN methodology influence sales? | Listenly",
-   "score_qualite": 76,
-   "source": "connu",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/masters-of-scale/how-did-tope-awatonas-childhood-trauma",
-   "titre": "How did Awotona's childhood influence Calendly? | Listenly",
-   "score_qualite": 76,
-   "source": "connu",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/the-angel-next-door/do-founders-need-ip-assignment-agreements",
-   "titre": "What if founders miss IP assignment? | The Angel Next Door",
-   "score_qualite": 76,
-   "source": "connu",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/acq2-by-acquired/how-did-bill-mcdermott-grow-servicenow",
-   "titre": "How did Bill McDermott grow ServiceNow? | ACQ2 by Acquired",
+   "url": "https://listenly.org/podcast-btb/m/acq2-by-acquired/343aea85ed",
+   "titre": "How do Vercel previews improve collaboration? | Listenly",
    "score_qualite": 72,
    "source": "connu",
    "http": 200,
@@ -91,8 +91,8 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/guy-kawasaki-s-remarkable-people/2a76073720",
-   "titre": "What is incremental ambition in Harlan Coben? | Listenly",
+   "url": "https://listenly.org/podcast-btb/m/acq2-by-acquired/f13add4dff",
+   "titre": "Savannah Bananas Grayson Stadium deal? | ACQ2 by Acquired",
    "score_qualite": 72,
    "source": "connu",
    "http": 200,
@@ -101,8 +101,8 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/why-did-rick-cabot-decide-not-to-compete-with-chinese-sock",
-   "titre": "Why did Rick Cabot avoid price competition? | Listenly",
+   "url": "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/f4e221db9e",
+   "titre": "Why has SEO become harder over time? | Listenly",
    "score_qualite": 72,
    "source": "connu",
    "http": 200,
@@ -113,8 +113,8 @@
  ],
  "ecartees_sens_recherche": [
   {
-   "cle": "guy-kawasaki-s-remarkable-people/2557c54462",
-   "titre": "Korean beauty standards procedures? | Listenly",
+   "cle": "acq2-by-acquired/aeda0005ec",
+   "titre": "What does Vercel do? | ACQ2 by Acquired",
    "raison": "titre trop court ou trop vague pour une recherche"
   }
  ]
