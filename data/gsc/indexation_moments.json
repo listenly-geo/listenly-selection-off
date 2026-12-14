@@ -37,7 +37,7 @@
   "derniere_exploration": "2026-10-27T14:35:23Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/3-take-away/573fd4a472",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-10"
+  "controle": "2026-12-14"
  },
  "freakonomics-radio/6a08767543": {
   "page": "https://listenly.org/podcast-btb/m/freakonomics-radio/6a08767543",
@@ -107,7 +107,7 @@
   "derniere_exploration": "2026-10-16T10:03:17Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/a16z-crypto-show/52d1ccab50",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-10"
+  "controle": "2026-12-14"
  },
  "acq2-by-acquired/a274b22bae": {
   "page": "https://listenly.org/podcast-btb/m/acq2-by-acquired/a274b22bae",
@@ -301,8 +301,8 @@
  },
  "a16z-crypto-show/2c99222eeb": {
   "page": "https://listenly.org/podcast-btb/m/a16z-crypto-show/what-did-the-lfkn-paper-add-to-proofs",
-  "etat": "inconnue",
-  "couverture": "URL is unknown to Google",
+  "etat": "detectee_non_indexee",
+  "couverture": "Discovered - currently not indexed",
   "verdict": "NEUTRAL",
   "derniere_exploration": "",
   "canonique_google": "",
@@ -1317,7 +1317,7 @@
   "derniere_exploration": "2026-11-09T08:25:07Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/masters-of-scale/cdfc5eb74b",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-10"
+  "controle": "2026-12-14"
  },
  "date-line-nbc/64bb1bb99d": {
   "page": "https://listenly.org/podcast-btb/m/date-line-nbc/64bb1bb99d",
@@ -1587,7 +1587,7 @@
   "derniere_exploration": "2026-11-12T14:10:13Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/the-tim-ferriss-show/f683fd4366",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-10"
+  "controle": "2026-12-14"
  },
  "acq2-by-acquired/3d6c6453c7": {
   "page": "https://listenly.org/podcast-btb/m/acq2-by-acquired/3d6c6453c7",
@@ -1717,7 +1717,7 @@
   "derniere_exploration": "2026-11-14T10:45:28Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/pivot-to-profit/d130b84a48",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-10"
+  "controle": "2026-12-14"
  },
  "young-and-profiting-with-hala-taha-entrepreneurship/6d053f85f7": {
   "page": "https://listenly.org/podcast-btb/m/young-and-profiting-with-hala-taha-entrepreneurship/6d053f85f7",
@@ -1777,7 +1777,7 @@
   "derniere_exploration": "2026-10-24T16:22:28Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/the-diary-of-a-ceo-with-steven-bartlett/32535fe140",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-10"
+  "controle": "2026-12-14"
  },
  "lcr-media-podcast/74a2147546": {
   "page": "https://listenly.org/podcast-btb/m/lcr-media-podcast/74a2147546",
@@ -2307,7 +2307,7 @@
   "derniere_exploration": "2026-11-19T20:42:18Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/executive-edge-podcast/00766ec85f",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-10"
+  "controle": "2026-12-14"
  },
  "ai-product-and-design-podcast/06a45fedad": {
   "page": "https://listenly.org/podcast-btb/m/ai-product-and-design-podcast/why-does-ai-fail-without-use-cases",
@@ -2737,7 +2737,7 @@
   "derniere_exploration": "2026-11-26T08:56:42Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/more-than-commas/can-losses-offset-gambling-gains",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-10"
+  "controle": "2026-12-14"
  },
  "point-of-impact-with-aaron-hale/28904cea37": {
   "page": "https://listenly.org/podcast-btb/m/point-of-impact-with-aaron-hale/why-quit-the-marines",
@@ -3597,7 +3597,7 @@
   "derniere_exploration": "2026-12-06T13:58:56Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-did-olivia-rodrigo-shift-to-new-wave",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-10"
+  "controle": "2026-12-14"
  },
  "the-daily-podcast/6010e5a473": {
   "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/does-olivia-rodrigos-album-have-a-narrative",
@@ -3924,10 +3924,10 @@
   "etat": "indexee",
   "couverture": "Submitted and indexed",
   "verdict": "PASS",
-  "derniere_exploration": "2026-12-10T11:58:09Z",
+  "derniere_exploration": "2026-12-10T15:39:47Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/dating-events-single-men-vs-women",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-10"
+  "controle": "2026-12-14"
  },
  "the-daily-podcast/3fbf5532bc": {
   "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-did-bitcoin-crash-during-encryption-panic",
