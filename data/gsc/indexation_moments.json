@@ -301,8 +301,8 @@
  },
  "a16z-crypto-show/2c99222eeb": {
   "page": "https://listenly.org/podcast-btb/m/a16z-crypto-show/what-did-the-lfkn-paper-add-to-proofs",
-  "etat": "detectee_non_indexee",
-  "couverture": "Discovered - currently not indexed",
+  "etat": "inconnue",
+  "couverture": "URL is unknown to Google",
   "verdict": "NEUTRAL",
   "derniere_exploration": "",
   "canonique_google": "",
@@ -4218,5 +4218,105 @@
   "canonique_google": "https://listenly.org/podcast-btb/m/the-diary-of-a-ceo-with-steven-bartlett/compare-yourself-to-others-building-habits",
   "indexation": "INDEXING_ALLOWED",
   "controle": "2026-12-13"
+ },
+ "how-i-built-this-with-guy-raz/823062ec8b": {
+  "page": "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/what-financial-catastrophe-did-troy-carter-face-before-managing-lady",
+  "etat": "inconnue",
+  "couverture": "URL is unknown to Google",
+  "verdict": "NEUTRAL",
+  "derniere_exploration": "",
+  "canonique_google": "",
+  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "controle": "2026-12-15"
+ },
+ "b2b-vault-the-biz-to-biz-podcast/f4e221db9e": {
+  "page": "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/why-is-seo-harder-and-slower-now",
+  "etat": "inconnue",
+  "couverture": "URL is unknown to Google",
+  "verdict": "NEUTRAL",
+  "derniere_exploration": "",
+  "canonique_google": "",
+  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "controle": "2026-12-15"
+ },
+ "guy-kawasaki-s-remarkable-people/944dacd36a": {
+  "page": "https://listenly.org/podcast-btb/m/guy-kawasaki-s-remarkable-people/where-are-trials-really-won-before-jury-selection",
+  "etat": "inconnue",
+  "couverture": "URL is unknown to Google",
+  "verdict": "NEUTRAL",
+  "derniere_exploration": "",
+  "canonique_google": "",
+  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "controle": "2026-12-15"
+ },
+ "young-and-profiting-with-hala-taha-entrepreneurship/639feba7f1": {
+  "page": "https://listenly.org/podcast-btb/m/young-and-profiting-with-hala-taha-entrepreneurship/what-is-katie-lees-restaurant-profit-margin",
+  "etat": "inconnue",
+  "couverture": "URL is unknown to Google",
+  "verdict": "NEUTRAL",
+  "derniere_exploration": "",
+  "canonique_google": "",
+  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "controle": "2026-12-15"
+ },
+ "acq2-by-acquired/f13add4dff": {
+  "page": "https://listenly.org/podcast-btb/m/acq2-by-acquired/f13add4dff",
+  "etat": "noindex",
+  "couverture": "Excluded by ‘noindex’ tag",
+  "verdict": "NEUTRAL",
+  "derniere_exploration": "2026-10-16T09:22:05Z",
+  "canonique_google": "https://listenly.org/podcast-btb/m/acq2-by-acquired/f13add4dff",
+  "indexation": "BLOCKED_BY_META_TAG",
+  "controle": "2026-12-15"
+ },
+ "how-i-built-this-with-guy-raz/f431bf304a": {
+  "page": "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/why-did-troy-carter-sell-irving-wonder",
+  "etat": "inconnue",
+  "couverture": "URL is unknown to Google",
+  "verdict": "NEUTRAL",
+  "derniere_exploration": "",
+  "canonique_google": "",
+  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "controle": "2026-12-15"
+ },
+ "how-i-built-this-with-guy-raz/80362fa8eb": {
+  "page": "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/when-did-troy-carter-discover-lady-gaga",
+  "etat": "inconnue",
+  "couverture": "URL is unknown to Google",
+  "verdict": "NEUTRAL",
+  "derniere_exploration": "",
+  "canonique_google": "",
+  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "controle": "2026-12-15"
+ },
+ "acq2-by-acquired/343aea85ed": {
+  "page": "https://listenly.org/podcast-btb/m/acq2-by-acquired/how-does-vercel-preview-solve-collaboration",
+  "etat": "inconnue",
+  "couverture": "URL is unknown to Google",
+  "verdict": "NEUTRAL",
+  "derniere_exploration": "",
+  "canonique_google": "",
+  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "controle": "2026-12-15"
+ },
+ "young-and-profiting-with-hala-taha-entrepreneurship/6183b56e6c": {
+  "page": "https://listenly.org/podcast-btb/m/young-and-profiting-with-hala-taha-entrepreneurship/katie-lee-frozen-pizza-revenue-2026",
+  "etat": "inconnue",
+  "couverture": "URL is unknown to Google",
+  "verdict": "NEUTRAL",
+  "derniere_exploration": "",
+  "canonique_google": "",
+  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "controle": "2026-12-15"
+ },
+ "acq2-by-acquired/442d0cd0a6": {
+  "page": "https://listenly.org/podcast-btb/m/acq2-by-acquired/xerox-business-model-1983-bill-mcdermott",
+  "etat": "inconnue",
+  "couverture": "URL is unknown to Google",
+  "verdict": "NEUTRAL",
+  "derniere_exploration": "",
+  "canonique_google": "",
+  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "controle": "2026-12-15"
  }
 }
