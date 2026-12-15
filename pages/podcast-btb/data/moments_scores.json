@@ -799,6 +799,26 @@
 "score_final": 60,
 "t": 475
 },
+"3-take-away/079379b4da": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "3 Takeaways™",
+"podcast": "3-take-away",
+"question": "What is the core philosophy behind successful restaurant business according to Danny Meyer?",
+"score": 90,
+"score_final": 72,
+"t": 147
+},
 "3-take-away/0b7dc44752": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -938,6 +958,26 @@
 "score": 51,
 "score_final": 41,
 "t": 264
+},
+"3-take-away/2dd4480fd8": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "3 Takeaways™",
+"podcast": "3-take-away",
+"question": "How can AI be used as a tool for hospitality without replacing human connection?",
+"score": 85,
+"score_final": 68,
+"t": 934
 },
 "3-take-away/30dd4db554": {
 "bonus_recherche": 0,
@@ -1179,6 +1219,26 @@
 "score_final": 40,
 "t": 921
 },
+"3-take-away/87ebd57cdb": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 15,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "3 Takeaways™",
+"podcast": "3-take-away",
+"question": "What is the relationship between putting employees first and delivering excellent customer experiences?",
+"score": 70,
+"score_final": 56,
+"t": 653
+},
 "3-take-away/8f471d790b": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -1278,6 +1338,26 @@
 "score": 69,
 "score_final": 55,
 "t": 803
+},
+"3-take-away/a805c0813f": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "3 Takeaways™",
+"podcast": "3-take-away",
+"question": "How should restaurants measure and prioritize hospitality in hiring and employee culture?",
+"score": 100,
+"score_final": 80,
+"t": 592
 },
 "3-take-away/ada227b3f4": {
 "bonus_recherche": 0,
@@ -3439,6 +3519,26 @@
 "score_final": 60,
 "t": 1227
 },
+"acq2-by-acquired/0a4a0140d5": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 20,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "ACQ2 by Acquired",
+"podcast": "acq2-by-acquired",
+"question": "How many ARM chips are shipped per year globally?",
+"score": 75,
+"score_final": 60,
+"t": 319
+},
 "acq2-by-acquired/0e531f7012": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -3799,6 +3899,26 @@
 "score_final": 66,
 "t": 540
 },
+"acq2-by-acquired/5cdf3ea045": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "ACQ2 by Acquired",
+"podcast": "acq2-by-acquired",
+"question": "How did ARM shift from licensing just the instruction set architecture to also designing and selling full CPUs?",
+"score": 66,
+"score_final": 53,
+"t": 123
+},
 "acq2-by-acquired/5e2eb14a1e": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -3818,6 +3938,26 @@
 "score": 59,
 "score_final": 47,
 "t": 540
+},
+"acq2-by-acquired/63c12e601f": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 20,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "ACQ2 by Acquired",
+"podcast": "acq2-by-acquired",
+"question": "What is the ARM instruction set architecture and how does it differ from x86 CISC processors?",
+"score": 75,
+"score_final": 60,
+"t": 6
 },
 "acq2-by-acquired/745dc3694c": {
 "bonus_recherche": 0,
@@ -3998,6 +4138,26 @@
 "score": 100,
 "score_final": 80,
 "t": 24
+},
+"acq2-by-acquired/b1e8f28551": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 20,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "ACQ2 by Acquired",
+"podcast": "acq2-by-acquired",
+"question": "Why did x86 and CISC dominate the PC era instead of RISC architectures?",
+"score": 75,
+"score_final": 60,
+"t": 1104
 },
 "acq2-by-acquired/bbe407319a": {
 "bonus_recherche": 0,
@@ -11159,6 +11319,46 @@
 "score_final": 45,
 "t": 651
 },
+"b2b-vault-the-biz-to-biz-podcast/1c0825d7b5": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "B2B Vault: The Biz To Biz Podcast",
+"podcast": "b2b-vault-the-biz-to-biz-podcast",
+"question": "What is the difference between a medical alert service dog and a seeing eye dog?",
+"score": 66,
+"score_final": 53,
+"t": 1056
+},
+"b2b-vault-the-biz-to-biz-podcast/2683e8c070": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "B2B Vault: The Biz To Biz Podcast",
+"podcast": "b2b-vault-the-biz-to-biz-podcast",
+"question": "How much do typical service dog organizations charge and what are the wait times?",
+"score": 53,
+"score_final": 42,
+"t": 424
+},
 "b2b-vault-the-biz-to-biz-podcast/31786c5998": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -11338,6 +11538,46 @@
 "score": 69,
 "score_final": 55,
 "t": 552
+},
+"b2b-vault-the-biz-to-biz-podcast/6ee62bf0cd": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "B2B Vault: The Biz To Biz Podcast",
+"podcast": "b2b-vault-the-biz-to-biz-podcast",
+"question": "How do medical alert service dogs detect and alert people to medical conditions?",
+"score": 75,
+"score_final": 60,
+"t": 705
+},
+"b2b-vault-the-biz-to-biz-podcast/70e148812f": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 20,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "B2B Vault: The Biz To Biz Podcast",
+"podcast": "b2b-vault-the-biz-to-biz-podcast",
+"question": "What does Train a Dog Save a Warrior do and what is their mission?",
+"score": 80,
+"score_final": 64,
+"t": 91
 },
 "b2b-vault-the-biz-to-biz-podcast/71a3c2afe5": {
 "bonus_recherche": 0,
@@ -51799,6 +52039,26 @@
 "score_final": 68,
 "t": 975
 },
+"freakonomics-radio/031daa456c": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "Freakonomics Radio",
+"podcast": "freakonomics-radio",
+"question": "What life skills can board games teach?",
+"score": 85,
+"score_final": 68,
+"t": 1213
+},
 "freakonomics-radio/0a1f9a47a2": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -51879,6 +52139,46 @@
 "score_final": 73,
 "t": 1323
 },
+"freakonomics-radio/499d35699d": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 15,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "Freakonomics Radio",
+"podcast": "freakonomics-radio",
+"question": "What does Theodore Porter argue about why metrics are socially powerful as communication devices?",
+"score": 75,
+"score_final": 60,
+"t": 1528
+},
+"freakonomics-radio/54eba08694": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "Freakonomics Radio",
+"podcast": "freakonomics-radio",
+"question": "How does T. Nguyen distinguish between games and gamification in modern life?",
+"score": 85,
+"score_final": 68,
+"t": 1395
+},
 "freakonomics-radio/565ba2dd71": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -51898,6 +52198,26 @@
 "score": 75,
 "score_final": 60,
 "t": 1146
+},
+"freakonomics-radio/579d049f05": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "Freakonomics Radio",
+"podcast": "freakonomics-radio",
+"question": "What is Bernard Suits' definition of a game and how does it relate to Aristotle's philosophy?",
+"score": 85,
+"score_final": 68,
+"t": 680
 },
 "freakonomics-radio/678b468d57": {
 "bonus_recherche": 0,
@@ -57579,6 +57899,46 @@
 "score_final": 86,
 "t": 720
 },
+"guy-kawasaki-s-remarkable-people/64ee3169c9": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Guy Kawasaki's Remarkable People",
+"podcast": "guy-kawasaki-s-remarkable-people",
+"question": "How does the Brick phone blocker reduce app addiction?",
+"score": 66,
+"score_final": 53,
+"t": 611
+},
+"guy-kawasaki-s-remarkable-people/6861e54ce4": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Guy Kawasaki's Remarkable People",
+"podcast": "guy-kawasaki-s-remarkable-people",
+"question": "What was the original Apple I case actually made of, and why did the Hawaiian koa wood myth persist?",
+"score": 53,
+"score_final": 42,
+"t": 389
+},
 "guy-kawasaki-s-remarkable-people/6c0985e823": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -57859,6 +58219,26 @@
 "score_final": 65,
 "t": 550
 },
+"guy-kawasaki-s-remarkable-people/cea260bb9a": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "Guy Kawasaki's Remarkable People",
+"podcast": "guy-kawasaki-s-remarkable-people",
+"question": "Why can't iPhone and Mac users enlarge app icon names on the home screen despite iOS text enlargement features?",
+"score": 75,
+"score_final": 60,
+"t": 1737
+},
 "guy-kawasaki-s-remarkable-people/d508318816": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -57918,6 +58298,26 @@
 "score": 76,
 "score_final": 61,
 "t": 1341
+},
+"guy-kawasaki-s-remarkable-people/e0cf9fdcdf": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 11,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Guy Kawasaki's Remarkable People",
+"podcast": "guy-kawasaki-s-remarkable-people",
+"question": "Why does Siri on Apple devices fail at simple accessibility tasks like enabling live captioning?",
+"score": 71,
+"score_final": 57,
+"t": 1380
 },
 "guy-kawasaki-s-remarkable-people/e30da9e090": {
 "bonus_recherche": 0,
@@ -62719,6 +63119,26 @@
 "score_final": 70,
 "t": 1195
 },
+"how-i-built-this-with-guy-raz/3a2ffdf781": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 11,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "How I Built This with Guy Raz",
+"podcast": "how-i-built-this-with-guy-raz",
+"question": "What was FarmVille and why did it become so successful on Facebook?",
+"score": 71,
+"score_final": 57,
+"t": 240
+},
 "how-i-built-this-with-guy-raz/3c1c846226": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -62738,6 +63158,26 @@
 "score": 68,
 "score_final": 54,
 "t": 322
+},
+"how-i-built-this-with-guy-raz/4442496afc": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "How I Built This with Guy Raz",
+"podcast": "how-i-built-this-with-guy-raz",
+"question": "Can game developers legally copy board game mechanics?",
+"score": 100,
+"score_final": 80,
+"t": 1289
 },
 "how-i-built-this-with-guy-raz/4a03cff088": {
 "bonus_recherche": 0,
@@ -62979,6 +63419,26 @@
 "score_final": 56,
 "t": 437
 },
+"how-i-built-this-with-guy-raz/97e3e2ef5a": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 11,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "How I Built This with Guy Raz",
+"podcast": "how-i-built-this-with-guy-raz",
+"question": "How did Zynga monetize social games when virtual currency was considered unbelievable by investors?",
+"score": 71,
+"score_final": 57,
+"t": 1037
+},
 "how-i-built-this-with-guy-raz/99a32c030b": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -63198,6 +63658,26 @@
 "score": 79,
 "score_final": 63,
 "t": 600
+},
+"how-i-built-this-with-guy-raz/e7351d98c5": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 20,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "How I Built This with Guy Raz",
+"podcast": "how-i-built-this-with-guy-raz",
+"question": "How did Mark Pincus finance the early days of Zynga before raising venture capital?",
+"score": 90,
+"score_final": 72,
+"t": 948
 },
 "how-i-built-this-with-guy-raz/ee6ef1e4a5": {
 "bonus_recherche": 0,
@@ -83259,6 +83739,46 @@
 "score_final": 76,
 "t": 926
 },
+"masters-of-scale/409a276584": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 0,
+"maillage": 5,
+"richesse": 8,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "Masters of Scale",
+"podcast": "masters-of-scale",
+"question": "How much did A24 raise in its latest funding round and at what valuation?",
+"score": 43,
+"score_final": 34,
+"t": 689
+},
+"masters-of-scale/4777f49606": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 5,
+"richesse": 11,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Masters of Scale",
+"podcast": "masters-of-scale",
+"question": "What are the economics of GTA 6 compared to major Hollywood franchises?",
+"score": 51,
+"score_final": 41,
+"t": 1162
+},
 "masters-of-scale/4fcbd0bfc0": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -83458,6 +83978,26 @@
 "score": 79,
 "score_final": 63,
 "t": 1545
+},
+"masters-of-scale/9d865d30a3": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 5,
+"richesse": 8,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "Masters of Scale",
+"podcast": "masters-of-scale",
+"question": "What is the U.S. box office on track to reach for 2026?",
+"score": 58,
+"score_final": 46,
+"t": 343
 },
 "masters-of-scale/a597c2bdf0": {
 "bonus_recherche": 0,
@@ -111079,6 +111619,26 @@
 "score_final": 70,
 "t": 630
 },
+"the-angel-next-door/39244c23ce": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 20,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Angel Next Door",
+"podcast": "the-angel-next-door",
+"question": "How much organic growth does the wealth management industry currently achieve?",
+"score": 85,
+"score_final": 68,
+"t": 189
+},
 "the-angel-next-door/3eecd46bf0": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -111158,6 +111718,26 @@
 "score": 83,
 "score_final": 66,
 "t": 738
+},
+"the-angel-next-door/5255fc9856": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 20,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Angel Next Door",
+"podcast": "the-angel-next-door",
+"question": "What shortage of financial advisors is projected by 2035 according to McKinsey?",
+"score": 65,
+"score_final": 52,
+"t": 342
 },
 "the-angel-next-door/54638e5cd2": {
 "bonus_recherche": 0,
@@ -111259,6 +111839,26 @@
 "score_final": 45,
 "t": 1078
 },
+"the-angel-next-door/5e6a11dbbb": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Angel Next Door",
+"podcast": "the-angel-next-door",
+"question": "What is the evolving role of financial professionals beyond stock picking and financial planning?",
+"score": 100,
+"score_final": 80,
+"t": 473
+},
 "the-angel-next-door/6506eef3e2": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -111278,6 +111878,26 @@
 "score": 80,
 "score_final": 64,
 "t": 344
+},
+"the-angel-next-door/68e0afcd43": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 11,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Angel Next Door",
+"podcast": "the-angel-next-door",
+"question": "What is the great wealth transfer and what percentage will go to women first?",
+"score": 56,
+"score_final": 45,
+"t": 289
 },
 "the-angel-next-door/7057426375": {
 "bonus_recherche": 0,
@@ -113799,6 +114419,26 @@
 "score_final": 62,
 "t": 1274
 },
+"the-bob-lefsetz-podcast/21c1dda126": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 20,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Bob Lefsetz Podcast",
+"podcast": "the-bob-lefsetz-podcast",
+"question": "How did Mike Love's family background influence The Beach Boys' music?",
+"score": 80,
+"score_final": 64,
+"t": 125
+},
 "the-bob-lefsetz-podcast/41490fb331": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -113898,6 +114538,46 @@
 "score": 73,
 "score_final": 58,
 "t": 268
+},
+"the-bob-lefsetz-podcast/74fbbfd37b": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 20,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Bob Lefsetz Podcast",
+"podcast": "the-bob-lefsetz-podcast",
+"question": "What is the origin story of The Beach Boys and how did they get their name?",
+"score": 70,
+"score_final": 56,
+"t": 1461
+},
+"the-bob-lefsetz-podcast/7bfac7de20": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 11,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Bob Lefsetz Podcast",
+"podcast": "the-bob-lefsetz-podcast",
+"question": "What was Mike Love's experience with Maharishi Mahesh Yogi and transcendental meditation?",
+"score": 61,
+"score_final": 49,
+"t": 1021
 },
 "the-bob-lefsetz-podcast/823936d2ef": {
 "bonus_recherche": 0,
@@ -114098,6 +114778,26 @@
 "score": 56,
 "score_final": 45,
 "t": 1752
+},
+"the-bob-lefsetz-podcast/b0fb751b58": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 20,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Bob Lefsetz Podcast",
+"podcast": "the-bob-lefsetz-podcast",
+"question": "What intellectual interests did Mike Love pursue?",
+"score": 80,
+"score_final": 64,
+"t": 956
 },
 "the-bob-lefsetz-podcast/b38062aece": {
 "bonus_recherche": 0,
@@ -118399,6 +119099,26 @@
 "score_final": 36,
 "t": 907
 },
+"the-daily-podcast/2a88c622e8": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 5,
+"maillage": 10,
+"richesse": 11,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "Why has China failed to catch up with Taiwan and the United States in advanced semiconductor manufacturing despite 25 years of effort?",
+"score": 46,
+"score_final": 37,
+"t": 780
+},
 "the-daily-podcast/2ae47c10c6": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -120779,6 +121499,26 @@
 "score_final": 54,
 "t": 300
 },
+"the-daily-podcast/c89f32c49a": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "Why are NVIDIA chips so critical to artificial intelligence development and military applications?",
+"score": 95,
+"score_final": 76,
+"t": 95
+},
 "the-daily-podcast/cd4bcdcc6a": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -120919,6 +121659,26 @@
 "score_final": 48,
 "t": 430
 },
+"the-daily-podcast/d32e2e8c4b": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What are the competing policy arguments around selling advanced chips to China?",
+"score": 95,
+"score_final": 76,
+"t": 298
+},
 "the-daily-podcast/d453d32b51": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -120958,6 +121718,26 @@
 "score": 65,
 "score_final": 52,
 "t": 1154
+},
+"the-daily-podcast/d7f7dc8d36": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Daily",
+"podcast": "the-daily-podcast",
+"question": "What is the ASML EUV lithography machine and why is it essential for semiconductor manufacturing?",
+"score": 56,
+"score_final": 45,
+"t": 688
 },
 "the-daily-podcast/d92b6b692c": {
 "bonus_recherche": 0,
@@ -131019,6 +131799,26 @@
 "score_final": 66,
 "t": 1344
 },
+"the-mel-robbins-podcast/0768c5af26": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Mel Robbins Podcast",
+"podcast": "the-mel-robbins-podcast",
+"question": "What is a grief burst and why does grief come back unexpectedly years later?",
+"score": 85,
+"score_final": 68,
+"t": 1444
+},
 "the-mel-robbins-podcast/12f00fd0a9": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -131078,6 +131878,26 @@
 "score": 75,
 "score_final": 60,
 "t": 673
+},
+"the-mel-robbins-podcast/22b2b330dc": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Mel Robbins Podcast",
+"podcast": "the-mel-robbins-podcast",
+"question": "What should you NOT say to someone who is grieving, and why is toxic positivity harmful?",
+"score": 75,
+"score_final": 60,
+"t": 1815
 },
 "the-mel-robbins-podcast/26ac28c9d0": {
 "bonus_recherche": 0,
@@ -131298,6 +132118,26 @@
 "score": 78,
 "score_final": 62,
 "t": 610
+},
+"the-mel-robbins-podcast/b079223dc7": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Mel Robbins Podcast",
+"podcast": "the-mel-robbins-podcast",
+"question": "What are the two different types of grievers and how do they differ?",
+"score": 85,
+"score_final": 68,
+"t": 858
 },
 "the-mel-robbins-podcast/b0fd537f33": {
 "bonus_recherche": 0,
@@ -131538,6 +132378,26 @@
 "score": 73,
 "score_final": 58,
 "t": 648
+},
+"the-mel-robbins-podcast/ec3800dede": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Mel Robbins Podcast",
+"podcast": "the-mel-robbins-podcast",
+"question": "How long does it typically take before someone seeks professional help after experiencing grief?",
+"score": 75,
+"score_final": 60,
+"t": 776
 },
 "the-mel-robbins-podcast/f1f110916d": {
 "bonus_recherche": 0,
@@ -135539,6 +136399,26 @@
 "score_final": 30,
 "t": 408
 },
+"the-ramsey-show/416206316b": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Ramsey Show",
+"podcast": "the-ramsey-show",
+"question": "What is the difference between paying off debt versus letting loan forgiveness handle it over time?",
+"score": 80,
+"score_final": 64,
+"t": 253
+},
 "the-ramsey-show/65d67bf9f2": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -135598,6 +136478,66 @@
 "score": 79,
 "score_final": 63,
 "t": 1380
+},
+"the-ramsey-show/afcc160ffe": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 20,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Ramsey Show",
+"podcast": "the-ramsey-show",
+"question": "What is the Baby Step debt elimination method and how should you approach paying off multiple debts?",
+"score": 90,
+"score_final": 72,
+"t": 475
+},
+"the-ramsey-show/caa1592b33": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 11,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Ramsey Show",
+"podcast": "the-ramsey-show",
+"question": "How to pay off mortgage faster without lifestyle cuts?",
+"score": 81,
+"score_final": 65,
+"t": 1127
+},
+"the-ramsey-show/ddef65b061": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Ramsey Show",
+"podcast": "the-ramsey-show",
+"question": "How much of annual income should be allocated to vehicle purchases and car payments?",
+"score": 53,
+"score_final": 42,
+"t": 808
 },
 "the-ramsey-show/ef566974d8": {
 "bonus_recherche": 0,
@@ -136259,6 +137199,26 @@
 "score_final": 58,
 "t": 1286
 },
+"the-rest-is-history/07d154f212": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 5,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Rest Is History",
+"podcast": "the-rest-is-history",
+"question": "How did Richard Nixon become a prominent anti-communist politician in the 1950s?",
+"score": 41,
+"score_final": 33,
+"t": 772
+},
 "the-rest-is-history/1d30cea494": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -136299,6 +137259,26 @@
 "score_final": 66,
 "t": 792
 },
+"the-rest-is-history/44e6efadbc": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 15,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Rest Is History",
+"podcast": "the-rest-is-history",
+"question": "What was Richard Nixon's role as a naval officer during World War II?",
+"score": 75,
+"score_final": 60,
+"t": 488
+},
 "the-rest-is-history/7259739d98": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -136338,6 +137318,46 @@
 "score": 31,
 "score_final": 25,
 "t": 420
+},
+"the-rest-is-history/9f50ba7d79": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Rest Is History",
+"podcast": "the-rest-is-history",
+"question": "How did Richard Nixon's experience in the Pacific during World War II shape his view of Asia?",
+"score": 56,
+"score_final": 45,
+"t": 709
+},
+"the-rest-is-history/b7dc1bb978": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Rest Is History",
+"podcast": "the-rest-is-history",
+"question": "Why did Japan's invasion of French Indochina lead to the Pearl Harbor attack?",
+"score": 58,
+"score_final": 46,
+"t": 1357
 },
 "the-retipster-podcast-land-investing-rea/208e4ea9b7": {
 "bonus_recherche": 0,
@@ -139319,6 +140339,26 @@
 "score_final": 62,
 "t": 1500
 },
+"the-tim-ferriss-show/44bd66a3a9": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 6,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Tim Ferriss Show",
+"podcast": "the-tim-ferriss-show",
+"question": "How does Basecamp maintain product simplicity and avoid feature creep over 27 years?",
+"score": 61,
+"score_final": 49,
+"t": 615
+},
 "the-tim-ferriss-show/49b3dd6faf": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -139338,6 +140378,26 @@
 "score": 83,
 "score_final": 66,
 "t": 970
+},
+"the-tim-ferriss-show/4d112a460a": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 5,
+"richesse": 15,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Tim Ferriss Show",
+"podcast": "the-tim-ferriss-show",
+"question": "What credentials and qualifications should people look for when choosing a Zen teacher or meditation teacher?",
+"score": 70,
+"score_final": 56,
+"t": 1736
 },
 "the-tim-ferriss-show/6c77330e61": {
 "bonus_recherche": 0,
@@ -139379,6 +140439,26 @@
 "score_final": 46,
 "t": 540
 },
+"the-tim-ferriss-show/74f2d72ada": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 15,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Tim Ferriss Show",
+"podcast": "the-tim-ferriss-show",
+"question": "Why does Jason Fried not make predictions about technology and AI?",
+"score": 75,
+"score_final": 60,
+"t": 230
+},
 "the-tim-ferriss-show/764329b23d": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -139419,6 +140499,46 @@
 "score_final": 47,
 "t": 1080
 },
+"the-tim-ferriss-show/8a5815079c": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Tim Ferriss Show",
+"podcast": "the-tim-ferriss-show",
+"question": "What does gliding mean in product development work?",
+"score": 76,
+"score_final": 61,
+"t": 1004
+},
+"the-tim-ferriss-show/9bb8ce1029": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Tim Ferriss Show",
+"podcast": "the-tim-ferriss-show",
+"question": "What is the purpose of The Way meditation app and how does it differ from other meditation apps?",
+"score": 48,
+"score_final": 38,
+"t": 43
+},
 "the-tim-ferriss-show/9c76b848ca": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -139458,6 +140578,26 @@
 "score": 59,
 "score_final": 47,
 "t": 560
+},
+"the-tim-ferriss-show/9f97c7cd29": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 5,
+"richesse": 15,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Tim Ferriss Show",
+"podcast": "the-tim-ferriss-show",
+"question": "What is the relationship between spiritual awakening and psychological healing in Zen practice?",
+"score": 80,
+"score_final": 64,
+"t": 1442
 },
 "the-tim-ferriss-show/a0491a1206": {
 "bonus_recherche": 0,
@@ -139538,6 +140678,26 @@
 "score": 73,
 "score_final": 58,
 "t": 390
+},
+"the-tim-ferriss-show/bcb7c27e44": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Tim Ferriss Show",
+"podcast": "the-tim-ferriss-show",
+"question": "How should teams decide which new products to explore?",
+"score": 76,
+"score_final": 61,
+"t": 756
 },
 "the-tim-ferriss-show/c288d991aa": {
 "bonus_recherche": 0,
@@ -140319,6 +141479,26 @@
 "score_final": 58,
 "t": 9
 },
+"the-toddle-about-show/a6e3e657f4": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Toddle About Show",
+"podcast": "the-toddle-about-show",
+"question": "What is gentle parenting and how does it differ from traditional parenting?",
+"score": 80,
+"score_final": 64,
+"t": 806
+},
 "the-toddle-about-show/b80bb09fd9": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -140418,6 +141598,46 @@
 "score": 73,
 "score_final": 58,
 "t": 1418
+},
+"the-toddle-about-show/d66e5824b1": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Toddle About Show",
+"podcast": "the-toddle-about-show",
+"question": "How does returning to work after maternity leave affect parental guilt?",
+"score": 90,
+"score_final": 72,
+"t": 1474
+},
+"the-toddle-about-show/dbcadfb60d": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Toddle About Show",
+"podcast": "the-toddle-about-show",
+"question": "What are the main reasons parents feel guilty according to recent surveys?",
+"score": 80,
+"score_final": 64,
+"t": 380
 },
 "the-toddle-about-show/e34d2f6737": {
 "bonus_recherche": 0,
@@ -142819,6 +144039,26 @@
 "score_final": 46,
 "t": 369
 },
+"this-american-life/7eb18ee94f": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "This American Life",
+"podcast": "this-american-life",
+"question": "What is the big blob of compute hypothesis and how does it relate to AI development?",
+"score": 90,
+"score_final": 72,
+"t": 174
+},
 "this-american-life/81532615dd": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -142839,6 +144079,46 @@
 "score_final": 58,
 "t": 427
 },
+"this-american-life/90c5022dae": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 20,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "This American Life",
+"podcast": "this-american-life",
+"question": "Why did Dario Amodei found Anthropic?",
+"score": 80,
+"score_final": 64,
+"t": 380
+},
+"this-american-life/add24f3337": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "This American Life",
+"podcast": "this-american-life",
+"question": "What specific environmental problems have occurred at hyperscale data centers?",
+"score": 90,
+"score_final": 72,
+"t": 1150
+},
 "this-american-life/b0a0d9d0a7": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -142858,6 +144138,26 @@
 "score": 46,
 "score_final": 37,
 "t": 342
+},
+"this-american-life/b50300f9af": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "This American Life",
+"podcast": "this-american-life",
+"question": "How quickly are AI companies building data center infrastructure compared to historical infrastructure projects?",
+"score": 100,
+"score_final": 80,
+"t": 45
 },
 "this-american-life/babdc7b374": {
 "bonus_recherche": 0,
@@ -147359,6 +148659,26 @@
 "score_final": 45,
 "t": 1248
 },
+"wait-wait-dont-tell-me/0e1a942662": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 3,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "Wait Wait... Don't Tell Me!",
+"podcast": "wait-wait-dont-tell-me",
+"question": "What leadership philosophy does Helena Foulkes apply from her business career to politics?",
+"score": 58,
+"score_final": 46,
+"t": 1423
+},
 "wait-wait-dont-tell-me/10c364d8ae": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -147438,6 +148758,26 @@
 "score": 73,
 "score_final": 58,
 "t": 1457
+},
+"wait-wait-dont-tell-me/3496bb9573": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 5,
+"richesse": 16,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "Wait Wait... Don't Tell Me!",
+"podcast": "wait-wait-dont-tell-me",
+"question": "What was Helena Foulkes' career before becoming governor-elect of Rhode Island?",
+"score": 71,
+"score_final": 57,
+"t": 1397
 },
 "wait-wait-dont-tell-me/3f92bacdfd": {
 "bonus_recherche": 0,
@@ -151439,6 +152779,26 @@
 "score_final": 37,
 "t": 498
 },
+"young-and-profiting-with-hala-taha-entrepreneurship/12b59a5093": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 20,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "Young and Profiting with Hala Taha (Entrepreneurship, Sales, Marketing)",
+"podcast": "young-and-profiting-with-hala-taha-entrepreneurship",
+"question": "How should you structure video content to maximize viewer retention in the first seconds?",
+"score": 75,
+"score_final": 60,
+"t": 279
+},
 "young-and-profiting-with-hala-taha-entrepreneurship/172465a50e": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -151478,6 +152838,26 @@
 "score": 88,
 "score_final": 70,
 "t": 1224
+},
+"young-and-profiting-with-hala-taha-entrepreneurship/243f829f13": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 2,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "Young and Profiting with Hala Taha (Entrepreneurship, Sales, Marketing)",
+"podcast": "young-and-profiting-with-hala-taha-entrepreneurship",
+"question": "Why do content creators struggle when niching down too aggressively on social media?",
+"score": 90,
+"score_final": 74,
+"t": 345
 },
 "young-and-profiting-with-hala-taha-entrepreneurship/3096cdebf0": {
 "bonus_recherche": 0,
@@ -151739,6 +153119,46 @@
 "score_final": 45,
 "t": 1080
 },
+"young-and-profiting-with-hala-taha-entrepreneurship/96557d3d1f": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "Young and Profiting with Hala Taha (Entrepreneurship, Sales, Marketing)",
+"podcast": "young-and-profiting-with-hala-taha-entrepreneurship",
+"question": "What is the difference between selling the destination versus the method in viral content?",
+"score": 85,
+"score_final": 68,
+"t": 645
+},
+"young-and-profiting-with-hala-taha-entrepreneurship/9843f56e7b": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 2,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "Young and Profiting with Hala Taha (Entrepreneurship, Sales, Marketing)",
+"podcast": "young-and-profiting-with-hala-taha-entrepreneurship",
+"question": "How do you make a niche or boring business relevant to a broad audience on social media?",
+"score": 95,
+"score_final": 78,
+"t": 480
+},
 "young-and-profiting-with-hala-taha-entrepreneurship/a23adbbe51": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -151947,16 +153367,16 @@
 "credibilite": 15,
 "forme": 30,
 "maillage": 10,
-"richesse": 6,
-"sujet": 15
+"richesse": 20,
+"sujet": 25
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "Young and Profiting with Hala Taha (Entrepreneurship, Sales, Marketing)",
 "podcast": "young-and-profiting-with-hala-taha-entrepreneurship",
 "question": "What military experience shaped Nick Bare's approach to leadership in building his business?",
-"score": 76,
-"score_final": 61,
+"score": 100,
+"score_final": 80,
 "t": 1055
 },
 "young-and-profiting-with-hala-taha-entrepreneurship/c96dd7a467": {
