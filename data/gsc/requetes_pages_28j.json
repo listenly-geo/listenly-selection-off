@@ -464,14 +464,6 @@
   "position": 81
  },
  {
-  "requete": "raise podcast",
-  "page": "https://listenly.org/podcast-btb/raise-podcast-podcast.html",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 65
- },
- {
   "requete": "revenue builders podcast",
   "page": "https://listenly.org/podcast-btb/revenue-builders-podcast.html",
   "clics": 0,
@@ -590,14 +582,6 @@
   "impressions": 1,
   "ctr": 0,
   "position": 56
- },
- {
-  "requete": "veteran business community",
-  "page": "https://listenly.org/podcast-btb/veteran-business-community-podcast-podcast.html",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 76
  },
  {
   "requete": "we study billionaires",
