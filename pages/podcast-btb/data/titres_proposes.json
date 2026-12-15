@@ -1,6 +1,15 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "propositions": [
+  {
+   "page": "pod-save-america/d563c9a266",
+   "titre_actuel": "How does NVIDIA engage in circular financing with AI companies buying its chips?",
+   "titre_propose": "How does NVIDIA engage in circular financing with AI companies buying its chips? | Pod Save America",
+   "caracteres": 99,
+   "tronque": true,
+   "alerte_longueur": true,
+   "statut": "brouillon_a_relire"
+  },
   {
    "page": "ai-a16z/1c61d4bcc8",
    "titre_actuel": "Why do enterprises choose to deploy open-weight models instead of relying on proprietary APIs, beyond cost considerations?",
@@ -258,15 +267,6 @@
    "titre_actuel": "Why is data validation critical when using price transparency files and claims data to identify drug pricing opportunities?",
    "titre_propose": "Why is data validation critical when using price transparency files and claims data to identify drug pricing opportunities? | The Astonishing Healthcare",
    "caracteres": 152,
-   "tronque": true,
-   "alerte_longueur": true,
-   "statut": "brouillon_a_relire"
-  },
-  {
-   "page": "retirement-results/c783d5d108",
-   "titre_actuel": "What are the main challenges retirees face when converting retirement savings into income according to AARP research?",
-   "titre_propose": "What are the main challenges retirees face when converting retirement savings into income according to AARP research? | Retirement Results",
-   "caracteres": 138,
    "tronque": true,
    "alerte_longueur": true,
    "statut": "brouillon_a_relire"

@@ -1,24 +1,71 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "cles": [
-  "date-line-nbc/447c70e748",
-  "guy-kawasaki-s-remarkable-people/944dacd36a",
-  "how-i-built-this-with-guy-raz/823062ec8b",
-  "how-i-built-this-with-guy-raz/f431bf304a",
-  "young-and-profiting-with-hala-taha-entrepreneurship/d5eafe9f52",
-  "young-and-profiting-with-hala-taha-entrepreneurship/6183b56e6c",
-  "wait-wait-dont-tell-me/6f0f6732e0",
-  "3-take-away/290fabe531",
-  "young-and-profiting-with-hala-taha-entrepreneurship/eff956fd29",
-  "acq2-by-acquired/442d0cd0a6",
-  "how-i-built-this-with-guy-raz/80362fa8eb"
+  "pod-save-america/d563c9a266",
+  "masters-of-scale/3a8a5ec473",
+  "masters-of-scale/ed95943e7b",
+  "masters-of-scale/ad8c54af9f",
+  "pod-save-america/1d1d453987",
+  "the-bob-lefsetz-podcast/9ca9662892",
+  "pod-save-america/0215b81b1f",
+  "pod-save-america/d8a32e57e4",
+  "the-angel-next-door/951b31a0d3",
+  "guy-kawasaki-s-remarkable-people/82651f6626",
+  "masters-of-scale/02b04ba595",
+  "the-angel-next-door/6506eef3e2",
+  "the-angel-next-door/98d479cc1e",
+  "the-diary-of-a-ceo-with-steven-bartlett/ca126109ec",
+  "the-bob-lefsetz-podcast/e6810db1d5",
+  "the-angel-next-door/ae4722be36",
+  "the-bob-lefsetz-podcast/ce40b44c75",
+  "young-and-profiting-with-hala-taha-entrepreneurship/e28c2c307e",
+  "3-take-away/842be099be",
+  "3-take-away/8f471d790b",
+  "the-daily-podcast/6160bbc2d6",
+  "the-daily-podcast/a42cf5b887",
+  "the-daily-podcast/c2fc548a1a",
+  "the-daily-podcast/2a4db753f5",
+  "the-daily-podcast/2b60cb987b",
+  "the-daily-podcast/b83efbdd6f"
  ],
  "rapport": [
+  {
+   "groupe": "connu",
+   "cle": "pod-save-america/d563c9a266",
+   "question": "How does NVIDIA engage in circular financing with AI companies buying its chips?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "masters-of-scale/3a8a5ec473",
+   "question": "What was Warren Buffett's early investment strategy before becoming a billionaire investor?",
+   "resultat": "ok",
+   "titre": "How did Warren Buffett invest early? | Masters of Scale"
+  },
+  {
+   "groupe": "connu",
+   "cle": "masters-of-scale/ed95943e7b",
+   "question": "How did Benjamin Graham's investment philosophy influence Warren Buffett's approach to stocks?",
+   "resultat": "ok"
+  },
   {
    "groupe": "connu",
    "cle": "the-angel-next-door/13851f65df",
    "question": "Why do venture capitalists and angel investors require startups to be structured as C-corporations instead of LLCs?",
    "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "masters-of-scale/ad8c54af9f",
+   "question": "What unconventional personal habits shaped Warren Buffett's ability to find undervalued stocks?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "pod-save-america/1d1d453987",
+   "question": "Why are NVIDIA's chips the market leader for AI training compared to competitors?",
+   "resultat": "ok",
+   "titre": "Why are nvidia chips best for ai? | Pod Save America"
   },
   {
    "groupe": "connu",
@@ -34,14 +81,51 @@
   },
   {
    "groupe": "connu",
+   "cle": "the-bob-lefsetz-podcast/9ca9662892",
+   "question": "Why is global cultural and thought diversity collapsing according to the RSA article?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-bob-lefsetz-podcast/bc667f9b22",
+   "question": "Why does AI lack serendipity in problem-solving compared to human creativity?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
    "cle": "young-and-profiting-with-hala-taha-entrepreneurship/c525d3ff01",
    "question": "What military experience shaped Nick Bare's approach to leadership in building his business?",
    "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
+   "cle": "pod-save-america/0215b81b1f",
+   "question": "What is Jensen Huang's unusual management structure at NVIDIA?",
+   "resultat": "ok",
+   "titre": "How does Jensen Huang manage NVIDIA? | Pod Save America"
+  },
+  {
+   "groupe": "connu",
+   "cle": "pod-save-america/d8a32e57e4",
+   "question": "What loopholes allowed Chinese access to restricted NVIDIA AI chips before recent closing?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-angel-next-door/951b31a0d3",
+   "question": "What are the minimum investment amount and expected annual returns for Kachua Impact Fund members?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
    "cle": "the-daily-podcast/5756f1c343",
    "question": "How does running to music change your listening experience compared to listening while stationary?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-diary-of-a-ceo-with-steven-bartlett/f5824bcb56",
+   "question": "How does early eyewitness testimony in the Gospels compare to historical evidence for other ancient figures like Alexander the Great?",
    "resultat": "transcription insuffisante"
   },
   {
@@ -54,6 +138,31 @@
    "groupe": "connu",
    "cle": "guy-kawasaki-s-remarkable-people/82651f6626",
    "question": "What legal strategy did Katie Phang use to sue the Department of Justice under the Epstein Files Transparency Act?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "masters-of-scale/02b04ba595",
+   "question": "What competitive advantage did Geico possess that attracted young Warren Buffett to the company?",
+   "resultat": "ok",
+   "titre": "What made Geico attractive to Buffett? | Masters of Scale"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-angel-next-door/6506eef3e2",
+   "question": "What is the structure and governance model of Kachua Impact Fund as a cooperative?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-angel-next-door/98d479cc1e",
+   "question": "How does Kachua Impact Fund distribute dividends to members with different investment timelines and amounts?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-bob-lefsetz-podcast/9d64eab22f",
+   "question": "What is the Hugging Face incident and why does it demonstrate AI safety risks?",
    "resultat": "transcription insuffisante"
   },
   {
@@ -79,6 +188,13 @@
    "cle": "the-daily-podcast/840f06610a",
    "question": "How should you prepare a dry brine for turkey compared to a wet brine method?",
    "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-diary-of-a-ceo-with-steven-bartlett/ca126109ec",
+   "question": "What is the Shroud of Turin and how does it prove the physical resurrection of Jesus?",
+   "resultat": "ok",
+   "titre": "Is the Shroud of Turin proof of Jesus? | Listenly"
   },
   {
    "groupe": "connu",
@@ -150,7 +266,7 @@
    "groupe": "connu",
    "cle": "the-bob-lefsetz-podcast/e6810db1d5",
    "question": "When did Val Garay leave Stanford School of Medicine to pursue music?",
-   "resultat": "transcription insuffisante"
+   "resultat": "ok"
   },
   {
    "groupe": "connu",
@@ -163,13 +279,6 @@
    "cle": "the-daily-podcast/797063edb0",
    "question": "Why did Keisha Lance Bottoms win the Georgia governor's race despite being outspent by Republican rival Rick Jackson?",
    "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "date-line-nbc/447c70e748",
-   "question": "Why did Larry Miliete purchase spells from an online spellcaster according to prosecution testimony?",
-   "resultat": "ok",
-   "titre": "Why did Larry Miliete buy spells online? | Dateline NBC"
   },
   {
    "groupe": "connu",
@@ -221,24 +330,15 @@
   },
   {
    "groupe": "connu",
-   "cle": "guy-kawasaki-s-remarkable-people/944dacd36a",
-   "question": "Where are trials really won: before jury selection, during jury selection, or in courtroom arguments?",
-   "resultat": "ok",
-   "titre": "Where are trials really won jury selection? | Listenly"
+   "cle": "the-angel-next-door/ae4722be36",
+   "question": "What types of assets does Kachua Impact Fund invest in and what percentage allocation does each represent?",
+   "resultat": "ok"
   },
   {
    "groupe": "connu",
-   "cle": "how-i-built-this-with-guy-raz/823062ec8b",
-   "question": "What financial catastrophe did Troy Carter face before managing Lady Gaga?",
-   "resultat": "ok",
-   "titre": "What financial problems did Troy Carter face? | Listenly"
-  },
-  {
-   "groupe": "connu",
-   "cle": "how-i-built-this-with-guy-raz/f431bf304a",
-   "question": "Why did Troy Carter sell Irving Wonder to The Sanctuary Group in 2004?",
-   "resultat": "ok",
-   "titre": "Why did Troy Carter sell Irving Wonder? | Listenly"
+   "cle": "the-bob-lefsetz-podcast/ce40b44c75",
+   "question": "How did sociological diversity solve the Exxon Valdez oil spill problem?",
+   "resultat": "ok"
   },
   {
    "groupe": "connu",
@@ -248,21 +348,22 @@
   },
   {
    "groupe": "connu",
+   "cle": "the-diary-of-a-ceo-with-steven-bartlett/33648f347f",
+   "question": "What are the 22 messianic prophecies in the Book of Isaiah that Jesus fulfilled?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
    "cle": "young-and-profiting-with-hala-taha-entrepreneurship/e28c2c307e",
    "question": "What were the biggest mistakes Nick Bare made in building Bare Performance Nutrition during its first decade?",
-   "resultat": "transcription insuffisante"
+   "resultat": "ok",
+   "titre": "What mistakes did Nick Bare make at Bare? | Listenly"
   },
   {
    "groupe": "connu",
    "cle": "date-line-nbc/52d6fefedc",
    "question": "What countries did Luigi Mangione travel to while off the grid before returning to plan Brian Thompson's murder?",
    "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "young-and-profiting-with-hala-taha-entrepreneurship/d5eafe9f52",
-   "question": "How much did Katie Lee raise through her Kickstarter campaign and crowdfunding to open her first restaurant?",
-   "resultat": "ok"
   },
   {
    "groupe": "connu",
@@ -278,28 +379,9 @@
   },
   {
    "groupe": "connu",
-   "cle": "young-and-profiting-with-hala-taha-entrepreneurship/6183b56e6c",
-   "question": "How much revenue did Katie Lee's frozen pizza business generate through 2026, and what was its growth trajectory from 2 million to 24 million?",
-   "resultat": "ok",
-   "titre": "Katie Lee frozen pizza revenue 2026 growth? | Listenly"
-  },
-  {
-   "groupe": "connu",
    "cle": "the-daily-podcast/22b283416f",
    "question": "Which Nightmare on Elm Street film is considered the meta horror predecessor to Scream?",
    "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "wait-wait-dont-tell-me/6f0f6732e0",
-   "question": "What is the worst condition Leslie Jones encountered in a rental property on Roast My Rental?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "3-take-away/290fabe531",
-   "question": "What did Vladimir Peschnik reveal to British intelligence about Soviet biological weapons capabilities in 1989?",
-   "resultat": "ok"
   },
   {
    "groupe": "connu",
@@ -321,35 +403,123 @@
   },
   {
    "groupe": "connu",
-   "cle": "young-and-profiting-with-hala-taha-entrepreneurship/eff956fd29",
-   "question": "How much did Target's purchase order cost Katie Lee to fulfill, and how quickly did she need to produce it?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "acq2-by-acquired/442d0cd0a6",
-   "question": "What was Xerox's competitive advantage and business model when Bill McDermott joined as a salesman in 1983?",
-   "resultat": "ok",
-   "titre": "Xerox business model 1983 McDermott? | ACQ2 by Acquired"
-  },
-  {
-   "groupe": "connu",
    "cle": "date-line-nbc/7f39189f94",
    "question": "How did Kevin, a 14-year-old American teenager, escape from Abu Sayyaf captivity in the Philippine jungle?",
    "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
-   "cle": "how-i-built-this-with-guy-raz/80362fa8eb",
-   "question": "How did Troy Carter discover Lady Gaga and what was her status when he first met her?",
-   "resultat": "ok",
-   "titre": "How did Troy Carter discover Lady Gaga? | Listenly"
-  },
-  {
-   "groupe": "connu",
    "cle": "the-daily-podcast/41f80f2234",
    "question": "What made Grand Theft Auto 3 a cultural turning point compared to earlier GTA games?",
    "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/496ddcd10a",
+   "question": "How does the National Park Service account TAFS-014-8037-X allow secret donations to federal projects?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/5d45f16e92",
+   "question": "What was Cape Verde's historic achievement at the 2026 World Cup against Argentina",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/a57dfd8236",
+   "question": "What was the engagement announcement made by Taylor Swift and Travis Kelce on Instagram and when did it occur?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/a6740df2a9",
+   "question": "What made Carolyn Bessette Kennedy's fashion style from the 1990s become a major cultural trend after Love Story aired?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/f3bc41d0cc",
+   "question": "What specific political actions by President Trump escalated tensions between the United States and Canada before the 2026 Winter Olympics?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-diary-of-a-ceo-with-steven-bartlett/4e6dbeb45a",
+   "question": "What was the discovery of the Dead Sea Scrolls in 1947 and why is it significant for biblical textual accuracy?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "3-take-away/842be099be",
+   "question": "According to Pentagon assessments, what percentage of Americans could a genetically modified biological weapon realistically kill?",
+   "resultat": "ok",
+   "titre": "How many americans could bioweapon kill? | 3 Takeaways™"
+  },
+  {
+   "groupe": "connu",
+   "cle": "3-take-away/8f471d790b",
+   "question": "How many biosafety level 3 labs exist worldwide that work with dangerous pathogens like plague and anthrax?",
+   "resultat": "ok",
+   "titre": "How many BSL-3 labs exist worldwide? | 3 Takeaways™"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/6160bbc2d6",
+   "question": "What are the top-selling Halloween candies in 2026 according to The Candy Store data?",
+   "resultat": "ok",
+   "titre": "Top selling halloween candies 2026? | The Daily"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/a42cf5b887",
+   "question": "What makes the 2026 FIFA World Cup historically different from all previous tournaments?",
+   "resultat": "ok",
+   "titre": "What makes the 2026 FIFA World Cup unique? | The Daily"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/c2fc548a1a",
+   "question": "When did Celine Dion perform at the Paris Olympics 2024 opening ceremony and what song did she sing?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/1dececa0d7",
+   "question": "What was Bad Bunny's political response to the 2019 Puerto Rico corruption scandal?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/2a4db753f5",
+   "question": "Where did the kayaking accident occur and what was the weather condition during the incident?",
+   "resultat": "ok",
+   "titre": "Kayaking accident location weather conditions? | The Daily"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/2b60cb987b",
+   "question": "What was the original inspiration for Tana French's debut novel In the Woods, which ranked number three on The New York Times best thrillers list?",
+   "resultat": "ok",
+   "titre": "What inspired Tana French's In the Woods? | The Daily"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/33404dd7b0",
+   "question": "Why is Jesse Buckley the frontrunner to win Best Actress at the 2026 Oscars for her role in Hamnet?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/827f839a20",
+   "question": "What is Long Story Short and why is it Jim Ponowazik's absolute favorite show of 2025?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/b83efbdd6f",
+   "question": "Who was Janet Johnson and what made her an exceptional climber in 1973?",
+   "resultat": "ok"
   }
  ]
 }
