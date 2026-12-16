@@ -1449,5 +1449,24 @@
   "essai": "",
   "resultat": "",
   "note": "Liste du jour archivee automatiquement"
+ },
+ "2026-12-15": {
+  "urls_demandees": [
+   "https://listenly.org/podcast-btb/m/pod-save-america/how-does-nvidia-use-circular-financing-with-ai",
+   "https://listenly.org/podcast-btb/m/masters-of-scale/warren-buffetts-early-investment-strategy",
+   "https://listenly.org/podcast-btb/m/masters-of-scale/how-did-benjamin-grahams-investment-philosophy-influence-warren",
+   "https://listenly.org/podcast-btb/m/pod-save-america/jensen-huang-nvidia-management-structure",
+   "https://listenly.org/podcast-btb/m/pod-save-america/why-are-nvidia-chips-the-market-leader-for-ai",
+   "https://listenly.org/podcast-btb/m/masters-of-scale/what-made-geico-attractive-to-warren-buffett",
+   "https://listenly.org/podcast-btb/m/the-bob-lefsetz-podcast/why-is-cultural-diversity-collapsing-globally",
+   "https://listenly.org/podcast-btb/m/the-angel-next-door/kachua-impact-fund-cooperative-structure",
+   "https://listenly.org/podcast-btb/m/the-angel-next-door/kachua-impact-fund-minimum-investment-returns",
+   "https://listenly.org/podcast-btb/m/the-angel-next-door/how-does-kachua-impact-fund-distribute-dividends-to-members-with"
+  ],
+  "urls_en_attente": [],
+  "deja_indexees": [],
+  "essai": "",
+  "resultat": "",
+  "note": "Liste du jour archivee automatiquement"
  }
 }

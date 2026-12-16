@@ -11327,16 +11327,16 @@
 "credibilite": 15,
 "forme": 30,
 "maillage": 10,
-"richesse": 6,
+"richesse": 15,
 "sujet": 5
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "B2B Vault: The Biz To Biz Podcast",
 "podcast": "b2b-vault-the-biz-to-biz-podcast",
 "question": "What is the difference between a medical alert service dog and a seeing eye dog?",
-"score": 66,
-"score_final": 53,
+"score": 75,
+"score_final": 60,
 "t": 1056
 },
 "b2b-vault-the-biz-to-biz-podcast/2683e8c070": {
@@ -11347,7 +11347,7 @@
 "credibilite": 15,
 "forme": 15,
 "maillage": 10,
-"richesse": 8,
+"richesse": 20,
 "sujet": 5
 },
 "gate": false,
@@ -11355,8 +11355,8 @@
 "nom": "B2B Vault: The Biz To Biz Podcast",
 "podcast": "b2b-vault-the-biz-to-biz-podcast",
 "question": "How much do typical service dog organizations charge and what are the wait times?",
-"score": 53,
-"score_final": 42,
+"score": 65,
+"score_final": 52,
 "t": 424
 },
 "b2b-vault-the-biz-to-biz-podcast/31786c5998": {
@@ -57927,16 +57927,16 @@
 "credibilite": 15,
 "forme": 15,
 "maillage": 10,
-"richesse": 8,
-"sujet": 5
+"richesse": 20,
+"sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "Guy Kawasaki's Remarkable People",
 "podcast": "guy-kawasaki-s-remarkable-people",
 "question": "What was the original Apple I case actually made of, and why did the Hawaiian koa wood myth persist?",
-"score": 53,
-"score_final": 42,
+"score": 75,
+"score_final": 60,
 "t": 389
 },
 "guy-kawasaki-s-remarkable-people/6c0985e823": {
@@ -57987,16 +57987,16 @@
 "credibilite": 15,
 "forme": 30,
 "maillage": 10,
-"richesse": 3,
+"richesse": 20,
 "sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "Guy Kawasaki's Remarkable People",
 "podcast": "guy-kawasaki-s-remarkable-people",
 "question": "What are the four key traits that predicted cyborg-mode performance in Vivienne Ming's AI experiment?",
-"score": 73,
-"score_final": 58,
+"score": 90,
+"score_final": 72,
 "t": 1320
 },
 "guy-kawasaki-s-remarkable-people/7df64452fa": {
@@ -83747,16 +83747,16 @@
 "credibilite": 15,
 "forme": 0,
 "maillage": 5,
-"richesse": 8,
-"sujet": 15
+"richesse": 16,
+"sujet": 25
 },
 "gate": false,
 "impressions": 0,
 "nom": "Masters of Scale",
 "podcast": "masters-of-scale",
 "question": "How much did A24 raise in its latest funding round and at what valuation?",
-"score": 43,
-"score_final": 34,
+"score": 61,
+"score_final": 49,
 "t": 689
 },
 "masters-of-scale/4777f49606": {
@@ -111887,7 +111887,7 @@
 "credibilite": 15,
 "forme": 15,
 "maillage": 10,
-"richesse": 11,
+"richesse": 20,
 "sujet": 5
 },
 "gate": false,
@@ -111895,8 +111895,8 @@
 "nom": "The Angel Next Door",
 "podcast": "the-angel-next-door",
 "question": "What is the great wealth transfer and what percentage will go to women first?",
-"score": 56,
-"score_final": 45,
+"score": 65,
+"score_final": 52,
 "t": 289
 },
 "the-angel-next-door/7057426375": {
@@ -114567,16 +114567,16 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 10,
-"richesse": 11,
+"richesse": 20,
 "sujet": 5
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "The Bob Lefsetz Podcast",
 "podcast": "the-bob-lefsetz-podcast",
 "question": "What was Mike Love's experience with Maharishi Mahesh Yogi and transcendental meditation?",
-"score": 61,
-"score_final": 49,
+"score": 70,
+"score_final": 56,
 "t": 1021
 },
 "the-bob-lefsetz-podcast/823936d2ef": {
@@ -114847,16 +114847,16 @@
 "credibilite": 15,
 "forme": 30,
 "maillage": 10,
-"richesse": 6,
+"richesse": 20,
 "sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "The Bob Lefsetz Podcast",
 "podcast": "the-bob-lefsetz-podcast",
 "question": "Why does AI lack serendipity in problem-solving compared to human creativity?",
-"score": 76,
-"score_final": 61,
+"score": 90,
+"score_final": 72,
 "t": 110
 },
 "the-bob-lefsetz-podcast/ce40b44c75": {
@@ -118767,7 +118767,7 @@
 "credibilite": 15,
 "forme": 15,
 "maillage": 5,
-"richesse": 6,
+"richesse": 20,
 "sujet": 5
 },
 "gate": false,
@@ -118775,8 +118775,8 @@
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "What is the current state of horror movie franchises in 2025 according to critics?",
-"score": 46,
-"score_final": 37,
+"score": 60,
+"score_final": 48,
 "t": 137
 },
 "the-daily-podcast/1bbd019d69": {
@@ -119107,16 +119107,16 @@
 "credibilite": 15,
 "forme": 5,
 "maillage": 10,
-"richesse": 11,
-"sujet": 5
+"richesse": 20,
+"sujet": 15
 },
 "gate": false,
 "impressions": 0,
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "Why has China failed to catch up with Taiwan and the United States in advanced semiconductor manufacturing despite 25 years of effort?",
-"score": 46,
-"score_final": 37,
+"score": 65,
+"score_final": 52,
 "t": 780
 },
 "the-daily-podcast/2ae47c10c6": {
@@ -119627,7 +119627,7 @@
 "credibilite": 15,
 "forme": 0,
 "maillage": 5,
-"richesse": 8,
+"richesse": 20,
 "sujet": 5
 },
 "gate": false,
@@ -119635,8 +119635,8 @@
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "What percentage of restaurant owners report their restaurants are not profitable in 2025?",
-"score": 33,
-"score_final": 26,
+"score": 45,
+"score_final": 36,
 "t": 1470
 },
 "the-daily-podcast/41f80f2234": {
@@ -119707,7 +119707,7 @@
 "credibilite": 15,
 "forme": 5,
 "maillage": 5,
-"richesse": 3,
+"richesse": 20,
 "sujet": 5
 },
 "gate": false,
@@ -119715,8 +119715,8 @@
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "What conspiracy-themed shows did Jim Ponowazik identify as top television from 2025?",
-"score": 33,
-"score_final": 26,
+"score": 50,
+"score_final": 40,
 "t": 233
 },
 "the-daily-podcast/456e72f7b6": {
@@ -121727,16 +121727,16 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 10,
-"richesse": 6,
-"sujet": 5
+"richesse": 15,
+"sujet": 25
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "What is the ASML EUV lithography machine and why is it essential for semiconductor manufacturing?",
-"score": 56,
-"score_final": 45,
+"score": 85,
+"score_final": 68,
 "t": 688
 },
 "the-daily-podcast/d92b6b692c": {
@@ -122327,7 +122327,7 @@
 "credibilite": 15,
 "forme": 5,
 "maillage": 5,
-"richesse": 6,
+"richesse": 20,
 "sujet": 5
 },
 "gate": false,
@@ -122335,8 +122335,8 @@
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "How did community theater in New Jersey in the 1990s help Jesse Eisenberg overcome childhood anxiety and shyness?",
-"score": 36,
-"score_final": 29,
+"score": 50,
+"score_final": 40,
 "t": 161
 },
 "the-daily-podcast/fc99daaf87": {
@@ -137347,16 +137347,16 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 10,
-"richesse": 8,
-"sujet": 5
+"richesse": 20,
+"sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "The Rest Is History",
 "podcast": "the-rest-is-history",
 "question": "Why did Japan's invasion of French Indochina lead to the Pearl Harbor attack?",
-"score": 58,
-"score_final": 46,
+"score": 80,
+"score_final": 64,
 "t": 1357
 },
 "the-retipster-podcast-land-investing-rea/208e4ea9b7": {
@@ -140527,16 +140527,16 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 5,
-"richesse": 3,
-"sujet": 5
+"richesse": 20,
+"sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "The Tim Ferriss Show",
 "podcast": "the-tim-ferriss-show",
 "question": "What is the purpose of The Way meditation app and how does it differ from other meditation apps?",
-"score": 48,
-"score_final": 38,
+"score": 75,
+"score_final": 60,
 "t": 43
 },
 "the-tim-ferriss-show/9c76b848ca": {
@@ -140687,16 +140687,16 @@
 "credibilite": 15,
 "forme": 30,
 "maillage": 10,
-"richesse": 6,
-"sujet": 15
+"richesse": 15,
+"sujet": 25
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "The Tim Ferriss Show",
 "podcast": "the-tim-ferriss-show",
 "question": "How should teams decide which new products to explore?",
-"score": 76,
-"score_final": 61,
+"score": 95,
+"score_final": 76,
 "t": 756
 },
 "the-tim-ferriss-show/c288d991aa": {

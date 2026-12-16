@@ -1,5 +1,5 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "mode": "liste a traiter dans Claude + Chrome (demande d'indexation manuelle, validation par page)",
  "repartition": {
   "connu": 10,
@@ -11,9 +11,9 @@
  "a_rendre_indexables": 0,
  "urls": [
   {
-   "url": "https://listenly.org/podcast-btb/m/pod-save-america/how-does-nvidia-use-circular-financing-with-ai",
-   "titre": "How does NVIDIA's circular financing work? | Listenly",
-   "score_qualite": 100,
+   "url": "https://listenly.org/podcast-btb/m/the-tim-ferriss-show/how-should-teams-choose-new-products",
+   "titre": "How should teams pick new products? | The Tim Ferriss Show",
+   "score_qualite": 76,
    "source": "connu",
    "http": 200,
    "existante": true,
@@ -21,48 +21,8 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/masters-of-scale/warren-buffetts-early-investment-strategy",
-   "titre": "How did Warren Buffett invest early? | Masters of Scale",
-   "score_qualite": 80,
-   "source": "connu",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/masters-of-scale/how-did-benjamin-grahams-investment-philosophy-influence-warren",
-   "titre": "How did Graham influence Buffett? | Listenly",
-   "score_qualite": 80,
-   "source": "connu",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/pod-save-america/jensen-huang-nvidia-management-structure",
-   "titre": "How does Jensen Huang manage NVIDIA? | Pod Save America",
-   "score_qualite": 80,
-   "source": "connu",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/pod-save-america/why-are-nvidia-chips-the-market-leader-for-ai",
-   "titre": "Why are nvidia chips best for ai? | Pod Save America",
-   "score_qualite": 80,
-   "source": "connu",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/masters-of-scale/what-made-geico-attractive-to-warren-buffett",
-   "titre": "What made Geico attractive to Buffett? | Masters of Scale",
+   "url": "https://listenly.org/podcast-btb/m/the-bob-lefsetz-podcast/why-does-ai-lack-serendipity-in-problem-solving-compared-to-human",
+   "titre": "Why does AI lack serendipity? | The Bob Lefsetz Podcast",
    "score_qualite": 72,
    "source": "connu",
    "http": 200,
@@ -71,9 +31,9 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/the-bob-lefsetz-podcast/why-is-cultural-diversity-collapsing-globally",
-   "titre": "Why is cultural diversity collapsing RSA? | Listenly",
-   "score_qualite": 72,
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/asml-euv-lithography-machine-semiconductor",
+   "titre": "What is ASML EUV lithography machine? | The Daily",
+   "score_qualite": 68,
    "source": "connu",
    "http": 200,
    "existante": true,
@@ -81,9 +41,9 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/the-angel-next-door/kachua-impact-fund-cooperative-structure",
-   "titre": "What is Kachua Impact Fund's structure? | Listenly",
-   "score_qualite": 64,
+   "url": "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/medical-alert-dog-vs-seeing-eye-dog",
+   "titre": "Difference between alert dogs and guide dogs? | Listenly",
+   "score_qualite": 60,
    "source": "connu",
    "http": 200,
    "existante": true,
@@ -91,9 +51,9 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/the-angel-next-door/kachua-impact-fund-minimum-investment-returns",
-   "titre": "What is Kachua Impact Fund's minimum? | Listenly",
-   "score_qualite": 64,
+   "url": "https://listenly.org/podcast-btb/m/guy-kawasaki-s-remarkable-people/what-material-was-the-apple-i-case-made-of",
+   "titre": "What was the original Apple I case made of? | Listenly",
+   "score_qualite": 60,
    "source": "connu",
    "http": 200,
    "existante": true,
@@ -101,9 +61,49 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/the-angel-next-door/how-does-kachua-impact-fund-distribute-dividends-to-members-with",
-   "titre": "How does Kachua Fund distribute dividends? | Listenly",
-   "score_qualite": 64,
+   "url": "https://listenly.org/podcast-btb/m/the-tim-ferriss-show/how-does-the-way-meditation-app-differ",
+   "titre": "How does The Way meditation app differ? | Listenly",
+   "score_qualite": 60,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/how-much-do-service-dog-organizations-charge",
+   "titre": "How much do service dogs cost and wait times? | Listenly",
+   "score_qualite": 52,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/the-angel-next-door/what-is-the-great-wealth-transfer",
+   "titre": "Wealth transfer to women %? | The Angel Next Door",
+   "score_qualite": 52,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-has-china-failed-to-catch-up-with-taiwan",
+   "titre": "Why hasn't China caught up in semiconductors? | The Daily",
+   "score_qualite": 52,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/masters-of-scale/a24-latest-funding-round-valuation",
+   "titre": "A24 latest funding round valuation? | Masters of Scale",
+   "score_qualite": 49,
    "source": "connu",
    "http": 200,
    "existante": true,
@@ -111,5 +111,11 @@
    "pret_pour_demande": true
   }
  ],
- "ecartees_sens_recherche": []
+ "ecartees_sens_recherche": [
+  {
+   "cle": "the-bob-lefsetz-podcast/7bfac7de20",
+   "titre": "Mike Love Maharishi meditation? | The Bob Lefsetz Podcast",
+   "raison": "titre trop court ou trop vague pour une recherche"
+  }
+ ]
 }
