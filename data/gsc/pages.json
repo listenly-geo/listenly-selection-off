@@ -119,18 +119,18 @@
   "position": 9.8
  },
  {
+  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html",
+  "clics": 0,
+  "impressions": 33,
+  "ctr": 0,
+  "position": 79.2
+ },
+ {
   "page": "https://listenly.org/podcast-btb/apac-s-b2b-growth-podcast-podcast.html",
   "clics": 0,
   "impressions": 32,
   "ctr": 0,
   "position": 42.9
- },
- {
-  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html",
-  "clics": 0,
-  "impressions": 32,
-  "ctr": 0,
-  "position": 78.6
  },
  {
   "page": "https://listenly.org/podcast-btb/risk-management-brick-by-brick-podcast.html",
@@ -247,9 +247,9 @@
  {
   "page": "https://listenly.org/podcast-btb/l-art-de-la-gestion-patrimoniale-podcast.html",
   "clics": 0,
-  "impressions": 20,
+  "impressions": 21,
   "ctr": 0,
-  "position": 27.4
+  "position": 30.8
  },
  {
   "page": "https://listenly.org/podcast-btb/slow-marketing-le-podcast-des-cmo-a-impact-podcast.html",
@@ -3143,6 +3143,13 @@
   "position": 32
  },
  {
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-is-the-colony-by-annika-norlin-notable",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 73
+ },
+ {
   "page": "https://listenly.org/podcast-btb/m/the-diary-of-a-ceo-with-steven-bartlett/4511b8bc68",
   "clics": 0,
   "impressions": 1,
@@ -3393,6 +3400,13 @@
   "impressions": 1,
   "ctr": 0,
   "position": 1
+ },
+ {
+  "page": "https://listenly.org/podcast-btb/the-ketamine-startup-podcast-podcast.html",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 79
  },
  {
   "page": "https://listenly.org/podcast-btb/the-land-development-podcast-with-ryan-g-podcast.html",

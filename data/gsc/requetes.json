@@ -51,9 +51,9 @@
  {
   "requete": "utilities of the future",
   "clics": 0,
-  "impressions": 31,
+  "impressions": 32,
   "ctr": 0,
-  "position": 78.9
+  "position": 79.5
  },
  {
   "requete": "healthcare ai podcast",
@@ -784,6 +784,13 @@
   "position": 12.3
  },
  {
+  "requete": "journalisme financier qui examine les frais de la gestion de patrimoine",
+  "clics": 0,
+  "impressions": 3,
+  "ctr": 0,
+  "position": 88.3
+ },
+ {
   "requete": "logistics podcast",
   "clics": 0,
   "impressions": 3,
@@ -1041,13 +1048,6 @@
   "impressions": 2,
   "ctr": 0,
   "position": 10.5
- },
- {
-  "requete": "journalisme financier qui examine les frais de la gestion de patrimoine",
-  "clics": 0,
-  "impressions": 2,
-  "ctr": 0,
-  "position": 84
  },
  {
   "requete": "js jabber",
@@ -1349,6 +1349,13 @@
   "impressions": 1,
   "ctr": 0,
   "position": 6
+ },
+ {
+  "requete": "annika norlin the colony",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 73
  },
  {
   "requete": "apac b2b market research firm",
