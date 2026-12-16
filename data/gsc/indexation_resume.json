@@ -5,8 +5,8 @@
  "par_etat": {
   "indexee": 375,
   "explorée_non_indexee": 16,
-  "inconnue": 58,
-  "detectee_non_indexee": 1,
+  "detectee_non_indexee": 2,
+  "inconnue": 57,
   "noindex": 2
  }
 }
