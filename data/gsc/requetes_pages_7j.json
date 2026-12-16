@@ -3,9 +3,9 @@
   "requete": "utilities of the future",
   "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html",
   "clics": 0,
-  "impressions": 9,
+  "impressions": 10,
   "ctr": 0,
-  "position": 76.2
+  "position": 78.5
  },
  {
   "requete": "clavicular hairline",
@@ -128,6 +128,14 @@
   "position": 63
  },
  {
+  "requete": "dsr network",
+  "page": "https://listenly.org/podcast-btb/the-dsr-network-podcast.html",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 96
+ },
+ {
   "requete": "executive connect",
   "page": "https://listenly.org/podcast-btb/the-executive-connect-podcast-podcast.html",
   "clics": 0,
@@ -144,12 +152,28 @@
   "position": 64
  },
  {
+  "requete": "how much dna do we share with neanderthals",
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-much-neanderthal-dna-do-humans-have",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 79
+ },
+ {
   "requete": "how to be a game warden in texas",
   "page": "https://listenly.org/podcast-btb/m/southeast-texas-works/how-to-become-a-texas-game-warden",
   "clics": 0,
   "impressions": 1,
   "ctr": 0,
   "position": 99
+ },
+ {
+  "requete": "janet mcnamara diagnosis",
+  "page": "https://listenly.org/podcast-btb/m/this-american-life/babdc7b374",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 65
  },
  {
   "requete": "kelly kennedy podcast",
@@ -192,6 +216,14 @@
   "position": 72
  },
  {
+  "requete": "podcast about podcasts npr",
+  "page": "https://listenly.org/podcast/creator/npr",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 84
+ },
+ {
   "requete": "site:www.beyondbarriers.org.uk",
   "page": "https://listenly.org/podcast-btb/beyond-barriers-an-accessibility-podcast-podcast.html",
   "clics": 0,
@@ -208,11 +240,27 @@
   "position": 84
  },
  {
+  "requete": "the colony annika norlin",
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-is-the-colony-by-annika-norlin-notable",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 74
+ },
+ {
   "requete": "the daily host michael barbaro",
   "page": "https://listenly.org/podcast-btb/the-daily-podcast-podcast.html",
   "clics": 0,
   "impressions": 1,
   "ctr": 0,
   "position": 84
+ },
+ {
+  "requete": "what percentage of people have neanderthal dna",
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-much-neanderthal-dna-do-humans-have",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 90
  }
 ]

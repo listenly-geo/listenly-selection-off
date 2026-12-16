@@ -121,9 +121,9 @@
  {
   "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html",
   "clics": 0,
-  "impressions": 33,
+  "impressions": 34,
   "ctr": 0,
-  "position": 79.2
+  "position": 79.8
  },
  {
   "page": "https://listenly.org/podcast-btb/apac-s-b2b-growth-podcast-podcast.html",
@@ -147,6 +147,13 @@
   "position": 31.9
  },
  {
+  "page": "https://listenly.org/podcast-btb/the-dsr-network-podcast.html",
+  "clics": 0,
+  "impressions": 29,
+  "ctr": 0,
+  "position": 20.1
+ },
+ {
   "page": "https://listenly.org/podcast-btb/business-daily-podcast.html",
   "clics": 0,
   "impressions": 28,
@@ -161,18 +168,18 @@
   "position": 36.1
  },
  {
-  "page": "https://listenly.org/podcast-btb/the-dsr-network-podcast.html",
-  "clics": 0,
-  "impressions": 28,
-  "ctr": 0,
-  "position": 17.4
- },
- {
   "page": "https://listenly.org/podcast-btb/m/this-american-life/babdc7b374",
   "clics": 0,
-  "impressions": 26,
+  "impressions": 27,
   "ctr": 0,
-  "position": 9.9
+  "position": 11.9
+ },
+ {
+  "page": "https://listenly.org/podcast/creator/npr",
+  "clics": 0,
+  "impressions": 27,
+  "ctr": 0,
+  "position": 58.3
  },
  {
   "page": "https://listenly.org/podcast-btb/the-best-of-yvonne-podcast-podcast.html",
@@ -180,13 +187,6 @@
   "impressions": 26,
   "ctr": 0,
   "position": 6.6
- },
- {
-  "page": "https://listenly.org/podcast/creator/npr",
-  "clics": 0,
-  "impressions": 26,
-  "ctr": 0,
-  "position": 57.3
  },
  {
   "page": "https://listenly.org/podcast-btb/beyond-fulfillment-podcast-podcast.html",
@@ -210,6 +210,13 @@
   "position": 16.5
  },
  {
+  "page": "https://listenly.org/podcast-btb/the-foundr-podcast-with-nathan-chan-podcast.html",
+  "clics": 0,
+  "impressions": 23,
+  "ctr": 0,
+  "position": 25.4
+ },
+ {
   "page": "https://listenly.org/podcast-btb/women-in-utilities-podcast.html",
   "clics": 0,
   "impressions": 23,
@@ -229,13 +236,6 @@
   "impressions": 22,
   "ctr": 0,
   "position": 42.8
- },
- {
-  "page": "https://listenly.org/podcast-btb/the-foundr-podcast-with-nathan-chan-podcast.html",
-  "clics": 0,
-  "impressions": 22,
-  "ctr": 0,
-  "position": 26.5
  },
  {
   "page": "https://listenly.org/podcast-btb/the-insurance-coffee-house-with-nick-hoa-podcast.html",
@@ -308,6 +308,13 @@
   "position": 37.3
  },
  {
+  "page": "https://listenly.org/podcast/show/commercial-real-estate-investment-conference-podcast-creic",
+  "clics": 1,
+  "impressions": 16,
+  "ctr": 0.0625,
+  "position": 6.9
+ },
+ {
   "page": "https://listenly.org/podcast-btb/construire-la-wallonie-podcast.html",
   "clics": 0,
   "impressions": 16,
@@ -371,11 +378,11 @@
   "position": 6.9
  },
  {
-  "page": "https://listenly.org/podcast/show/commercial-real-estate-investment-conference-podcast-creic",
+  "page": "https://listenly.org/podcast-btb/le-si%C3%A8ge-podcast.html",
   "clics": 1,
   "impressions": 14,
   "ctr": 0.0714,
-  "position": 7.7
+  "position": 6.6
  },
  {
   "page": "https://listenly.org/podcast-btb/hearts-mines-podcast.html",
@@ -418,13 +425,6 @@
   "impressions": 14,
   "ctr": 0,
   "position": 15.9
- },
- {
-  "page": "https://listenly.org/podcast-btb/le-si%C3%A8ge-podcast.html",
-  "clics": 1,
-  "impressions": 13,
-  "ctr": 0.0769,
-  "position": 6.5
  },
  {
   "page": "https://listenly.org/podcast-btb/secrets-of-staffing-success-podcast.html",
@@ -2282,11 +2282,25 @@
   "position": 60.5
  },
  {
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-much-neanderthal-dna-do-humans-have",
+  "clics": 0,
+  "impressions": 2,
+  "ctr": 0,
+  "position": 84.5
+ },
+ {
   "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/justin-bieber-swag-album-dijon-producer",
   "clics": 0,
   "impressions": 2,
   "ctr": 0,
   "position": 89.5
+ },
+ {
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-is-the-colony-by-annika-norlin-notable",
+  "clics": 0,
+  "impressions": 2,
+  "ctr": 0,
+  "position": 73.5
  },
  {
   "page": "https://listenly.org/podcast-btb/m/the-diary-of-a-ceo-with-steven-bartlett/ee247c4acc",
@@ -3141,13 +3155,6 @@
   "impressions": 1,
   "ctr": 0,
   "position": 32
- },
- {
-  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-is-the-colony-by-annika-norlin-notable",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 73
  },
  {
   "page": "https://listenly.org/podcast-btb/m/the-diary-of-a-ceo-with-steven-bartlett/4511b8bc68",

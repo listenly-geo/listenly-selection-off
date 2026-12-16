@@ -3,9 +3,9 @@
   "requete": "utilities of the future",
   "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html",
   "clics": 0,
-  "impressions": 32,
+  "impressions": 33,
   "ctr": 0,
-  "position": 79.5
+  "position": 80.1
  },
  {
   "requete": "commercial real estate podcast",
@@ -176,12 +176,36 @@
   "position": 86.5
  },
  {
+  "requete": "dsr network",
+  "page": "https://listenly.org/podcast-btb/the-dsr-network-podcast.html",
+  "clics": 0,
+  "impressions": 2,
+  "ctr": 0,
+  "position": 85
+ },
+ {
   "requete": "executive connect",
   "page": "https://listenly.org/podcast-btb/the-executive-connect-podcast-podcast.html",
   "clics": 0,
   "impressions": 2,
   "ctr": 0,
   "position": 98.5
+ },
+ {
+  "requete": "janet mcnamara diagnosis",
+  "page": "https://listenly.org/podcast-btb/m/this-american-life/babdc7b374",
+  "clics": 0,
+  "impressions": 2,
+  "ctr": 0,
+  "position": 59
+ },
+ {
+  "requete": "podcast about podcasts npr",
+  "page": "https://listenly.org/podcast/creator/npr",
+  "clics": 0,
+  "impressions": 2,
+  "ctr": 0,
+  "position": 80
  },
  {
   "requete": "staffing mastery",
@@ -272,14 +296,6 @@
   "position": 82
  },
  {
-  "requete": "dsr network",
-  "page": "https://listenly.org/podcast-btb/the-dsr-network-podcast.html",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 74
- },
- {
   "requete": "executive energy management",
   "page": "https://listenly.org/podcast-btb/the-energy-executive-360-with-emilio-fau-podcast.html",
   "clics": 0,
@@ -302,6 +318,14 @@
   "impressions": 1,
   "ctr": 0,
   "position": 64
+ },
+ {
+  "requete": "how much dna do we share with neanderthals",
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-much-neanderthal-dna-do-humans-have",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 79
  },
  {
   "requete": "how to be a game warden",
@@ -334,14 +358,6 @@
   "impressions": 1,
   "ctr": 0,
   "position": 69
- },
- {
-  "requete": "janet mcnamara diagnosis",
-  "page": "https://listenly.org/podcast-btb/m/this-american-life/babdc7b374",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 53
  },
  {
   "requete": "kelly kennedy podcast",
@@ -432,14 +448,6 @@
   "position": 72
  },
  {
-  "requete": "podcast about podcasts npr",
-  "page": "https://listenly.org/podcast/creator/npr",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 76
- },
- {
   "requete": "podsmart marketing for manufacturing",
   "page": "https://listenly.org/podcast-btb/made-to-grow-the-sme-manufacturing-podca-podcast.html",
   "clics": 0,
@@ -504,6 +512,14 @@
   "position": 63
  },
  {
+  "requete": "the colony annika norlin",
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-is-the-colony-by-annika-norlin-notable",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 74
+ },
+ {
   "requete": "the daily host michael barbaro",
   "page": "https://listenly.org/podcast-btb/the-daily-podcast-podcast.html",
   "clics": 0,
@@ -566,6 +582,14 @@
   "impressions": 1,
   "ctr": 0,
   "position": 79
+ },
+ {
+  "requete": "what percentage of people have neanderthal dna",
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-much-neanderthal-dna-do-humans-have",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 90
  },
  {
   "requete": "window and door industry podcast",

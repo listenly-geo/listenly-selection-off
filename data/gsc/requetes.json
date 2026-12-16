@@ -42,18 +42,18 @@
   "position": 48.8
  },
  {
+  "requete": "utilities of the future",
+  "clics": 0,
+  "impressions": 33,
+  "ctr": 0,
+  "position": 80.1
+ },
+ {
   "requete": "b2b storytelling",
   "clics": 0,
   "impressions": 32,
   "ctr": 0,
   "position": 76.4
- },
- {
-  "requete": "utilities of the future",
-  "clics": 0,
-  "impressions": 32,
-  "ctr": 0,
-  "position": 79.5
  },
  {
   "requete": "healthcare ai podcast",
@@ -119,6 +119,13 @@
   "position": 29.3
  },
  {
+  "requete": "dsr network",
+  "clics": 0,
+  "impressions": 11,
+  "ctr": 0,
+  "position": 31.5
+ },
+ {
   "requete": "fed speaker after:2026-10-20",
   "clics": 0,
   "impressions": 11,
@@ -145,13 +152,6 @@
   "impressions": 11,
   "ctr": 0,
   "position": 7.2
- },
- {
-  "requete": "dsr network",
-  "clics": 0,
-  "impressions": 10,
-  "ctr": 0,
-  "position": 25.1
  },
  {
   "requete": "podcast maladies rares",
@@ -462,6 +462,13 @@
   "position": 18.2
  },
  {
+  "requete": "janet mcnamara diagnosis",
+  "clics": 0,
+  "impressions": 5,
+  "ctr": 0,
+  "position": 29.2
+ },
+ {
   "requete": "medtech commercialization podcast",
   "clics": 0,
   "impressions": 5,
@@ -565,13 +572,6 @@
   "impressions": 4,
   "ctr": 0,
   "position": 7
- },
- {
-  "requete": "janet mcnamara diagnosis",
-  "clics": 0,
-  "impressions": 4,
-  "ctr": 0,
-  "position": 20.2
  },
  {
   "requete": "janssoone",
@@ -810,6 +810,13 @@
   "impressions": 3,
   "ctr": 0,
   "position": 11.3
+ },
+ {
+  "requete": "podcast about podcasts npr",
+  "clics": 0,
+  "impressions": 3,
+  "ctr": 0,
+  "position": 78.7
  },
  {
   "requete": "restaurant influencers podcast",
@@ -1118,13 +1125,6 @@
   "impressions": 2,
   "ctr": 0,
   "position": 22
- },
- {
-  "requete": "podcast about podcasts npr",
-  "clics": 0,
-  "impressions": 2,
-  "ctr": 0,
-  "position": 76
  },
  {
   "requete": "rare à l'écoute",
@@ -1827,6 +1827,13 @@
   "position": 7
  },
  {
+  "requete": "how much dna do we share with neanderthals",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 79
+ },
+ {
   "requete": "how to be a game warden",
   "clics": 0,
   "impressions": 1,
@@ -2464,6 +2471,13 @@
   "position": 63
  },
  {
+  "requete": "the colony annika norlin",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 74
+ },
+ {
   "requete": "the daily host michael barbaro",
   "clics": 0,
   "impressions": 1,
@@ -2707,6 +2721,13 @@
   "impressions": 1,
   "ctr": 0,
   "position": 11
+ },
+ {
+  "requete": "what percentage of people have neanderthal dna",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 90
  },
  {
   "requete": "when is the live broadcast",

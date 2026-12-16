@@ -59,9 +59,9 @@
   "requete": "janet mcnamara diagnosis",
   "page": "https://listenly.org/podcast-btb/m/this-american-life/babdc7b374",
   "clics": 0,
-  "impressions": 4,
+  "impressions": 5,
   "ctr": 0,
-  "position": 20.2
+  "position": 29.2
  },
  {
   "requete": "second placement",
@@ -232,6 +232,14 @@
   "position": 59
  },
  {
+  "requete": "how much dna do we share with neanderthals",
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-much-neanderthal-dna-do-humans-have",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 79
+ },
+ {
   "requete": "how to be a game warden",
   "page": "https://listenly.org/podcast-btb/m/southeast-texas-works/how-to-become-a-texas-game-warden",
   "clics": 0,
@@ -336,6 +344,14 @@
   "position": 84
  },
  {
+  "requete": "the colony annika norlin",
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-is-the-colony-by-annika-norlin-notable",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 74
+ },
+ {
   "requete": "the wealth exchange podcast",
   "page": "https://listenly.org/podcast-btb/m/the-wealth-exchange/c368c5891e",
   "clics": 0,
@@ -358,6 +374,14 @@
   "impressions": 1,
   "ctr": 0,
   "position": 79
+ },
+ {
+  "requete": "what percentage of people have neanderthal dna",
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-much-neanderthal-dna-do-humans-have",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 90
  },
  {
   "requete": "why does the federal reserve meet in jackson hole",
