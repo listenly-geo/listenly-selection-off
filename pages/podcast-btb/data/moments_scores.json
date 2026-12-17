@@ -1,4 +1,184 @@
 {
+"100mastercoaches-with-mel-leow-mcc/e53af87be3": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 5,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "#100MasterCoaches with Mel Leow, MCC",
+"podcast": "100mastercoaches-with-mel-leow-mcc",
+"question": "Why do organizations introduce executive coaching programs and then discontinue them?",
+"score": 58,
+"score_final": 46,
+"t": 1091
+},
+"100mastercoaches-with-mel-leow-mcc/f314376f30": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 5,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "#100MasterCoaches with Mel Leow, MCC",
+"podcast": "100mastercoaches-with-mel-leow-mcc",
+"question": "How can migrants build coaching businesses abroad?",
+"score": 58,
+"score_final": 46,
+"t": 899
+},
+"100mastercoaches-with-mel-leow-mcc/fa09a48b75": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 5,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "#100MasterCoaches with Mel Leow, MCC",
+"podcast": "100mastercoaches-with-mel-leow-mcc",
+"question": "What is the impact of leaders experiencing coaching on organizational adoption?",
+"score": 58,
+"score_final": 46,
+"t": 1171
+},
+"10x-your-team-with-cam-otis/194b4a0c72": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 3,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "10x Your Team with Cam & Otis",
+"podcast": "10x-your-team-with-cam-otis",
+"question": "Why is becoming a student of the game critical for leadership success?",
+"score": 73,
+"score_final": 58,
+"t": 932
+},
+"10x-your-team-with-cam-otis/1bbd3934ec": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "10x Your Team with Cam & Otis",
+"podcast": "10x-your-team-with-cam-otis",
+"question": "How do you overcome imposter syndrome as a leader in an unfamiliar field?",
+"score": 66,
+"score_final": 53,
+"t": 620
+},
+"10x-your-team-with-cam-otis/954065dfcd": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "10x Your Team with Cam & Otis",
+"podcast": "10x-your-team-with-cam-otis",
+"question": "How should leaders handle squeaky wheel complaints and negative feedback?",
+"score": 63,
+"score_final": 50,
+"t": 1502
+},
+"10x-your-team-with-cam-otis/e38897fde4": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 3,
+"sujet": 25
+},
+"gate": false,
+"impressions": 0,
+"nom": "10x Your Team with Cam & Otis",
+"podcast": "10x-your-team-with-cam-otis",
+"question": "What is the trust triangle framework for leadership?",
+"score": 83,
+"score_final": 66,
+"t": 1065
+},
+"12x-commission/0b7b7709ab": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 5,
+"richesse": 6,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "12X Commission",
+"podcast": "12x-commission",
+"question": "What does authenticity mean in commercial insurance sales and B2B business relationships?",
+"score": 56,
+"score_final": 45,
+"t": 1147
+},
+"12x-commission/0b82fa3a58": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 5,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "12X Commission",
+"podcast": "12x-commission",
+"question": "How should insurance agents identify and win over prospects already working with competing agencies?",
+"score": 61,
+"score_final": 49,
+"t": 1441
+},
 "12x-commission/1dc7c1e1bb": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -98,6 +278,26 @@
 "score": 73,
 "score_final": 58,
 "t": 684
+},
+"12x-commission/b8352436e4": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 6,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "12X Commission",
+"podcast": "12x-commission",
+"question": "What is the 'Jab, Jab, Right Hook' sales methodology and how does it apply to insurance prospecting?",
+"score": 61,
+"score_final": 49,
+"t": 1417
 },
 "16-minutes-news-by-a16z/242a041356": {
 "bonus_recherche": 0,
@@ -439,6 +639,106 @@
 "score_final": 30,
 "t": 40
 },
+"1715-treasure-coast-financial-wellness-w/28dc896129": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 0,
+"maillage": 10,
+"richesse": 8,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "1715 Treasure Coast Financial Wellness with Thomas Davies",
+"podcast": "1715-treasure-coast-financial-wellness-w",
+"question": "What percentage of a $20 million business sale can disappear due to taxes and poor deal structuring?",
+"score": 48,
+"score_final": 38,
+"t": 3
+},
+"1715-treasure-coast-financial-wellness-w/5d1b7e101d": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 8,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "1715 Treasure Coast Financial Wellness with Thomas Davies",
+"podcast": "1715-treasure-coast-financial-wellness-w",
+"question": "How far in advance should business owners begin tax planning before attempting to sell?",
+"score": 78,
+"score_final": 62,
+"t": 66
+},
+"1715-treasure-coast-financial-wellness-w/a8140e5ae8": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 8,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "1715 Treasure Coast Financial Wellness with Thomas Davies",
+"podcast": "1715-treasure-coast-financial-wellness-w",
+"question": "What is depreciation recapture and how does it affect business sale taxation?",
+"score": 78,
+"score_final": 62,
+"t": 187
+},
+"1715-treasure-coast-financial-wellness-w/cd6bf5a0ef": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "1715 Treasure Coast Financial Wellness with Thomas Davies",
+"podcast": "1715-treasure-coast-financial-wellness-w",
+"question": "What is the difference between an asset sale and a stock sale from a tax perspective?",
+"score": 76,
+"score_final": 61,
+"t": 277
+},
+"1heart-caregiver-services-franchisee-pro/52fbd867bd": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 5,
+"richesse": 11,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "1Heart Caregiver Services Franchisee Profiles Podcast",
+"podcast": "1heart-caregiver-services-franchisee-pro",
+"question": "What is the most common mistake new 1Heart franchisees make when starting their business?",
+"score": 61,
+"score_final": 49,
+"t": 1047
+},
 "1heart-caregiver-services-franchisee-pro/606764ee24": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -538,6 +838,126 @@
 "score": 56,
 "score_final": 45,
 "t": 60
+},
+"1heart-caregiver-services-franchisee-pro/9dcf4760e9": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 5,
+"richesse": 11,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "1Heart Caregiver Services Franchisee Profiles Podcast",
+"podcast": "1heart-caregiver-services-franchisee-pro",
+"question": "How should a home care franchisee build relationships with senior care facilities to get referrals?",
+"score": 66,
+"score_final": 53,
+"t": 1187
+},
+"1heart-caregiver-services-franchisee-pro/b61c62991d": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 5,
+"richesse": 11,
+"sujet": 25
+},
+"gate": false,
+"impressions": 0,
+"nom": "1Heart Caregiver Services Franchisee Profiles Podcast",
+"podcast": "1heart-caregiver-services-franchisee-pro",
+"question": "Why is compassionate care emphasized in home care franchising, and how does it differ from other sales businesses?",
+"score": 86,
+"score_final": 69,
+"t": 1370
+},
+"2-comma-club-podcast/2843440fde": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 11,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "2 Comma Club Podcast",
+"podcast": "2-comma-club-podcast",
+"question": "What is the difference between quantity and quality in SEO content strategy?",
+"score": 81,
+"score_final": 65,
+"t": 828
+},
+"2-comma-club-podcast/8331ced4cc": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 11,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "2 Comma Club Podcast",
+"podcast": "2-comma-club-podcast",
+"question": "What are the three main pillars of SEO optimization?",
+"score": 81,
+"score_final": 65,
+"t": 539
+},
+"2-comma-club-podcast/aac0d44002": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "2 Comma Club Podcast",
+"podcast": "2-comma-club-podcast",
+"question": "How do you identify high-intent content topics for SEO?",
+"score": 76,
+"score_final": 61,
+"t": 933
+},
+"2-comma-club-podcast/dce48303ff": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "2 Comma Club Podcast",
+"podcast": "2-comma-club-podcast",
+"question": "How should you approach website design for SEO?",
+"score": 63,
+"score_final": 50,
+"t": 519
 },
 "2-cpas-the-mic/173da5e051": {
 "bonus_recherche": 0,
@@ -639,6 +1059,26 @@
 "score_final": 57,
 "t": 890
 },
+"2050-investors-economic-and-markets-mega/35d26a17e2": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "2050 Investors — Economic and markets megatrends, ahead of 2050’s global sustainability targets",
+"podcast": "2050-investors-economic-and-markets-mega",
+"question": "How can artists use AI as a tool without compromising their artistic vision?",
+"score": 76,
+"score_final": 61,
+"t": 1563
+},
 "2050-investors-economic-and-markets-mega/42b4ffebe4": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -678,6 +1118,26 @@
 "score": 66,
 "score_final": 53,
 "t": 1685
+},
+"2050-investors-economic-and-markets-mega/a9d82e7548": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 25
+},
+"gate": false,
+"impressions": 0,
+"nom": "2050 Investors — Economic and markets megatrends, ahead of 2050’s global sustainability targets",
+"podcast": "2050-investors-economic-and-markets-mega",
+"question": "What is the difference between fully AI-generated art and artists using AI as a tool in their creative process?",
+"score": 86,
+"score_final": 69,
+"t": 1600
 },
 "2050-investors-economic-and-markets-mega/c475b7f505": {
 "bonus_recherche": 0,
@@ -719,6 +1179,46 @@
 "score_final": 65,
 "t": 1276
 },
+"2050-investors-economic-and-markets-mega/c834970029": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "2050 Investors — Economic and markets megatrends, ahead of 2050’s global sustainability targets",
+"podcast": "2050-investors-economic-and-markets-mega",
+"question": "Can AI help people understand and interpret art by uncovering layers of meaning they might otherwise miss?",
+"score": 76,
+"score_final": 61,
+"t": 1326
+},
+"2050-investors-economic-and-markets-mega/c8d59afe41": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "2050 Investors — Economic and markets megatrends, ahead of 2050’s global sustainability targets",
+"podcast": "2050-investors-economic-and-markets-mega",
+"question": "How can art and artists help people understand AI and its societal impact?",
+"score": 76,
+"score_final": 61,
+"t": 1114
+},
 "2050-investors-economic-and-markets-mega/e194525c16": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -738,6 +1238,66 @@
 "score": 73,
 "score_final": 58,
 "t": 1586
+},
+"22astronauts/195bf2ba76": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 5,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "22Astronauts",
+"podcast": "22astronauts",
+"question": "What are large behavior models in robotics and what tasks can they perform?",
+"score": 63,
+"score_final": 50,
+"t": 286
+},
+"22astronauts/ed12fb446c": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 20,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 5,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "22Astronauts",
+"podcast": "22astronauts",
+"question": "What is semantic segmentation in computer vision and how is it used in autonomous vehicles?",
+"score": 58,
+"score_final": 66,
+"t": 882
+},
+"22astronauts/fee90f5b02": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 5,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "22Astronauts",
+"podcast": "22astronauts",
+"question": "How should engineers balance breadth of knowledge with deep expertise in specialized fields?",
+"score": 58,
+"score_final": 46,
+"t": 605
 },
 "3-take-away/0171ccf660": {
 "bonus_recherche": 0,
@@ -858,6 +1418,26 @@
 "score": 56,
 "score_final": 45,
 "t": 564
+},
+"3-take-away/17f69cc8d0": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 20,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "3 Takeaways™",
+"podcast": "3-take-away",
+"question": "What is Article 5 of the NATO treaty and when does it trigger?",
+"score": 75,
+"score_final": 60,
+"t": 275
 },
 "3-take-away/188596f4f4": {
 "bonus_recherche": 0,
@@ -1279,6 +1859,26 @@
 "score_final": 62,
 "t": 360
 },
+"3-take-away/9285f41f8e": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "3 Takeaways™",
+"podcast": "3-take-away",
+"question": "Why does Putin continue the war in Ukraine despite enormous Russian losses?",
+"score": 80,
+"score_final": 64,
+"t": 64
+},
 "3-take-away/96043c9360": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -1298,6 +1898,26 @@
 "score": 71,
 "score_final": 57,
 "t": 100
+},
+"3-take-away/9dba4e6642": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "3 Takeaways™",
+"podcast": "3-take-away",
+"question": "What are Russia's hybrid warfare tactics against NATO and how have they changed?",
+"score": 90,
+"score_final": 72,
+"t": 268
 },
 "3-take-away/a501253e08": {
 "bonus_recherche": 0,
@@ -1539,6 +2159,26 @@
 "score_final": 66,
 "t": 243
 },
+"3-take-away/f69b0307ec": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "3 Takeaways™",
+"podcast": "3-take-away",
+"question": "How did Russia's invasion of Ukraine change NATO membership?",
+"score": 80,
+"score_final": 64,
+"t": 104
+},
 "3-take-away/ff3676901c": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -1558,6 +2198,106 @@
 "score": 66,
 "score_final": 53,
 "t": 1083
+},
+"360-podcast-for-women/0b12bf1b21": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "360 Podcast for Women",
+"podcast": "360-podcast-for-women",
+"question": "Why are family-friendly volunteer opportunities important for young children and their development?",
+"score": 63,
+"score_final": 50,
+"t": 534
+},
+"360-podcast-for-women/53e7001319": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "360 Podcast for Women",
+"podcast": "360-podcast-for-women",
+"question": "What are the key mom skills that transfer to nonprofit and philanthropic work?",
+"score": 63,
+"score_final": 50,
+"t": 916
+},
+"360-podcast-for-women/5e292bdd68": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "360 Podcast for Women",
+"podcast": "360-podcast-for-women",
+"question": "How can busy families teach children about giving back?",
+"score": 68,
+"score_final": 54,
+"t": 90
+},
+"360-podcast-for-women/e28c2c97e7": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "360 Podcast for Women",
+"podcast": "360-podcast-for-women",
+"question": "How does the dopamine effect from helping others benefit children and adults?",
+"score": 63,
+"score_final": 50,
+"t": 1141
+},
+"365-driven-entrepreneurship/07735ae3c0": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 3,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "365 Driven | Entrepreneurship",
+"podcast": "365-driven-entrepreneurship",
+"question": "What is the most common financial mistake that first-time entrepreneurs make?",
+"score": 58,
+"score_final": 46,
+"t": 351
 },
 "365-driven-entrepreneurship/0b04fa7db2": {
 "bonus_recherche": 0,
@@ -1619,6 +2359,66 @@
 "score_final": 53,
 "t": 205
 },
+"365-driven-entrepreneurship/58db919829": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 8,
+"sujet": 25
+},
+"gate": false,
+"impressions": 0,
+"nom": "365 Driven | Entrepreneurship",
+"podcast": "365-driven-entrepreneurship",
+"question": "What is the difference between a controller and a CFO in business finance?",
+"score": 88,
+"score_final": 70,
+"t": 663
+},
+"365-driven-entrepreneurship/6fefc582ab": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 3,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "365 Driven | Entrepreneurship",
+"podcast": "365-driven-entrepreneurship",
+"question": "How can business owners determine if they're using employees effectively?",
+"score": 73,
+"score_final": 58,
+"t": 850
+},
+"365-driven-entrepreneurship/a709a6df72": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 11,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "365 Driven | Entrepreneurship",
+"podcast": "365-driven-entrepreneurship",
+"question": "Should small business owners raise prices in response to inflation?",
+"score": 81,
+"score_final": 65,
+"t": 1124
+},
 "365-driven-entrepreneurship/c1c1087fb9": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -1659,6 +2459,86 @@
 "score_final": 50,
 "t": 133
 },
+"3d-printing-today/3a414848e5": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 3,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "3D Printing Today",
+"podcast": "3d-printing-today",
+"question": "What are the requirements for operating a metal laser powder bed 3D printer?",
+"score": 58,
+"score_final": 46,
+"t": 187
+},
+"3d-printing-today/73f9ac7483": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "3D Printing Today",
+"podcast": "3d-printing-today",
+"question": "What is a thixotropic material and why is it important for 3D printing clay?",
+"score": 53,
+"score_final": 42,
+"t": 1282
+},
+"3d-printing-today/77e22d985c": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "3D Printing Today",
+"podcast": "3d-printing-today",
+"question": "How can unfired clay 3D prints be recycled?",
+"score": 53,
+"score_final": 42,
+"t": 679
+},
+"3d-printing-today/ef22479b2d": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "3D Printing Today",
+"podcast": "3d-printing-today",
+"question": "What is the difference between selective laser melting and laser sintering in 3D printing?",
+"score": 48,
+"score_final": 38,
+"t": 132
+},
 "4-0-solutions-podcast/4726ac7e18": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -1678,6 +2558,46 @@
 "score": 66,
 "score_final": 53,
 "t": 1111
+},
+"4-0-solutions-podcast/6ea52c16ef": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "4.0 Solutions Podcast",
+"podcast": "4-0-solutions-podcast",
+"question": "What is the difference between a unified namespace and a knowledge graph in industrial systems",
+"score": 66,
+"score_final": 53,
+"t": 208
+},
+"4-0-solutions-podcast/72620210de": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "4.0 Solutions Podcast",
+"podcast": "4-0-solutions-podcast",
+"question": "What is the problem with modeling only hierarchical relationships in a unified namespace",
+"score": 68,
+"score_final": 54,
+"t": 1557
 },
 "4-0-solutions-podcast/77c153f911": {
 "bonus_recherche": 0,
@@ -1719,6 +2639,26 @@
 "score_final": 57,
 "t": 1304
 },
+"4-0-solutions-podcast/821bf3943c": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 11,
+"sujet": 25
+},
+"gate": false,
+"impressions": 0,
+"nom": "4.0 Solutions Podcast",
+"podcast": "4-0-solutions-podcast",
+"question": "Why do AI pilots in manufacturing fail to scale beyond pilot sites",
+"score": 91,
+"score_final": 73,
+"t": 465
+},
 "4-0-solutions-podcast/a7f429f8fb": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -1759,6 +2699,186 @@
 "score_final": 53,
 "t": 360
 },
+"4-0-solutions-podcast/fe7bf97fd9": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "4.0 Solutions Podcast",
+"podcast": "4-0-solutions-podcast",
+"question": "Why is typing essential for ascribing authority in conflicting operational data",
+"score": 63,
+"score_final": 50,
+"t": 711
+},
+"401-k-roundtable/5bf506d29f": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "401(k) Roundtable",
+"podcast": "401-k-roundtable",
+"question": "What is the definition of a lost participant in retirement plans?",
+"score": 68,
+"score_final": 54,
+"t": 744
+},
+"401-k-roundtable/5d4febd364": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "401(k) Roundtable",
+"podcast": "401-k-roundtable",
+"question": "What happens to 401(k) accounts under $7,000 when a plan terminates?",
+"score": 53,
+"score_final": 42,
+"t": 223
+},
+"401-k-roundtable/836a4fc103": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 3,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "401(k) Roundtable",
+"podcast": "401-k-roundtable",
+"question": "How long does it take to terminate a 401(k) plan from decision to execution?",
+"score": 58,
+"score_final": 46,
+"t": 393
+},
+"401-k-roundtable/ee6bac8c02": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 3,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "401(k) Roundtable",
+"podcast": "401-k-roundtable",
+"question": "Why are more 401(k) plans terminating today than in the past?",
+"score": 58,
+"score_final": 46,
+"t": 283
+},
+"43cc/3e3e442445": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "43cc",
+"podcast": "43cc",
+"question": "Why do healthcare workers normalize workplace violence?",
+"score": 66,
+"score_final": 53,
+"t": 461
+},
+"43cc/41d0c389b2": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "43cc",
+"podcast": "43cc",
+"question": "Is there federal law protecting healthcare workers from assault like there is for airline workers?",
+"score": 63,
+"score_final": 50,
+"t": 1518
+},
+"43cc/b053e46043": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 0,
+"maillage": 10,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "43cc",
+"podcast": "43cc",
+"question": "What percentage of nonfatal workplace violence injuries in U.S. healthcare increased from 1996 to 2018?",
+"score": 38,
+"score_final": 30,
+"t": 76
+},
+"5-minute-university/2a69891621": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 3,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "5-Minute University",
+"podcast": "5-minute-university",
+"question": "How does collective leadership prevent leader depletion and burnout?",
+"score": 73,
+"score_final": 58,
+"t": 401
+},
 "5-minute-university/434494ea14": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -1798,6 +2918,46 @@
 "score": 86,
 "score_final": 69,
 "t": 168
+},
+"5-minute-university/83ab44c38a": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 3,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "5-Minute University",
+"podcast": "5-minute-university",
+"question": "What is the difference between individual leadership development and regenerative leadership development?",
+"score": 73,
+"score_final": 58,
+"t": 191
+},
+"5-minute-university/a765b2b538": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 3,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "5-Minute University",
+"podcast": "5-minute-university",
+"question": "How does regenerative leadership connect to business performance and measurable outcomes?",
+"score": 73,
+"score_final": 58,
+"t": 461
 },
 "5-minute-university/b336f8df38": {
 "bonus_recherche": 0,
@@ -1858,6 +3018,26 @@
 "score": 76,
 "score_final": 61,
 "t": 116
+},
+"5-minute-university/ffde2811be": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 3,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "5-Minute University",
+"podcast": "5-minute-university",
+"question": "What is regenerative leadership and why does it matter in organizations today?",
+"score": 73,
+"score_final": 58,
+"t": 61
 },
 "a-brave-new-podcast/0ec50b2142": {
 "bonus_recherche": 0,
@@ -3579,6 +4759,26 @@
 "score_final": 39,
 "t": 846
 },
+"acq2-by-acquired/1c4545f8de": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 20,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "ACQ2 by Acquired",
+"podcast": "acq2-by-acquired",
+"question": "How did Duolingo transition from web-first to mobile-first development?",
+"score": 85,
+"score_final": 68,
+"t": 310
+},
 "acq2-by-acquired/22949a1381": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -3939,6 +5139,26 @@
 "score_final": 47,
 "t": 540
 },
+"acq2-by-acquired/628b527e53": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "ACQ2 by Acquired",
+"podcast": "acq2-by-acquired",
+"question": "What gamification mechanics does Duolingo use to keep users engaged?",
+"score": 100,
+"score_final": 80,
+"t": 155
+},
 "acq2-by-acquired/63c12e601f": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -4119,6 +5339,26 @@
 "score_final": 74,
 "t": 83
 },
+"acq2-by-acquired/a94b2b8ad7": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "ACQ2 by Acquired",
+"podcast": "acq2-by-acquired",
+"question": "Why has Duolingo succeeded at scale when other language learning companies remained small?",
+"score": 100,
+"score_final": 80,
+"t": 122
+},
 "acq2-by-acquired/aeda0005ec": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -4158,6 +5398,26 @@
 "score": 75,
 "score_final": 60,
 "t": 1104
+},
+"acq2-by-acquired/b57f6242bd": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 20,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "ACQ2 by Acquired",
+"podcast": "acq2-by-acquired",
+"question": "What is Duolingo and how many users does it have?",
+"score": 65,
+"score_final": 52,
+"t": 40
 },
 "acq2-by-acquired/bbe407319a": {
 "bonus_recherche": 0,
@@ -11359,6 +12619,26 @@
 "score_final": 52,
 "t": 424
 },
+"b2b-vault-the-biz-to-biz-podcast/2d968f14ff": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "B2B Vault: The Biz To Biz Podcast",
+"podcast": "b2b-vault-the-biz-to-biz-podcast",
+"question": "How should executives and founders choose between formal business attire and casual dress for professional headshots?",
+"score": 85,
+"score_final": 68,
+"t": 723
+},
 "b2b-vault-the-biz-to-biz-podcast/31786c5998": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -11539,6 +12819,26 @@
 "score_final": 55,
 "t": 552
 },
+"b2b-vault-the-biz-to-biz-podcast/6caf28cadc": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "B2B Vault: The Biz To Biz Podcast",
+"podcast": "b2b-vault-the-biz-to-biz-podcast",
+"question": "What is the difference between a professional headshot and an iPhone photo for LinkedIn?",
+"score": 75,
+"score_final": 60,
+"t": 254
+},
 "b2b-vault-the-biz-to-biz-podcast/6ee62bf0cd": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -11558,6 +12858,26 @@
 "score": 75,
 "score_final": 60,
 "t": 705
+},
+"b2b-vault-the-biz-to-biz-podcast/6f96f11fe7": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "B2B Vault: The Biz To Biz Podcast",
+"podcast": "b2b-vault-the-biz-to-biz-podcast",
+"question": "Should professionals use AI-generated headshots for LinkedIn and professional branding?",
+"score": 85,
+"score_final": 68,
+"t": 506
 },
 "b2b-vault-the-biz-to-biz-podcast/70e148812f": {
 "bonus_recherche": 0,
@@ -11638,6 +12958,26 @@
 "score": 78,
 "score_final": 62,
 "t": 1160
+},
+"b2b-vault-the-biz-to-biz-podcast/8ae17d9437": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "B2B Vault: The Biz To Biz Podcast",
+"podcast": "b2b-vault-the-biz-to-biz-podcast",
+"question": "What is expression coaching in professional photography and why does it matter?",
+"score": 85,
+"score_final": 68,
+"t": 1084
 },
 "b2b-vault-the-biz-to-biz-podcast/90e238f7c5": {
 "bonus_recherche": 0,
@@ -52119,6 +53459,26 @@
 "score_final": 56,
 "t": 880
 },
+"freakonomics-radio/3aed34d5b1": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "Freakonomics Radio",
+"podcast": "freakonomics-radio",
+"question": "What is the happiness curve and how has it changed in recent years?",
+"score": 80,
+"score_final": 64,
+"t": 376
+},
 "freakonomics-radio/4008708d2f": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -52339,6 +53699,46 @@
 "score_final": 58,
 "t": 555
 },
+"freakonomics-radio/8b9faf7608": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "Freakonomics Radio",
+"podcast": "freakonomics-radio",
+"question": "What is a moral entrepreneur according to Andrew Shibilsky?",
+"score": 90,
+"score_final": 72,
+"t": 1085
+},
+"freakonomics-radio/a100597094": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Freakonomics Radio",
+"podcast": "freakonomics-radio",
+"question": "What evidence exists for rising suicide rates among young people in the United States?",
+"score": 66,
+"score_final": 53,
+"t": 836
+},
 "freakonomics-radio/a6f98e781c": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -52378,6 +53778,26 @@
 "score": 43,
 "score_final": 34,
 "t": 1578
+},
+"freakonomics-radio/b25de913d0": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "Freakonomics Radio",
+"podcast": "freakonomics-radio",
+"question": "When did the decline in youth mental health begin according to research?",
+"score": 80,
+"score_final": 64,
+"t": 89
 },
 "freakonomics-radio/b7a3ae04d1": {
 "bonus_recherche": 0,
@@ -58079,6 +59499,26 @@
 "score_final": 60,
 "t": 664
 },
+"guy-kawasaki-s-remarkable-people/8e8d71fda9": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "Guy Kawasaki's Remarkable People",
+"podcast": "guy-kawasaki-s-remarkable-people",
+"question": "How does changing your situation compare to using willpower or changing your thoughts to modify behavior?",
+"score": 85,
+"score_final": 68,
+"t": 1413
+},
 "guy-kawasaki-s-remarkable-people/94069356e1": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -58218,6 +59658,66 @@
 "score": 56,
 "score_final": 65,
 "t": 550
+},
+"guy-kawasaki-s-remarkable-people/c2212ff513": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "Guy Kawasaki's Remarkable People",
+"podcast": "guy-kawasaki-s-remarkable-people",
+"question": "What does research show about peer effects and group performance versus individual effort?",
+"score": 85,
+"score_final": 68,
+"t": 778
+},
+"guy-kawasaki-s-remarkable-people/c584985e53": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "Guy Kawasaki's Remarkable People",
+"podcast": "guy-kawasaki-s-remarkable-people",
+"question": "What are the four essential elements of a good situation that you can change?",
+"score": 95,
+"score_final": 76,
+"t": 443
+},
+"guy-kawasaki-s-remarkable-people/c6b051fad4": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "Guy Kawasaki's Remarkable People",
+"podcast": "guy-kawasaki-s-remarkable-people",
+"question": "What are the two essential ingredients for personal growth, happiness, and high-performing organizations?",
+"score": 85,
+"score_final": 68,
+"t": 1104
 },
 "guy-kawasaki-s-remarkable-people/cea260bb9a": {
 "bonus_recherche": 0,
@@ -63039,6 +64539,26 @@
 "score_final": 62,
 "t": 1609
 },
+"how-i-built-this-with-guy-raz/268f646a66": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "How I Built This with Guy Raz",
+"podcast": "how-i-built-this-with-guy-raz",
+"question": "What made Tate's cookies different from competitors like Mrs. Fields?",
+"score": 95,
+"score_final": 76,
+"t": 1496
+},
 "how-i-built-this-with-guy-raz/2aa431fdbe": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -63239,6 +64759,26 @@
 "score_final": 59,
 "t": 1017
 },
+"how-i-built-this-with-guy-raz/56c19576a7": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 15,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "How I Built This with Guy Raz",
+"podcast": "how-i-built-this-with-guy-raz",
+"question": "What business strategy did Kathleen King use to survive off-season in the Hamptons?",
+"score": 85,
+"score_final": 68,
+"t": 1033
+},
 "how-i-built-this-with-guy-raz/6662e6fea6": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -63258,6 +64798,26 @@
 "score": 83,
 "score_final": 67,
 "t": 1431
+},
+"how-i-built-this-with-guy-raz/73b5f86f15": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 20,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "How I Built This with Guy Raz",
+"podcast": "how-i-built-this-with-guy-raz",
+"question": "How did Kathleen King start the Tate's Bake Shop business?",
+"score": 90,
+"score_final": 72,
+"t": 854
 },
 "how-i-built-this-with-guy-raz/80362fa8eb": {
 "bonus_recherche": 0,
@@ -63518,6 +65078,26 @@
 "score": 69,
 "score_final": 55,
 "t": 729
+},
+"how-i-built-this-with-guy-raz/c287374b3d": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "How I Built This with Guy Raz",
+"podcast": "how-i-built-this-with-guy-raz",
+"question": "What was Kathleen King's original recipe for her cookies?",
+"score": 80,
+"score_final": 64,
+"t": 637
 },
 "how-i-built-this-with-guy-raz/c5bc538a72": {
 "bonus_recherche": 0,
@@ -83739,6 +85319,26 @@
 "score_final": 76,
 "t": 926
 },
+"masters-of-scale/40740a647a": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Masters of Scale",
+"podcast": "masters-of-scale",
+"question": "Why do customers prefer assigned seating on airlines?",
+"score": 68,
+"score_final": 54,
+"t": 784
+},
 "masters-of-scale/409a276584": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -83999,6 +85599,26 @@
 "score_final": 46,
 "t": 343
 },
+"masters-of-scale/a22b409b1a": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 16,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "Masters of Scale",
+"podcast": "masters-of-scale",
+"question": "What is the current on-time performance rate across the airline industry?",
+"score": 76,
+"score_final": 61,
+"t": 958
+},
 "masters-of-scale/a597c2bdf0": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -84179,6 +85799,26 @@
 "score_final": 88,
 "t": 588
 },
+"masters-of-scale/e859cd4a60": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 8,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "Masters of Scale",
+"podcast": "masters-of-scale",
+"question": "How is AI being used by airlines to discover software vulnerabilities?",
+"score": 78,
+"score_final": 62,
+"t": 540
+},
 "masters-of-scale/eba218746a": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -84258,6 +85898,26 @@
 "score": 68,
 "score_final": 54,
 "t": 114
+},
+"masters-of-scale/f8a6b79bf7": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 0,
+"maillage": 10,
+"richesse": 8,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "Masters of Scale",
+"podcast": "masters-of-scale",
+"question": "What was the November 13 FAA ground stop that caused the Southwest Airlines disruption?",
+"score": 48,
+"score_final": 38,
+"t": 381
 },
 "max-and-the-supplychainheroes/2b93c3598e": {
 "bonus_recherche": 0,
@@ -111719,6 +113379,26 @@
 "score_final": 66,
 "t": 738
 },
+"the-angel-next-door/4bdb7f141f": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Angel Next Door",
+"podcast": "the-angel-next-door",
+"question": "How does cryptocurrency staking work and what are its requirements?",
+"score": 90,
+"score_final": 72,
+"t": 422
+},
 "the-angel-next-door/5255fc9856": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -111918,6 +113598,26 @@
 "score": 46,
 "score_final": 37,
 "t": 922
+},
+"the-angel-next-door/7361c04a1a": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Angel Next Door",
+"podcast": "the-angel-next-door",
+"question": "How can you create AI agents without coding?",
+"score": 85,
+"score_final": 68,
+"t": 869
 },
 "the-angel-next-door/7a6b8bdc97": {
 "bonus_recherche": 0,
@@ -112318,6 +114018,26 @@
 "score": 83,
 "score_final": 66,
 "t": 540
+},
+"the-angel-next-door/dabb973da6": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Angel Next Door",
+"podcast": "the-angel-next-door",
+"question": "What are AI agents and how do they differ from automated workflows?",
+"score": 85,
+"score_final": 68,
+"t": 779
 },
 "the-angel-next-door/e614811025": {
 "bonus_recherche": 0,
@@ -114679,6 +116399,26 @@
 "score_final": 29,
 "t": 504
 },
+"the-bob-lefsetz-podcast/9b7e1b441d": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Bob Lefsetz Podcast",
+"podcast": "the-bob-lefsetz-podcast",
+"question": "How does Pete Wagner's background in golf equipment design apply to custom ski manufacturing?",
+"score": 85,
+"score_final": 68,
+"t": 401
+},
 "the-bob-lefsetz-podcast/9c97be1678": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -114859,6 +116599,26 @@
 "score_final": 72,
 "t": 110
 },
+"the-bob-lefsetz-podcast/ca8be24313": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Bob Lefsetz Podcast",
+"podcast": "the-bob-lefsetz-podcast",
+"question": "What is composite material structure in ski and golf club manufacturing?",
+"score": 90,
+"score_final": 72,
+"t": 883
+},
 "the-bob-lefsetz-podcast/ce40b44c75": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -114918,6 +116678,26 @@
 "score": 49,
 "score_final": 39,
 "t": 847
+},
+"the-bob-lefsetz-podcast/d732129b11": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Bob Lefsetz Podcast",
+"podcast": "the-bob-lefsetz-podcast",
+"question": "What is the Iron Byron and how did Pete Wagner use it to test golf equipment?",
+"score": 56,
+"score_final": 45,
+"t": 638
 },
 "the-bob-lefsetz-podcast/e6810db1d5": {
 "bonus_recherche": 0,
@@ -114998,6 +116778,26 @@
 "score": 70,
 "score_final": 56,
 "t": 226
+},
+"the-bob-lefsetz-podcast/ec26cd18b7": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 20,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Bob Lefsetz Podcast",
+"podcast": "the-bob-lefsetz-podcast",
+"question": "What is Wagner Custom Skis?",
+"score": 90,
+"score_final": 72,
+"t": 36
 },
 "the-bob-lefsetz-podcast/f170dd5327": {
 "bonus_recherche": 0,
@@ -123259,6 +125059,26 @@
 "score_final": 34,
 "t": 610
 },
+"the-diary-of-a-ceo-with-steven-bartlett/6f4e95a27d": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Diary Of A CEO with Steven Bartlett",
+"podcast": "the-diary-of-a-ceo-with-steven-bartlett",
+"question": "What are the five key components needed to build a sailboat for harnessing luck?",
+"score": 90,
+"score_final": 72,
+"t": 1095
+},
 "the-diary-of-a-ceo-with-steven-bartlett/74206c11aa": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -123278,6 +125098,26 @@
 "score": 56,
 "score_final": 45,
 "t": 58
+},
+"the-diary-of-a-ceo-with-steven-bartlett/7772171767": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Diary Of A CEO with Steven Bartlett",
+"podcast": "the-diary-of-a-ceo-with-steven-bartlett",
+"question": "How should you ask someone for help to maximize the likelihood they will respond?",
+"score": 85,
+"score_final": 68,
+"t": 1246
 },
 "the-diary-of-a-ceo-with-steven-bartlett/78e3712a0b": {
 "bonus_recherche": 0,
@@ -123578,6 +125418,46 @@
 "score": 46,
 "score_final": 37,
 "t": 1170
+},
+"the-diary-of-a-ceo-with-steven-bartlett/de738293ae": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Diary Of A CEO with Steven Bartlett",
+"podcast": "the-diary-of-a-ceo-with-steven-bartlett",
+"question": "What is the difference between fortune and luck?",
+"score": 80,
+"score_final": 64,
+"t": 176
+},
+"the-diary-of-a-ceo-with-steven-bartlett/e519cae92b": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Diary Of A CEO with Steven Bartlett",
+"podcast": "the-diary-of-a-ceo-with-steven-bartlett",
+"question": "What specific actions should you take daily to harness good luck?",
+"score": 85,
+"score_final": 68,
+"t": 1148
 },
 "the-diary-of-a-ceo-with-steven-bartlett/e93adcd000": {
 "bonus_recherche": 0,
@@ -131799,6 +133679,26 @@
 "score_final": 66,
 "t": 1344
 },
+"the-mel-robbins-podcast/039a4c336b": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Mel Robbins Podcast",
+"podcast": "the-mel-robbins-podcast",
+"question": "What is the difference between service and hospitality in restaurants?",
+"score": 85,
+"score_final": 68,
+"t": 272
+},
 "the-mel-robbins-podcast/0768c5af26": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -131878,6 +133778,46 @@
 "score": 75,
 "score_final": 60,
 "t": 673
+},
+"the-mel-robbins-podcast/17fcba6a91": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Mel Robbins Podcast",
+"podcast": "the-mel-robbins-podcast",
+"question": "How should hospitality be understood beyond the restaurant industry?",
+"score": 85,
+"score_final": 68,
+"t": 323
+},
+"the-mel-robbins-podcast/1fa0315647": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Mel Robbins Podcast",
+"podcast": "the-mel-robbins-podcast",
+"question": "What does the phrase 'never let a gracious impulse pass' mean?",
+"score": 85,
+"score_final": 68,
+"t": 1334
 },
 "the-mel-robbins-podcast/22b2b330dc": {
 "bonus_recherche": 0,
@@ -132018,6 +133958,26 @@
 "score": 56,
 "score_final": 45,
 "t": 1263
+},
+"the-mel-robbins-podcast/64d4e6aec3": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Mel Robbins Podcast",
+"podcast": "the-mel-robbins-podcast",
+"question": "What is unreasonable hospitality?",
+"score": 90,
+"score_final": 72,
+"t": 713
 },
 "the-mel-robbins-podcast/68326d9476": {
 "bonus_recherche": 0,
@@ -143959,6 +145919,26 @@
 "score_final": 41,
 "t": 390
 },
+"this-american-life/403ca40e0a": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 20,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "This American Life",
+"podcast": "this-american-life",
+"question": "What was the Treaty of Traverse des Sioux and what land did the Dakota surrender?",
+"score": 75,
+"score_final": 60,
+"t": 887
+},
 "this-american-life/4187ab66d3": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -143999,6 +145979,26 @@
 "score_final": 58,
 "t": 491
 },
+"this-american-life/4938dfa519": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 0,
+"maillage": 10,
+"richesse": 11,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "This American Life",
+"podcast": "this-american-life",
+"question": "What was the U.S.-Dakota War of 1862 and why was it significant in Minnesota history?",
+"score": 41,
+"score_final": 33,
+"t": 51
+},
 "this-american-life/4c71cf8a88": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -144018,6 +146018,26 @@
 "score": 61,
 "score_final": 49,
 "t": 922
+},
+"this-american-life/4f2f281532": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "This American Life",
+"podcast": "this-american-life",
+"question": "What was the largest mass execution in U.S. history and where did it occur?",
+"score": 53,
+"score_final": 42,
+"t": 51
 },
 "this-american-life/50af9a890f": {
 "bonus_recherche": 0,
@@ -144078,6 +146098,26 @@
 "score": 73,
 "score_final": 58,
 "t": 427
+},
+"this-american-life/818c31c6c1": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 20,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "This American Life",
+"podcast": "this-american-life",
+"question": "What was Thomas Jefferson's strategy for acquiring Native American lands?",
+"score": 80,
+"score_final": 64,
+"t": 814
 },
 "this-american-life/90c5022dae": {
 "bonus_recherche": 0,
@@ -148779,6 +150819,26 @@
 "score_final": 57,
 "t": 1397
 },
+"wait-wait-dont-tell-me/34be7ccdca": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 5,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Wait Wait... Don't Tell Me!",
+"podcast": "wait-wait-dont-tell-me",
+"question": "What did Teddy Roosevelt's daughter Alice carry in her purse as a child?",
+"score": 58,
+"score_final": 46,
+"t": 1585
+},
 "wait-wait-dont-tell-me/3f92bacdfd": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -149019,6 +151079,26 @@
 "score_final": 29,
 "t": 1523
 },
+"wait-wait-dont-tell-me/9e96c3cc8d": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Wait Wait... Don't Tell Me!",
+"podcast": "wait-wait-dont-tell-me",
+"question": "What role does William Jackson Harper play in the new show American Hostage?",
+"score": 53,
+"score_final": 42,
+"t": 1147
+},
 "wait-wait-dont-tell-me/9f88168a0f": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -149238,6 +151318,26 @@
 "score": 51,
 "score_final": 41,
 "t": 1351
+},
+"wait-wait-dont-tell-me/ecc4e1a651": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 0,
+"maillage": 5,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Wait Wait... Don't Tell Me!",
+"podcast": "wait-wait-dont-tell-me",
+"question": "Did William Jackson Harper work on Grand Theft Auto 4 and what did he do?",
+"score": 33,
+"score_final": 26,
+"t": 1324
 },
 "warehouse-automation-matters/01598031d4": {
 "bonus_recherche": 0,
@@ -152919,6 +155019,26 @@
 "score_final": 58,
 "t": 1193
 },
+"young-and-profiting-with-hala-taha-entrepreneurship/3fb1e38aff": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "Young and Profiting with Hala Taha (Entrepreneurship, Sales, Marketing)",
+"podcast": "young-and-profiting-with-hala-taha-entrepreneurship",
+"question": "What is imposter syndrome in relation to agency self-doubt?",
+"score": 85,
+"score_final": 68,
+"t": 717
+},
 "young-and-profiting-with-hala-taha-entrepreneurship/45e559c847": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -152938,6 +155058,26 @@
 "score": 70,
 "score_final": 56,
 "t": 1272
+},
+"young-and-profiting-with-hala-taha-entrepreneurship/4a1c2e49f7": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "Young and Profiting with Hala Taha (Entrepreneurship, Sales, Marketing)",
+"podcast": "young-and-profiting-with-hala-taha-entrepreneurship",
+"question": "What are the four A's framework for understanding self-doubt drivers?",
+"score": 85,
+"score_final": 68,
+"t": 526
 },
 "young-and-profiting-with-hala-taha-entrepreneurship/4b145f6600": {
 "bonus_recherche": 0,
@@ -153159,6 +155299,26 @@
 "score_final": 78,
 "t": 480
 },
+"young-and-profiting-with-hala-taha-entrepreneurship/9b12723626": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "Young and Profiting with Hala Taha (Entrepreneurship, Sales, Marketing)",
+"podcast": "young-and-profiting-with-hala-taha-entrepreneurship",
+"question": "What is the difference between confidence and self-trust?",
+"score": 85,
+"score_final": 68,
+"t": 156
+},
 "young-and-profiting-with-hala-taha-entrepreneurship/a23adbbe51": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -153198,6 +155358,26 @@
 "score": 93,
 "score_final": 74,
 "t": 1381
+},
+"young-and-profiting-with-hala-taha-entrepreneurship/a903b1db39": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Young and Profiting with Hala Taha (Entrepreneurship, Sales, Marketing)",
+"podcast": "young-and-profiting-with-hala-taha-entrepreneurship",
+"question": "What is the prove it again bias that affects women?",
+"score": 63,
+"score_final": 50,
+"t": 743
 },
 "young-and-profiting-with-hala-taha-entrepreneurship/aa3da96cf7": {
 "bonus_recherche": 0,
