@@ -81,8 +81,8 @@
  },
  "16-minutes-news-by-a16z/922f63485b": {
   "page": "https://listenly.org/podcast-btb/m/16-minutes-news-by-a16z/do-malaria-vaccines-stop-spread",
-  "etat": "inconnue",
-  "couverture": "URL is unknown to Google",
+  "etat": "detectee_non_indexee",
+  "couverture": "Discovered - currently not indexed",
   "verdict": "NEUTRAL",
   "derniere_exploration": "",
   "canonique_google": "",
@@ -4518,5 +4518,105 @@
   "canonique_google": "https://listenly.org/podcast-btb/m/the-angel-next-door/what-is-the-great-wealth-transfer",
   "indexation": "INDEXING_ALLOWED",
   "controle": "2026-12-16"
+ },
+ "acq2-by-acquired/628b527e53": {
+  "page": "https://listenly.org/podcast-btb/m/acq2-by-acquired/how-does-duolingo-use-gamification",
+  "etat": "indexee",
+  "couverture": "Submitted and indexed",
+  "verdict": "PASS",
+  "derniere_exploration": "2026-12-17T16:23:43Z",
+  "canonique_google": "https://listenly.org/podcast-btb/m/acq2-by-acquired/how-does-duolingo-use-gamification",
+  "indexation": "INDEXING_ALLOWED",
+  "controle": "2026-12-17"
+ },
+ "the-angel-next-door/4bdb7f141f": {
+  "page": "https://listenly.org/podcast-btb/m/the-angel-next-door/how-does-cryptocurrency-staking-work",
+  "etat": "inconnue",
+  "couverture": "URL is unknown to Google",
+  "verdict": "NEUTRAL",
+  "derniere_exploration": "",
+  "canonique_google": "",
+  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "controle": "2026-12-17"
+ },
+ "the-bob-lefsetz-podcast/ec26cd18b7": {
+  "page": "https://listenly.org/podcast-btb/m/the-bob-lefsetz-podcast/what-is-wagner-custom-skis",
+  "etat": "inconnue",
+  "couverture": "URL is unknown to Google",
+  "verdict": "NEUTRAL",
+  "derniere_exploration": "",
+  "canonique_google": "",
+  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "controle": "2026-12-17"
+ },
+ "guy-kawasaki-s-remarkable-people/c584985e53": {
+  "page": "https://listenly.org/podcast-btb/m/guy-kawasaki-s-remarkable-people/what-are-four-elements-of-change",
+  "etat": "inconnue",
+  "couverture": "URL is unknown to Google",
+  "verdict": "NEUTRAL",
+  "derniere_exploration": "",
+  "canonique_google": "",
+  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "controle": "2026-12-17"
+ },
+ "how-i-built-this-with-guy-raz/268f646a66": {
+  "page": "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/what-made-tates-cookies-different",
+  "etat": "inconnue",
+  "couverture": "URL is unknown to Google",
+  "verdict": "NEUTRAL",
+  "derniere_exploration": "",
+  "canonique_google": "",
+  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "controle": "2026-12-17"
+ },
+ "acq2-by-acquired/a94b2b8ad7": {
+  "page": "https://listenly.org/podcast-btb/m/acq2-by-acquired/why-did-duolingo-succeed-at-scale",
+  "etat": "inconnue",
+  "couverture": "URL is unknown to Google",
+  "verdict": "NEUTRAL",
+  "derniere_exploration": "",
+  "canonique_google": "",
+  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "controle": "2026-12-17"
+ },
+ "freakonomics-radio/8b9faf7608": {
+  "page": "https://listenly.org/podcast-btb/m/freakonomics-radio/what-is-a-moral-entrepreneur-shibilsky",
+  "etat": "inconnue",
+  "couverture": "URL is unknown to Google",
+  "verdict": "NEUTRAL",
+  "derniere_exploration": "",
+  "canonique_google": "",
+  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "controle": "2026-12-17"
+ },
+ "the-bob-lefsetz-podcast/ca8be24313": {
+  "page": "https://listenly.org/podcast-btb/m/the-bob-lefsetz-podcast/composite-material-structure-ski-golf-clubs",
+  "etat": "inconnue",
+  "couverture": "URL is unknown to Google",
+  "verdict": "NEUTRAL",
+  "derniere_exploration": "",
+  "canonique_google": "",
+  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "controle": "2026-12-17"
+ },
+ "how-i-built-this-with-guy-raz/73b5f86f15": {
+  "page": "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/how-did-kathleen-king-start-tates",
+  "etat": "inconnue",
+  "couverture": "URL is unknown to Google",
+  "verdict": "NEUTRAL",
+  "derniere_exploration": "",
+  "canonique_google": "",
+  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "controle": "2026-12-17"
+ },
+ "3-take-away/9dba4e6642": {
+  "page": "https://listenly.org/podcast-btb/m/3-take-away/russia-hybrid-warfare-tactics-nato-changes",
+  "etat": "inconnue",
+  "couverture": "URL is unknown to Google",
+  "verdict": "NEUTRAL",
+  "derniere_exploration": "",
+  "canonique_google": "",
+  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "controle": "2026-12-17"
  }
 }

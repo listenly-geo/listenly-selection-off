@@ -9,7 +9,7 @@
   "https://listenly.org/podcast-btb/m/the-conference-room/0d6f05b302": "indexee",
   "https://listenly.org/podcast-btb/m/the-daily-podcast/2edf3461b2": "indexee",
   "https://listenly.org/podcast-btb/m/the-rest-is-history/32f58f000f": "indexee",
-  "https://listenly.org/podcast-btb/m/16-minutes-news-by-a16z/do-malaria-vaccines-stop-spread": "inconnue",
+  "https://listenly.org/podcast-btb/m/16-minutes-news-by-a16z/do-malaria-vaccines-stop-spread": "detectee_non_indexee",
   "https://listenly.org/podcast-btb/m/3-take-away/6eda23f533": "indexee",
   "https://listenly.org/podcast-btb/m/a16z-crypto-show/52d1ccab50": "indexee",
   "https://listenly.org/podcast-btb/m/acq2-by-acquired/a274b22bae": "indexee",
@@ -452,6 +452,16 @@
   "https://listenly.org/podcast-btb/m/the-tim-ferriss-show/how-does-the-way-meditation-app-differ": "indexee",
   "https://listenly.org/podcast-btb/m/the-bob-lefsetz-podcast/why-does-ai-lack-serendipity-in-problem-solving-compared-to-human": "indexee",
   "https://listenly.org/podcast-btb/m/guy-kawasaki-s-remarkable-people/what-material-was-the-apple-i-case-made-of": "indexee",
-  "https://listenly.org/podcast-btb/m/the-angel-next-door/what-is-the-great-wealth-transfer": "indexee"
+  "https://listenly.org/podcast-btb/m/the-angel-next-door/what-is-the-great-wealth-transfer": "indexee",
+  "https://listenly.org/podcast-btb/m/acq2-by-acquired/how-does-duolingo-use-gamification": "indexee",
+  "https://listenly.org/podcast-btb/m/the-angel-next-door/how-does-cryptocurrency-staking-work": "inconnue",
+  "https://listenly.org/podcast-btb/m/the-bob-lefsetz-podcast/what-is-wagner-custom-skis": "inconnue",
+  "https://listenly.org/podcast-btb/m/guy-kawasaki-s-remarkable-people/what-are-four-elements-of-change": "inconnue",
+  "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/what-made-tates-cookies-different": "inconnue",
+  "https://listenly.org/podcast-btb/m/acq2-by-acquired/why-did-duolingo-succeed-at-scale": "inconnue",
+  "https://listenly.org/podcast-btb/m/freakonomics-radio/what-is-a-moral-entrepreneur-shibilsky": "inconnue",
+  "https://listenly.org/podcast-btb/m/the-bob-lefsetz-podcast/composite-material-structure-ski-golf-clubs": "inconnue",
+  "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/how-did-kathleen-king-start-tates": "inconnue",
+  "https://listenly.org/podcast-btb/m/3-take-away/russia-hybrid-warfare-tactics-nato-changes": "inconnue"
  }
 }
