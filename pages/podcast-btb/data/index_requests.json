@@ -1487,5 +1487,24 @@
     "essai": "",
     "resultat": "10 demandes acceptees sur 10 (« Indexation demandee » pour chaque fiche, aucun quota depasse), faites le 16/12 vers 8h45 Berlin apres accord d'Etienne",
     "note": "Vague lancee a la main avec Claude in Chrome"
+  },
+  "2026-12-17": {
+    "urls_en_attente": 0,
+    "deja_indexees": 0,
+    "essai": "",
+    "resultat": "10 demandes acceptees sur 10 (« Indexation demandee » pour chaque fiche, aucun quota depasse), faites le 17/12 vers 17h30 Berlin apres accord d'Etienne",
+    "note": "Vague lancee a la main avec Claude in Chrome",
+    "urls_demandees": [
+      "https://listenly.org/podcast-btb/m/acq2-by-acquired/how-does-duolingo-use-gamification",
+      "https://listenly.org/podcast-btb/m/acq2-by-acquired/why-did-duolingo-succeed-at-scale",
+      "https://listenly.org/podcast-btb/m/guy-kawasaki-s-remarkable-people/what-are-four-elements-of-change",
+      "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/what-made-tates-cookies-different",
+      "https://listenly.org/podcast-btb/m/3-take-away/russia-hybrid-warfare-tactics-nato-changes",
+      "https://listenly.org/podcast-btb/m/freakonomics-radio/what-is-a-moral-entrepreneur-shibilsky",
+      "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/how-did-kathleen-king-start-tates",
+      "https://listenly.org/podcast-btb/m/the-angel-next-door/how-does-cryptocurrency-staking-work",
+      "https://listenly.org/podcast-btb/m/the-bob-lefsetz-podcast/composite-material-structure-ski-golf-clubs",
+      "https://listenly.org/podcast-btb/m/the-bob-lefsetz-podcast/what-is-wagner-custom-skis"
+    ]
   }
 }
