@@ -27,7 +27,7 @@
   "derniere_exploration": "2026-10-15T19:02:48Z",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-16"
+  "controle": "2026-12-17"
  },
  "3-take-away/573fd4a472": {
   "page": "https://listenly.org/podcast-btb/m/3-take-away/573fd4a472",
@@ -81,13 +81,13 @@
  },
  "16-minutes-news-by-a16z/922f63485b": {
   "page": "https://listenly.org/podcast-btb/m/16-minutes-news-by-a16z/do-malaria-vaccines-stop-spread",
-  "etat": "detectee_non_indexee",
-  "couverture": "Discovered - currently not indexed",
+  "etat": "inconnue",
+  "couverture": "URL is unknown to Google",
   "verdict": "NEUTRAL",
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-16"
+  "controle": "2026-12-17"
  },
  "3-take-away/6eda23f533": {
   "page": "https://listenly.org/podcast-btb/m/3-take-away/6eda23f533",
@@ -1867,7 +1867,7 @@
   "derniere_exploration": "2026-11-16T16:34:30Z",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-16"
+  "controle": "2026-12-17"
  },
  "the-daily-podcast/f38107c05b": {
   "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/f38107c05b",
@@ -2217,7 +2217,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-16"
+  "controle": "2026-12-17"
  },
  "b2b-vault-the-biz-to-biz-podcast/90e238f7c5": {
   "page": "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/90e238f7c5",
@@ -2237,7 +2237,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-16"
+  "controle": "2026-12-17"
  },
  "airdrie-inside/105b4c1418": {
   "page": "https://listenly.org/podcast-btb/m/airdrie-inside/105b4c1418",
@@ -2247,7 +2247,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-16"
+  "controle": "2026-12-17"
  },
  "profits-with-pajak/18d246d296": {
   "page": "https://listenly.org/podcast-btb/m/profits-with-pajak/18d246d296",
@@ -2257,7 +2257,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-16"
+  "controle": "2026-12-17"
  },
  "car-dealership-guy-podcast/a1046603b1": {
   "page": "https://listenly.org/podcast-btb/m/car-dealership-guy-podcast/a1046603b1",
@@ -3117,7 +3117,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-16"
+  "controle": "2026-12-17"
  },
  "ai-a16z/6018102d0f": {
   "page": "https://listenly.org/podcast-btb/m/ai-a16z/when-did-open-source-ai-become-critical",
@@ -3357,7 +3357,7 @@
   "derniere_exploration": "2026-12-04T10:19:20Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/1f211ae527",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-16"
+  "controle": "2026-12-17"
  },
  "the-daily-podcast/8f819761ab": {
   "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/8f819761ab",
@@ -4227,7 +4227,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-16"
+  "controle": "2026-12-17"
  },
  "b2b-vault-the-biz-to-biz-podcast/f4e221db9e": {
   "page": "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/why-is-seo-harder-and-slower-now",
@@ -4257,7 +4257,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-16"
+  "controle": "2026-12-17"
  },
  "acq2-by-acquired/f13add4dff": {
   "page": "https://listenly.org/podcast-btb/m/acq2-by-acquired/f13add4dff",
@@ -4267,7 +4267,7 @@
   "derniere_exploration": "2026-10-16T09:22:05Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/acq2-by-acquired/f13add4dff",
   "indexation": "BLOCKED_BY_META_TAG",
-  "controle": "2026-12-16"
+  "controle": "2026-12-17"
  },
  "how-i-built-this-with-guy-raz/f431bf304a": {
   "page": "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/why-did-troy-carter-sell-irving-wonder",
