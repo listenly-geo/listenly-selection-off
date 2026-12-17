@@ -5,7 +5,7 @@
   "clics": 0,
   "impressions": 10,
   "ctr": 0,
-  "position": 78.5
+  "position": 69.9
  },
  {
   "requete": "clavicular hairline",
@@ -24,20 +24,28 @@
   "position": 70.7
  },
  {
-  "requete": "commercial real estate podcast",
-  "page": "https://listenly.org/podcast-btb/commercial-real-estate-mastery-podcast-podcast.html",
-  "clics": 0,
-  "impressions": 3,
-  "ctr": 0,
-  "position": 85.3
- },
- {
   "requete": "journalisme financier qui examine les frais de la gestion de patrimoine",
   "page": "https://listenly.org/podcast-btb/l-art-de-la-gestion-patrimoniale-podcast.html",
   "clics": 0,
   "impressions": 3,
   "ctr": 0,
   "position": 88.3
+ },
+ {
+  "requete": "utilities of the future",
+  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html#ep-how-batteries-can-reduce-fuel-poverty-and-limit-burgeoning-grid-costs",
+  "clics": 0,
+  "impressions": 3,
+  "ctr": 0,
+  "position": 8.7
+ },
+ {
+  "requete": "utilities of the future",
+  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html#ep-the-future-of-energy-security-the-role-of-gas-networks",
+  "clics": 0,
+  "impressions": 3,
+  "ctr": 0,
+  "position": 8.7
  },
  {
   "requete": "medtech commercialization podcast",
@@ -48,14 +56,6 @@
   "position": 68
  },
  {
-  "requete": "second placement",
-  "page": "https://listenly.org/podcast-btb/m/the-single-source/secondary-equity-in-investment-portfolios",
-  "clics": 0,
-  "impressions": 2,
-  "ctr": 0,
-  "position": 93
- },
- {
   "requete": "texas game warden qualifications",
   "page": "https://listenly.org/podcast-btb/m/southeast-texas-works/how-to-become-a-texas-game-warden",
   "clics": 0,
@@ -64,36 +64,20 @@
   "position": 93.5
  },
  {
-  "requete": "utilities of the future",
-  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html#ep-how-batteries-can-reduce-fuel-poverty-and-limit-burgeoning-grid-costs",
+  "requete": "the bad art friend",
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-is-bad-art-friend-by-robert-kolker",
   "clics": 0,
   "impressions": 2,
   "ctr": 0,
-  "position": 8
+  "position": 83
  },
  {
-  "requete": "utilities of the future",
-  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html#ep-talking-gibberish-and-siloed-solutions-how-water-issues-can-learn-from",
+  "requete": "window and door industry podcast",
+  "page": "https://listenly.org/podcast-btb/m/glazing-insider/6685be8d15",
   "clics": 0,
   "impressions": 2,
   "ctr": 0,
-  "position": 8
- },
- {
-  "requete": "utilities of the future",
-  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html#ep-the-future-of-energy-security-the-role-of-gas-networks",
-  "clics": 0,
-  "impressions": 2,
-  "ctr": 0,
-  "position": 8
- },
- {
-  "requete": "utilities of the future",
-  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html#ep-the-intersection-of-behavioural-science-the-water-sector-and-utilities",
-  "clics": 0,
-  "impressions": 2,
-  "ctr": 0,
-  "position": 8
+  "position": 83.5
  },
  {
   "requete": "accessibility podcast",
@@ -102,6 +86,14 @@
   "impressions": 1,
   "ctr": 0,
   "position": 96
+ },
+ {
+  "requete": "agency life",
+  "page": "https://listenly.org/podcast-btb/agency-life-podcast.html",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 82
  },
  {
   "requete": "annika norlin the colony",
@@ -120,12 +112,12 @@
   "position": 63
  },
  {
-  "requete": "b2b marketing apac",
-  "page": "https://listenly.org/podcast-btb/apac-s-b2b-growth-podcast-podcast.html",
+  "requete": "commercial real estate podcast",
+  "page": "https://listenly.org/podcast-btb/commercial-real-estate-mastery-podcast-podcast.html",
   "clics": 0,
   "impressions": 1,
   "ctr": 0,
-  "position": 63
+  "position": 88
  },
  {
   "requete": "dsr network",
@@ -134,14 +126,6 @@
   "impressions": 1,
   "ctr": 0,
   "position": 96
- },
- {
-  "requete": "executive connect",
-  "page": "https://listenly.org/podcast-btb/the-executive-connect-podcast-podcast.html",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 99
  },
  {
   "requete": "foundr podcast",
@@ -158,6 +142,14 @@
   "impressions": 1,
   "ctr": 0,
   "position": 79
+ },
+ {
+  "requete": "how much neanderthal dna do i have",
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-much-neanderthal-dna-do-humans-have",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 85
  },
  {
   "requete": "how to be a game warden in texas",
@@ -192,14 +184,6 @@
   "position": 89
  },
  {
-  "requete": "legal innovation forum",
-  "page": "https://listenly.org/podcast-btb/the-legal-innovation-forum-podcast-podcast.html",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 81
- },
- {
   "requete": "new york times daily",
   "page": "https://listenly.org/podcast-btb/the-daily-podcast-podcast.html",
   "clics": 0,
@@ -224,20 +208,20 @@
   "position": 84
  },
  {
+  "requete": "second placement",
+  "page": "https://listenly.org/podcast-btb/m/the-single-source/secondary-equity-in-investment-portfolios",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 90
+ },
+ {
   "requete": "site:www.beyondbarriers.org.uk",
   "page": "https://listenly.org/podcast-btb/beyond-barriers-an-accessibility-podcast-podcast.html",
   "clics": 0,
   "impressions": 1,
   "ctr": 0,
   "position": 94
- },
- {
-  "requete": "the bad art friend",
-  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-is-bad-art-friend-by-robert-kolker",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 84
  },
  {
   "requete": "the colony annika norlin",
@@ -254,6 +238,22 @@
   "impressions": 1,
   "ctr": 0,
   "position": 84
+ },
+ {
+  "requete": "utilities of the future",
+  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html#ep-talking-gibberish-and-siloed-solutions-how-water-issues-can-learn-from",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 6
+ },
+ {
+  "requete": "utilities of the future",
+  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html#ep-the-intersection-of-behavioural-science-the-water-sector-and-utilities",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 6
  },
  {
   "requete": "what percentage of people have neanderthal dna",

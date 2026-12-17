@@ -44,9 +44,9 @@
  {
   "requete": "utilities of the future",
   "clics": 0,
-  "impressions": 33,
+  "impressions": 35,
   "ctr": 0,
-  "position": 80.1
+  "position": 76.1
  },
  {
   "requete": "b2b storytelling",
@@ -861,6 +861,13 @@
   "position": 25
  },
  {
+  "requete": "window and door industry podcast",
+  "clics": 0,
+  "impressions": 3,
+  "ctr": 0,
+  "position": 81.7
+ },
+ {
   "requete": "\"a16z\"",
   "clics": 0,
   "impressions": 2,
@@ -1218,6 +1225,13 @@
   "position": 93.5
  },
  {
+  "requete": "the bad art friend",
+  "clics": 0,
+  "impressions": 2,
+  "ctr": 0,
+  "position": 83
+ },
+ {
   "requete": "the business development podcast",
   "clics": 0,
   "impressions": 2,
@@ -1328,6 +1342,13 @@
   "impressions": 1,
   "ctr": 0,
   "position": 23
+ },
+ {
+  "requete": "agency life",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 82
  },
  {
   "requete": "analyst mind",
@@ -1832,6 +1853,13 @@
   "impressions": 1,
   "ctr": 0,
   "position": 79
+ },
+ {
+  "requete": "how much neanderthal dna do i have",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 85
  },
  {
   "requete": "how to be a game warden",
@@ -2443,13 +2471,6 @@
   "position": 45
  },
  {
-  "requete": "the bad art friend",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 84
- },
- {
   "requete": "the big 4 accounting",
   "clics": 0,
   "impressions": 1,
@@ -2749,13 +2770,6 @@
   "impressions": 1,
   "ctr": 0,
   "position": 9
- },
- {
-  "requete": "window and door industry podcast",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 78
  },
  {
   "requete": "wise content",

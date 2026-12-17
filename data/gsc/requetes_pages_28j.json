@@ -3,9 +3,9 @@
   "requete": "utilities of the future",
   "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html",
   "clics": 0,
-  "impressions": 33,
+  "impressions": 35,
   "ctr": 0,
-  "position": 80.1
+  "position": 76.1
  },
  {
   "requete": "commercial real estate podcast",
@@ -40,20 +40,28 @@
   "position": 73.2
  },
  {
+  "requete": "utilities of the future",
+  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html#ep-how-batteries-can-reduce-fuel-poverty-and-limit-burgeoning-grid-costs",
+  "clics": 0,
+  "impressions": 5,
+  "ctr": 0,
+  "position": 8.6
+ },
+ {
+  "requete": "utilities of the future",
+  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html#ep-the-future-of-energy-security-the-role-of-gas-networks",
+  "clics": 0,
+  "impressions": 5,
+  "ctr": 0,
+  "position": 8.6
+ },
+ {
   "requete": "we study billionaires podcast",
   "page": "https://listenly.org/podcast-btb/the-investor-s-podcast-we-study-billiona-podcast.html",
   "clics": 0,
   "impressions": 5,
   "ctr": 0,
   "position": 68
- },
- {
-  "requete": "b2b brand storytelling",
-  "page": "https://listenly.org/podcast-btb/storydriven-marketing-the-b2b-brand-stor-podcast.html",
-  "clics": 0,
-  "impressions": 4,
-  "ctr": 0,
-  "position": 84.8
  },
  {
   "requete": "second placement",
@@ -70,6 +78,14 @@
   "impressions": 3,
   "ctr": 0,
   "position": 67
+ },
+ {
+  "requete": "b2b brand storytelling",
+  "page": "https://listenly.org/podcast-btb/storydriven-marketing-the-b2b-brand-stor-podcast.html",
+  "clics": 0,
+  "impressions": 3,
+  "ctr": 0,
+  "position": 81
  },
  {
   "requete": "b2b storytelling",
@@ -112,32 +128,8 @@
   "position": 88.3
  },
  {
-  "requete": "office of the cfo",
-  "page": "https://listenly.org/podcast-btb/inside-the-cfo-office-podcast.html",
-  "clics": 0,
-  "impressions": 3,
-  "ctr": 0,
-  "position": 83.7
- },
- {
-  "requete": "utilities of the future",
-  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html#ep-how-batteries-can-reduce-fuel-poverty-and-limit-burgeoning-grid-costs",
-  "clics": 0,
-  "impressions": 3,
-  "ctr": 0,
-  "position": 7.7
- },
- {
   "requete": "utilities of the future",
   "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html#ep-talking-gibberish-and-siloed-solutions-how-water-issues-can-learn-from",
-  "clics": 0,
-  "impressions": 3,
-  "ctr": 0,
-  "position": 7.7
- },
- {
-  "requete": "utilities of the future",
-  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html#ep-the-future-of-energy-security-the-role-of-gas-networks",
   "clics": 0,
   "impressions": 3,
   "ctr": 0,
@@ -150,6 +142,14 @@
   "impressions": 3,
   "ctr": 0,
   "position": 7.7
+ },
+ {
+  "requete": "window and door industry podcast",
+  "page": "https://listenly.org/podcast-btb/m/glazing-insider/6685be8d15",
+  "clics": 0,
+  "impressions": 3,
+  "ctr": 0,
+  "position": 81.7
  },
  {
   "requete": "apac b2b agency",
@@ -200,12 +200,12 @@
   "position": 59
  },
  {
-  "requete": "podcast about podcasts npr",
-  "page": "https://listenly.org/podcast/creator/npr",
+  "requete": "office of the cfo",
+  "page": "https://listenly.org/podcast-btb/inside-the-cfo-office-podcast.html",
   "clics": 0,
   "impressions": 2,
   "ctr": 0,
-  "position": 80
+  "position": 86.5
  },
  {
   "requete": "staffing mastery",
@@ -224,6 +224,14 @@
   "position": 93.5
  },
  {
+  "requete": "the bad art friend",
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-is-bad-art-friend-by-robert-kolker",
+  "clics": 0,
+  "impressions": 2,
+  "ctr": 0,
+  "position": 83
+ },
+ {
   "requete": "we study markets",
   "page": "https://listenly.org/podcast-btb/the-investor-s-podcast-we-study-billiona-podcast.html",
   "clics": 0,
@@ -238,6 +246,14 @@
   "impressions": 1,
   "ctr": 0,
   "position": 96
+ },
+ {
+  "requete": "agency life",
+  "page": "https://listenly.org/podcast-btb/agency-life-podcast.html",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 82
  },
  {
   "requete": "angela strushan",
@@ -304,14 +320,6 @@
   "position": 70
  },
  {
-  "requete": "founder friendly venture capital",
-  "page": "https://listenly.org/podcast-btb/founder-friendly-venture-capital-startup-podcast.html",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 86
- },
- {
   "requete": "foundr podcast",
   "page": "https://listenly.org/podcast-btb/the-foundr-podcast-with-nathan-chan-podcast.html",
   "clics": 0,
@@ -326,6 +334,14 @@
   "impressions": 1,
   "ctr": 0,
   "position": 79
+ },
+ {
+  "requete": "how much neanderthal dna do i have",
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-much-neanderthal-dna-do-humans-have",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 85
  },
  {
   "requete": "how to be a game warden",
@@ -448,6 +464,14 @@
   "position": 72
  },
  {
+  "requete": "podcast about podcasts npr",
+  "page": "https://listenly.org/podcast/creator/npr",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 84
+ },
+ {
   "requete": "podsmart marketing for manufacturing",
   "page": "https://listenly.org/podcast-btb/made-to-grow-the-sme-manufacturing-podca-podcast.html",
   "clics": 0,
@@ -494,14 +518,6 @@
   "impressions": 1,
   "ctr": 0,
   "position": 71
- },
- {
-  "requete": "the bad art friend",
-  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-is-bad-art-friend-by-robert-kolker",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 84
  },
  {
   "requete": "the cfo office",
@@ -590,13 +606,5 @@
   "impressions": 1,
   "ctr": 0,
   "position": 90
- },
- {
-  "requete": "window and door industry podcast",
-  "page": "https://listenly.org/podcast-btb/m/glazing-insider/6685be8d15",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 78
  }
 ]
