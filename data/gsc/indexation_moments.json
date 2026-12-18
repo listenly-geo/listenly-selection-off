@@ -301,8 +301,8 @@
  },
  "a16z-crypto-show/2c99222eeb": {
   "page": "https://listenly.org/podcast-btb/m/a16z-crypto-show/what-did-the-lfkn-paper-add-to-proofs",
-  "etat": "detectee_non_indexee",
-  "couverture": "Discovered - currently not indexed",
+  "etat": "inconnue",
+  "couverture": "URL is unknown to Google",
   "verdict": "NEUTRAL",
   "derniere_exploration": "",
   "canonique_google": "",
@@ -4611,6 +4611,26 @@
  },
  "3-take-away/9dba4e6642": {
   "page": "https://listenly.org/podcast-btb/m/3-take-away/russia-hybrid-warfare-tactics-nato-changes",
+  "etat": "inconnue",
+  "couverture": "URL is unknown to Google",
+  "verdict": "NEUTRAL",
+  "derniere_exploration": "",
+  "canonique_google": "",
+  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "controle": "2026-12-18"
+ },
+ "b2b-vault-the-biz-to-biz-podcast/4cd8f1fc50": {
+  "page": "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/why-is-visa-and-mastercard-not-processing-payments-for-the-cannabis",
+  "etat": "inconnue",
+  "couverture": "URL is unknown to Google",
+  "verdict": "NEUTRAL",
+  "derniere_exploration": "",
+  "canonique_google": "",
+  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "controle": "2026-12-18"
+ },
+ "masters-of-scale/f5b40bac7b": {
+  "page": "https://listenly.org/podcast-btb/m/masters-of-scale/why-should-ceos-be-active-on-social-media",
   "etat": "inconnue",
   "couverture": "URL is unknown to Google",
   "verdict": "NEUTRAL",
