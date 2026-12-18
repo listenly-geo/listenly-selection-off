@@ -1,5 +1,5 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "pages": {
   "https://listenly.org/podcast-btb/m/ai-a16z/1c61d4bcc8": "indexee",
   "https://listenly.org/podcast-btb/m/beyond-luxury/0b21e2e17e": "indexee",
@@ -31,7 +31,7 @@
   "https://listenly.org/podcast-btb/m/the-conference-room/2687274a29": "inconnue",
   "https://listenly.org/podcast-btb/m/the-daily-podcast/34addf4256": "indexee",
   "https://listenly.org/podcast-btb/m/the-single-source/0f600a27af": "indexee",
-  "https://listenly.org/podcast-btb/m/a16z-crypto-show/what-did-the-lfkn-paper-add-to-proofs": "inconnue",
+  "https://listenly.org/podcast-btb/m/a16z-crypto-show/what-did-the-lfkn-paper-add-to-proofs": "detectee_non_indexee",
   "https://listenly.org/podcast-btb/m/ai-a16z/60c6ec4dbd": "indexee",
   "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/4c914b6710": "indexee",
   "https://listenly.org/podcast-btb/m/best-damn-coach-podcast-conversations-fo/eb97b64625": "indexee",
@@ -454,14 +454,14 @@
   "https://listenly.org/podcast-btb/m/guy-kawasaki-s-remarkable-people/what-material-was-the-apple-i-case-made-of": "indexee",
   "https://listenly.org/podcast-btb/m/the-angel-next-door/what-is-the-great-wealth-transfer": "indexee",
   "https://listenly.org/podcast-btb/m/acq2-by-acquired/how-does-duolingo-use-gamification": "indexee",
-  "https://listenly.org/podcast-btb/m/the-angel-next-door/how-does-cryptocurrency-staking-work": "inconnue",
-  "https://listenly.org/podcast-btb/m/the-bob-lefsetz-podcast/what-is-wagner-custom-skis": "inconnue",
-  "https://listenly.org/podcast-btb/m/guy-kawasaki-s-remarkable-people/what-are-four-elements-of-change": "inconnue",
-  "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/what-made-tates-cookies-different": "inconnue",
+  "https://listenly.org/podcast-btb/m/the-angel-next-door/how-does-cryptocurrency-staking-work": "indexee",
+  "https://listenly.org/podcast-btb/m/the-bob-lefsetz-podcast/what-is-wagner-custom-skis": "indexee",
+  "https://listenly.org/podcast-btb/m/guy-kawasaki-s-remarkable-people/what-are-four-elements-of-change": "indexee",
+  "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/what-made-tates-cookies-different": "indexee",
   "https://listenly.org/podcast-btb/m/acq2-by-acquired/why-did-duolingo-succeed-at-scale": "inconnue",
-  "https://listenly.org/podcast-btb/m/freakonomics-radio/what-is-a-moral-entrepreneur-shibilsky": "inconnue",
-  "https://listenly.org/podcast-btb/m/the-bob-lefsetz-podcast/composite-material-structure-ski-golf-clubs": "inconnue",
-  "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/how-did-kathleen-king-start-tates": "inconnue",
+  "https://listenly.org/podcast-btb/m/freakonomics-radio/what-is-a-moral-entrepreneur-shibilsky": "explorée_non_indexee",
+  "https://listenly.org/podcast-btb/m/the-bob-lefsetz-podcast/composite-material-structure-ski-golf-clubs": "indexee",
+  "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/how-did-kathleen-king-start-tates": "indexee",
   "https://listenly.org/podcast-btb/m/3-take-away/russia-hybrid-warfare-tactics-nato-changes": "inconnue"
  }
 }
