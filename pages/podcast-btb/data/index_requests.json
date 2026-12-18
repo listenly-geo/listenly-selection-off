@@ -1506,5 +1506,25 @@
       "https://listenly.org/podcast-btb/m/the-bob-lefsetz-podcast/composite-material-structure-ski-golf-clubs",
       "https://listenly.org/podcast-btb/m/the-bob-lefsetz-podcast/what-is-wagner-custom-skis"
     ]
+  },
+  "2026-12-18": {
+    "deja_indexees": 0,
+    "essai": "",
+    "resultat": "2 demandes acceptees sur 10 (« Indexation demandee »), puis « Quota depasse » a la 3e fiche (quota quotidien deja entame par la vague de la veille a 17h30) ; 8 fiches en attente, a redemander apres reinitialisation du quota ; faites le 18/12 vers 16h Berlin apres accord d'Etienne",
+    "note": "Vague lancee a la main avec Claude in Chrome",
+    "urls_demandees": [
+      "https://listenly.org/podcast-btb/m/masters-of-scale/why-should-ceos-be-active-on-social-media",
+      "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/why-is-visa-and-mastercard-not-processing-payments-for-the-cannabis"
+    ],
+    "urls_en_attente": [
+      "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/what-challenges-does-cannabis-face",
+      "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/how-did-zynga-monetize-social-games",
+      "https://listenly.org/podcast-btb/m/the-bob-lefsetz-podcast/what-is-andy-frascos-approach-to-building-a-music-career",
+      "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/what-is-the-current-status-of-federal-legalization-for-cannabis-in",
+      "https://listenly.org/podcast-btb/m/the-angel-next-door/how-should-founders-build-thought-leadership-on-linkedin-to-attract",
+      "https://listenly.org/podcast-btb/m/the-angel-next-door/what-do-mbas-fail-to-teach-entrepreneurs",
+      "https://listenly.org/podcast-btb/m/the-angel-next-door/how-can-entrepreneurs-get-investor-meetings",
+      "https://listenly.org/podcast-btb/m/acq2-by-acquired/how-did-hugging-face-pivot-to-ai-models"
+    ]
   }
 }
