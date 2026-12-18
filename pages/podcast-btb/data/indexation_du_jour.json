@@ -1,5 +1,5 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "mode": "liste a traiter dans Claude + Chrome (demande d'indexation manuelle, validation par page)",
  "repartition": {
   "connu": 10,
@@ -11,8 +11,18 @@
  "a_rendre_indexables": 0,
  "urls": [
   {
-   "url": "https://listenly.org/podcast-btb/m/acq2-by-acquired/how-does-duolingo-use-gamification",
-   "titre": "How does duolingo use gamification? | ACQ2 by Acquired",
+   "url": "https://listenly.org/podcast-btb/m/masters-of-scale/why-should-ceos-be-active-on-social-media",
+   "titre": "Why should CEOs use social media? | Masters of Scale",
+   "score_qualite": 82,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/why-is-visa-and-mastercard-not-processing-payments-for-the-cannabis",
+   "titre": "Why don't Visa and MasterCard process cannabis? | Listenly",
    "score_qualite": 80,
    "source": "connu",
    "http": 200,
@@ -21,8 +31,8 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/acq2-by-acquired/why-did-duolingo-succeed-at-scale",
-   "titre": "Why did Duolingo succeed at scale? | ACQ2 by Acquired",
+   "url": "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/what-challenges-does-cannabis-face",
+   "titre": "What challenges does cannabis industry face? | Listenly",
    "score_qualite": 80,
    "source": "connu",
    "http": 200,
@@ -31,8 +41,28 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/guy-kawasaki-s-remarkable-people/what-are-four-elements-of-change",
-   "titre": "What are the four elements of change? | Listenly",
+   "url": "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/how-did-zynga-monetize-social-games",
+   "titre": "How did Zynga monetize social games? | Listenly",
+   "score_qualite": 80,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/the-bob-lefsetz-podcast/what-is-andy-frascos-approach-to-building-a-music-career",
+   "titre": "How does Andy Frasco build independently? | Listenly",
+   "score_qualite": 80,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/what-is-the-current-status-of-federal-legalization-for-cannabis-in",
+   "titre": "Federal cannabis legalization status US? | Listenly",
    "score_qualite": 76,
    "source": "connu",
    "http": 200,
@@ -41,8 +71,8 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/what-made-tates-cookies-different",
-   "titre": "What made Tate's cookies different? | Listenly",
+   "url": "https://listenly.org/podcast-btb/m/the-angel-next-door/how-should-founders-build-thought-leadership-on-linkedin-to-attract",
+   "titre": "How do founders build thought leadership? | Listenly",
    "score_qualite": 76,
    "source": "connu",
    "http": 200,
@@ -51,9 +81,9 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/3-take-away/russia-hybrid-warfare-tactics-nato-changes",
-   "titre": "How has Russia's hybrid warfare changed? | Listenly",
-   "score_qualite": 72,
+   "url": "https://listenly.org/podcast-btb/m/the-angel-next-door/what-do-mbas-fail-to-teach-entrepreneurs",
+   "titre": "What skills do entrepreneurs need beyond MBA? | Listenly",
+   "score_qualite": 76,
    "source": "connu",
    "http": 200,
    "existante": true,
@@ -61,9 +91,9 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/freakonomics-radio/what-is-a-moral-entrepreneur-shibilsky",
-   "titre": "What is a moral entrepreneur? | Freakonomics Radio",
-   "score_qualite": 72,
+   "url": "https://listenly.org/podcast-btb/m/the-angel-next-door/how-can-entrepreneurs-get-investor-meetings",
+   "titre": "How to get investor meetings? | The Angel Next Door",
+   "score_qualite": 76,
    "source": "connu",
    "http": 200,
    "existante": true,
@@ -71,38 +101,8 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/how-did-kathleen-king-start-tates",
-   "titre": "How did Kathleen King start Tate's? | Listenly",
-   "score_qualite": 72,
-   "source": "connu",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/the-angel-next-door/how-does-cryptocurrency-staking-work",
-   "titre": "How does crypto staking work? | The Angel Next Door",
-   "score_qualite": 72,
-   "source": "connu",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/the-bob-lefsetz-podcast/composite-material-structure-ski-golf-clubs",
-   "titre": "What is composite material in sports equipment? | Listenly",
-   "score_qualite": 72,
-   "source": "connu",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/the-bob-lefsetz-podcast/what-is-wagner-custom-skis",
-   "titre": "What are Wagner Custom Skis? | The Bob Lefsetz Podcast",
+   "url": "https://listenly.org/podcast-btb/m/acq2-by-acquired/how-did-hugging-face-pivot-to-ai-models",
+   "titre": "How did Hugging Face become an AI platform? | Listenly",
    "score_qualite": 72,
    "source": "connu",
    "http": 200,
@@ -111,5 +111,11 @@
    "pret_pour_demande": true
   }
  ],
- "ecartees_sens_recherche": []
+ "ecartees_sens_recherche": [
+  {
+   "cle": "the-mel-robbins-podcast/a3d6681c77",
+   "titre": "Who am I beyond my job? | The Mel Robbins Podcast",
+   "raison": "titre sans lien avec la question (0/2 mots en commun)"
+  }
+ ]
 }

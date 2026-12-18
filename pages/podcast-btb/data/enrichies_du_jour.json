@@ -1,49 +1,50 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "cles": [
-  "3-take-away/9dba4e6642",
-  "freakonomics-radio/8b9faf7608",
-  "acq2-by-acquired/628b527e53",
-  "acq2-by-acquired/a94b2b8ad7",
-  "b2b-vault-the-biz-to-biz-podcast/2d968f14ff",
-  "b2b-vault-the-biz-to-biz-podcast/6f96f11fe7",
-  "guy-kawasaki-s-remarkable-people/8e8d71fda9",
-  "guy-kawasaki-s-remarkable-people/c584985e53",
-  "how-i-built-this-with-guy-raz/268f646a66",
-  "the-bob-lefsetz-podcast/9b7e1b441d",
-  "guy-kawasaki-s-remarkable-people/c6b051fad4",
-  "how-i-built-this-with-guy-raz/56c19576a7",
-  "the-angel-next-door/7361c04a1a",
-  "the-angel-next-door/dabb973da6",
-  "the-diary-of-a-ceo-with-steven-bartlett/6f4e95a27d",
-  "young-and-profiting-with-hala-taha-entrepreneurship/4a1c2e49f7",
-  "3-take-away/9285f41f8e",
-  "freakonomics-radio/3aed34d5b1",
-  "how-i-built-this-with-guy-raz/73b5f86f15",
-  "the-mel-robbins-podcast/64d4e6aec3",
-  "this-american-life/818c31c6c1",
-  "3-take-away/f69b0307ec",
-  "freakonomics-radio/b25de913d0",
-  "how-i-built-this-with-guy-raz/c287374b3d",
-  "masters-of-scale/a22b409b1a",
-  "the-angel-next-door/4bdb7f141f",
-  "b2b-vault-the-biz-to-biz-podcast/6caf28cadc",
-  "b2b-vault-the-biz-to-biz-podcast/8ae17d9437",
-  "guy-kawasaki-s-remarkable-people/c2212ff513",
-  "the-diary-of-a-ceo-with-steven-bartlett/7772171767",
-  "the-mel-robbins-podcast/1fa0315647",
-  "the-bob-lefsetz-podcast/ca8be24313",
-  "the-diary-of-a-ceo-with-steven-bartlett/de738293ae",
-  "the-diary-of-a-ceo-with-steven-bartlett/e519cae92b",
-  "the-mel-robbins-podcast/039a4c336b",
-  "the-mel-robbins-podcast/17fcba6a91",
-  "young-and-profiting-with-hala-taha-entrepreneurship/3fb1e38aff",
-  "young-and-profiting-with-hala-taha-entrepreneurship/9b12723626",
-  "the-bob-lefsetz-podcast/ec26cd18b7",
-  "3-take-away/17f69cc8d0",
-  "acq2-by-acquired/1c4545f8de",
-  "this-american-life/403ca40e0a",
-  "acq2-by-acquired/b57f6242bd"
+  "b2b-vault-the-biz-to-biz-podcast/770123eeb4",
+  "the-ramsey-show/caa1592b33",
+  "acq2-by-acquired/fcc875d30a",
+  "young-and-profiting-with-hala-taha-entrepreneurship/6f182f0e1a",
+  "3-take-away/3fab26905b",
+  "guy-kawasaki-s-remarkable-people/e4e28c6997",
+  "masters-of-scale/5bda5160e0",
+  "the-angel-next-door/0931bae7bc",
+  "the-angel-next-door/ad36e1da72",
+  "the-mel-robbins-podcast/4521424115",
+  "the-mel-robbins-podcast/d8d78fe59b",
+  "b2b-vault-the-biz-to-biz-podcast/4cd8f1fc50",
+  "b2b-vault-the-biz-to-biz-podcast/513ac7feb2",
+  "b2b-vault-the-biz-to-biz-podcast/a35b380734",
+  "how-i-built-this-with-guy-raz/a39cd5452d",
+  "the-angel-next-door/88e9dbab5c",
+  "3-take-away/fe00cf15df",
+  "guy-kawasaki-s-remarkable-people/0b827de094",
+  "guy-kawasaki-s-remarkable-people/e0cf9fdcdf",
+  "how-i-built-this-with-guy-raz/7c6518be3f",
+  "how-i-built-this-with-guy-raz/97e3e2ef5a",
+  "how-i-built-this-with-guy-raz/cf8afc739d",
+  "the-bob-lefsetz-podcast/028eb48387",
+  "the-angel-next-door/0231084f4d",
+  "this-american-life/d102e84306",
+  "3-take-away/1e17529b6e",
+  "3-take-away/bc3c076935",
+  "acq2-by-acquired/5cf40ca698",
+  "freakonomics-radio/40fb9666c8",
+  "pod-save-america/d71d19b5d6",
+  "the-diary-of-a-ceo-with-steven-bartlett/03847638ca",
+  "the-diary-of-a-ceo-with-steven-bartlett/329b576b9d",
+  "the-diary-of-a-ceo-with-steven-bartlett/fffc35039d",
+  "the-mel-robbins-podcast/a3d6681c77",
+  "the-mel-robbins-podcast/ce2d30bb37",
+  "masters-of-scale/f5b40bac7b",
+  "date-line-nbc/1b1b1f6a12",
+  "date-line-nbc/ce9c48710f",
+  "guy-kawasaki-s-remarkable-people/d8a47eb3ab",
+  "pod-save-america/18d8b58331",
+  "this-american-life/b5001dd517",
+  "young-and-profiting-with-hala-taha-entrepreneurship/64b4710267",
+  "the-bob-lefsetz-podcast/333bd73fd2",
+  "this-american-life/6470fdfb7e"
  ],
  "rapport": [
   {
@@ -54,29 +55,24 @@
   },
   {
    "groupe": "connu",
-   "cle": "3-take-away/9dba4e6642",
-   "question": "What are Russia's hybrid warfare tactics against NATO and how have they changed?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "freakonomics-radio/8b9faf7608",
-   "question": "What is a moral entrepreneur according to Andrew Shibilsky?",
+   "cle": "b2b-vault-the-biz-to-biz-podcast/770123eeb4",
+   "question": "Why do cannabis-related businesses face high merchant processing rates and how can they reduce costs?",
    "resultat": "ok",
-   "titre": "What is a moral entrepreneur? | Freakonomics Radio"
+   "titre": "How can cannabis businesses lower payment fees? | Listenly"
   },
   {
    "groupe": "connu",
    "cle": "the-ramsey-show/caa1592b33",
    "question": "How to pay off mortgage faster without lifestyle cuts?",
-   "resultat": "transcription insuffisante"
+   "resultat": "ok",
+   "titre": "How to pay off mortgage faster? | The Ramsey Show"
   },
   {
    "groupe": "connu",
-   "cle": "acq2-by-acquired/628b527e53",
-   "question": "What gamification mechanics does Duolingo use to keep users engaged?",
+   "cle": "acq2-by-acquired/fcc875d30a",
+   "question": "What was Hugging Face originally before becoming an AI platform?",
    "resultat": "ok",
-   "titre": "How does duolingo use gamification? | ACQ2 by Acquired"
+   "titre": "What was Hugging Face before? | ACQ2 by Acquired"
   },
   {
    "groupe": "connu",
@@ -86,24 +82,17 @@
   },
   {
    "groupe": "connu",
-   "cle": "acq2-by-acquired/a94b2b8ad7",
-   "question": "Why has Duolingo succeeded at scale when other language learning companies remained small?",
+   "cle": "young-and-profiting-with-hala-taha-entrepreneurship/6f182f0e1a",
+   "question": "What is the relationship between daily naps and cardiovascular disease risk?",
    "resultat": "ok",
-   "titre": "Why did Duolingo succeed at scale? | ACQ2 by Acquired"
+   "titre": "Do daily naps increase heart disease risk? | Listenly"
   },
   {
    "groupe": "connu",
-   "cle": "b2b-vault-the-biz-to-biz-podcast/2d968f14ff",
-   "question": "How should executives and founders choose between formal business attire and casual dress for professional headshots?",
+   "cle": "3-take-away/3fab26905b",
+   "question": "What is Robert Greene's main concern about artificial intelligence and human creativity?",
    "resultat": "ok",
-   "titre": "What dress code for professional headshots? | Listenly"
-  },
-  {
-   "groupe": "connu",
-   "cle": "b2b-vault-the-biz-to-biz-podcast/6f96f11fe7",
-   "question": "Should professionals use AI-generated headshots for LinkedIn and professional branding?",
-   "resultat": "ok",
-   "titre": "Should professionals use AI headshots? | Listenly"
+   "titre": "How does AI affect human creativity? | 3 Takeaways™"
   },
   {
    "groupe": "connu",
@@ -119,30 +108,50 @@
   },
   {
    "groupe": "connu",
-   "cle": "guy-kawasaki-s-remarkable-people/8e8d71fda9",
-   "question": "How does changing your situation compare to using willpower or changing your thoughts to modify behavior?",
+   "cle": "guy-kawasaki-s-remarkable-people/e4e28c6997",
+   "question": "What percentage of American diet consists of ultra-processed food and how does grocery store layout drive this consumption?",
    "resultat": "ok",
-   "titre": "How does changing your situation vs willpower? | Listenly"
+   "titre": "How much ultra-processed food in US diet? | Listenly"
   },
   {
    "groupe": "connu",
-   "cle": "guy-kawasaki-s-remarkable-people/c584985e53",
-   "question": "What are the four essential elements of a good situation that you can change?",
-   "resultat": "ok",
-   "titre": "What are the four elements of change? | Listenly"
+   "cle": "masters-of-scale/22c854e2df",
+   "question": "How should leaders approach leading without title and developing the next generation of leaders in a remote work environment?",
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
-   "cle": "how-i-built-this-with-guy-raz/268f646a66",
-   "question": "What made Tate's cookies different from competitors like Mrs. Fields?",
+   "cle": "masters-of-scale/5bda5160e0",
+   "question": "How do SaaS companies scale from $30M to $100M revenue?",
    "resultat": "ok",
-   "titre": "What made Tate's cookies different? | Listenly"
+   "titre": "How do SaaS companies scale to $100M? | Masters of Scale"
   },
   {
    "groupe": "connu",
-   "cle": "the-bob-lefsetz-podcast/9b7e1b441d",
-   "question": "How does Pete Wagner's background in golf equipment design apply to custom ski manufacturing?",
+   "cle": "the-angel-next-door/0931bae7bc",
+   "question": "How should founders build thought leadership on LinkedIn to attract media attention and investor credibility?",
    "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-angel-next-door/ad36e1da72",
+   "question": "What is the most effective strategy for entrepreneurs to secure investor meetings without directly pitching for capital?",
+   "resultat": "ok",
+   "titre": "How to get investor meetings? | The Angel Next Door"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-mel-robbins-podcast/4521424115",
+   "question": "What is the confidence competency loop and how does it build real confidence?",
+   "resultat": "ok",
+   "titre": "How does confidence loop work? | The Mel Robbins Podcast"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-mel-robbins-podcast/d8d78fe59b",
+   "question": "What is the real definition of confidence and how is it built?",
+   "resultat": "ok",
+   "titre": "How to build confidence? | The Mel Robbins Podcast"
   },
   {
    "groupe": "connu",
@@ -152,63 +161,57 @@
   },
   {
    "groupe": "connu",
-   "cle": "guy-kawasaki-s-remarkable-people/c6b051fad4",
-   "question": "What are the two essential ingredients for personal growth, happiness, and high-performing organizations?",
-   "resultat": "ok",
-   "titre": "What are essential ingredients for growth? | Listenly"
-  },
-  {
-   "groupe": "connu",
-   "cle": "how-i-built-this-with-guy-raz/56c19576a7",
-   "question": "What business strategy did Kathleen King use to survive off-season in the Hamptons?",
-   "resultat": "ok",
-   "titre": "How did Kathleen King survive off-season? | Listenly"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-angel-next-door/7361c04a1a",
-   "question": "How can you create AI agents without coding?",
+   "cle": "b2b-vault-the-biz-to-biz-podcast/4cd8f1fc50",
+   "question": "Why is Visa and MasterCard not processing payments for the cannabis industry despite it being a multi-billion dollar market?",
    "resultat": "ok"
   },
   {
    "groupe": "connu",
-   "cle": "the-angel-next-door/dabb973da6",
-   "question": "What are AI agents and how do they differ from automated workflows?",
+   "cle": "b2b-vault-the-biz-to-biz-podcast/513ac7feb2",
+   "question": "What is the current status of federal legalization for cannabis in the United States?",
+   "resultat": "ok",
+   "titre": "Federal cannabis legalization status US? | Listenly"
+  },
+  {
+   "groupe": "connu",
+   "cle": "b2b-vault-the-biz-to-biz-podcast/a35b380734",
+   "question": "How does the cannabis industry face challenges beyond banking and payment processing?",
+   "resultat": "ok",
+   "titre": "What challenges does cannabis industry face? | Listenly"
+  },
+  {
+   "groupe": "connu",
+   "cle": "how-i-built-this-with-guy-raz/a39cd5452d",
+   "question": "How did Whole Foods Market get its name?",
+   "resultat": "ok",
+   "titre": "Where did Whole Foods Market name come from? | Listenly"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-angel-next-door/88e9dbab5c",
+   "question": "What does traditional MBA education fail to teach that entrepreneurs actually need to succeed?",
    "resultat": "ok"
   },
   {
    "groupe": "connu",
-   "cle": "the-diary-of-a-ceo-with-steven-bartlett/6f4e95a27d",
-   "question": "What are the five key components needed to build a sailboat for harnessing luck?",
+   "cle": "3-take-away/fe00cf15df",
+   "question": "How did Napoleon Bonaparte exemplify both mastery and the dangers of ego?",
    "resultat": "ok",
-   "titre": "How to build a sailboat for luck? | Listenly"
+   "titre": "What dangers did Napoleon's ego create? | 3 Takeaways™"
   },
   {
    "groupe": "connu",
-   "cle": "young-and-profiting-with-hala-taha-entrepreneurship/4a1c2e49f7",
-   "question": "What are the four A's framework for understanding self-doubt drivers?",
+   "cle": "guy-kawasaki-s-remarkable-people/0b827de094",
+   "question": "What is regenerative farming and how does it differ from conventional agriculture?",
    "resultat": "ok",
-   "titre": "What are the four A's framework self-doubt? | Listenly"
-  },
-  {
-   "groupe": "connu",
-   "cle": "3-take-away/9285f41f8e",
-   "question": "Why does Putin continue the war in Ukraine despite enormous Russian losses?",
-   "resultat": "ok",
-   "titre": "Why does Putin continue war in Ukraine? | 3 Takeaways™"
-  },
-  {
-   "groupe": "connu",
-   "cle": "freakonomics-radio/3aed34d5b1",
-   "question": "What is the happiness curve and how has it changed in recent years?",
-   "resultat": "ok",
-   "titre": "How has the happiness curve changed? | Freakonomics Radio"
+   "titre": "How is regenerative farming different? | Listenly"
   },
   {
    "groupe": "connu",
    "cle": "guy-kawasaki-s-remarkable-people/e0cf9fdcdf",
    "question": "Why does Siri on Apple devices fail at simple accessibility tasks like enabling live captioning?",
-   "resultat": "transcription insuffisante"
+   "resultat": "ok",
+   "titre": "Why does Siri fail at accessibility? | Listenly"
   },
   {
    "groupe": "connu",
@@ -218,16 +221,30 @@
   },
   {
    "groupe": "connu",
-   "cle": "how-i-built-this-with-guy-raz/73b5f86f15",
-   "question": "How did Kathleen King start the Tate's Bake Shop business?",
+   "cle": "how-i-built-this-with-guy-raz/7c6518be3f",
+   "question": "How did Whole Foods recover from a major flood?",
    "resultat": "ok",
-   "titre": "How did Kathleen King start Tate's? | Listenly"
+   "titre": "How did Whole Foods recover from flood? | Listenly"
   },
   {
    "groupe": "connu",
    "cle": "how-i-built-this-with-guy-raz/97e3e2ef5a",
    "question": "How did Zynga monetize social games when virtual currency was considered unbelievable by investors?",
-   "resultat": "transcription insuffisante"
+   "resultat": "ok",
+   "titre": "How did Zynga monetize social games? | Listenly"
+  },
+  {
+   "groupe": "connu",
+   "cle": "how-i-built-this-with-guy-raz/cf8afc739d",
+   "question": "How did John Mackey start Whole Foods Market with limited capital?",
+   "resultat": "ok",
+   "titre": "How did John Mackey start Whole Foods? | Listenly"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-bob-lefsetz-podcast/028eb48387",
+   "question": "What is Andy Frasco's approach to building a music career independently without middlemen?",
+   "resultat": "ok"
   },
   {
    "groupe": "connu",
@@ -243,56 +260,36 @@
   },
   {
    "groupe": "connu",
-   "cle": "the-mel-robbins-podcast/64d4e6aec3",
-   "question": "What is unreasonable hospitality?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "this-american-life/818c31c6c1",
-   "question": "What was Thomas Jefferson's strategy for acquiring Native American lands?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "3-take-away/f69b0307ec",
-   "question": "How did Russia's invasion of Ukraine change NATO membership?",
-   "resultat": "ok",
-   "titre": "How did Ukraine invasion affect NATO? | 3 Takeaways™"
-  },
-  {
-   "groupe": "connu",
-   "cle": "freakonomics-radio/b25de913d0",
-   "question": "When did the decline in youth mental health begin according to research?",
-   "resultat": "ok",
-   "titre": "When did youth mental health decline? | Freakonomics Radio"
-  },
-  {
-   "groupe": "connu",
-   "cle": "how-i-built-this-with-guy-raz/c287374b3d",
-   "question": "What was Kathleen King's original recipe for her cookies?",
-   "resultat": "ok",
-   "titre": "How did Kathleen King make her cookies? | Listenly"
-  },
-  {
-   "groupe": "connu",
    "cle": "masters-of-scale/40740a647a",
    "question": "Why do customers prefer assigned seating on airlines?",
    "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
-   "cle": "masters-of-scale/a22b409b1a",
-   "question": "What is the current on-time performance rate across the airline industry?",
-   "resultat": "ok",
-   "titre": "Airline on-time performance rate? | Masters of Scale"
+   "cle": "the-angel-next-door/0231084f4d",
+   "question": "What specific mistakes do entrepreneurs make when pitching to investors?",
+   "resultat": "ok"
   },
   {
    "groupe": "connu",
-   "cle": "the-angel-next-door/4bdb7f141f",
-   "question": "How does cryptocurrency staking work and what are its requirements?",
+   "cle": "this-american-life/d102e84306",
+   "question": "How well does the PCLR predict whether a released prisoner will reoffend?",
    "resultat": "ok",
-   "titre": "How does crypto staking work? | The Angel Next Door"
+   "titre": "Do PCLR scores predict reoffending? | This American Life"
+  },
+  {
+   "groupe": "connu",
+   "cle": "3-take-away/1e17529b6e",
+   "question": "What is the sublime in philosophy?",
+   "resultat": "ok",
+   "titre": "What does sublime mean in philosophy? | 3 Takeaways™"
+  },
+  {
+   "groupe": "connu",
+   "cle": "3-take-away/bc3c076935",
+   "question": "What are the false versions of the sublime that people pursue?",
+   "resultat": "ok",
+   "titre": "What are false versions of the sublime? | 3 Takeaways™"
   },
   {
    "groupe": "connu",
@@ -302,23 +299,21 @@
   },
   {
    "groupe": "connu",
-   "cle": "b2b-vault-the-biz-to-biz-podcast/6caf28cadc",
-   "question": "What is the difference between a professional headshot and an iPhone photo for LinkedIn?",
-   "resultat": "ok",
-   "titre": "Professional headshot vs iPhone photo LinkedIn? | Listenly"
-  },
-  {
-   "groupe": "connu",
-   "cle": "b2b-vault-the-biz-to-biz-podcast/8ae17d9437",
-   "question": "What is expression coaching in professional photography and why does it matter?",
-   "resultat": "ok",
-   "titre": "How to coach expressions in photography? | Listenly"
+   "cle": "acq2-by-acquired/5cf40ca698",
+   "question": "How did Hugging Face pivot from a conversational AI chatbot to an AI model platform?",
+   "resultat": "ok"
   },
   {
    "groupe": "connu",
    "cle": "date-line-nbc/667ecf7153",
    "question": "Why did the terrorist organization Abu Sayyaf specifically target Jerifa and Kevin during their Philippines vacation?",
    "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "freakonomics-radio/40fb9666c8",
+   "question": "Why has construction productivity declined for the past 50 years in the United States?",
+   "resultat": "ok"
   },
   {
    "groupe": "connu",
@@ -334,10 +329,10 @@
   },
   {
    "groupe": "connu",
-   "cle": "guy-kawasaki-s-remarkable-people/c2212ff513",
-   "question": "What does research show about peer effects and group performance versus individual effort?",
+   "cle": "pod-save-america/d71d19b5d6",
+   "question": "Which issue do voters prioritize most, and how does this differ between engaged and disengaged voters?",
    "resultat": "ok",
-   "titre": "How do peer effects impact group performance? | Listenly"
+   "titre": "What issues do voters care about most? | Pod Save America"
   },
   {
    "groupe": "connu",
@@ -365,21 +360,70 @@
   },
   {
    "groupe": "connu",
-   "cle": "the-diary-of-a-ceo-with-steven-bartlett/7772171767",
-   "question": "How should you ask someone for help to maximize the likelihood they will respond?",
+   "cle": "the-diary-of-a-ceo-with-steven-bartlett/03847638ca",
+   "question": "Why is framing goal attempts as experiments more effective than trying to succeed?",
    "resultat": "ok",
-   "titre": "How to ask someone for help effectively? | Listenly"
+   "titre": "Why are goal experiments more effective? | Listenly"
   },
   {
    "groupe": "connu",
-   "cle": "the-mel-robbins-podcast/1fa0315647",
-   "question": "What does the phrase 'never let a gracious impulse pass' mean?",
+   "cle": "the-diary-of-a-ceo-with-steven-bartlett/329b576b9d",
+   "question": "What is the difference between self-improvement and self-awareness in achieving goals?",
+   "resultat": "ok",
+   "titre": "Self-improvement vs self-awareness goals? | Listenly"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-diary-of-a-ceo-with-steven-bartlett/fffc35039d",
+   "question": "How does the habenula prevent people from changing habits?",
+   "resultat": "ok",
+   "titre": "How does habenula prevent habit change? | Listenly"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-mel-robbins-podcast/a3d6681c77",
+   "question": "How do you figure out who you are when you have defined yourself by what you do and accomplish?",
+   "resultat": "ok",
+   "titre": "Who am I beyond my job? | The Mel Robbins Podcast"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-mel-robbins-podcast/ce2d30bb37",
+   "question": "Should you pursue happiness or is there a better goal to focus on?",
+   "resultat": "ok",
+   "titre": "Is happiness the best goal? | The Mel Robbins Podcast"
+  },
+  {
+   "groupe": "connu",
+   "cle": "masters-of-scale/f5b40bac7b",
+   "question": "What is the importance of CEOs being active on social media and creating public content?",
+   "resultat": "ok",
+   "titre": "Why should CEOs use social media? | Masters of Scale"
+  },
+  {
+   "groupe": "connu",
+   "cle": "date-line-nbc/1b1b1f6a12",
+   "question": "What is investigative genealogy and why is it considered the best approach to solve the JonBenét Ramsey case?",
    "resultat": "ok"
   },
   {
    "groupe": "connu",
-   "cle": "the-bob-lefsetz-podcast/ca8be24313",
-   "question": "What is composite material structure in ski and golf club manufacturing?",
+   "cle": "date-line-nbc/ce9c48710f",
+   "question": "What evidence of unidentified DNA was found on JonBenét Ramsey and where specifically was it located?",
+   "resultat": "ok",
+   "titre": "Where was DNA found on JonBenét Ramsey? | Dateline NBC"
+  },
+  {
+   "groupe": "connu",
+   "cle": "guy-kawasaki-s-remarkable-people/d8a47eb3ab",
+   "question": "What is biosequestration and how can soil store carbon from the atmosphere?",
+   "resultat": "ok",
+   "titre": "How does soil store carbon biosequestration? | Listenly"
+  },
+  {
+   "groupe": "connu",
+   "cle": "pod-save-america/18d8b58331",
+   "question": "What is the relationship between political disengagement and partisan lean among voters?",
    "resultat": "ok"
   },
   {
@@ -387,39 +431,6 @@
    "cle": "the-daily-podcast/840f06610a",
    "question": "How should you prepare a dry brine for turkey compared to a wet brine method?",
    "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-diary-of-a-ceo-with-steven-bartlett/de738293ae",
-   "question": "What is the difference between fortune and luck?",
-   "resultat": "ok",
-   "titre": "What's the difference between fortune and luck? | Listenly"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-diary-of-a-ceo-with-steven-bartlett/e519cae92b",
-   "question": "What specific actions should you take daily to harness good luck?",
-   "resultat": "ok",
-   "titre": "How to attract good luck daily? | Listenly"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-mel-robbins-podcast/039a4c336b",
-   "question": "What is the difference between service and hospitality in restaurants?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-mel-robbins-podcast/17fcba6a91",
-   "question": "How should hospitality be understood beyond the restaurant industry?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "young-and-profiting-with-hala-taha-entrepreneurship/3fb1e38aff",
-   "question": "What is imposter syndrome in relation to agency self-doubt?",
-   "resultat": "ok",
-   "titre": "What is imposter syndrome and self doubt? | Listenly"
   },
   {
    "groupe": "connu",
@@ -495,10 +506,10 @@
   },
   {
    "groupe": "connu",
-   "cle": "young-and-profiting-with-hala-taha-entrepreneurship/9b12723626",
-   "question": "What is the difference between confidence and self-trust?",
+   "cle": "this-american-life/b5001dd517",
+   "question": "Do psychopaths show emotional responses to threats?",
    "resultat": "ok",
-   "titre": "How is confidence different from self-trust? | Listenly"
+   "titre": "Do psychopaths feel fear or threats? | This American Life"
   },
   {
    "groupe": "connu",
@@ -508,10 +519,15 @@
   },
   {
    "groupe": "connu",
-   "cle": "the-bob-lefsetz-podcast/ec26cd18b7",
-   "question": "What is Wagner Custom Skis?",
-   "resultat": "ok",
-   "titre": "What are Wagner Custom Skis? | The Bob Lefsetz Podcast"
+   "cle": "pod-save-america/907027645d",
+   "question": "What is the relationship between candidate ideology and electoral success when economic messaging is constant?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-bob-lefsetz-podcast/420b8252ae",
+   "question": "How does Andy Frasco adapt his setlist and performance for audiences who don't speak English?",
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
@@ -545,9 +561,23 @@
   },
   {
    "groupe": "connu",
+   "cle": "young-and-profiting-with-hala-taha-entrepreneurship/64b4710267",
+   "question": "What are the Blue Zones and where are they located?",
+   "resultat": "ok",
+   "titre": "Where are the Blue Zones located? | Listenly"
+  },
+  {
+   "groupe": "connu",
    "cle": "masters-of-scale/9d865d30a3",
    "question": "What is the U.S. box office on track to reach for 2026?",
    "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-bob-lefsetz-podcast/333bd73fd2",
+   "question": "What is the Macau Grand Prix?",
+   "resultat": "ok",
+   "titre": "What is the Macau Grand Prix? | The Bob Lefsetz Podcast"
   },
   {
    "groupe": "connu",
@@ -563,6 +593,13 @@
   },
   {
    "groupe": "connu",
+   "cle": "this-american-life/6470fdfb7e",
+   "question": "What is the Psychopathy Checklist Revised and how is it used in criminal justice?",
+   "resultat": "ok",
+   "titre": "How is psychopathy checklist used? | This American Life"
+  },
+  {
+   "groupe": "connu",
    "cle": "wait-wait-dont-tell-me/0e1a942662",
    "question": "What leadership philosophy does Helena Foulkes apply from her business career to politics?",
    "resultat": "transcription insuffisante"
@@ -575,17 +612,9 @@
   },
   {
    "groupe": "connu",
-   "cle": "3-take-away/17f69cc8d0",
-   "question": "What is Article 5 of the NATO treaty and when does it trigger?",
-   "resultat": "ok",
-   "titre": "When does NATO Article 5 trigger? | 3 Takeaways™"
-  },
-  {
-   "groupe": "connu",
-   "cle": "acq2-by-acquired/1c4545f8de",
-   "question": "How did Duolingo transition from web-first to mobile-first development?",
-   "resultat": "ok",
-   "titre": "How did Duolingo shift to mobile-first? | ACQ2 by Acquired"
+   "cle": "date-line-nbc/6fe4cd0321",
+   "question": "How did the Boulder Police Department's grand jury theory about JonBenét's death differ from what actually happened?",
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
@@ -621,31 +650,6 @@
    "groupe": "connu",
    "cle": "the-rest-is-history/9f50ba7d79",
    "question": "How did Richard Nixon's experience in the Pacific during World War II shape his view of Asia?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "this-american-life/403ca40e0a",
-   "question": "What was the Treaty of Traverse des Sioux and what land did the Dakota surrender?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "acq2-by-acquired/b57f6242bd",
-   "question": "What is Duolingo and how many users does it have?",
-   "resultat": "ok",
-   "titre": "How many users does Duolingo have? | ACQ2 by Acquired"
-  },
-  {
-   "groupe": "connu",
-   "cle": "date-line-nbc/52d6fefedc",
-   "question": "What countries did Luigi Mangione travel to while off the grid before returning to plan Brian Thompson's murder?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-ramsey-show/ddef65b061",
-   "question": "How much of annual income should be allocated to vehicle purchases and car payments?",
    "resultat": "transcription insuffisante"
   }
  ]

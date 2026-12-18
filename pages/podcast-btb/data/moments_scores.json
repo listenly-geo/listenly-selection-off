@@ -1479,6 +1479,26 @@
 "score_final": 62,
 "t": 726
 },
+"3-take-away/1e17529b6e": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "3 Takeaways™",
+"podcast": "3-take-away",
+"question": "What is the sublime in philosophy?",
+"score": 80,
+"score_final": 64,
+"t": 497
+},
 "3-take-away/26910ae1be": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -1598,6 +1618,26 @@
 "score": 66,
 "score_final": 53,
 "t": 200
+},
+"3-take-away/3fab26905b": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "3 Takeaways™",
+"podcast": "3-take-away",
+"question": "What is Robert Greene's main concern about artificial intelligence and human creativity?",
+"score": 85,
+"score_final": 68,
+"t": 1072
 },
 "3-take-away/3feaa89738": {
 "bonus_recherche": 0,
@@ -1999,6 +2039,26 @@
 "score_final": 55,
 "t": 896
 },
+"3-take-away/bc3c076935": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "3 Takeaways™",
+"podcast": "3-take-away",
+"question": "What are the false versions of the sublime that people pursue?",
+"score": 85,
+"score_final": 68,
+"t": 655
+},
 "3-take-away/be5fc8a0b3": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -2178,6 +2238,26 @@
 "score": 80,
 "score_final": 64,
 "t": 104
+},
+"3-take-away/fe00cf15df": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 20,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "3 Takeaways™",
+"podcast": "3-take-away",
+"question": "How did Napoleon Bonaparte exemplify both mastery and the dangers of ego?",
+"score": 80,
+"score_final": 64,
+"t": 981
 },
 "3-take-away/ff3676901c": {
 "bonus_recherche": 0,
@@ -4739,6 +4819,26 @@
 "score_final": 62,
 "t": 1086
 },
+"acq2-by-acquired/107b8db20a": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 5,
+"maillage": 10,
+"richesse": 8,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "ACQ2 by Acquired",
+"podcast": "acq2-by-acquired",
+"question": "What is Hugging Face and how many AI builders use the platform?",
+"score": 53,
+"score_final": 42,
+"t": 62
+},
 "acq2-by-acquired/169317be8a": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -5118,6 +5218,26 @@
 "score": 66,
 "score_final": 53,
 "t": 123
+},
+"acq2-by-acquired/5cf40ca698": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 20,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "ACQ2 by Acquired",
+"podcast": "acq2-by-acquired",
+"question": "How did Hugging Face pivot from a conversational AI chatbot to an AI model platform?",
+"score": 90,
+"score_final": 72,
+"t": 852
 },
 "acq2-by-acquired/5e2eb14a1e": {
 "bonus_recherche": 0,
@@ -5499,6 +5619,26 @@
 "score_final": 68,
 "t": 540
 },
+"acq2-by-acquired/dc70cf9617": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 5,
+"maillage": 10,
+"richesse": 8,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "ACQ2 by Acquired",
+"podcast": "acq2-by-acquired",
+"question": "How many models and datasets have been shared on the Hugging Face platform?",
+"score": 53,
+"score_final": 42,
+"t": 187
+},
 "acq2-by-acquired/e10aefaee8": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -5618,6 +5758,26 @@
 "score": 88,
 "score_final": 70,
 "t": 480
+},
+"acq2-by-acquired/fcc875d30a": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 20,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "ACQ2 by Acquired",
+"podcast": "acq2-by-acquired",
+"question": "What was Hugging Face originally before becoming an AI platform?",
+"score": 90,
+"score_final": 72,
+"t": 425
 },
 "acquisition-talk/0efb1d4658": {
 "bonus_recherche": 0,
@@ -12759,6 +12919,26 @@
 "score_final": 74,
 "t": 805
 },
+"b2b-vault-the-biz-to-biz-podcast/4cd8f1fc50": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "B2B Vault: The Biz To Biz Podcast",
+"podcast": "b2b-vault-the-biz-to-biz-podcast",
+"question": "Why is Visa and MasterCard not processing payments for the cannabis industry despite it being a multi-billion dollar market?",
+"score": 100,
+"score_final": 80,
+"t": 157
+},
 "b2b-vault-the-biz-to-biz-podcast/4fb9c9c774": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -12778,6 +12958,26 @@
 "score": 88,
 "score_final": 70,
 "t": 555
+},
+"b2b-vault-the-biz-to-biz-podcast/513ac7feb2": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "B2B Vault: The Biz To Biz Podcast",
+"podcast": "b2b-vault-the-biz-to-biz-podcast",
+"question": "What is the current status of federal legalization for cannabis in the United States?",
+"score": 95,
+"score_final": 76,
+"t": 234
 },
 "b2b-vault-the-biz-to-biz-podcast/5801a96c00": {
 "bonus_recherche": 0,
@@ -12919,6 +13119,26 @@
 "score_final": 70,
 "t": 258
 },
+"b2b-vault-the-biz-to-biz-podcast/770123eeb4": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "B2B Vault: The Biz To Biz Podcast",
+"podcast": "b2b-vault-the-biz-to-biz-podcast",
+"question": "Why do cannabis-related businesses face high merchant processing rates and how can they reduce costs?",
+"score": 90,
+"score_final": 72,
+"t": 1330
+},
 "b2b-vault-the-biz-to-biz-podcast/82fc328808": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -13058,6 +13278,26 @@
 "score": 93,
 "score_final": 94,
 "t": 1445
+},
+"b2b-vault-the-biz-to-biz-podcast/a35b380734": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "B2B Vault: The Biz To Biz Podcast",
+"podcast": "b2b-vault-the-biz-to-biz-podcast",
+"question": "How does the cannabis industry face challenges beyond banking and payment processing?",
+"score": 100,
+"score_final": 80,
+"t": 995
 },
 "b2b-vault-the-biz-to-biz-podcast/a605c10667": {
 "bonus_recherche": 0,
@@ -37499,6 +37739,26 @@
 "score_final": 56,
 "t": 779
 },
+"date-line-nbc/1b1b1f6a12": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "Dateline NBC",
+"podcast": "date-line-nbc",
+"question": "What is investigative genealogy and why is it considered the best approach to solve the JonBenét Ramsey case?",
+"score": 80,
+"score_final": 64,
+"t": 1207
+},
 "date-line-nbc/2288c1d515": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -37739,6 +37999,26 @@
 "score_final": 56,
 "t": 1259
 },
+"date-line-nbc/6fe4cd0321": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Dateline NBC",
+"podcast": "date-line-nbc",
+"question": "How did the Boulder Police Department's grand jury theory about JonBenét's death differ from what actually happened?",
+"score": 56,
+"score_final": 45,
+"t": 1110
+},
 "date-line-nbc/70fe85c6c6": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -37899,6 +38179,26 @@
 "score_final": 64,
 "t": 140
 },
+"date-line-nbc/a934cc057f": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 0,
+"maillage": 10,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Dateline NBC",
+"podcast": "date-line-nbc",
+"question": "Where was JonBenét Ramsey found and what was John Ramsey's initial reaction when he discovered her?",
+"score": 33,
+"score_final": 26,
+"t": 950
+},
 "date-line-nbc/b8de6c7945": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -37938,6 +38238,26 @@
 "score": 56,
 "score_final": 45,
 "t": 62
+},
+"date-line-nbc/ce9c48710f": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 11,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "Dateline NBC",
+"podcast": "date-line-nbc",
+"question": "What evidence of unidentified DNA was found on JonBenét Ramsey and where specifically was it located?",
+"score": 71,
+"score_final": 57,
+"t": 1170
 },
 "date-line-nbc/d34eebf204": {
 "bonus_recherche": 0,
@@ -53359,6 +53679,26 @@
 "score_final": 54,
 "t": 1014
 },
+"freakonomics-radio/005aefc083": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 5,
+"maillage": 10,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Freakonomics Radio",
+"podcast": "freakonomics-radio",
+"question": "How many housing units is the U.S. short of according to Freddie Mac estimates?",
+"score": 43,
+"score_final": 34,
+"t": 793
+},
 "freakonomics-radio/0105efef43": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -53499,6 +53839,26 @@
 "score_final": 73,
 "t": 1323
 },
+"freakonomics-radio/40fb9666c8": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 20,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "Freakonomics Radio",
+"podcast": "freakonomics-radio",
+"question": "Why has construction productivity declined for the past 50 years in the United States?",
+"score": 85,
+"score_final": 68,
+"t": 361
+},
 "freakonomics-radio/499d35699d": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -53578,6 +53938,26 @@
 "score": 85,
 "score_final": 68,
 "t": 680
+},
+"freakonomics-radio/5ebcd6cc1e": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Freakonomics Radio",
+"podcast": "freakonomics-radio",
+"question": "How much does construction cost per square foot vary across major U.S. cities?",
+"score": 53,
+"score_final": 42,
+"t": 1159
 },
 "freakonomics-radio/678b468d57": {
 "bonus_recherche": 0,
@@ -53778,6 +54158,26 @@
 "score": 43,
 "score_final": 34,
 "t": 1578
+},
+"freakonomics-radio/b123236eff": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 1,
+"detail": {
+"credibilite": 15,
+"forme": 0,
+"maillage": 10,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Freakonomics Radio",
+"podcast": "freakonomics-radio",
+"question": "What percentage has construction worker productivity fallen since 1970?",
+"score": 38,
+"score_final": 31,
+"t": 139
 },
 "freakonomics-radio/b25de913d0": {
 "bonus_recherche": 0,
@@ -59059,6 +59459,26 @@
 "score_final": 44,
 "t": 120
 },
+"guy-kawasaki-s-remarkable-people/0b827de094": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "Guy Kawasaki's Remarkable People",
+"podcast": "guy-kawasaki-s-remarkable-people",
+"question": "What is regenerative farming and how does it differ from conventional agriculture?",
+"score": 80,
+"score_final": 64,
+"t": 659
+},
 "guy-kawasaki-s-remarkable-people/127c551d12": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -59338,6 +59758,26 @@
 "score": 66,
 "score_final": 53,
 "t": 611
+},
+"guy-kawasaki-s-remarkable-people/66ea99d193": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Guy Kawasaki's Remarkable People",
+"podcast": "guy-kawasaki-s-remarkable-people",
+"question": "How much more chemicals does industrial agriculture use while producing fewer calories per acre?",
+"score": 53,
+"score_final": 42,
+"t": 26
 },
 "guy-kawasaki-s-remarkable-people/6861e54ce4": {
 "bonus_recherche": 0,
@@ -59779,6 +60219,26 @@
 "score_final": 82,
 "t": 315
 },
+"guy-kawasaki-s-remarkable-people/d8a47eb3ab": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "Guy Kawasaki's Remarkable People",
+"podcast": "guy-kawasaki-s-remarkable-people",
+"question": "What is biosequestration and how can soil store carbon from the atmosphere?",
+"score": 85,
+"score_final": 68,
+"t": 1042
+},
 "guy-kawasaki-s-remarkable-people/dad3407a75": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -59807,16 +60267,16 @@
 "credibilite": 15,
 "forme": 30,
 "maillage": 10,
-"richesse": 11,
+"richesse": 20,
 "sujet": 5
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "Guy Kawasaki's Remarkable People",
 "podcast": "guy-kawasaki-s-remarkable-people",
 "question": "Why does Siri on Apple devices fail at simple accessibility tasks like enabling live captioning?",
-"score": 71,
-"score_final": 57,
+"score": 80,
+"score_final": 64,
 "t": 1380
 },
 "guy-kawasaki-s-remarkable-people/e30da9e090": {
@@ -59858,6 +60318,26 @@
 "score": 63,
 "score_final": 50,
 "t": 1536
+},
+"guy-kawasaki-s-remarkable-people/e4e28c6997": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 20,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "Guy Kawasaki's Remarkable People",
+"podcast": "guy-kawasaki-s-remarkable-people",
+"question": "What percentage of American diet consists of ultra-processed food and how does grocery store layout drive this consumption?",
+"score": 85,
+"score_final": 68,
+"t": 244
 },
 "guy-kawasaki-s-remarkable-people/f4f47b8a02": {
 "bonus_recherche": 0,
@@ -64819,6 +65299,26 @@
 "score_final": 72,
 "t": 854
 },
+"how-i-built-this-with-guy-raz/7c6518be3f": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 20,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "How I Built This with Guy Raz",
+"podcast": "how-i-built-this-with-guy-raz",
+"question": "How did Whole Foods recover from a major flood?",
+"score": 90,
+"score_final": 72,
+"t": 1254
+},
 "how-i-built-this-with-guy-raz/80362fa8eb": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -64987,16 +65487,16 @@
 "credibilite": 15,
 "forme": 30,
 "maillage": 10,
-"richesse": 11,
-"sujet": 5
+"richesse": 20,
+"sujet": 25
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "How I Built This with Guy Raz",
 "podcast": "how-i-built-this-with-guy-raz",
 "question": "How did Zynga monetize social games when virtual currency was considered unbelievable by investors?",
-"score": 71,
-"score_final": 57,
+"score": 100,
+"score_final": 80,
 "t": 1037
 },
 "how-i-built-this-with-guy-raz/99a32c030b": {
@@ -65039,6 +65539,26 @@
 "score_final": 39,
 "t": 1200
 },
+"how-i-built-this-with-guy-raz/a39cd5452d": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 20,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "How I Built This with Guy Raz",
+"podcast": "how-i-built-this-with-guy-raz",
+"question": "How did Whole Foods Market get its name?",
+"score": 90,
+"score_final": 72,
+"t": 1170
+},
 "how-i-built-this-with-guy-raz/b69ed39341": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -65058,6 +65578,26 @@
 "score": 93,
 "score_final": 74,
 "t": 1602
+},
+"how-i-built-this-with-guy-raz/b7a36fe719": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 5,
+"maillage": 10,
+"richesse": 8,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "How I Built This with Guy Raz",
+"podcast": "how-i-built-this-with-guy-raz",
+"question": "What was the immediate success of the first Whole Foods Market store?",
+"score": 53,
+"score_final": 42,
+"t": 1195
 },
 "how-i-built-this-with-guy-raz/bd72e7e3b1": {
 "bonus_recherche": 0,
@@ -65158,6 +65698,26 @@
 "score": 75,
 "score_final": 60,
 "t": 1130
+},
+"how-i-built-this-with-guy-raz/cf8afc739d": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 20,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "How I Built This with Guy Raz",
+"podcast": "how-i-built-this-with-guy-raz",
+"question": "How did John Mackey start Whole Foods Market with limited capital?",
+"score": 90,
+"score_final": 72,
+"t": 591
 },
 "how-i-built-this-with-guy-raz/d2b426f778": {
 "bonus_recherche": 0,
@@ -85279,6 +85839,26 @@
 "score_final": 68,
 "t": 467
 },
+"masters-of-scale/22c854e2df": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "Masters of Scale",
+"podcast": "masters-of-scale",
+"question": "How should leaders approach leading without title and developing the next generation of leaders in a remote work environment?",
+"score": 76,
+"score_final": 61,
+"t": 868
+},
 "masters-of-scale/3a8a5ec473": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -85439,6 +86019,26 @@
 "score_final": 53,
 "t": 237
 },
+"masters-of-scale/5bda5160e0": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 20,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "Masters of Scale",
+"podcast": "masters-of-scale",
+"question": "How do SaaS companies scale from $30M to $100M revenue?",
+"score": 85,
+"score_final": 68,
+"t": 1210
+},
 "masters-of-scale/5dc1191003": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -85538,6 +86138,26 @@
 "score": 78,
 "score_final": 62,
 "t": 388
+},
+"masters-of-scale/7768f30f95": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Masters of Scale",
+"podcast": "masters-of-scale",
+"question": "How does Sprout Social celebrate employee contributions and reinforce company values?",
+"score": 53,
+"score_final": 42,
+"t": 909
 },
 "masters-of-scale/78048c42a7": {
 "bonus_recherche": 0,
@@ -85898,6 +86518,26 @@
 "score": 68,
 "score_final": 54,
 "t": 114
+},
+"masters-of-scale/f5b40bac7b": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 2,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "Masters of Scale",
+"podcast": "masters-of-scale",
+"question": "What is the importance of CEOs being active on social media and creating public content?",
+"score": 100,
+"score_final": 82,
+"t": 128
 },
 "masters-of-scale/f8a6b79bf7": {
 "bonus_recherche": 0,
@@ -94999,6 +95639,26 @@
 "score_final": 39,
 "t": 1020
 },
+"pod-save-america/18d8b58331": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 5,
+"richesse": 20,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "Pod Save America",
+"podcast": "pod-save-america",
+"question": "What is the relationship between political disengagement and partisan lean among voters?",
+"score": 75,
+"score_final": 60,
+"t": 373
+},
 "pod-save-america/1c9632546e": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -95119,6 +95779,26 @@
 "score_final": 58,
 "t": 735
 },
+"pod-save-america/907027645d": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 5,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Pod Save America",
+"podcast": "pod-save-america",
+"question": "What is the relationship between candidate ideology and electoral success when economic messaging is constant?",
+"score": 61,
+"score_final": 49,
+"t": 1273
+},
 "pod-save-america/97e88dc3f6": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -95178,6 +95858,26 @@
 "score": 100,
 "score_final": 100,
 "t": 660
+},
+"pod-save-america/d71d19b5d6": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 5,
+"richesse": 20,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "Pod Save America",
+"podcast": "pod-save-america",
+"question": "Which issue do voters prioritize most, and how does this differ between engaged and disengaged voters?",
+"score": 85,
+"score_final": 68,
+"t": 432
 },
 "pod-save-america/d7a131bd25": {
 "bonus_recherche": 0,
@@ -113099,6 +113799,46 @@
 "score_final": 45,
 "t": 1320
 },
+"the-angel-next-door/0231084f4d": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Angel Next Door",
+"podcast": "the-angel-next-door",
+"question": "What specific mistakes do entrepreneurs make when pitching to investors?",
+"score": 90,
+"score_final": 72,
+"t": 359
+},
+"the-angel-next-door/0931bae7bc": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Angel Next Door",
+"podcast": "the-angel-next-door",
+"question": "How should founders build thought leadership on LinkedIn to attract media attention and investor credibility?",
+"score": 95,
+"score_final": 76,
+"t": 829
+},
 "the-angel-next-door/137fb32659": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -113699,6 +114439,26 @@
 "score_final": 54,
 "t": 630
 },
+"the-angel-next-door/88e9dbab5c": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Angel Next Door",
+"podcast": "the-angel-next-door",
+"question": "What does traditional MBA education fail to teach that entrepreneurs actually need to succeed?",
+"score": 95,
+"score_final": 76,
+"t": 153
+},
 "the-angel-next-door/901b239770": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -113838,6 +114598,26 @@
 "score": 65,
 "score_final": 52,
 "t": 76
+},
+"the-angel-next-door/ad36e1da72": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Angel Next Door",
+"podcast": "the-angel-next-door",
+"question": "What is the most effective strategy for entrepreneurs to secure investor meetings without directly pitching for capital?",
+"score": 95,
+"score_final": 76,
+"t": 240
 },
 "the-angel-next-door/ae4722be36": {
 "bonus_recherche": 0,
@@ -116039,6 +116819,26 @@
 "score_final": 45,
 "t": 1690
 },
+"the-bob-lefsetz-podcast/028eb48387": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Bob Lefsetz Podcast",
+"podcast": "the-bob-lefsetz-podcast",
+"question": "What is Andy Frasco's approach to building a music career independently without middlemen?",
+"score": 100,
+"score_final": 80,
+"t": 717
+},
 "the-bob-lefsetz-podcast/043accffc2": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -116159,6 +116959,26 @@
 "score_final": 64,
 "t": 125
 },
+"the-bob-lefsetz-podcast/333bd73fd2": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 15,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Bob Lefsetz Podcast",
+"podcast": "the-bob-lefsetz-podcast",
+"question": "What is the Macau Grand Prix?",
+"score": 65,
+"score_final": 52,
+"t": 205
+},
 "the-bob-lefsetz-podcast/41490fb331": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -116178,6 +116998,26 @@
 "score": 64,
 "score_final": 51,
 "t": 1247
+},
+"the-bob-lefsetz-podcast/420b8252ae": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 11,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Bob Lefsetz Podcast",
+"podcast": "the-bob-lefsetz-podcast",
+"question": "How does Andy Frasco adapt his setlist and performance for audiences who don't speak English?",
+"score": 61,
+"score_final": 49,
+"t": 544
 },
 "the-bob-lefsetz-podcast/4f3d9ddae2": {
 "bonus_recherche": 0,
@@ -116718,6 +117558,26 @@
 "score": 76,
 "score_final": 61,
 "t": 321
+},
+"the-bob-lefsetz-podcast/e6dd6cee74": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 5,
+"maillage": 10,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Bob Lefsetz Podcast",
+"podcast": "the-bob-lefsetz-podcast",
+"question": "How did Andy Frasco maintain his music career during the COVID-19 lockdown in 2020?",
+"score": 43,
+"score_final": 34,
+"t": 1168
 },
 "the-bob-lefsetz-podcast/e6e6addf87": {
 "bonus_recherche": 0,
@@ -124619,6 +125479,26 @@
 "score_final": 53,
 "t": 1317
 },
+"the-diary-of-a-ceo-with-steven-bartlett/03847638ca": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Diary Of A CEO with Steven Bartlett",
+"podcast": "the-diary-of-a-ceo-with-steven-bartlett",
+"question": "Why is framing goal attempts as experiments more effective than trying to succeed?",
+"score": 75,
+"score_final": 60,
+"t": 331
+},
 "the-diary-of-a-ceo-with-steven-bartlett/10b6e87cef": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -124778,6 +125658,26 @@
 "score": 93,
 "score_final": 74,
 "t": 360
+},
+"the-diary-of-a-ceo-with-steven-bartlett/329b576b9d": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Diary Of A CEO with Steven Bartlett",
+"podcast": "the-diary-of-a-ceo-with-steven-bartlett",
+"question": "What is the difference between self-improvement and self-awareness in achieving goals?",
+"score": 80,
+"score_final": 64,
+"t": 363
 },
 "the-diary-of-a-ceo-with-steven-bartlett/33648f347f": {
 "bonus_recherche": 0,
@@ -125038,6 +125938,26 @@
 "score": 46,
 "score_final": 57,
 "t": 180
+},
+"the-diary-of-a-ceo-with-steven-bartlett/6e17274ded": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Diary Of A CEO with Steven Bartlett",
+"podcast": "the-diary-of-a-ceo-with-steven-bartlett",
+"question": "Why do 85% of people fail to keep their New Year's resolutions?",
+"score": 51,
+"score_final": 41,
+"t": 202
 },
 "the-diary-of-a-ceo-with-steven-bartlett/6edca2c5a7": {
 "bonus_recherche": 0,
@@ -125558,6 +126478,26 @@
 "score": 90,
 "score_final": 72,
 "t": 1088
+},
+"the-diary-of-a-ceo-with-steven-bartlett/fffc35039d": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Diary Of A CEO with Steven Bartlett",
+"podcast": "the-diary-of-a-ceo-with-steven-bartlett",
+"question": "How does the habenula prevent people from changing habits?",
+"score": 85,
+"score_final": 68,
+"t": 215
 },
 "the-digital-accessibility-podcast/137075cb4f": {
 "bonus_recherche": 0,
@@ -133919,6 +134859,26 @@
 "score_final": 45,
 "t": 975
 },
+"the-mel-robbins-podcast/4521424115": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Mel Robbins Podcast",
+"podcast": "the-mel-robbins-podcast",
+"question": "What is the confidence competency loop and how does it build real confidence?",
+"score": 85,
+"score_final": 68,
+"t": 829
+},
 "the-mel-robbins-podcast/62a9cd178d": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -134058,6 +135018,26 @@
 "score": 83,
 "score_final": 68,
 "t": 780
+},
+"the-mel-robbins-podcast/a3d6681c77": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Mel Robbins Podcast",
+"podcast": "the-mel-robbins-podcast",
+"question": "How do you figure out who you are when you have defined yourself by what you do and accomplish?",
+"score": 95,
+"score_final": 76,
+"t": 381
 },
 "the-mel-robbins-podcast/aa79a8d648": {
 "bonus_recherche": 0,
@@ -134219,6 +135199,26 @@
 "score_final": 49,
 "t": 924
 },
+"the-mel-robbins-podcast/ce2d30bb37": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Mel Robbins Podcast",
+"podcast": "the-mel-robbins-podcast",
+"question": "Should you pursue happiness or is there a better goal to focus on?",
+"score": 75,
+"score_final": 60,
+"t": 1248
+},
 "the-mel-robbins-podcast/ce38781aba": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -134258,6 +135258,26 @@
 "score": 65,
 "score_final": 52,
 "t": 767
+},
+"the-mel-robbins-podcast/d8d78fe59b": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Mel Robbins Podcast",
+"podcast": "the-mel-robbins-podcast",
+"question": "What is the real definition of confidence and how is it built?",
+"score": 75,
+"score_final": 60,
+"t": 1051
 },
 "the-mel-robbins-podcast/da511dfca6": {
 "bonus_recherche": 0,
@@ -138467,16 +139487,16 @@
 "credibilite": 15,
 "forme": 30,
 "maillage": 10,
-"richesse": 11,
+"richesse": 20,
 "sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "The Ramsey Show",
 "podcast": "the-ramsey-show",
 "question": "How to pay off mortgage faster without lifestyle cuts?",
-"score": 81,
-"score_final": 65,
+"score": 90,
+"score_final": 72,
 "t": 1127
 },
 "the-ramsey-show/ddef65b061": {
@@ -146059,6 +147079,26 @@
 "score_final": 46,
 "t": 369
 },
+"this-american-life/6470fdfb7e": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 20,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "This American Life",
+"podcast": "this-american-life",
+"question": "What is the Psychopathy Checklist Revised and how is it used in criminal justice?",
+"score": 70,
+"score_final": 56,
+"t": 370
+},
 "this-american-life/7eb18ee94f": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -146179,6 +147219,26 @@
 "score_final": 37,
 "t": 342
 },
+"this-american-life/b5001dd517": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "This American Life",
+"podcast": "this-american-life",
+"question": "Do psychopaths show emotional responses to threats?",
+"score": 75,
+"score_final": 60,
+"t": 1037
+},
 "this-american-life/b50300f9af": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -146259,6 +147319,26 @@
 "score_final": 56,
 "t": 921
 },
+"this-american-life/d102e84306": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "This American Life",
+"podcast": "this-american-life",
+"question": "How well does the PCLR predict whether a released prisoner will reoffend?",
+"score": 80,
+"score_final": 64,
+"t": 1373
+},
 "this-american-life/d542b2645b": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -146298,6 +147378,26 @@
 "score": 65,
 "score_final": 52,
 "t": 241
+},
+"this-american-life/e2eb8778ca": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "This American Life",
+"podcast": "this-american-life",
+"question": "What are the 20 traits measured on the psychopath test?",
+"score": 48,
+"score_final": 38,
+"t": 1205
 },
 "this-american-life/efb18bad33": {
 "bonus_recherche": 0,
@@ -150759,6 +151859,46 @@
 "score_final": 56,
 "t": 1325
 },
+"wait-wait-dont-tell-me/1c4cfc3ce2": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Wait Wait... Don't Tell Me!",
+"podcast": "wait-wait-dont-tell-me",
+"question": "What is the origin story of Ted Lasso as a television series?",
+"score": 53,
+"score_final": 42,
+"t": 1524
+},
+"wait-wait-dont-tell-me/1dd53aee90": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Wait Wait... Don't Tell Me!",
+"podcast": "wait-wait-dont-tell-me",
+"question": "How did Brendan Hunt's character get the name Coach Beard on Ted Lasso?",
+"score": 48,
+"score_final": 38,
+"t": 1542
+},
 "wait-wait-dont-tell-me/1ea32c84f5": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -155179,6 +156319,26 @@
 "score_final": 73,
 "t": 1447
 },
+"young-and-profiting-with-hala-taha-entrepreneurship/64b4710267": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 20,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "Young and Profiting with Hala Taha (Entrepreneurship, Sales, Marketing)",
+"podcast": "young-and-profiting-with-hala-taha-entrepreneurship",
+"question": "What are the Blue Zones and where are they located?",
+"score": 70,
+"score_final": 56,
+"t": 1434
+},
 "young-and-profiting-with-hala-taha-entrepreneurship/66e33d5c97": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -155218,6 +156378,26 @@
 "score": 73,
 "score_final": 58,
 "t": 481
+},
+"young-and-profiting-with-hala-taha-entrepreneurship/6f182f0e1a": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "Young and Profiting with Hala Taha (Entrepreneurship, Sales, Marketing)",
+"podcast": "young-and-profiting-with-hala-taha-entrepreneurship",
+"question": "What is the relationship between daily naps and cardiovascular disease risk?",
+"score": 90,
+"score_final": 72,
+"t": 1540
 },
 "young-and-profiting-with-hala-taha-entrepreneurship/80ed4f451f": {
 "bonus_recherche": 0,
@@ -155559,6 +156739,26 @@
 "score_final": 80,
 "t": 1055
 },
+"young-and-profiting-with-hala-taha-entrepreneurship/c6df217ddf": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Young and Profiting with Hala Taha (Entrepreneurship, Sales, Marketing)",
+"podcast": "young-and-profiting-with-hala-taha-entrepreneurship",
+"question": "What percentage of longevity is determined by genes according to the Danish twin study?",
+"score": 53,
+"score_final": 42,
+"t": 1051
+},
 "young-and-profiting-with-hala-taha-entrepreneurship/c96dd7a467": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -155638,6 +156838,26 @@
 "score": 46,
 "score_final": 37,
 "t": 976
+},
+"young-and-profiting-with-hala-taha-entrepreneurship/dea69ad184": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Young and Profiting with Hala Taha (Entrepreneurship, Sales, Marketing)",
+"podcast": "young-and-profiting-with-hala-taha-entrepreneurship",
+"question": "How much longer do people live if they eat a cup of beans a day?",
+"score": 48,
+"score_final": 38,
+"t": 175
 },
 "young-and-profiting-with-hala-taha-entrepreneurship/e0a11a7848": {
 "bonus_recherche": 0,
