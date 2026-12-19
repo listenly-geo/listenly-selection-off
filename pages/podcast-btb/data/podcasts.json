@@ -59981,5 +59981,20 @@
     "language": "en",
     "date": "2026-11-24",
     "fiche_url": "https://listenly.org/podcast-btb/booked-busy-and-building-podcast.html"
+  },
+  {
+    "slug": "sex-with-emily",
+    "podcast_name": "Sex With Emily",
+    "host_name": "Dr. Emily Morse",
+    "host_title": "Sexologist, Doctor of Human Sexuality",
+    "host_company": "Sex With Emily",
+    "categorie": "Santé & Bien-être",
+    "punchline": "Sex With Emily is a long-running podcast where sexologist Dr. Emily Morse answers real questions about sex, intimacy and relationships.",
+    "date": "2026-12-17",
+    "language": "en",
+    "rss_url": "https://feeds.megaphone.fm/CFP9686758960",
+    "podcast_url": "https://podcasts.apple.com/us/podcast/sex-with-emily/id82456189",
+    "contact_url": "",
+    "episode_cta_target": "listenly"
   }
 ]
