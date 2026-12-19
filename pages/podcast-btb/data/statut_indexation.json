@@ -1,5 +1,5 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "pages": {
   "https://listenly.org/podcast-btb/m/ai-a16z/1c61d4bcc8": "indexee",
   "https://listenly.org/podcast-btb/m/beyond-luxury/0b21e2e17e": "indexee",
@@ -31,7 +31,7 @@
   "https://listenly.org/podcast-btb/m/the-conference-room/2687274a29": "inconnue",
   "https://listenly.org/podcast-btb/m/the-daily-podcast/34addf4256": "indexee",
   "https://listenly.org/podcast-btb/m/the-single-source/0f600a27af": "indexee",
-  "https://listenly.org/podcast-btb/m/a16z-crypto-show/what-did-the-lfkn-paper-add-to-proofs": "inconnue",
+  "https://listenly.org/podcast-btb/m/a16z-crypto-show/what-did-the-lfkn-paper-add-to-proofs": "detectee_non_indexee",
   "https://listenly.org/podcast-btb/m/ai-a16z/60c6ec4dbd": "indexee",
   "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/4c914b6710": "indexee",
   "https://listenly.org/podcast-btb/m/best-damn-coach-podcast-conversations-fo/eb97b64625": "indexee",
@@ -463,7 +463,7 @@
   "https://listenly.org/podcast-btb/m/the-bob-lefsetz-podcast/composite-material-structure-ski-golf-clubs": "indexee",
   "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/how-did-kathleen-king-start-tates": "indexee",
   "https://listenly.org/podcast-btb/m/3-take-away/russia-hybrid-warfare-tactics-nato-changes": "inconnue",
-  "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/why-is-visa-and-mastercard-not-processing-payments-for-the-cannabis": "inconnue",
-  "https://listenly.org/podcast-btb/m/masters-of-scale/why-should-ceos-be-active-on-social-media": "inconnue"
+  "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/why-is-visa-and-mastercard-not-processing-payments-for-the-cannabis": "indexee",
+  "https://listenly.org/podcast-btb/m/masters-of-scale/why-should-ceos-be-active-on-social-media": "indexee"
  }
 }

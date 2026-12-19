@@ -616,6 +616,13 @@
   "position": 51.8
  },
  {
+  "requete": "the bad art friend",
+  "clics": 0,
+  "impressions": 4,
+  "ctr": 0,
+  "position": 85.5
+ },
+ {
   "requete": "the preconstruction podcast",
   "clics": 0,
   "impressions": 4,
@@ -1223,13 +1230,6 @@
   "impressions": 2,
   "ctr": 0,
   "position": 93.5
- },
- {
-  "requete": "the bad art friend",
-  "clics": 0,
-  "impressions": 2,
-  "ctr": 0,
-  "position": 83
  },
  {
   "requete": "the business development podcast",

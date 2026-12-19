@@ -72,6 +72,14 @@
   "position": 87.8
  },
  {
+  "requete": "the bad art friend",
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-is-bad-art-friend-by-robert-kolker",
+  "clics": 0,
+  "impressions": 4,
+  "ctr": 0,
+  "position": 85.5
+ },
+ {
   "requete": "evaluate the music discovery platforms company spotify on steven bartlett",
   "page": "https://listenly.org/podcast-btb/m/the-diary-of-a-ceo-with-steven-bartlett/9ed9bf7833",
   "clics": 0,
@@ -142,14 +150,6 @@
   "impressions": 2,
   "ctr": 0,
   "position": 93.5
- },
- {
-  "requete": "the bad art friend",
-  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-is-bad-art-friend-by-robert-kolker",
-  "clics": 0,
-  "impressions": 2,
-  "ctr": 0,
-  "position": 83
  },
  {
   "requete": "wikipedia error",

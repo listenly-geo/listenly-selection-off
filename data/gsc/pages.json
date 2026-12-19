@@ -1484,6 +1484,13 @@
   "position": 2
  },
  {
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-is-bad-art-friend-by-robert-kolker",
+  "clics": 0,
+  "impressions": 4,
+  "ctr": 0,
+  "position": 85.5
+ },
+ {
   "page": "https://listenly.org/podcast-btb/m/the-diary-of-a-ceo-with-steven-bartlett/7c7f11fe02",
   "clics": 0,
   "impressions": 4,
@@ -1503,6 +1510,13 @@
   "impressions": 4,
   "ctr": 0,
   "position": 8.8
+ },
+ {
+  "page": "https://listenly.org/podcast-btb/rec-tech-the-recruiting-technology-podca-podcast.html",
+  "clics": 0,
+  "impressions": 4,
+  "ctr": 0,
+  "position": 7.5
  },
  {
   "page": "https://listenly.org/podcast-btb/revenue-builders-podcast.html",
@@ -1818,13 +1832,6 @@
   "impressions": 3,
   "ctr": 0,
   "position": 29.7
- },
- {
-  "page": "https://listenly.org/podcast-btb/rec-tech-the-recruiting-technology-podca-podcast.html",
-  "clics": 0,
-  "impressions": 3,
-  "ctr": 0,
-  "position": 8
  },
  {
   "page": "https://listenly.org/podcast-btb/spotlight-on-procurement-podcast.html",
@@ -2301,13 +2308,6 @@
   "impressions": 2,
   "ctr": 0,
   "position": 89.5
- },
- {
-  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-is-bad-art-friend-by-robert-kolker",
-  "clics": 0,
-  "impressions": 2,
-  "ctr": 0,
-  "position": 83
  },
  {
   "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-is-the-colony-by-annika-norlin-notable",
