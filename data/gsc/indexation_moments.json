@@ -4651,12 +4651,12 @@
  },
  "acq2-by-acquired/5cf40ca698": {
   "page": "https://listenly.org/podcast-btb/m/acq2-by-acquired/how-did-hugging-face-pivot-to-ai-models",
-  "etat": "inconnue",
-  "couverture": "URL is unknown to Google",
-  "verdict": "NEUTRAL",
-  "derniere_exploration": "",
-  "canonique_google": "",
-  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "etat": "indexee",
+  "couverture": "Submitted and indexed",
+  "verdict": "PASS",
+  "derniere_exploration": "2026-12-19T12:03:52Z",
+  "canonique_google": "https://listenly.org/podcast-btb/m/acq2-by-acquired/how-did-hugging-face-pivot-to-ai-models",
+  "indexation": "INDEXING_ALLOWED",
   "controle": "2026-12-19"
  },
  "the-bob-lefsetz-podcast/028eb48387": {
@@ -4681,12 +4681,12 @@
  },
  "how-i-built-this-with-guy-raz/97e3e2ef5a": {
   "page": "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/how-did-zynga-monetize-social-games",
-  "etat": "inconnue",
-  "couverture": "URL is unknown to Google",
-  "verdict": "NEUTRAL",
-  "derniere_exploration": "",
-  "canonique_google": "",
-  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "etat": "indexee",
+  "couverture": "Submitted and indexed",
+  "verdict": "PASS",
+  "derniere_exploration": "2026-12-19T12:12:05Z",
+  "canonique_google": "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/how-did-zynga-monetize-social-games",
+  "indexation": "INDEXING_ALLOWED",
   "controle": "2026-12-19"
  },
  "the-angel-next-door/0931bae7bc": {
