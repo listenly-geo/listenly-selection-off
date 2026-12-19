@@ -81,13 +81,13 @@
  },
  "16-minutes-news-by-a16z/922f63485b": {
   "page": "https://listenly.org/podcast-btb/m/16-minutes-news-by-a16z/do-malaria-vaccines-stop-spread",
-  "etat": "inconnue",
-  "couverture": "URL is unknown to Google",
+  "etat": "detectee_non_indexee",
+  "couverture": "Discovered - currently not indexed",
   "verdict": "NEUTRAL",
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-18"
+  "controle": "2026-12-19"
  },
  "3-take-away/6eda23f533": {
   "page": "https://listenly.org/podcast-btb/m/3-take-away/6eda23f533",
@@ -207,7 +207,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-18"
+  "controle": "2026-12-19"
  },
  "3-take-away/ebb311cf70": {
   "page": "https://listenly.org/podcast-btb/m/3-take-away/ebb311cf70",
@@ -847,7 +847,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-18"
+  "controle": "2026-12-19"
  },
  "morning-brew-daily/bd309575a3": {
   "page": "https://listenly.org/podcast-btb/m/morning-brew-daily/bd309575a3",
@@ -1627,7 +1627,7 @@
   "derniere_exploration": "2026-11-14T10:41:29Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/wait-wait-dont-tell-me/31cce4ce8b",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-18"
+  "controle": "2026-12-19"
  },
  "the-tim-ferriss-show/a6013cc99e": {
   "page": "https://listenly.org/podcast-btb/m/the-tim-ferriss-show/a6013cc99e",
@@ -1907,7 +1907,7 @@
   "derniere_exploration": "2026-11-16T16:36:31Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/black-women-s-health/2a1eefdf6b",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-18"
+  "controle": "2026-12-19"
  },
  "3-take-away/3feaa89738": {
   "page": "https://listenly.org/podcast-btb/m/3-take-away/3feaa89738",
@@ -2047,7 +2047,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-18"
+  "controle": "2026-12-19"
  },
  "nerding-out-with-viktor/c8004e31a5": {
   "page": "https://listenly.org/podcast-btb/m/nerding-out-with-viktor/c8004e31a5",
@@ -2087,7 +2087,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-18"
+  "controle": "2026-12-19"
  },
  "lcr-media-podcast/7bea42e43e": {
   "page": "https://listenly.org/podcast-btb/m/lcr-media-podcast/7bea42e43e",
@@ -2137,7 +2137,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-18"
+  "controle": "2026-12-19"
  },
  "doctor-demographics-podcast/413ce6a193": {
   "page": "https://listenly.org/podcast-btb/m/doctor-demographics-podcast/413ce6a193",
@@ -2187,7 +2187,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-18"
+  "controle": "2026-12-19"
  },
  "customer-first-thinking/7f8a9956a3": {
   "page": "https://listenly.org/podcast-btb/m/customer-first-thinking/7f8a9956a3",
@@ -2207,7 +2207,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-18"
+  "controle": "2026-12-19"
  },
  "blueprint-for-wealth/9618154123": {
   "page": "https://listenly.org/podcast-btb/m/blueprint-for-wealth/9618154123",
@@ -2657,7 +2657,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-18"
+  "controle": "2026-12-19"
  },
  "creative-genius-podcast/c1b464ec08": {
   "page": "https://listenly.org/podcast-btb/m/creative-genius-podcast/metal-vs-plexiglass-for-fine-art-photos",
@@ -3357,7 +3357,7 @@
   "derniere_exploration": "2026-12-04T10:19:20Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/1f211ae527",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-18"
+  "controle": "2026-12-19"
  },
  "the-daily-podcast/8f819761ab": {
   "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/8f819761ab",
@@ -4227,7 +4227,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-18"
+  "controle": "2026-12-19"
  },
  "b2b-vault-the-biz-to-biz-podcast/f4e221db9e": {
   "page": "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/why-is-seo-harder-and-slower-now",
@@ -4317,7 +4317,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-18"
+  "controle": "2026-12-19"
  },
  "pod-save-america/0215b81b1f": {
   "page": "https://listenly.org/podcast-btb/m/pod-save-america/jensen-huang-nvidia-management-structure",
@@ -4377,7 +4377,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-18"
+  "controle": "2026-12-19"
  },
  "masters-of-scale/ed95943e7b": {
   "page": "https://listenly.org/podcast-btb/m/masters-of-scale/how-did-benjamin-grahams-investment-philosophy-influence-warren",
@@ -4447,7 +4447,7 @@
   "derniere_exploration": "2026-12-16T08:06:06Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/masters-of-scale/a24-latest-funding-round-valuation",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-18"
+  "controle": "2026-12-19"
  },
  "b2b-vault-the-biz-to-biz-podcast/1c0825d7b5": {
   "page": "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/medical-alert-dog-vs-seeing-eye-dog",
