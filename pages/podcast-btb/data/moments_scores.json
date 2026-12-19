@@ -1779,6 +1779,26 @@
 "score_final": 72,
 "t": 1278
 },
+"3-take-away/6fff2779a9": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 20,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "3 Takeaways™",
+"podcast": "3-take-away",
+"question": "Why did Apple put stores in malls when Steve Jobs hated malls?",
+"score": 90,
+"score_final": 72,
+"t": 185
+},
 "3-take-away/71b16cc385": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -1878,6 +1898,26 @@
 "score": 46,
 "score_final": 37,
 "t": 350
+},
+"3-take-away/8f77ef66d9": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 20,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "3 Takeaways™",
+"podcast": "3-take-away",
+"question": "Why did Apple decide that customers should not purchase on their first store visit?",
+"score": 85,
+"score_final": 68,
+"t": 453
 },
 "3-take-away/9061adb151": {
 "bonus_recherche": 0,
@@ -2039,6 +2079,26 @@
 "score_final": 55,
 "t": 896
 },
+"3-take-away/b1b17e041c": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 4,
+"detail": {
+"credibilite": 15,
+"forme": 5,
+"maillage": 10,
+"richesse": 20,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "3 Takeaways™",
+"podcast": "3-take-away",
+"question": "What was the Genius Bar and why did Apple put customer service on display instead of hiding it?",
+"score": 65,
+"score_final": 56,
+"t": 548
+},
 "3-take-away/bc3c076935": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -2138,6 +2198,26 @@
 "score": 75,
 "score_final": 60,
 "t": 546
+},
+"3-take-away/dca9cfe3f2": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 20,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "3 Takeaways™",
+"podcast": "3-take-away",
+"question": "Why did Apple decide to build 6,000 square foot stores when they only had four computer products?",
+"score": 75,
+"score_final": 60,
+"t": 272
 },
 "3-take-away/e588683243": {
 "bonus_recherche": 0,
@@ -4919,6 +4999,26 @@
 "score_final": 58,
 "t": 1440
 },
+"acq2-by-acquired/294c033056": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 20,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "ACQ2 by Acquired",
+"podcast": "acq2-by-acquired",
+"question": "What is the significance of the bench press and 40-yard dash in NFL quarterback evaluation?",
+"score": 65,
+"score_final": 52,
+"t": 290
+},
 "acq2-by-acquired/2acc5f3263": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -5139,6 +5239,26 @@
 "score_final": 64,
 "t": 762
 },
+"acq2-by-acquired/4eae1274bf": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "ACQ2 by Acquired",
+"podcast": "acq2-by-acquired",
+"question": "How did Bill Walsh's approach to player conditioning differ from other NFL teams?",
+"score": 66,
+"score_final": 53,
+"t": 1283
+},
 "acq2-by-acquired/51b1c950e9": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -5339,6 +5459,26 @@
 "score_final": 80,
 "t": 280
 },
+"acq2-by-acquired/82444534db": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 20,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "ACQ2 by Acquired",
+"podcast": "acq2-by-acquired",
+"question": "What is the West Coast offense and how did Bill Walsh's play-calling system differ from what Joe Montana learned at Notre Dame?",
+"score": 80,
+"score_final": 64,
+"t": 743
+},
 "acq2-by-acquired/83a9122a1a": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -5458,6 +5598,26 @@
 "score": 93,
 "score_final": 74,
 "t": 83
+},
+"acq2-by-acquired/a60b2bd927": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "ACQ2 by Acquired",
+"podcast": "acq2-by-acquired",
+"question": "What round was Joe Montana drafted in the NFL?",
+"score": 56,
+"score_final": 45,
+"t": 273
 },
 "acq2-by-acquired/a94b2b8ad7": {
 "bonus_recherche": 0,
@@ -12859,6 +13019,26 @@
 "score_final": 68,
 "t": 779
 },
+"b2b-vault-the-biz-to-biz-podcast/3d0473aeb4": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "B2B Vault: The Biz To Biz Podcast",
+"podcast": "b2b-vault-the-biz-to-biz-podcast",
+"question": "How effective is character entertainment at trade shows?",
+"score": 100,
+"score_final": 80,
+"t": 1074
+},
 "b2b-vault-the-biz-to-biz-podcast/44c78a1f0b": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -12998,6 +13178,26 @@
 "score": 54,
 "score_final": 43,
 "t": 318
+},
+"b2b-vault-the-biz-to-biz-podcast/59da52686f": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 2,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "B2B Vault: The Biz To Biz Podcast",
+"podcast": "b2b-vault-the-biz-to-biz-podcast",
+"question": "How does David Babcock coach clients on maximizing social media value from trade show photos?",
+"score": 53,
+"score_final": 44,
+"t": 503
 },
 "b2b-vault-the-biz-to-biz-podcast/628f9d5e29": {
 "bonus_recherche": 0,
@@ -13499,6 +13699,26 @@
 "score_final": 72,
 "t": 207
 },
+"b2b-vault-the-biz-to-biz-podcast/d85c510a15": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "B2B Vault: The Biz To Biz Podcast",
+"podcast": "b2b-vault-the-biz-to-biz-podcast",
+"question": "How can trade show exhibitors use character impersonators to attract and qualify leads?",
+"score": 100,
+"score_final": 80,
+"t": 342
+},
 "b2b-vault-the-biz-to-biz-podcast/e049c681be": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -13558,6 +13778,26 @@
 "score": 93,
 "score_final": 94,
 "t": 329
+},
+"b2b-vault-the-biz-to-biz-podcast/f2316e7a0b": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "B2B Vault: The Biz To Biz Podcast",
+"podcast": "b2b-vault-the-biz-to-biz-podcast",
+"question": "Why do trade show attendees stop at booths with character entertainment instead of walking past?",
+"score": 95,
+"score_final": 76,
+"t": 283
 },
 "b2b-vault-the-biz-to-biz-podcast/f3d25b64c0": {
 "bonus_recherche": 0,
@@ -37999,6 +38239,26 @@
 "score_final": 56,
 "t": 1259
 },
+"date-line-nbc/6ec6d43cfd": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Dateline NBC",
+"podcast": "date-line-nbc",
+"question": "When was the first DNA conviction in the US?",
+"score": 53,
+"score_final": 42,
+"t": 1044
+},
 "date-line-nbc/6fe4cd0321": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -38038,6 +38298,26 @@
 "score": 76,
 "score_final": 61,
 "t": 399
+},
+"date-line-nbc/79ea5bc6d4": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "Dateline NBC",
+"podcast": "date-line-nbc",
+"question": "What is the impact of wrongful convictions on families of murder victims?",
+"score": 90,
+"score_final": 72,
+"t": 1159
 },
 "date-line-nbc/7f39189f94": {
 "bonus_recherche": 0,
@@ -38159,6 +38439,26 @@
 "score_final": 54,
 "t": 569
 },
+"date-line-nbc/95be80f400": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "Dateline NBC",
+"podcast": "date-line-nbc",
+"question": "How long do wrongfully convicted prisoners serve?",
+"score": 90,
+"score_final": 72,
+"t": 1303
+},
 "date-line-nbc/a54e75eb63": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -38278,6 +38578,26 @@
 "score": 66,
 "score_final": 53,
 "t": 361
+},
+"date-line-nbc/dc3cff808a": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Dateline NBC",
+"podcast": "date-line-nbc",
+"question": "What challenges do exonerated prisoners face when reintegrating into society?",
+"score": 66,
+"score_final": 53,
+"t": 1492
 },
 "date-line-nbc/f343b47116": {
 "bonus_recherche": 0,
@@ -53799,6 +54119,26 @@
 "score_final": 56,
 "t": 880
 },
+"freakonomics-radio/3abdd49c9a": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Freakonomics Radio",
+"podcast": "freakonomics-radio",
+"question": "When was Handel's Messiah first performed and in what city?",
+"score": 53,
+"score_final": 42,
+"t": 227
+},
 "freakonomics-radio/3aed34d5b1": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -53959,6 +54299,26 @@
 "score_final": 42,
 "t": 1159
 },
+"freakonomics-radio/64469cced4": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "Freakonomics Radio",
+"podcast": "freakonomics-radio",
+"question": "What is Handel's Messiah and what style of musical composition is it?",
+"score": 80,
+"score_final": 64,
+"t": 1369
+},
 "freakonomics-radio/678b468d57": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -54099,6 +54459,26 @@
 "score_final": 72,
 "t": 1085
 },
+"freakonomics-radio/96949c903c": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Freakonomics Radio",
+"podcast": "freakonomics-radio",
+"question": "Why has Handel's Messiah endured and remained popular for nearly 300 years?",
+"score": 48,
+"score_final": 38,
+"t": 1668
+},
 "freakonomics-radio/a100597094": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -54107,16 +54487,16 @@
 "credibilite": 15,
 "forme": 30,
 "maillage": 10,
-"richesse": 6,
+"richesse": 20,
 "sujet": 5
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "Freakonomics Radio",
 "podcast": "freakonomics-radio",
 "question": "What evidence exists for rising suicide rates among young people in the United States?",
-"score": 66,
-"score_final": 53,
+"score": 80,
+"score_final": 64,
 "t": 836
 },
 "freakonomics-radio/a6f98e781c": {
@@ -54358,6 +54738,26 @@
 "score": 83,
 "score_final": 66,
 "t": 912
+},
+"freakonomics-radio/f84771b009": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "Freakonomics Radio",
+"podcast": "freakonomics-radio",
+"question": "What is the function of a conductor in orchestral music performance?",
+"score": 75,
+"score_final": 60,
+"t": 411
 },
 "freightwaves-live-an-events-podcast/135b2f4a8a": {
 "bonus_recherche": 0,
@@ -59499,6 +59899,26 @@
 "score_final": 60,
 "t": 371
 },
+"guy-kawasaki-s-remarkable-people/17702da6b8": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 5,
+"richesse": 20,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "Guy Kawasaki's Remarkable People",
+"podcast": "guy-kawasaki-s-remarkable-people",
+"question": "How has the presumption of regularity in federal courts changed regarding Department of Justice credibility?",
+"score": 75,
+"score_final": 60,
+"t": 659
+},
 "guy-kawasaki-s-remarkable-people/1c18d8a2dc": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -59618,6 +60038,26 @@
 "score": 80,
 "score_final": 64,
 "t": 1338
+},
+"guy-kawasaki-s-remarkable-people/30333f8b2b": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Guy Kawasaki's Remarkable People",
+"podcast": "guy-kawasaki-s-remarkable-people",
+"question": "What is the role of White House Special Counsel and who do they represent?",
+"score": 48,
+"score_final": 38,
+"t": 215
 },
 "guy-kawasaki-s-remarkable-people/33bab57bc0": {
 "bonus_recherche": 0,
@@ -59818,6 +60258,26 @@
 "score": 65,
 "score_final": 52,
 "t": 1479
+},
+"guy-kawasaki-s-remarkable-people/6e6c019e5b": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 5,
+"richesse": 20,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "Guy Kawasaki's Remarkable People",
+"podcast": "guy-kawasaki-s-remarkable-people",
+"question": "How has DOJ credibility changed in federal courts?",
+"score": 75,
+"score_final": 60,
+"t": 602
 },
 "guy-kawasaki-s-remarkable-people/792d98cc62": {
 "bonus_recherche": 0,
@@ -65559,6 +66019,26 @@
 "score_final": 72,
 "t": 1170
 },
+"how-i-built-this-with-guy-raz/a49f261cbd": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 5,
+"richesse": 11,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "How I Built This with Guy Raz",
+"podcast": "how-i-built-this-with-guy-raz",
+"question": "How can home bakers build a business during COVID-19?",
+"score": 51,
+"score_final": 41,
+"t": 242
+},
 "how-i-built-this-with-guy-raz/b69ed39341": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -65798,6 +66278,26 @@
 "score": 79,
 "score_final": 63,
 "t": 600
+},
+"how-i-built-this-with-guy-raz/e4a6ff29ca": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 5,
+"richesse": 16,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "How I Built This with Guy Raz",
+"podcast": "how-i-built-this-with-guy-raz",
+"question": "What is the cottage license revenue limit in Connecticut for home-based food businesses?",
+"score": 81,
+"score_final": 65,
+"t": 1395
 },
 "how-i-built-this-with-guy-raz/e7351d98c5": {
 "bonus_recherche": 0,
@@ -85819,6 +86319,26 @@
 "score_final": 51,
 "t": 504
 },
+"masters-of-scale/11a52dc5f3": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "Masters of Scale",
+"podcast": "masters-of-scale",
+"question": "What is the cost of not taking risks in business investment?",
+"score": 100,
+"score_final": 80,
+"t": 132
+},
 "masters-of-scale/1b93679847": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -86019,6 +86539,26 @@
 "score_final": 53,
 "t": 237
 },
+"masters-of-scale/58f5976905": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "Masters of Scale",
+"podcast": "masters-of-scale",
+"question": "Why do traditional venture investors avoid investing in African markets despite innovation potential?",
+"score": 100,
+"score_final": 80,
+"t": 590
+},
 "masters-of-scale/5bda5160e0": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -86198,6 +86738,26 @@
 "score": 79,
 "score_final": 63,
 "t": 1545
+},
+"masters-of-scale/9bb2a2360b": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 20,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "Masters of Scale",
+"podcast": "masters-of-scale",
+"question": "How does Acumen Academy develop leaders in emerging markets?",
+"score": 80,
+"score_final": 64,
+"t": 1593
 },
 "masters-of-scale/9d865d30a3": {
 "bonus_recherche": 0,
@@ -86498,6 +87058,26 @@
 "score": 93,
 "score_final": 74,
 "t": 948
+},
+"masters-of-scale/ef23589829": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "Masters of Scale",
+"podcast": "masters-of-scale",
+"question": "What is patient capital and how does it differ from traditional venture capital investment?",
+"score": 90,
+"score_final": 72,
+"t": 231
 },
 "masters-of-scale/f12c3801fc": {
 "bonus_recherche": 0,
@@ -95787,16 +96367,16 @@
 "credibilite": 15,
 "forme": 30,
 "maillage": 5,
-"richesse": 6,
+"richesse": 20,
 "sujet": 5
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "Pod Save America",
 "podcast": "pod-save-america",
 "question": "What is the relationship between candidate ideology and electoral success when economic messaging is constant?",
-"score": 61,
-"score_final": 49,
+"score": 75,
+"score_final": 60,
 "t": 1273
 },
 "pod-save-america/97e88dc3f6": {
@@ -116819,6 +117399,26 @@
 "score_final": 45,
 "t": 1690
 },
+"the-bob-lefsetz-podcast/010c7b6077": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Bob Lefsetz Podcast",
+"podcast": "the-bob-lefsetz-podcast",
+"question": "What is Wyclef Jean's approach to music and art?",
+"score": 80,
+"score_final": 64,
+"t": 1271
+},
 "the-bob-lefsetz-podcast/028eb48387": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -116919,6 +117519,26 @@
 "score_final": 58,
 "t": 618
 },
+"the-bob-lefsetz-podcast/18441e4c9d": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 15,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Bob Lefsetz Podcast",
+"podcast": "the-bob-lefsetz-podcast",
+"question": "How did Wyclef Jean discover music and learn jazz?",
+"score": 65,
+"score_final": 52,
+"t": 275
+},
 "the-bob-lefsetz-podcast/1a5f5ef324": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -116978,6 +117598,26 @@
 "score": 65,
 "score_final": 52,
 "t": 205
+},
+"the-bob-lefsetz-podcast/349a8f347a": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Bob Lefsetz Podcast",
+"podcast": "the-bob-lefsetz-podcast",
+"question": "Why did Wyclef Jean stop drinking coffee?",
+"score": 53,
+"score_final": 42,
+"t": 1075
 },
 "the-bob-lefsetz-podcast/41490fb331": {
 "bonus_recherche": 0,
@@ -117158,6 +117798,26 @@
 "score": 65,
 "score_final": 52,
 "t": 443
+},
+"the-bob-lefsetz-podcast/867b1c3d75": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 20,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Bob Lefsetz Podcast",
+"podcast": "the-bob-lefsetz-podcast",
+"question": "How did battle rap help Wyclef Jean as self-defense?",
+"score": 80,
+"score_final": 64,
+"t": 61
 },
 "the-bob-lefsetz-podcast/8933d078bb": {
 "bonus_recherche": 0,
@@ -125759,6 +126419,26 @@
 "score_final": 44,
 "t": 126
 },
+"the-diary-of-a-ceo-with-steven-bartlett/3f4d795f72": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Diary Of A CEO with Steven Bartlett",
+"podcast": "the-diary-of-a-ceo-with-steven-bartlett",
+"question": "What is the difference between great art and what people think should be great art?",
+"score": 90,
+"score_final": 72,
+"t": 1062
+},
 "the-diary-of-a-ceo-with-steven-bartlett/40c3eee48b": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -125938,6 +126618,26 @@
 "score": 46,
 "score_final": 57,
 "t": 180
+},
+"the-diary-of-a-ceo-with-steven-bartlett/6d772f0891": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Diary Of A CEO with Steven Bartlett",
+"podcast": "the-diary-of-a-ceo-with-steven-bartlett",
+"question": "What common trait do successful artists and founders share according to Rick Rubin?",
+"score": 85,
+"score_final": 68,
+"t": 489
 },
 "the-diary-of-a-ceo-with-steven-bartlett/6e17274ded": {
 "bonus_recherche": 0,
@@ -126179,6 +126879,26 @@
 "score_final": 68,
 "t": 1128
 },
+"the-diary-of-a-ceo-with-steven-bartlett/a3ed8dd90f": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Diary Of A CEO with Steven Bartlett",
+"podcast": "the-diary-of-a-ceo-with-steven-bartlett",
+"question": "How does Rick Rubin approach working with artists on new material?",
+"score": 56,
+"score_final": 45,
+"t": 575
+},
 "the-diary-of-a-ceo-with-steven-bartlett/a76fbfb144": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -126298,6 +127018,26 @@
 "score": 68,
 "score_final": 54,
 "t": 150
+},
+"the-diary-of-a-ceo-with-steven-bartlett/d3dfb529b5": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Diary Of A CEO with Steven Bartlett",
+"podcast": "the-diary-of-a-ceo-with-steven-bartlett",
+"question": "How can artists overcome self-doubt and lack of self-trust?",
+"score": 85,
+"score_final": 68,
+"t": 1119
 },
 "the-diary-of-a-ceo-with-steven-bartlett/d6bbf30692": {
 "bonus_recherche": 0,
@@ -134739,6 +135479,26 @@
 "score_final": 68,
 "t": 323
 },
+"the-mel-robbins-podcast/181abfb7d0": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Mel Robbins Podcast",
+"podcast": "the-mel-robbins-podcast",
+"question": "Can you change someone with a narcissistic personality?",
+"score": 75,
+"score_final": 60,
+"t": 648
+},
 "the-mel-robbins-podcast/1fa0315647": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -134979,6 +135739,26 @@
 "score_final": 78,
 "t": 384
 },
+"the-mel-robbins-podcast/958e6e168c": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Mel Robbins Podcast",
+"podcast": "the-mel-robbins-podcast",
+"question": "What is the difference between narcissism and narcissistic personality disorder?",
+"score": 80,
+"score_final": 64,
+"t": 459
+},
 "the-mel-robbins-podcast/9781e5b5c2": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -135058,6 +135838,26 @@
 "score": 78,
 "score_final": 62,
 "t": 610
+},
+"the-mel-robbins-podcast/ac635284f6": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Mel Robbins Podcast",
+"podcast": "the-mel-robbins-podcast",
+"question": "What is narcissism as a personality style?",
+"score": 75,
+"score_final": 60,
+"t": 159
 },
 "the-mel-robbins-podcast/b079223dc7": {
 "bonus_recherche": 0,
@@ -135398,6 +136198,26 @@
 "score": 51,
 "score_final": 41,
 "t": 488
+},
+"the-mel-robbins-podcast/f3542f64b1": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Mel Robbins Podcast",
+"podcast": "the-mel-robbins-podcast",
+"question": "What is the core insecurity behind narcissistic behavior?",
+"score": 75,
+"score_final": 60,
+"t": 325
 },
 "the-mel-robbins-podcast/f9ca264f43": {
 "bonus_recherche": 0,
@@ -143239,6 +144059,26 @@
 "score_final": 62,
 "t": 600
 },
+"the-tim-ferriss-show/2a30e38ea7": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Tim Ferriss Show",
+"podcast": "the-tim-ferriss-show",
+"question": "What is the connection between herpes viruses and dementia risk?",
+"score": 76,
+"score_final": 61,
+"t": 847
+},
 "the-tim-ferriss-show/2c165b4253": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -143378,6 +144218,26 @@
 "score": 70,
 "score_final": 56,
 "t": 1736
+},
+"the-tim-ferriss-show/6a1b6e0812": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 11,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Tim Ferriss Show",
+"podcast": "the-tim-ferriss-show",
+"question": "What is urolithin A and how does it support brain and cellular health?",
+"score": 71,
+"score_final": 57,
+"t": 1124
 },
 "the-tim-ferriss-show/6c77330e61": {
 "bonus_recherche": 0,
@@ -143619,6 +144479,26 @@
 "score_final": 58,
 "t": 1362
 },
+"the-tim-ferriss-show/ae8f384593": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 20,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Tim Ferriss Show",
+"podcast": "the-tim-ferriss-show",
+"question": "How much does the Shingrix vaccine reduce dementia risk according to recent studies?",
+"score": 75,
+"score_final": 60,
+"t": 885
+},
 "the-tim-ferriss-show/b042ca9f07": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -143798,6 +144678,26 @@
 "score": 73,
 "score_final": 58,
 "t": 168
+},
+"the-tim-ferriss-show/fe457d7cb8": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Tim Ferriss Show",
+"podcast": "the-tim-ferriss-show",
+"question": "What is the dark matter of nutrition and why does it matter for brain health?",
+"score": 90,
+"score_final": 72,
+"t": 315
 },
 "the-tim-ferriss-show/feeaa86efe": {
 "bonus_recherche": 0,
@@ -144079,6 +144979,26 @@
 "score_final": 45,
 "t": 1348
 },
+"the-toddle-about-show/28ee3f5b56": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Toddle About Show",
+"podcast": "the-toddle-about-show",
+"question": "When does UK childcare funding start and how are the funded hours calculated?",
+"score": 90,
+"score_final": 72,
+"t": 142
+},
 "the-toddle-about-show/3e6e52165c": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -144138,6 +145058,46 @@
 "score": 68,
 "score_final": 54,
 "t": 847
+},
+"the-toddle-about-show/544a3fcd91": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Toddle About Show",
+"podcast": "the-toddle-about-show",
+"question": "What is the 'default parent' problem and how does it affect working families?",
+"score": 80,
+"score_final": 64,
+"t": 912
+},
+"the-toddle-about-show/556587dceb": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 16,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Toddle About Show",
+"podcast": "the-toddle-about-show",
+"question": "What are the income thresholds for UK tax-free childcare?",
+"score": 86,
+"score_final": 69,
+"t": 1137
 },
 "the-toddle-about-show/57185af575": {
 "bonus_recherche": 0,
@@ -144458,6 +145418,26 @@
 "score": 73,
 "score_final": 58,
 "t": 9
+},
+"the-toddle-about-show/a3ec3b6b01": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Toddle About Show",
+"podcast": "the-toddle-about-show",
+"question": "What is the UK child benefit income threshold and how do pension contributions affect eligibility?",
+"score": 68,
+"score_final": 54,
+"t": 1211
 },
 "the-toddle-about-show/a6e3e657f4": {
 "bonus_recherche": 0,
@@ -151807,16 +152787,16 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 5,
-"richesse": 3,
+"richesse": 20,
 "sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "Wait Wait... Don't Tell Me!",
 "podcast": "wait-wait-dont-tell-me",
 "question": "What leadership philosophy does Helena Foulkes apply from her business career to politics?",
-"score": 58,
-"score_final": 46,
+"score": 75,
+"score_final": 60,
 "t": 1423
 },
 "wait-wait-dont-tell-me/10c364d8ae": {
@@ -151999,6 +152979,26 @@
 "score_final": 29,
 "t": 1139
 },
+"wait-wait-dont-tell-me/43a40090a9": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Wait Wait... Don't Tell Me!",
+"podcast": "wait-wait-dont-tell-me",
+"question": "How did Sterling Harjo teach himself filmmaking and video production?",
+"score": 53,
+"score_final": 42,
+"t": 1452
+},
 "wait-wait-dont-tell-me/473295ab06": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -152118,6 +153118,26 @@
 "score": 46,
 "score_final": 37,
 "t": 1414
+},
+"wait-wait-dont-tell-me/5da9caf9e8": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Wait Wait... Don't Tell Me!",
+"podcast": "wait-wait-dont-tell-me",
+"question": "What is Four Sheets to the Whim about?",
+"score": 53,
+"score_final": 42,
+"t": 1273
 },
 "wait-wait-dont-tell-me/6cf420c957": {
 "bonus_recherche": 0,
@@ -152339,6 +153359,26 @@
 "score_final": 21,
 "t": 753
 },
+"wait-wait-dont-tell-me/b4877a550c": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Wait Wait... Don't Tell Me!",
+"podcast": "wait-wait-dont-tell-me",
+"question": "When did Sterling Harjo win the MacArthur Genius Grant and what was his reaction?",
+"score": 58,
+"score_final": 46,
+"t": 1514
+},
 "wait-wait-dont-tell-me/b6a08b4f34": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -152418,6 +153458,26 @@
 "score": 51,
 "score_final": 41,
 "t": 1635
+},
+"wait-wait-dont-tell-me/d7956e9047": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Wait Wait... Don't Tell Me!",
+"podcast": "wait-wait-dont-tell-me",
+"question": "What is Reservation Dogs about according to Sterling Harjo?",
+"score": 53,
+"score_final": 42,
+"t": 1277
 },
 "wait-wait-dont-tell-me/e10658d2a4": {
 "bonus_recherche": 0,
@@ -156239,6 +157299,26 @@
 "score_final": 66,
 "t": 1197
 },
+"young-and-profiting-with-hala-taha-entrepreneurship/4b3451be0c": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "Young and Profiting with Hala Taha (Entrepreneurship, Sales, Marketing)",
+"podcast": "young-and-profiting-with-hala-taha-entrepreneurship",
+"question": "How has AI changed the way people should approach learning?",
+"score": 85,
+"score_final": 68,
+"t": 416
+},
 "young-and-profiting-with-hala-taha-entrepreneurship/6069abfe06": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -156419,6 +157499,26 @@
 "score_final": 53,
 "t": 180
 },
+"young-and-profiting-with-hala-taha-entrepreneurship/831a9b73f8": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "Young and Profiting with Hala Taha (Entrepreneurship, Sales, Marketing)",
+"podcast": "young-and-profiting-with-hala-taha-entrepreneurship",
+"question": "What is a voluntary force function and why does it matter for learning?",
+"score": 90,
+"score_final": 72,
+"t": 581
+},
 "young-and-profiting-with-hala-taha-entrepreneurship/8905185711": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -156518,6 +157618,26 @@
 "score": 75,
 "score_final": 60,
 "t": 167
+},
+"young-and-profiting-with-hala-taha-entrepreneurship/a302018346": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "Young and Profiting with Hala Taha (Entrepreneurship, Sales, Marketing)",
+"podcast": "young-and-profiting-with-hala-taha-entrepreneurship",
+"question": "What is over-learning and how does it impact productivity?",
+"score": 85,
+"score_final": 68,
+"t": 260
 },
 "young-and-profiting-with-hala-taha-entrepreneurship/a32aea6aba": {
 "bonus_recherche": 0,
@@ -156638,6 +157758,26 @@
 "score": 61,
 "score_final": 49,
 "t": 540
+},
+"young-and-profiting-with-hala-taha-entrepreneurship/b4fa02a913": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "Young and Profiting with Hala Taha (Entrepreneurship, Sales, Marketing)",
+"podcast": "young-and-profiting-with-hala-taha-entrepreneurship",
+"question": "What is the difference between just-in-case learning and just-in-time learning?",
+"score": 85,
+"score_final": 68,
+"t": 328
 },
 "young-and-profiting-with-hala-taha-entrepreneurship/ba3dfc6b99": {
 "bonus_recherche": 0,
