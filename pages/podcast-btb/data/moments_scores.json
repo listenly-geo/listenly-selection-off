@@ -4907,7 +4907,7 @@
 "credibilite": 15,
 "forme": 5,
 "maillage": 10,
-"richesse": 8,
+"richesse": 20,
 "sujet": 15
 },
 "gate": false,
@@ -4915,8 +4915,8 @@
 "nom": "ACQ2 by Acquired",
 "podcast": "acq2-by-acquired",
 "question": "What is Hugging Face and how many AI builders use the platform?",
-"score": 53,
-"score_final": 42,
+"score": 65,
+"score_final": 52,
 "t": 62
 },
 "acq2-by-acquired/169317be8a": {
@@ -5247,16 +5247,16 @@
 "credibilite": 15,
 "forme": 30,
 "maillage": 10,
-"richesse": 6,
+"richesse": 20,
 "sujet": 5
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "ACQ2 by Acquired",
 "podcast": "acq2-by-acquired",
 "question": "How did Bill Walsh's approach to player conditioning differ from other NFL teams?",
-"score": 66,
-"score_final": 53,
+"score": 80,
+"score_final": 64,
 "t": 1283
 },
 "acq2-by-acquired/51b1c950e9": {
@@ -5607,7 +5607,7 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 10,
-"richesse": 6,
+"richesse": 15,
 "sujet": 5
 },
 "gate": false,
@@ -5615,8 +5615,8 @@
 "nom": "ACQ2 by Acquired",
 "podcast": "acq2-by-acquired",
 "question": "What round was Joe Montana drafted in the NFL?",
-"score": 56,
-"score_final": 45,
+"score": 65,
+"score_final": 52,
 "t": 273
 },
 "acq2-by-acquired/a94b2b8ad7": {
@@ -5787,16 +5787,16 @@
 "credibilite": 15,
 "forme": 5,
 "maillage": 10,
-"richesse": 8,
-"sujet": 15
+"richesse": 16,
+"sujet": 25
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "ACQ2 by Acquired",
 "podcast": "acq2-by-acquired",
 "question": "How many models and datasets have been shared on the Hugging Face platform?",
-"score": 53,
-"score_final": 42,
+"score": 71,
+"score_final": 57,
 "t": 187
 },
 "acq2-by-acquired/e10aefaee8": {
@@ -13187,16 +13187,16 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 10,
-"richesse": 3,
-"sujet": 5
+"richesse": 15,
+"sujet": 25
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "B2B Vault: The Biz To Biz Podcast",
 "podcast": "b2b-vault-the-biz-to-biz-podcast",
 "question": "How does David Babcock coach clients on maximizing social media value from trade show photos?",
-"score": 53,
-"score_final": 44,
+"score": 85,
+"score_final": 70,
 "t": 503
 },
 "b2b-vault-the-biz-to-biz-podcast/628f9d5e29": {
@@ -38247,7 +38247,7 @@
 "credibilite": 15,
 "forme": 15,
 "maillage": 10,
-"richesse": 8,
+"richesse": 20,
 "sujet": 5
 },
 "gate": false,
@@ -38255,8 +38255,8 @@
 "nom": "Dateline NBC",
 "podcast": "date-line-nbc",
 "question": "When was the first DNA conviction in the US?",
-"score": 53,
-"score_final": 42,
+"score": 65,
+"score_final": 52,
 "t": 1044
 },
 "date-line-nbc/6fe4cd0321": {
@@ -54007,16 +54007,16 @@
 "credibilite": 15,
 "forme": 5,
 "maillage": 10,
-"richesse": 8,
-"sujet": 5
+"richesse": 20,
+"sujet": 15
 },
 "gate": false,
 "impressions": 0,
 "nom": "Freakonomics Radio",
 "podcast": "freakonomics-radio",
 "question": "How many housing units is the U.S. short of according to Freddie Mac estimates?",
-"score": 43,
-"score_final": 34,
+"score": 65,
+"score_final": 52,
 "t": 793
 },
 "freakonomics-radio/0105efef43": {
@@ -54127,7 +54127,7 @@
 "credibilite": 15,
 "forme": 15,
 "maillage": 10,
-"richesse": 8,
+"richesse": 20,
 "sujet": 5
 },
 "gate": false,
@@ -54135,8 +54135,8 @@
 "nom": "Freakonomics Radio",
 "podcast": "freakonomics-radio",
 "question": "When was Handel's Messiah first performed and in what city?",
-"score": 53,
-"score_final": 42,
+"score": 65,
+"score_final": 52,
 "t": 227
 },
 "freakonomics-radio/3aed34d5b1": {
@@ -54287,7 +54287,7 @@
 "credibilite": 15,
 "forme": 15,
 "maillage": 10,
-"richesse": 8,
+"richesse": 20,
 "sujet": 5
 },
 "gate": false,
@@ -54295,8 +54295,8 @@
 "nom": "Freakonomics Radio",
 "podcast": "freakonomics-radio",
 "question": "How much does construction cost per square foot vary across major U.S. cities?",
-"score": 53,
-"score_final": 42,
+"score": 65,
+"score_final": 52,
 "t": 1159
 },
 "freakonomics-radio/64469cced4": {
@@ -54467,7 +54467,7 @@
 "credibilite": 15,
 "forme": 15,
 "maillage": 10,
-"richesse": 3,
+"richesse": 20,
 "sujet": 5
 },
 "gate": false,
@@ -54475,8 +54475,8 @@
 "nom": "Freakonomics Radio",
 "podcast": "freakonomics-radio",
 "question": "Why has Handel's Messiah endured and remained popular for nearly 300 years?",
-"score": 48,
-"score_final": 38,
+"score": 65,
+"score_final": 52,
 "t": 1668
 },
 "freakonomics-radio/a100597094": {
@@ -60047,16 +60047,16 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 5,
-"richesse": 3,
-"sujet": 5
+"richesse": 20,
+"sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "Guy Kawasaki's Remarkable People",
 "podcast": "guy-kawasaki-s-remarkable-people",
 "question": "What is the role of White House Special Counsel and who do they represent?",
-"score": 48,
-"score_final": 38,
+"score": 75,
+"score_final": 60,
 "t": 215
 },
 "guy-kawasaki-s-remarkable-people/33bab57bc0": {
@@ -60207,16 +60207,16 @@
 "credibilite": 15,
 "forme": 15,
 "maillage": 10,
-"richesse": 8,
-"sujet": 5
+"richesse": 16,
+"sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "Guy Kawasaki's Remarkable People",
 "podcast": "guy-kawasaki-s-remarkable-people",
 "question": "How much more chemicals does industrial agriculture use while producing fewer calories per acre?",
-"score": 53,
-"score_final": 42,
+"score": 71,
+"score_final": 57,
 "t": 26
 },
 "guy-kawasaki-s-remarkable-people/6861e54ce4": {
@@ -66027,16 +66027,16 @@
 "credibilite": 15,
 "forme": 15,
 "maillage": 5,
-"richesse": 11,
-"sujet": 5
+"richesse": 20,
+"sujet": 25
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "How I Built This with Guy Raz",
 "podcast": "how-i-built-this-with-guy-raz",
 "question": "How can home bakers build a business during COVID-19?",
-"score": 51,
-"score_final": 41,
+"score": 80,
+"score_final": 64,
 "t": 242
 },
 "how-i-built-this-with-guy-raz/b69ed39341": {
@@ -66067,16 +66067,16 @@
 "credibilite": 15,
 "forme": 5,
 "maillage": 10,
-"richesse": 8,
-"sujet": 15
+"richesse": 20,
+"sujet": 25
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "How I Built This with Guy Raz",
 "podcast": "how-i-built-this-with-guy-raz",
 "question": "What was the immediate success of the first Whole Foods Market store?",
-"score": 53,
-"score_final": 42,
+"score": 75,
+"score_final": 60,
 "t": 1195
 },
 "how-i-built-this-with-guy-raz/bd72e7e3b1": {
@@ -86467,16 +86467,16 @@
 "credibilite": 15,
 "forme": 15,
 "maillage": 5,
-"richesse": 11,
-"sujet": 5
+"richesse": 20,
+"sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "Masters of Scale",
 "podcast": "masters-of-scale",
 "question": "What are the economics of GTA 6 compared to major Hollywood franchises?",
-"score": 51,
-"score_final": 41,
+"score": 70,
+"score_final": 56,
 "t": 1162
 },
 "masters-of-scale/4fcbd0bfc0": {
@@ -86687,16 +86687,16 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 10,
-"richesse": 3,
-"sujet": 5
+"richesse": 15,
+"sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "Masters of Scale",
 "podcast": "masters-of-scale",
 "question": "How does Sprout Social celebrate employee contributions and reinforce company values?",
-"score": 53,
-"score_final": 42,
+"score": 75,
+"score_final": 60,
 "t": 909
 },
 "masters-of-scale/78048c42a7": {
@@ -87127,7 +87127,7 @@
 "credibilite": 15,
 "forme": 0,
 "maillage": 10,
-"richesse": 8,
+"richesse": 20,
 "sujet": 15
 },
 "gate": false,
@@ -87135,8 +87135,8 @@
 "nom": "Masters of Scale",
 "podcast": "masters-of-scale",
 "question": "What was the November 13 FAA ground stop that caused the Southwest Airlines disruption?",
-"score": 48,
-"score_final": 38,
+"score": 60,
+"score_final": 48,
 "t": 381
 },
 "max-and-the-supplychainheroes/2b93c3598e": {
@@ -126647,7 +126647,7 @@
 "credibilite": 15,
 "forme": 15,
 "maillage": 10,
-"richesse": 6,
+"richesse": 20,
 "sujet": 5
 },
 "gate": false,
@@ -126655,8 +126655,8 @@
 "nom": "The Diary Of A CEO with Steven Bartlett",
 "podcast": "the-diary-of-a-ceo-with-steven-bartlett",
 "question": "Why do 85% of people fail to keep their New Year's resolutions?",
-"score": 51,
-"score_final": 41,
+"score": 65,
+"score_final": 52,
 "t": 202
 },
 "the-diary-of-a-ceo-with-steven-bartlett/6edca2c5a7": {
@@ -126887,16 +126887,16 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 10,
-"richesse": 6,
-"sujet": 5
+"richesse": 15,
+"sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "The Diary Of A CEO with Steven Bartlett",
 "podcast": "the-diary-of-a-ceo-with-steven-bartlett",
 "question": "How does Rick Rubin approach working with artists on new material?",
-"score": 56,
-"score_final": 45,
+"score": 75,
+"score_final": 60,
 "t": 575
 },
 "the-diary-of-a-ceo-with-steven-bartlett/a76fbfb144": {
@@ -144067,16 +144067,16 @@
 "credibilite": 15,
 "forme": 30,
 "maillage": 10,
-"richesse": 6,
+"richesse": 20,
 "sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "The Tim Ferriss Show",
 "podcast": "the-tim-ferriss-show",
 "question": "What is the connection between herpes viruses and dementia risk?",
-"score": 76,
-"score_final": 61,
+"score": 90,
+"score_final": 72,
 "t": 847
 },
 "the-tim-ferriss-show/2c165b4253": {
@@ -144227,16 +144227,16 @@
 "credibilite": 15,
 "forme": 30,
 "maillage": 10,
-"richesse": 11,
-"sujet": 5
+"richesse": 20,
+"sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "The Tim Ferriss Show",
 "podcast": "the-tim-ferriss-show",
 "question": "What is urolithin A and how does it support brain and cellular health?",
-"score": 71,
-"score_final": 57,
+"score": 90,
+"score_final": 72,
 "t": 1124
 },
 "the-tim-ferriss-show/6c77330e61": {
@@ -145427,16 +145427,16 @@
 "credibilite": 15,
 "forme": 30,
 "maillage": 10,
-"richesse": 8,
-"sujet": 5
+"richesse": 20,
+"sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "The Toddle About Show",
 "podcast": "the-toddle-about-show",
 "question": "What is the UK child benefit income threshold and how do pension contributions affect eligibility?",
-"score": 68,
-"score_final": 54,
+"score": 90,
+"score_final": 72,
 "t": 1211
 },
 "the-toddle-about-show/a6e3e657f4": {
@@ -148027,7 +148027,7 @@
 "credibilite": 15,
 "forme": 15,
 "maillage": 10,
-"richesse": 8,
+"richesse": 20,
 "sujet": 5
 },
 "gate": false,
@@ -148035,8 +148035,8 @@
 "nom": "This American Life",
 "podcast": "this-american-life",
 "question": "What was the largest mass execution in U.S. history and where did it occur?",
-"score": 53,
-"score_final": 42,
+"score": 65,
+"score_final": 52,
 "t": 51
 },
 "this-american-life/50af9a890f": {
@@ -148367,7 +148367,7 @@
 "credibilite": 15,
 "forme": 15,
 "maillage": 10,
-"richesse": 3,
+"richesse": 20,
 "sujet": 5
 },
 "gate": false,
@@ -148375,8 +148375,8 @@
 "nom": "This American Life",
 "podcast": "this-american-life",
 "question": "What are the 20 traits measured on the psychopath test?",
-"score": 48,
-"score_final": 38,
+"score": 65,
+"score_final": 52,
 "t": 1205
 },
 "this-american-life/efb18bad33": {
@@ -152847,7 +152847,7 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 5,
-"richesse": 8,
+"richesse": 15,
 "sujet": 5
 },
 "gate": false,
@@ -152855,8 +152855,8 @@
 "nom": "Wait Wait... Don't Tell Me!",
 "podcast": "wait-wait-dont-tell-me",
 "question": "What is the origin story of Ted Lasso as a television series?",
-"score": 53,
-"score_final": 42,
+"score": 60,
+"score_final": 48,
 "t": 1524
 },
 "wait-wait-dont-tell-me/1dd53aee90": {
@@ -152867,16 +152867,16 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 5,
-"richesse": 3,
-"sujet": 5
+"richesse": 11,
+"sujet": 15
 },
 "gate": false,
 "impressions": 0,
 "nom": "Wait Wait... Don't Tell Me!",
 "podcast": "wait-wait-dont-tell-me",
 "question": "How did Brendan Hunt's character get the name Coach Beard on Ted Lasso?",
-"score": 48,
-"score_final": 38,
+"score": 66,
+"score_final": 53,
 "t": 1542
 },
 "wait-wait-dont-tell-me/1ea32c84f5": {
@@ -153127,7 +153127,7 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 10,
-"richesse": 3,
+"richesse": 15,
 "sujet": 5
 },
 "gate": false,
@@ -153135,8 +153135,8 @@
 "nom": "Wait Wait... Don't Tell Me!",
 "podcast": "wait-wait-dont-tell-me",
 "question": "What is Four Sheets to the Whim about?",
-"score": 53,
-"score_final": 42,
+"score": 65,
+"score_final": 52,
 "t": 1273
 },
 "wait-wait-dont-tell-me/6cf420c957": {
@@ -153247,7 +153247,7 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 5,
-"richesse": 8,
+"richesse": 20,
 "sujet": 5
 },
 "gate": false,
@@ -153255,8 +153255,8 @@
 "nom": "Wait Wait... Don't Tell Me!",
 "podcast": "wait-wait-dont-tell-me",
 "question": "What role does William Jackson Harper play in the new show American Hostage?",
-"score": 53,
-"score_final": 42,
+"score": 65,
+"score_final": 52,
 "t": 1147
 },
 "wait-wait-dont-tell-me/9f88168a0f": {
@@ -153467,16 +153467,16 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 10,
-"richesse": 3,
-"sujet": 5
+"richesse": 15,
+"sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "Wait Wait... Don't Tell Me!",
 "podcast": "wait-wait-dont-tell-me",
 "question": "What is Reservation Dogs about according to Sterling Harjo?",
-"score": 53,
-"score_final": 42,
+"score": 75,
+"score_final": 60,
 "t": 1277
 },
 "wait-wait-dont-tell-me/e10658d2a4": {
@@ -157887,7 +157887,7 @@
 "credibilite": 15,
 "forme": 15,
 "maillage": 10,
-"richesse": 8,
+"richesse": 16,
 "sujet": 5
 },
 "gate": false,
@@ -157895,8 +157895,8 @@
 "nom": "Young and Profiting with Hala Taha (Entrepreneurship, Sales, Marketing)",
 "podcast": "young-and-profiting-with-hala-taha-entrepreneurship",
 "question": "What percentage of longevity is determined by genes according to the Danish twin study?",
-"score": 53,
-"score_final": 42,
+"score": 61,
+"score_final": 49,
 "t": 1051
 },
 "young-and-profiting-with-hala-taha-entrepreneurship/c96dd7a467": {
@@ -157987,7 +157987,7 @@
 "credibilite": 15,
 "forme": 15,
 "maillage": 10,
-"richesse": 3,
+"richesse": 20,
 "sujet": 5
 },
 "gate": false,
@@ -157995,8 +157995,8 @@
 "nom": "Young and Profiting with Hala Taha (Entrepreneurship, Sales, Marketing)",
 "podcast": "young-and-profiting-with-hala-taha-entrepreneurship",
 "question": "How much longer do people live if they eat a cup of beans a day?",
-"score": 48,
-"score_final": 38,
+"score": 65,
+"score_final": 52,
 "t": 175
 },
 "young-and-profiting-with-hala-taha-entrepreneurship/e0a11a7848": {
