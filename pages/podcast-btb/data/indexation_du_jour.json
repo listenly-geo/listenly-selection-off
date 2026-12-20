@@ -21,18 +21,8 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/freakonomics-radio/does-home-ownership-affect-fertility-rates",
-   "titre": "How does home ownership affect fertility rates? | Listenly",
-   "score_qualite": 92,
-   "source": "connu",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
    "url": "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/newpedia-vs-wikipedia-differences",
-   "titre": "What was Newpedia and how did it differ? | Listenly",
+   "titre": "What was Newpedia vs Wikipedia? | Listenly",
    "score_qualite": 92,
    "source": "connu",
    "http": 200,
@@ -51,8 +41,18 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/acq2-by-acquired/why-did-buy-now-pay-later-emerge",
-   "titre": "Why did buy now pay later start? | ACQ2 by Acquired",
+   "url": "https://listenly.org/podcast-btb/m/freakonomics-radio/does-home-ownership-affect-fertility-rates",
+   "titre": "How does home ownership affect fertility rates? | Listenly",
+   "score_qualite": 84,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/acq2-by-acquired/how-did-klarna-expand-globally",
+   "titre": "How did Klarna expand globally? | ACQ2 by Acquired",
    "score_qualite": 80,
    "source": "connu",
    "http": 200,
@@ -62,7 +62,7 @@
   },
   {
    "url": "https://listenly.org/podcast-btb/m/acq2-by-acquired/how-does-factoring-work-in-fintech",
-   "titre": "How does factoring work fintech? | ACQ2 by Acquired",
+   "titre": "How does factoring work in payments? | ACQ2 by Acquired",
    "score_qualite": 80,
    "source": "connu",
    "http": 200,
@@ -72,7 +72,7 @@
   },
   {
    "url": "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/how-should-founders-manage-ai-costs",
-   "titre": "How to manage AI costs for startups? | Listenly",
+   "titre": "How to manage AI spending in business? | Listenly",
    "score_qualite": 80,
    "source": "connu",
    "http": 200,
@@ -81,8 +81,8 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/freakonomics-radio/what-is-the-zoning-tax-on-housing",
-   "titre": "How does zoning tax affect housing? | Freakonomics Radio",
+   "url": "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/why-do-generations-differ-in-ai-adoption",
+   "titre": "How do generations differ in AI adoption? | Listenly",
    "score_qualite": 80,
    "source": "connu",
    "http": 200,
@@ -92,7 +92,7 @@
   },
   {
    "url": "https://listenly.org/podcast-btb/m/young-and-profiting-with-hala-taha-entrepreneurship/why-doesnt-viral-content-convert-to-sales",
-   "titre": "Why doesn't viral content convert to sales? | Listenly",
+   "titre": "Why doesn't viral content lead to sales? | Listenly",
    "score_qualite": 80,
    "source": "connu",
    "http": 200,
@@ -101,8 +101,8 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/young-and-profiting-with-hala-taha-entrepreneurship/why-is-whitelisting-popular-in-influencer-ads",
-   "titre": "Why is influencer whitelisting popular? | Listenly",
+   "url": "https://listenly.org/podcast-btb/m/young-and-profiting-with-hala-taha-entrepreneurship/what-makes-short-form-content-convert-on-paid-social-platforms",
+   "titre": "Why does short-form content convert on social? | Listenly",
    "score_qualite": 80,
    "source": "connu",
    "http": 200,

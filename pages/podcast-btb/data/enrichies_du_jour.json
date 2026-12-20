@@ -17,8 +17,8 @@
   "b2b-vault-the-biz-to-biz-podcast/24e85e9f23",
   "b2b-vault-the-biz-to-biz-podcast/3d87b8dd33",
   "freakonomics-radio/11f6a2c0c6",
-  "masters-of-scale/22c854e2df",
   "masters-of-scale/258c0c5eeb",
+  "young-and-profiting-with-hala-taha-entrepreneurship/d088337ff6",
   "guy-kawasaki-s-remarkable-people/861413ea5c",
   "how-i-built-this-with-guy-raz/83b2479512",
   "wait-wait-dont-tell-me/064d4003da",
@@ -43,11 +43,8 @@
   "3-take-away/c55e783b6f",
   "masters-of-scale/ebd5aecc5f",
   "money-guy-show/4a0b6f084b",
-  "the-angel-next-door/f7982a14a0",
-  "the-bob-lefsetz-podcast/39b3f59a59",
   "the-bob-lefsetz-podcast/ccc856dbdb",
   "the-toddle-about-show/db41ac05bb",
-  "date-line-nbc/66cf3d4242",
   "money-guy-show/0027ab1f6b"
  ],
  "rapport": [
@@ -56,7 +53,7 @@
    "cle": "how-i-built-this-with-guy-raz/8150267c2a",
    "question": "What was Newpedia and how did it differ from Wikipedia?",
    "resultat": "ok",
-   "titre": "What was Newpedia and how did it differ? | Listenly"
+   "titre": "What was Newpedia vs Wikipedia? | Listenly"
   },
   {
    "groupe": "connu",
@@ -82,7 +79,7 @@
    "cle": "young-and-profiting-with-hala-taha-entrepreneurship/5b07f7a7e1",
    "question": "Why does viral content not always translate into sales?",
    "resultat": "ok",
-   "titre": "Why doesn't viral content convert to sales? | Listenly"
+   "titre": "Why doesn't viral content lead to sales? | Listenly"
   },
   {
    "groupe": "connu",
@@ -96,7 +93,7 @@
    "cle": "b2b-vault-the-biz-to-biz-podcast/151104e2c4",
    "question": "How should founders manage AI spend and costs in their growing businesses?",
    "resultat": "ok",
-   "titre": "How to manage AI costs for startups? | Listenly"
+   "titre": "How to manage AI spending in business? | Listenly"
   },
   {
    "groupe": "connu",
@@ -123,7 +120,7 @@
    "cle": "acq2-by-acquired/99e406c1d2",
    "question": "How does a factoring model work in fintech payments?",
    "resultat": "ok",
-   "titre": "How does factoring work fintech? | ACQ2 by Acquired"
+   "titre": "How does factoring work in payments? | ACQ2 by Acquired"
   },
   {
    "groupe": "connu",
@@ -150,7 +147,7 @@
    "cle": "young-and-profiting-with-hala-taha-entrepreneurship/a1b6c3e964",
    "question": "What is whitelisting in influencer advertising and why is it popular?",
    "resultat": "ok",
-   "titre": "Why is influencer whitelisting popular? | Listenly"
+   "titre": "Why is whitelisting popular in influencer ads? | Listenly"
   },
   {
    "groupe": "connu",
@@ -162,15 +159,14 @@
    "groupe": "connu",
    "cle": "b2b-vault-the-biz-to-biz-podcast/24e85e9f23",
    "question": "Why is there a generational divide in AI adoption among entrepreneurs and business leaders?",
-   "resultat": "ok",
-   "titre": "Why do generations differ in AI adoption? | Listenly"
+   "resultat": "ok"
   },
   {
    "groupe": "connu",
    "cle": "b2b-vault-the-biz-to-biz-podcast/3d87b8dd33",
    "question": "What is AI insurance and why do entrepreneurs need it today?",
    "resultat": "ok",
-   "titre": "Why do entrepreneurs need AI insurance? | Listenly"
+   "titre": "Why do entrepreneurs need AI insurance today? | Listenly"
   },
   {
    "groupe": "connu",
@@ -200,7 +196,8 @@
    "groupe": "connu",
    "cle": "masters-of-scale/258c0c5eeb",
    "question": "What are artists' concerns about AI music and licensing agreements with labels?",
-   "resultat": "ok"
+   "resultat": "ok",
+   "titre": "AI music licensing concerns artists? | Masters of Scale"
   },
   {
    "groupe": "connu",
@@ -212,7 +209,7 @@
    "groupe": "connu",
    "cle": "young-and-profiting-with-hala-taha-entrepreneurship/d088337ff6",
    "question": "What is the difference between traditional UGC and modern creator-generated content?",
-   "resultat": "transcription insuffisante"
+   "resultat": "ok"
   },
   {
    "groupe": "connu",
@@ -226,7 +223,7 @@
    "cle": "how-i-built-this-with-guy-raz/83b2479512",
    "question": "What was the first Wikipedia article ever created?",
    "resultat": "ok",
-   "titre": "What was Wikipedia's first article? | Listenly"
+   "titre": "What was the first Wikipedia article? | Listenly"
   },
   {
    "groupe": "connu",
@@ -245,7 +242,7 @@
    "cle": "guy-kawasaki-s-remarkable-people/b4ae897f6d",
    "question": "What improvements does the ADA need to better support disabled people in America?",
    "resultat": "ok",
-   "titre": "What improvements does the ADA need? | Listenly"
+   "titre": "How to improve ADA support for disabled people? | Listenly"
   },
   {
    "groupe": "connu",
@@ -296,14 +293,14 @@
    "cle": "acq2-by-acquired/2f0f0de98a",
    "question": "Why did buy now pay later emerge as a payment solution?",
    "resultat": "ok",
-   "titre": "Why did buy now pay later start? | ACQ2 by Acquired"
+   "titre": "Why did buy now pay later emerge? | ACQ2 by Acquired"
   },
   {
    "groupe": "connu",
    "cle": "acq2-by-acquired/3489b0f0a8",
    "question": "How does the payments industry value chain work and who are the major players?",
    "resultat": "ok",
-   "titre": "How does the payments industry work? | ACQ2 by Acquired"
+   "titre": "How does payments industry chain work? | ACQ2 by Acquired"
   },
   {
    "groupe": "connu",
@@ -327,7 +324,8 @@
    "groupe": "connu",
    "cle": "guy-kawasaki-s-remarkable-people/5976bdfcc9",
    "question": "How should parents of disabled children approach their upbringing to promote independence?",
-   "resultat": "ok"
+   "resultat": "ok",
+   "titre": "How to raise disabled children independently? | Listenly"
   },
   {
    "groupe": "connu",
@@ -478,13 +476,14 @@
    "cle": "3-take-away/018c6c6260",
    "question": "Why do great communicators focus on being interested rather than interesting in conversations?",
    "resultat": "ok",
-   "titre": "Why do great communicators listen more? | 3 Takeaways™"
+   "titre": "Why do good communicators ask questions? | 3 Takeaways™"
   },
   {
    "groupe": "connu",
    "cle": "3-take-away/3ddba4a825",
    "question": "Why does memorizing a speech or presentation reduce speaking effectiveness?",
-   "resultat": "ok"
+   "resultat": "ok",
+   "titre": "Why does memorizing speeches hurt delivery? | 3 Takeaways™"
   },
   {
    "groupe": "connu",
@@ -497,7 +496,7 @@
    "cle": "3-take-away/c55e783b6f",
    "question": "How should you manage anxiety when speaking in front of others?",
    "resultat": "ok",
-   "titre": "How to manage anxiety when speaking? | 3 Takeaways™"
+   "titre": "How to manage anxiety speaking publicly? | 3 Takeaways™"
   },
   {
    "groupe": "connu",
@@ -528,13 +527,13 @@
    "groupe": "connu",
    "cle": "the-angel-next-door/f7982a14a0",
    "question": "What is the relationship between financial education and financial literacy for high earners?",
-   "resultat": "ok"
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "the-bob-lefsetz-podcast/39b3f59a59",
    "question": "What is the relationship between consistent practice and performance quality for session musicians?",
-   "resultat": "ok"
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
@@ -553,7 +552,7 @@
    "cle": "the-toddle-about-show/db41ac05bb",
    "question": "What is a doula and what support can they provide during pregnancy and birth?",
    "resultat": "ok",
-   "titre": "What support can a doula provide? | The Toddle About Show"
+   "titre": "What support do doulas provide? | The Toddle About Show"
   },
   {
    "groupe": "connu",
@@ -607,8 +606,7 @@
    "groupe": "connu",
    "cle": "date-line-nbc/66cf3d4242",
    "question": "What is the manosphere and why are the Tate brothers associated with it?",
-   "resultat": "ok",
-   "titre": "What is the manosphere tate brothers? | Dateline NBC"
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
@@ -620,7 +618,8 @@
    "groupe": "connu",
    "cle": "money-guy-show/0027ab1f6b",
    "question": "How much more do top earners spend on vacations and entertainment compared to lower earners?",
-   "resultat": "ok"
+   "resultat": "ok",
+   "titre": "Spending on vacations by income level? | Money Guy Show"
   },
   {
    "groupe": "connu",

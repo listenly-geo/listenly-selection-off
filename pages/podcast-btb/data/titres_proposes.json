@@ -191,15 +191,6 @@
    "statut": "brouillon_a_relire"
   },
   {
-   "page": "freakonomics-radio/523c04d621",
-   "titre_actuel": "How does home ownership affect fertility rates and family formation decisions?",
-   "titre_propose": "How does home ownership affect fertility rates and family formation decisions? | Freakonomics Radio",
-   "caracteres": 99,
-   "tronque": true,
-   "alerte_longueur": true,
-   "statut": "brouillon_a_relire"
-  },
-  {
    "page": "how-i-built-this-with-guy-raz/87b69f605e",
    "titre_actuel": "What is the wiki concept and who invented it?",
    "titre_propose": "What is the wiki concept and who invented it? | How I Built This with Guy",
@@ -267,6 +258,15 @@
    "titre_actuel": "How can automation and AI reduce implementation work for solo lawn care operators?",
    "titre_propose": "How can automation and AI reduce implementation work for solo lawn care operators? | LCR Media Podcast",
    "caracteres": 102,
+   "tronque": true,
+   "alerte_longueur": true,
+   "statut": "brouillon_a_relire"
+  },
+  {
+   "page": "lcr-media-podcast/8af4b0637a",
+   "titre_actuel": "What is the five-year and ten-year scaling roadmap Taliaferro used to grow his lawn care business?",
+   "titre_propose": "What is the five-year and ten-year scaling roadmap Taliaferro used to grow his lawn care business? | LCR Media Podcast",
+   "caracteres": 118,
    "tronque": true,
    "alerte_longueur": true,
    "statut": "brouillon_a_relire"
