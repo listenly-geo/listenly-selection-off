@@ -1319,6 +1319,26 @@
 "score_final": 56,
 "t": 499
 },
+"3-take-away/018c6c6260": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "3 Takeaways™",
+"podcast": "3-take-away",
+"question": "Why do great communicators focus on being interested rather than interesting in conversations?",
+"score": 75,
+"score_final": 60,
+"t": 516
+},
 "3-take-away/048eb1b15b": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -1619,6 +1639,26 @@
 "score_final": 53,
 "t": 200
 },
+"3-take-away/3ddba4a825": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "3 Takeaways™",
+"podcast": "3-take-away",
+"question": "Why does memorizing a speech or presentation reduce speaking effectiveness?",
+"score": 75,
+"score_final": 60,
+"t": 413
+},
 "3-take-away/3fab26905b": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -1878,6 +1918,26 @@
 "score": 70,
 "score_final": 56,
 "t": 653
+},
+"3-take-away/88edff23d6": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "3 Takeaways™",
+"podcast": "3-take-away",
+"question": "What is the most common mistake people make when put on the spot spontaneously?",
+"score": 75,
+"score_final": 60,
+"t": 319
 },
 "3-take-away/8f471d790b": {
 "bonus_recherche": 0,
@@ -2178,6 +2238,26 @@
 "score": 60,
 "score_final": 48,
 "t": 182
+},
+"3-take-away/c55e783b6f": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "3 Takeaways™",
+"podcast": "3-take-away",
+"question": "How should you manage anxiety when speaking in front of others?",
+"score": 85,
+"score_final": 68,
+"t": 105
 },
 "3-take-away/d3a31a399c": {
 "bonus_recherche": 0,
@@ -5039,6 +5119,26 @@
 "score_final": 52,
 "t": 138
 },
+"acq2-by-acquired/2f0f0de98a": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "ACQ2 by Acquired",
+"podcast": "acq2-by-acquired",
+"question": "Why did buy now pay later emerge as a payment solution?",
+"score": 100,
+"score_final": 80,
+"t": 322
+},
 "acq2-by-acquired/343aea85ed": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -5058,6 +5158,26 @@
 "score": 90,
 "score_final": 72,
 "t": 978
+},
+"acq2-by-acquired/3489b0f0a8": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "ACQ2 by Acquired",
+"podcast": "acq2-by-acquired",
+"question": "How does the payments industry value chain work and who are the major players?",
+"score": 95,
+"score_final": 76,
+"t": 74
 },
 "acq2-by-acquired/34bdd024d8": {
 "bonus_recherche": 0,
@@ -5539,6 +5659,26 @@
 "score_final": 63,
 "t": 960
 },
+"acq2-by-acquired/8b36534b5f": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "ACQ2 by Acquired",
+"podcast": "acq2-by-acquired",
+"question": "How did Klarna expand from Sweden to become a global payments company?",
+"score": 90,
+"score_final": 72,
+"t": 973
+},
 "acq2-by-acquired/8dbcb9b01f": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -5578,6 +5718,26 @@
 "score": 61,
 "score_final": 49,
 "t": 1380
+},
+"acq2-by-acquired/99e406c1d2": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "ACQ2 by Acquired",
+"podcast": "acq2-by-acquired",
+"question": "How does a factoring model work in fintech payments?",
+"score": 100,
+"score_final": 80,
+"t": 775
 },
 "acq2-by-acquired/a274b22bae": {
 "bonus_recherche": 0,
@@ -12859,6 +13019,26 @@
 "score_final": 66,
 "t": 489
 },
+"b2b-vault-the-biz-to-biz-podcast/151104e2c4": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "B2B Vault: The Biz To Biz Podcast",
+"podcast": "b2b-vault-the-biz-to-biz-podcast",
+"question": "How should founders manage AI spend and costs in their growing businesses?",
+"score": 100,
+"score_final": 80,
+"t": 707
+},
 "b2b-vault-the-biz-to-biz-podcast/1636e2fc1c": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -12918,6 +13098,26 @@
 "score": 75,
 "score_final": 60,
 "t": 1056
+},
+"b2b-vault-the-biz-to-biz-podcast/24e85e9f23": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "B2B Vault: The Biz To Biz Podcast",
+"podcast": "b2b-vault-the-biz-to-biz-podcast",
+"question": "Why is there a generational divide in AI adoption among entrepreneurs and business leaders?",
+"score": 90,
+"score_final": 72,
+"t": 432
 },
 "b2b-vault-the-biz-to-biz-podcast/2683e8c070": {
 "bonus_recherche": 0,
@@ -13038,6 +13238,26 @@
 "score": 100,
 "score_final": 80,
 "t": 1074
+},
+"b2b-vault-the-biz-to-biz-podcast/3d87b8dd33": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "B2B Vault: The Biz To Biz Podcast",
+"podcast": "b2b-vault-the-biz-to-biz-podcast",
+"question": "What is AI insurance and why do entrepreneurs need it today?",
+"score": 95,
+"score_final": 76,
+"t": 1241
 },
 "b2b-vault-the-biz-to-biz-podcast/44c78a1f0b": {
 "bonus_recherche": 0,
@@ -13178,6 +13398,26 @@
 "score": 54,
 "score_final": 43,
 "t": 318
+},
+"b2b-vault-the-biz-to-biz-podcast/58a58b9c8b": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "B2B Vault: The Biz To Biz Podcast",
+"podcast": "b2b-vault-the-biz-to-biz-podcast",
+"question": "What should entrepreneurs do when a client demands additional insurance coverage they did not budget for?",
+"score": 95,
+"score_final": 76,
+"t": 1415
 },
 "b2b-vault-the-biz-to-biz-podcast/59da52686f": {
 "bonus_recherche": 0,
@@ -38019,6 +38259,26 @@
 "score_final": 37,
 "t": 451
 },
+"date-line-nbc/28dff65e47": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Dateline NBC",
+"podcast": "date-line-nbc",
+"question": "What are the charges against Andrew and Tristan Tate in the United Kingdom?",
+"score": 48,
+"score_final": 38,
+"t": 343
+},
 "date-line-nbc/2aa69c211b": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -38198,6 +38458,26 @@
 "score": 66,
 "score_final": 53,
 "t": 737
+},
+"date-line-nbc/66cf3d4242": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 5,
+"richesse": 20,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "Dateline NBC",
+"podcast": "date-line-nbc",
+"question": "What is the manosphere and why are the Tate brothers associated with it?",
+"score": 75,
+"score_final": 60,
+"t": 266
 },
 "date-line-nbc/6ad40daf53": {
 "bonus_recherche": 0,
@@ -38538,6 +38818,26 @@
 "score": 56,
 "score_final": 45,
 "t": 62
+},
+"date-line-nbc/c9bdc5e7f4": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 0,
+"maillage": 5,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Dateline NBC",
+"podcast": "date-line-nbc",
+"question": "Where were Andrew and Tristan Tate arrested in 2024?",
+"score": 33,
+"score_final": 26,
+"t": 372
 },
 "date-line-nbc/ce9c48710f": {
 "bonus_recherche": 0,
@@ -54099,6 +54399,46 @@
 "score_final": 49,
 "t": 1279
 },
+"freakonomics-radio/11f6a2c0c6": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "Freakonomics Radio",
+"podcast": "freakonomics-radio",
+"question": "What is the relationship between work-from-home policies and fertility rates?",
+"score": 85,
+"score_final": 68,
+"t": 213
+},
+"freakonomics-radio/28b09515d0": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "Freakonomics Radio",
+"podcast": "freakonomics-radio",
+"question": "Why have Sunbelt cities like Phoenix and Miami seen rapid housing price increases despite abundant land?",
+"score": 90,
+"score_final": 72,
+"t": 950
+},
 "freakonomics-radio/392778e6b4": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -54218,6 +54558,26 @@
 "score": 75,
 "score_final": 60,
 "t": 1528
+},
+"freakonomics-radio/523c04d621": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 20,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "Freakonomics Radio",
+"podcast": "freakonomics-radio",
+"question": "How does home ownership affect fertility rates and family formation decisions?",
+"score": 90,
+"score_final": 92,
+"t": 323
 },
 "freakonomics-radio/54eba08694": {
 "bonus_recherche": 0,
@@ -54398,6 +54758,26 @@
 "score": 85,
 "score_final": 69,
 "t": 97
+},
+"freakonomics-radio/772840399d": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "Freakonomics Radio",
+"podcast": "freakonomics-radio",
+"question": "What is the zoning tax on housing and how does it affect housing affordability?",
+"score": 100,
+"score_final": 80,
+"t": 806
 },
 "freakonomics-radio/7e69359b4b": {
 "bonus_recherche": 0,
@@ -60139,6 +60519,46 @@
 "score_final": 53,
 "t": 840
 },
+"guy-kawasaki-s-remarkable-people/5976bdfcc9": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "Guy Kawasaki's Remarkable People",
+"podcast": "guy-kawasaki-s-remarkable-people",
+"question": "How should parents of disabled children approach their upbringing to promote independence?",
+"score": 75,
+"score_final": 60,
+"t": 991
+},
+"guy-kawasaki-s-remarkable-people/5c59000f2a": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "Guy Kawasaki's Remarkable People",
+"podcast": "guy-kawasaki-s-remarkable-people",
+"question": "Why do disability advocates prefer the term 'disabled' over euphemisms like 'special needs'?",
+"score": 75,
+"score_final": 60,
+"t": 353
+},
 "guy-kawasaki-s-remarkable-people/6150c7b187": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -60379,6 +60799,26 @@
 "score_final": 64,
 "t": 762
 },
+"guy-kawasaki-s-remarkable-people/861413ea5c": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "Guy Kawasaki's Remarkable People",
+"podcast": "guy-kawasaki-s-remarkable-people",
+"question": "What does sacral agenesis mean and how does it affect people with this condition?",
+"score": 75,
+"score_final": 60,
+"t": 162
+},
 "guy-kawasaki-s-remarkable-people/8c55af1fb1": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -60518,6 +60958,26 @@
 "score": 75,
 "score_final": 60,
 "t": 1343
+},
+"guy-kawasaki-s-remarkable-people/b4ae897f6d": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "Guy Kawasaki's Remarkable People",
+"podcast": "guy-kawasaki-s-remarkable-people",
+"question": "What improvements does the ADA need to better support disabled people in America?",
+"score": 90,
+"score_final": 72,
+"t": 1098
 },
 "guy-kawasaki-s-remarkable-people/bd53d55090": {
 "bonus_recherche": 0,
@@ -65639,6 +66099,26 @@
 "score_final": 80,
 "t": 1289
 },
+"how-i-built-this-with-guy-raz/491ece00b9": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 20,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "How I Built This with Guy Raz",
+"podcast": "how-i-built-this-with-guy-raz",
+"question": "Why did Wikipedia succeed where Newpedia failed?",
+"score": 100,
+"score_final": 100,
+"t": 1091
+},
 "how-i-built-this-with-guy-raz/4a03cff088": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -65819,6 +66299,26 @@
 "score_final": 45,
 "t": 315
 },
+"how-i-built-this-with-guy-raz/8150267c2a": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 20,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "How I Built This with Guy Raz",
+"podcast": "how-i-built-this-with-guy-raz",
+"question": "What was Newpedia and how did it differ from Wikipedia?",
+"score": 90,
+"score_final": 92,
+"t": 711
+},
 "how-i-built-this-with-guy-raz/815e910e21": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -65859,6 +66359,26 @@
 "score_final": 64,
 "t": 27
 },
+"how-i-built-this-with-guy-raz/83b2479512": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 20,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 20,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "How I Built This with Guy Raz",
+"podcast": "how-i-built-this-with-guy-raz",
+"question": "What was the first Wikipedia article ever created?",
+"score": 75,
+"score_final": 80,
+"t": 1893
+},
 "how-i-built-this-with-guy-raz/85922c0b75": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -65898,6 +66418,26 @@
 "score": 68,
 "score_final": 54,
 "t": 325
+},
+"how-i-built-this-with-guy-raz/87b69f605e": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 20,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "How I Built This with Guy Raz",
+"podcast": "how-i-built-this-with-guy-raz",
+"question": "What is the wiki concept and who invented it?",
+"score": 90,
+"score_final": 92,
+"t": 953
 },
 "how-i-built-this-with-guy-raz/88cab4df98": {
 "bonus_recherche": 0,
@@ -86367,17 +86907,37 @@
 "credibilite": 15,
 "forme": 30,
 "maillage": 10,
-"richesse": 6,
+"richesse": 15,
 "sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "Masters of Scale",
 "podcast": "masters-of-scale",
 "question": "How should leaders approach leading without title and developing the next generation of leaders in a remote work environment?",
-"score": 76,
-"score_final": 61,
+"score": 85,
+"score_final": 68,
 "t": 868
+},
+"masters-of-scale/258c0c5eeb": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "Masters of Scale",
+"podcast": "masters-of-scale",
+"question": "What are artists' concerns about AI music and licensing agreements with labels?",
+"score": 85,
+"score_final": 68,
+"t": 881
 },
 "masters-of-scale/3a8a5ec473": {
 "bonus_recherche": 0,
@@ -86619,6 +87179,26 @@
 "score_final": 59,
 "t": 688
 },
+"masters-of-scale/674add5a0a": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 10,
+"maillage": 10,
+"richesse": 6,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "Masters of Scale",
+"podcast": "masters-of-scale",
+"question": "Where does Suno stand on AI music versus traditional music technology like drum machines?",
+"score": 56,
+"score_final": 45,
+"t": 310
+},
 "masters-of-scale/6ae5932850": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -86658,6 +87238,26 @@
 "score": 78,
 "score_final": 62,
 "t": 1260
+},
+"masters-of-scale/6bc1f13f93": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "Masters of Scale",
+"podcast": "masters-of-scale",
+"question": "What is Suno and how does it work for music creation?",
+"score": 90,
+"score_final": 72,
+"t": 225
 },
 "masters-of-scale/76a7893dd2": {
 "bonus_recherche": 0,
@@ -87018,6 +87618,26 @@
 "score": 90,
 "score_final": 72,
 "t": 1329
+},
+"masters-of-scale/ebd5aecc5f": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 20,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "Masters of Scale",
+"podcast": "masters-of-scale",
+"question": "What percentage of AI-generated music is actually downloaded on streaming platforms?",
+"score": 85,
+"score_final": 68,
+"t": 1097
 },
 "masters-of-scale/ed95943e7b": {
 "bonus_recherche": 0,
@@ -89559,6 +90179,46 @@
 "score_final": 41,
 "t": 1015
 },
+"money-guy-show/0027ab1f6b": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 16,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "Money Guy Show",
+"podcast": "money-guy-show",
+"question": "How much more do top earners spend on vacations and entertainment compared to lower earners?",
+"score": 71,
+"score_final": 57,
+"t": 1385
+},
+"money-guy-show/1b48303101": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Money Guy Show",
+"podcast": "money-guy-show",
+"question": "What is the 60-40 rule for allocating salary increases and bonuses?",
+"score": 53,
+"score_final": 42,
+"t": 533
+},
 "money-guy-show/32c3046b1b": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -89578,6 +90238,26 @@
 "score": 93,
 "score_final": 94,
 "t": 759
+},
+"money-guy-show/4a0b6f084b": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 20,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "Money Guy Show",
+"podcast": "money-guy-show",
+"question": "Should high earners use pre-tax or Roth contributions at $250,000+ household income?",
+"score": 85,
+"score_final": 68,
+"t": 1286
 },
 "money-guy-show/889c64db4c": {
 "bonus_recherche": 0,
@@ -89618,6 +90298,26 @@
 "score": 83,
 "score_final": 86,
 "t": 22
+},
+"money-guy-show/f0aa3c6840": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Money Guy Show",
+"podcast": "money-guy-show",
+"question": "How much do housing and transportation account for in average household spending?",
+"score": 53,
+"score_final": 42,
+"t": 261
 },
 "money-guy-show/fa65a49575": {
 "bonus_recherche": 0,
@@ -114819,6 +115519,26 @@
 "score_final": 70,
 "t": 1340
 },
+"the-angel-next-door/587dca7a86": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Angel Next Door",
+"podcast": "the-angel-next-door",
+"question": "How much money will women control in the great wealth transfer?",
+"score": 53,
+"score_final": 42,
+"t": 199
+},
 "the-angel-next-door/59d2e2601d": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -115038,6 +115758,26 @@
 "score": 95,
 "score_final": 76,
 "t": 153
+},
+"the-angel-next-door/8ff682846f": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Angel Next Door",
+"podcast": "the-angel-next-door",
+"question": "Why do women hesitate to make large financial decisions?",
+"score": 90,
+"score_final": 72,
+"t": 410
 },
 "the-angel-next-door/901b239770": {
 "bonus_recherche": 0,
@@ -115399,6 +116139,26 @@
 "score_final": 68,
 "t": 779
 },
+"the-angel-next-door/e23ef2e2fc": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Angel Next Door",
+"podcast": "the-angel-next-door",
+"question": "What percentage of financial advisors are female?",
+"score": 53,
+"score_final": 42,
+"t": 183
+},
 "the-angel-next-door/e614811025": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -115458,6 +116218,26 @@
 "score": 93,
 "score_final": 74,
 "t": 1500
+},
+"the-angel-next-door/f7982a14a0": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Angel Next Door",
+"podcast": "the-angel-next-door",
+"question": "What is the relationship between financial education and financial literacy for high earners?",
+"score": 85,
+"score_final": 68,
+"t": 572
 },
 "the-art-of-estate-planning-podcast/60ba4c491a": {
 "bonus_recherche": 0,
@@ -117459,6 +118239,26 @@
 "score_final": 58,
 "t": 1859
 },
+"the-bob-lefsetz-podcast/069c7c13de": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Bob Lefsetz Podcast",
+"podcast": "the-bob-lefsetz-podcast",
+"question": "What is the difference between regular drones and racing drones in terms of controllability and design?",
+"score": 66,
+"score_final": 53,
+"t": 818
+},
 "the-bob-lefsetz-podcast/1190d3c92f": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -117619,6 +118419,26 @@
 "score_final": 42,
 "t": 1075
 },
+"the-bob-lefsetz-podcast/39b3f59a59": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Bob Lefsetz Podcast",
+"podcast": "the-bob-lefsetz-podcast",
+"question": "What is the relationship between consistent practice and performance quality for session musicians?",
+"score": 80,
+"score_final": 64,
+"t": 100
+},
 "the-bob-lefsetz-podcast/41490fb331": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -117778,6 +118598,26 @@
 "score": 70,
 "score_final": 56,
 "t": 1021
+},
+"the-bob-lefsetz-podcast/805a59fe13": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 11,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Bob Lefsetz Podcast",
+"podcast": "the-bob-lefsetz-podcast",
+"question": "How do music discovery platforms like YouTube affect guitarist learning and the broader music industry?",
+"score": 81,
+"score_final": 65,
+"t": 240
 },
 "the-bob-lefsetz-podcast/823936d2ef": {
 "bonus_recherche": 0,
@@ -118118,6 +118958,26 @@
 "score": 90,
 "score_final": 72,
 "t": 883
+},
+"the-bob-lefsetz-podcast/ccc856dbdb": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Bob Lefsetz Podcast",
+"podcast": "the-bob-lefsetz-podcast",
+"question": "How has remote recording via home studios changed the session music business since COVID?",
+"score": 75,
+"score_final": 60,
+"t": 32
 },
 "the-bob-lefsetz-podcast/ce40b44c75": {
 "bonus_recherche": 0,
@@ -126539,6 +127399,26 @@
 "score_final": 33,
 "t": 1247
 },
+"the-diary-of-a-ceo-with-steven-bartlett/5013d1e167": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Diary Of A CEO with Steven Bartlett",
+"podcast": "the-diary-of-a-ceo-with-steven-bartlett",
+"question": "What role did therapy and anger management play in Emma Grede's personal development?",
+"score": 90,
+"score_final": 72,
+"t": 488
+},
 "the-diary-of-a-ceo-with-steven-bartlett/55a2bafe96": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -126558,6 +127438,26 @@
 "score": 58,
 "score_final": 46,
 "t": 528
+},
+"the-diary-of-a-ceo-with-steven-bartlett/56127524f4": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Diary Of A CEO with Steven Bartlett",
+"podcast": "the-diary-of-a-ceo-with-steven-bartlett",
+"question": "How does birth order shape personality and work ethic?",
+"score": 75,
+"score_final": 60,
+"t": 178
 },
 "the-diary-of-a-ceo-with-steven-bartlett/570159587b": {
 "bonus_recherche": 0,
@@ -126598,6 +127498,26 @@
 "score": 83,
 "score_final": 66,
 "t": 120
+},
+"the-diary-of-a-ceo-with-steven-bartlett/610976dac7": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Diary Of A CEO with Steven Bartlett",
+"podcast": "the-diary-of-a-ceo-with-steven-bartlett",
+"question": "What advice does Emma Grede give to people whose partners are unsupportive of their ambitions?",
+"score": 56,
+"score_final": 45,
+"t": 888
 },
 "the-diary-of-a-ceo-with-steven-bartlett/6a3186cb5e": {
 "bonus_recherche": 0,
@@ -126958,6 +127878,26 @@
 "score": 90,
 "score_final": 72,
 "t": 345
+},
+"the-diary-of-a-ceo-with-steven-bartlett/bbd5bc5083": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Diary Of A CEO with Steven Bartlett",
+"podcast": "the-diary-of-a-ceo-with-steven-bartlett",
+"question": "How did Emma Grede's experience of financial hardship in childhood influence her approach to money and responsibility?",
+"score": 75,
+"score_final": 60,
+"t": 192
 },
 "the-diary-of-a-ceo-with-steven-bartlett/c1568118e2": {
 "bonus_recherche": 0,
@@ -144919,6 +145859,26 @@
 "score_final": 66,
 "t": 26
 },
+"the-toddle-about-show/074a1af266": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Toddle About Show",
+"podcast": "the-toddle-about-show",
+"question": "Why do first-time parents often go to the hospital too early during labor?",
+"score": 51,
+"score_final": 41,
+"t": 958
+},
 "the-toddle-about-show/104f432db4": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -145519,6 +146479,26 @@
 "score_final": 45,
 "t": 340
 },
+"the-toddle-about-show/c5ea4676fc": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Toddle About Show",
+"podcast": "the-toddle-about-show",
+"question": "What can expectant parents do to advocate for themselves during labor and delivery?",
+"score": 75,
+"score_final": 60,
+"t": 660
+},
 "the-toddle-about-show/c7b407a311": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -145579,6 +146559,26 @@
 "score_final": 72,
 "t": 1474
 },
+"the-toddle-about-show/db41ac05bb": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Toddle About Show",
+"podcast": "the-toddle-about-show",
+"question": "What is a doula and what support can they provide during pregnancy and birth?",
+"score": 75,
+"score_final": 60,
+"t": 509
+},
 "the-toddle-about-show/dbcadfb60d": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -145618,6 +146618,26 @@
 "score": 56,
 "score_final": 45,
 "t": 1008
+},
+"the-toddle-about-show/e43381778b": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Toddle About Show",
+"podcast": "the-toddle-about-show",
+"question": "What is hypnobirthing and why should expectant parents consider learning about it?",
+"score": 63,
+"score_final": 50,
+"t": 419
 },
 "the-toddle-about-show/e6be8bdddd": {
 "bonus_recherche": 0,
@@ -147919,6 +148939,26 @@
 "score_final": 41,
 "t": 390
 },
+"this-american-life/3bd08e96f0": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "This American Life",
+"podcast": "this-american-life",
+"question": "What is the typical recovery time for cataract surgery?",
+"score": 80,
+"score_final": 64,
+"t": 77
+},
 "this-american-life/403ca40e0a": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -147979,6 +149019,26 @@
 "score_final": 58,
 "t": 491
 },
+"this-american-life/45c384c4ee": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "This American Life",
+"podcast": "this-american-life",
+"question": "What does tinnitus sound like and how does it worsen with hearing loss?",
+"score": 80,
+"score_final": 64,
+"t": 232
+},
 "this-american-life/4938dfa519": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -147998,6 +149058,26 @@
 "score": 41,
 "score_final": 33,
 "t": 51
+},
+"this-american-life/4af2678799": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "This American Life",
+"podcast": "this-american-life",
+"question": "How long do people typically wait between hearing aid diagnosis and actually getting hearing aids?",
+"score": 80,
+"score_final": 64,
+"t": 1618
 },
 "this-american-life/4c71cf8a88": {
 "bonus_recherche": 0,
@@ -148198,6 +149278,26 @@
 "score": 46,
 "score_final": 37,
 "t": 342
+},
+"this-american-life/b11f909580": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "This American Life",
+"podcast": "this-american-life",
+"question": "How does cataracts affect color perception and what changes immediately after cataract surgery?",
+"score": 75,
+"score_final": 60,
+"t": 88
 },
 "this-american-life/b5001dd517": {
 "bonus_recherche": 0,
@@ -152759,6 +153859,26 @@
 "score_final": 53,
 "t": 1592
 },
+"wait-wait-dont-tell-me/064d4003da": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 5,
+"richesse": 11,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "Wait Wait... Don't Tell Me!",
+"podcast": "wait-wait-dont-tell-me",
+"question": "How were actors cast for Slumdog Millionaire?",
+"score": 76,
+"score_final": 61,
+"t": 1534
+},
 "wait-wait-dont-tell-me/0b38518360": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -153498,6 +154618,26 @@
 "score": 31,
 "score_final": 25,
 "t": 201
+},
+"wait-wait-dont-tell-me/e2e956c006": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Wait Wait... Don't Tell Me!",
+"podcast": "wait-wait-dont-tell-me",
+"question": "How does Freida Pinto compare family gatherings in India versus America?",
+"score": 48,
+"score_final": 38,
+"t": 1368
 },
 "wait-wait-dont-tell-me/eab2fe3682": {
 "bonus_recherche": 0,
@@ -157319,6 +158459,26 @@
 "score_final": 68,
 "t": 416
 },
+"young-and-profiting-with-hala-taha-entrepreneurship/5b07f7a7e1": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "Young and Profiting with Hala Taha (Entrepreneurship, Sales, Marketing)",
+"podcast": "young-and-profiting-with-hala-taha-entrepreneurship",
+"question": "Why does viral content not always translate into sales?",
+"score": 100,
+"score_final": 80,
+"t": 787
+},
 "young-and-profiting-with-hala-taha-entrepreneurship/6069abfe06": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -157418,6 +158578,26 @@
 "score": 70,
 "score_final": 56,
 "t": 1434
+},
+"young-and-profiting-with-hala-taha-entrepreneurship/65b5e2e467": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "Young and Profiting with Hala Taha (Entrepreneurship, Sales, Marketing)",
+"podcast": "young-and-profiting-with-hala-taha-entrepreneurship",
+"question": "What makes short-form content convert on paid social platforms?",
+"score": 95,
+"score_final": 76,
+"t": 866
 },
 "young-and-profiting-with-hala-taha-entrepreneurship/66e33d5c97": {
 "bonus_recherche": 0,
@@ -157598,6 +158778,26 @@
 "score": 85,
 "score_final": 68,
 "t": 156
+},
+"young-and-profiting-with-hala-taha-entrepreneurship/a1b6c3e964": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "Young and Profiting with Hala Taha (Entrepreneurship, Sales, Marketing)",
+"podcast": "young-and-profiting-with-hala-taha-entrepreneurship",
+"question": "What is whitelisting in influencer advertising and why is it popular?",
+"score": 100,
+"score_final": 80,
+"t": 393
 },
 "young-and-profiting-with-hala-taha-entrepreneurship/a23adbbe51": {
 "bonus_recherche": 0,
@@ -157918,6 +159118,26 @@
 "score": 93,
 "score_final": 74,
 "t": 1338
+},
+"young-and-profiting-with-hala-taha-entrepreneurship/d088337ff6": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "Young and Profiting with Hala Taha (Entrepreneurship, Sales, Marketing)",
+"podcast": "young-and-profiting-with-hala-taha-entrepreneurship",
+"question": "What is the difference between traditional UGC and modern creator-generated content?",
+"score": 76,
+"score_final": 61,
+"t": 336
 },
 "young-and-profiting-with-hala-taha-entrepreneurship/d5eafe9f52": {
 "bonus_recherche": 0,

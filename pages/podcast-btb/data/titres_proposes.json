@@ -1,6 +1,15 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "propositions": [
+  {
+   "page": "how-i-built-this-with-guy-raz/491ece00b9",
+   "titre_actuel": "Why did Wikipedia succeed where Newpedia failed?",
+   "titre_propose": "Why did Wikipedia succeed where Newpedia failed? | How I Built This with Guy",
+   "caracteres": 76,
+   "tronque": true,
+   "alerte_longueur": true,
+   "statut": "brouillon_a_relire"
+  },
   {
    "page": "pod-save-america/d563c9a266",
    "titre_actuel": "How does NVIDIA engage in circular financing with AI companies buying its chips?",
@@ -182,6 +191,33 @@
    "statut": "brouillon_a_relire"
   },
   {
+   "page": "freakonomics-radio/523c04d621",
+   "titre_actuel": "How does home ownership affect fertility rates and family formation decisions?",
+   "titre_propose": "How does home ownership affect fertility rates and family formation decisions? | Freakonomics Radio",
+   "caracteres": 99,
+   "tronque": true,
+   "alerte_longueur": true,
+   "statut": "brouillon_a_relire"
+  },
+  {
+   "page": "how-i-built-this-with-guy-raz/87b69f605e",
+   "titre_actuel": "What is the wiki concept and who invented it?",
+   "titre_propose": "What is the wiki concept and who invented it? | How I Built This with Guy",
+   "caracteres": 73,
+   "tronque": true,
+   "alerte_longueur": true,
+   "statut": "brouillon_a_relire"
+  },
+  {
+   "page": "how-i-built-this-with-guy-raz/8150267c2a",
+   "titre_actuel": "What was Newpedia and how did it differ from Wikipedia?",
+   "titre_propose": "What was Newpedia and how did it differ from Wikipedia? | How I Built This with Guy",
+   "caracteres": 83,
+   "tronque": true,
+   "alerte_longueur": true,
+   "statut": "brouillon_a_relire"
+  },
+  {
    "page": "profits-with-pajak/f81ae29551",
    "titre_actuel": "Why did the eBay lawn care equipment seller fail to fulfill the original advertised machine order?",
    "titre_propose": "Why did the eBay lawn care equipment seller fail to fulfill the original advertised machine order? | Profits with Pajak",
@@ -231,42 +267,6 @@
    "titre_actuel": "How can automation and AI reduce implementation work for solo lawn care operators?",
    "titre_propose": "How can automation and AI reduce implementation work for solo lawn care operators? | LCR Media Podcast",
    "caracteres": 102,
-   "tronque": true,
-   "alerte_longueur": true,
-   "statut": "brouillon_a_relire"
-  },
-  {
-   "page": "lcr-media-podcast/8af4b0637a",
-   "titre_actuel": "What is the five-year and ten-year scaling roadmap Taliaferro used to grow his lawn care business?",
-   "titre_propose": "What is the five-year and ten-year scaling roadmap Taliaferro used to grow his lawn care business? | LCR Media Podcast",
-   "caracteres": 118,
-   "tronque": true,
-   "alerte_longueur": true,
-   "statut": "brouillon_a_relire"
-  },
-  {
-   "page": "lcr-media-podcast/74a2147546",
-   "titre_actuel": "When should lawn care owners invest in equipment upgrades like zero-turn mowers to improve efficiency?",
-   "titre_propose": "When should lawn care owners invest in equipment upgrades like zero-turn mowers to improve efficiency? | LCR Media Podcast",
-   "caracteres": 122,
-   "tronque": true,
-   "alerte_longueur": true,
-   "statut": "brouillon_a_relire"
-  },
-  {
-   "page": "lcr-media-podcast/b5d5d43569",
-   "titre_actuel": "How can lawn care business owners communicate time off for industry conferences without losing customer trust?",
-   "titre_propose": "How can lawn care business owners communicate time off for industry conferences without losing customer trust? | LCR Media Podcast",
-   "caracteres": 130,
-   "tronque": true,
-   "alerte_longueur": true,
-   "statut": "brouillon_a_relire"
-  },
-  {
-   "page": "the-astonishing-healthcare-podcast/4a05f2ea68",
-   "titre_actuel": "Why is data validation critical when using price transparency files and claims data to identify drug pricing opportunities?",
-   "titre_propose": "Why is data validation critical when using price transparency files and claims data to identify drug pricing opportunities? | The Astonishing Healthcare",
-   "caracteres": 152,
    "tronque": true,
    "alerte_longueur": true,
    "statut": "brouillon_a_relire"

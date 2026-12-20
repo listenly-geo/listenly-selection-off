@@ -1,5 +1,5 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "mode": "liste a traiter dans Claude + Chrome (demande d'indexation manuelle, validation par page)",
  "repartition": {
   "connu": 10,
@@ -11,8 +11,48 @@
  "a_rendre_indexables": 0,
  "urls": [
   {
-   "url": "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/what-challenges-does-cannabis-face",
-   "titre": "What challenges does cannabis industry face? | Listenly",
+   "url": "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/why-did-wikipedia-succeed-but-newpedia-fail",
+   "titre": "Why did Wikipedia succeed over Newpedia? | Listenly",
+   "score_qualite": 100,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/freakonomics-radio/does-home-ownership-affect-fertility-rates",
+   "titre": "How does home ownership affect fertility rates? | Listenly",
+   "score_qualite": 92,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/newpedia-vs-wikipedia-differences",
+   "titre": "What was Newpedia and how did it differ? | Listenly",
+   "score_qualite": 92,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/what-is-the-wiki-concept-and-who-invented-it",
+   "titre": "Who invented wiki concept? | Listenly",
+   "score_qualite": 92,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/acq2-by-acquired/why-did-buy-now-pay-later-emerge",
+   "titre": "Why did buy now pay later start? | ACQ2 by Acquired",
    "score_qualite": 80,
    "source": "connu",
    "http": 200,
@@ -21,8 +61,8 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/how-did-zynga-monetize-social-games",
-   "titre": "How did Zynga monetize social games? | Listenly",
+   "url": "https://listenly.org/podcast-btb/m/acq2-by-acquired/how-does-factoring-work-in-fintech",
+   "titre": "How does factoring work fintech? | ACQ2 by Acquired",
    "score_qualite": 80,
    "source": "connu",
    "http": 200,
@@ -31,8 +71,8 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/the-bob-lefsetz-podcast/what-is-andy-frascos-approach-to-building-a-music-career",
-   "titre": "How does Andy Frasco build independently? | Listenly",
+   "url": "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/how-should-founders-manage-ai-costs",
+   "titre": "How to manage AI costs for startups? | Listenly",
    "score_qualite": 80,
    "source": "connu",
    "http": 200,
@@ -41,58 +81,8 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/what-is-the-current-status-of-federal-legalization-for-cannabis-in",
-   "titre": "Federal cannabis legalization status US? | Listenly",
-   "score_qualite": 76,
-   "source": "connu",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/the-angel-next-door/how-should-founders-build-thought-leadership-on-linkedin-to-attract",
-   "titre": "How do founders build thought leadership? | Listenly",
-   "score_qualite": 76,
-   "source": "connu",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/the-angel-next-door/what-do-mbas-fail-to-teach-entrepreneurs",
-   "titre": "What skills do entrepreneurs need beyond MBA? | Listenly",
-   "score_qualite": 76,
-   "source": "connu",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/the-angel-next-door/how-can-entrepreneurs-get-investor-meetings",
-   "titre": "How to get investor meetings? | The Angel Next Door",
-   "score_qualite": 76,
-   "source": "connu",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/acq2-by-acquired/how-did-hugging-face-pivot-to-ai-models",
-   "titre": "How did Hugging Face become an AI platform? | Listenly",
-   "score_qualite": 72,
-   "source": "connu",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/how-effective-is-character-entertainment-at-trade-shows",
-   "titre": "How effective is character entertainment? | Listenly",
+   "url": "https://listenly.org/podcast-btb/m/freakonomics-radio/what-is-the-zoning-tax-on-housing",
+   "titre": "How does zoning tax affect housing? | Freakonomics Radio",
    "score_qualite": 80,
    "source": "connu",
    "http": 200,
@@ -101,8 +91,18 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/masters-of-scale/what-is-the-cost-of-business-risk-avoidance",
-   "titre": "What is the cost of business risk avoidance? | Listenly",
+   "url": "https://listenly.org/podcast-btb/m/young-and-profiting-with-hala-taha-entrepreneurship/why-doesnt-viral-content-convert-to-sales",
+   "titre": "Why doesn't viral content convert to sales? | Listenly",
+   "score_qualite": 80,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/young-and-profiting-with-hala-taha-entrepreneurship/why-is-whitelisting-popular-in-influencer-ads",
+   "titre": "Why is influencer whitelisting popular? | Listenly",
    "score_qualite": 80,
    "source": "connu",
    "http": 200,
