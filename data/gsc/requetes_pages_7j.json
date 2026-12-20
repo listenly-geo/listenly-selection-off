@@ -3,9 +3,9 @@
   "requete": "utilities of the future",
   "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html",
   "clics": 0,
-  "impressions": 6,
+  "impressions": 5,
   "ctr": 0,
-  "position": 53.8
+  "position": 44.8
  },
  {
   "requete": "the bad art friend",
@@ -30,14 +30,6 @@
   "impressions": 3,
   "ctr": 0,
   "position": 8.7
- },
- {
-  "requete": "commercial real estate podcast",
-  "page": "https://listenly.org/podcast-btb/commercial-real-estate-investment-confer-podcast.html",
-  "clics": 0,
-  "impressions": 2,
-  "ctr": 0,
-  "position": 71
  },
  {
   "requete": "window and door industry podcast",
@@ -72,6 +64,14 @@
   "position": 73
  },
  {
+  "requete": "commercial real estate podcast",
+  "page": "https://listenly.org/podcast-btb/commercial-real-estate-investment-confer-podcast.html",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 71
+ },
+ {
   "requete": "dsr network",
   "page": "https://listenly.org/podcast-btb/the-dsr-network-podcast.html",
   "clics": 0,
@@ -104,14 +104,6 @@
   "position": 85
  },
  {
-  "requete": "how to be a game warden in texas",
-  "page": "https://listenly.org/podcast-btb/m/southeast-texas-works/how-to-become-a-texas-game-warden",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 99
- },
- {
   "requete": "https //lwlies.com/in-praise-of/the-great-gatsby-is-good-actually",
   "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-is-the-great-gatsby-beautiful-literature",
   "clics": 0,
@@ -142,6 +134,14 @@
   "impressions": 1,
   "ctr": 0,
   "position": 13
+ },
+ {
+  "requete": "l'art de la gestion patrimoniale",
+  "page": "https://listenly.org/podcast-btb/l-art-de-la-gestion-patrimoniale-podcast.html",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 81
  },
  {
   "requete": "old man of la chapelle",
