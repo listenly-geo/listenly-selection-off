@@ -1544,5 +1544,25 @@
       "https://listenly.org/podcast-btb/m/masters-of-scale/what-is-the-cost-of-business-risk-avoidance"
     ],
     "resultat": "19/12 : 10 demandes d'indexation sur 10 acceptées (Indexation demandée), quota frais. Aucune en attente."
+  },
+  "2026-12-20": {
+    "deja_indexees": 0,
+    "essai": "",
+    "note": "Vague lancee a la main avec Claude in Chrome",
+    "urls_demandees": [
+      "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/why-did-wikipedia-succeed-but-newpedia-fail",
+      "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/newpedia-vs-wikipedia-differences",
+      "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/what-is-the-wiki-concept-and-who-invented-it",
+      "https://listenly.org/podcast-btb/m/freakonomics-radio/does-home-ownership-affect-fertility-rates",
+      "https://listenly.org/podcast-btb/m/acq2-by-acquired/how-did-klarna-expand-globally"
+    ],
+    "urls_en_attente": [
+      "https://listenly.org/podcast-btb/m/acq2-by-acquired/how-does-factoring-work-in-fintech",
+      "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/how-should-founders-manage-ai-costs",
+      "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/why-do-generations-differ-in-ai-adoption",
+      "https://listenly.org/podcast-btb/m/young-and-profiting-with-hala-taha-entrepreneurship/why-doesnt-viral-content-convert-to-sales",
+      "https://listenly.org/podcast-btb/m/young-and-profiting-with-hala-taha-entrepreneurship/what-makes-short-form-content-convert-on-paid-social-platforms"
+    ],
+    "resultat": "20/12 (nuit) : 5 demandes d'indexation acceptées sur 10 (fiches 1 à 5). Arrêt : Chrome s'est déconnecté pendant la fiche 6. Fiches 6 à 10 en attente."
   }
 }
