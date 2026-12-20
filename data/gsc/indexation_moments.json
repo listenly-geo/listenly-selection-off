@@ -81,8 +81,8 @@
  },
  "16-minutes-news-by-a16z/922f63485b": {
   "page": "https://listenly.org/podcast-btb/m/16-minutes-news-by-a16z/do-malaria-vaccines-stop-spread",
-  "etat": "detectee_non_indexee",
-  "couverture": "Discovered - currently not indexed",
+  "etat": "inconnue",
+  "couverture": "URL is unknown to Google",
   "verdict": "NEUTRAL",
   "derniere_exploration": "",
   "canonique_google": "",
@@ -4738,5 +4738,55 @@
   "canonique_google": "https://listenly.org/podcast-btb/m/the-angel-next-door/how-can-entrepreneurs-get-investor-meetings",
   "indexation": "INDEXING_ALLOWED",
   "controle": "2026-12-19"
+ },
+ "acq2-by-acquired/8b36534b5f": {
+  "page": "https://listenly.org/podcast-btb/m/acq2-by-acquired/how-did-klarna-expand-globally",
+  "etat": "inconnue",
+  "couverture": "URL is unknown to Google",
+  "verdict": "NEUTRAL",
+  "derniere_exploration": "",
+  "canonique_google": "",
+  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "controle": "2026-12-20"
+ },
+ "how-i-built-this-with-guy-raz/8150267c2a": {
+  "page": "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/newpedia-vs-wikipedia-differences",
+  "etat": "inconnue",
+  "couverture": "URL is unknown to Google",
+  "verdict": "NEUTRAL",
+  "derniere_exploration": "",
+  "canonique_google": "",
+  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "controle": "2026-12-20"
+ },
+ "how-i-built-this-with-guy-raz/87b69f605e": {
+  "page": "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/what-is-the-wiki-concept-and-who-invented-it",
+  "etat": "inconnue",
+  "couverture": "URL is unknown to Google",
+  "verdict": "NEUTRAL",
+  "derniere_exploration": "",
+  "canonique_google": "",
+  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "controle": "2026-12-20"
+ },
+ "freakonomics-radio/523c04d621": {
+  "page": "https://listenly.org/podcast-btb/m/freakonomics-radio/does-home-ownership-affect-fertility-rates",
+  "etat": "inconnue",
+  "couverture": "URL is unknown to Google",
+  "verdict": "NEUTRAL",
+  "derniere_exploration": "",
+  "canonique_google": "",
+  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "controle": "2026-12-20"
+ },
+ "how-i-built-this-with-guy-raz/491ece00b9": {
+  "page": "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/why-did-wikipedia-succeed-but-newpedia-fail",
+  "etat": "inconnue",
+  "couverture": "URL is unknown to Google",
+  "verdict": "NEUTRAL",
+  "derniere_exploration": "",
+  "canonique_google": "",
+  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "controle": "2026-12-20"
  }
 }
