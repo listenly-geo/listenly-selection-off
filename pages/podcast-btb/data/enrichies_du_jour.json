@@ -1,655 +1,558 @@
 {
- "date": "2026-12-20",
- "cles": [
-  "how-i-built-this-with-guy-raz/8150267c2a",
-  "how-i-built-this-with-guy-raz/491ece00b9",
-  "freakonomics-radio/523c04d621",
-  "b2b-vault-the-biz-to-biz-podcast/58a58b9c8b",
-  "young-and-profiting-with-hala-taha-entrepreneurship/5b07f7a7e1",
-  "how-i-built-this-with-guy-raz/87b69f605e",
-  "b2b-vault-the-biz-to-biz-podcast/151104e2c4",
-  "young-and-profiting-with-hala-taha-entrepreneurship/65b5e2e467",
-  "acq2-by-acquired/8b36534b5f",
-  "acq2-by-acquired/99e406c1d2",
-  "freakonomics-radio/772840399d",
-  "the-angel-next-door/8ff682846f",
-  "young-and-profiting-with-hala-taha-entrepreneurship/a1b6c3e964",
-  "b2b-vault-the-biz-to-biz-podcast/24e85e9f23",
-  "b2b-vault-the-biz-to-biz-podcast/3d87b8dd33",
-  "freakonomics-radio/11f6a2c0c6",
-  "masters-of-scale/258c0c5eeb",
-  "young-and-profiting-with-hala-taha-entrepreneurship/d088337ff6",
-  "guy-kawasaki-s-remarkable-people/861413ea5c",
-  "how-i-built-this-with-guy-raz/83b2479512",
-  "wait-wait-dont-tell-me/064d4003da",
-  "freakonomics-radio/28b09515d0",
-  "guy-kawasaki-s-remarkable-people/b4ae897f6d",
-  "the-diary-of-a-ceo-with-steven-bartlett/5013d1e167",
-  "this-american-life/3bd08e96f0",
-  "this-american-life/4af2678799",
-  "acq2-by-acquired/2f0f0de98a",
-  "acq2-by-acquired/3489b0f0a8",
-  "guy-kawasaki-s-remarkable-people/5976bdfcc9",
-  "guy-kawasaki-s-remarkable-people/5c59000f2a",
-  "masters-of-scale/6bc1f13f93",
-  "the-diary-of-a-ceo-with-steven-bartlett/56127524f4",
-  "the-diary-of-a-ceo-with-steven-bartlett/bbd5bc5083",
-  "the-toddle-about-show/c5ea4676fc",
-  "this-american-life/45c384c4ee",
-  "this-american-life/b11f909580",
-  "3-take-away/018c6c6260",
-  "3-take-away/3ddba4a825",
-  "3-take-away/88edff23d6",
-  "3-take-away/c55e783b6f",
-  "masters-of-scale/ebd5aecc5f",
-  "money-guy-show/4a0b6f084b",
-  "the-bob-lefsetz-podcast/ccc856dbdb",
-  "the-toddle-about-show/db41ac05bb",
-  "money-guy-show/0027ab1f6b"
- ],
+ "date": "2026-12-21",
+ "cles": [],
  "rapport": [
-  {
-   "groupe": "connu",
-   "cle": "how-i-built-this-with-guy-raz/8150267c2a",
-   "question": "What was Newpedia and how did it differ from Wikipedia?",
-   "resultat": "ok",
-   "titre": "What was Newpedia vs Wikipedia? | Listenly"
-  },
-  {
-   "groupe": "connu",
-   "cle": "how-i-built-this-with-guy-raz/491ece00b9",
-   "question": "Why did Wikipedia succeed where Newpedia failed?",
-   "resultat": "ok",
-   "titre": "Why did Wikipedia succeed over Newpedia? | Listenly"
-  },
-  {
-   "groupe": "connu",
-   "cle": "freakonomics-radio/523c04d621",
-   "question": "How does home ownership affect fertility rates and family formation decisions?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "b2b-vault-the-biz-to-biz-podcast/58a58b9c8b",
-   "question": "What should entrepreneurs do when a client demands additional insurance coverage they did not budget for?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "young-and-profiting-with-hala-taha-entrepreneurship/5b07f7a7e1",
-   "question": "Why does viral content not always translate into sales?",
-   "resultat": "ok",
-   "titre": "Why doesn't viral content lead to sales? | Listenly"
-  },
-  {
-   "groupe": "connu",
-   "cle": "how-i-built-this-with-guy-raz/87b69f605e",
-   "question": "What is the wiki concept and who invented it?",
-   "resultat": "ok",
-   "titre": "Who invented wiki concept? | Listenly"
-  },
-  {
-   "groupe": "connu",
-   "cle": "b2b-vault-the-biz-to-biz-podcast/151104e2c4",
-   "question": "How should founders manage AI spend and costs in their growing businesses?",
-   "resultat": "ok",
-   "titre": "How to manage AI spending in business? | Listenly"
-  },
-  {
-   "groupe": "connu",
-   "cle": "young-and-profiting-with-hala-taha-entrepreneurship/65b5e2e467",
-   "question": "What makes short-form content convert on paid social platforms?",
-   "resultat": "ok",
-   "titre": "Why does short-form content convert on social? | Listenly"
-  },
   {
    "groupe": "connu",
    "cle": "the-angel-next-door/13851f65df",
    "question": "Why do venture capitalists and angel investors require startups to be structured as C-corporations instead of LLCs?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "acq2-by-acquired/8b36534b5f",
-   "question": "How did Klarna expand from Sweden to become a global payments company?",
-   "resultat": "ok",
-   "titre": "How did Klarna expand globally? | ACQ2 by Acquired"
-  },
-  {
-   "groupe": "connu",
-   "cle": "acq2-by-acquired/99e406c1d2",
-   "question": "How does a factoring model work in fintech payments?",
-   "resultat": "ok",
-   "titre": "How does factoring work in payments? | ACQ2 by Acquired"
-  },
-  {
-   "groupe": "connu",
-   "cle": "freakonomics-radio/772840399d",
-   "question": "What is the zoning tax on housing and how does it affect housing affordability?",
-   "resultat": "ok",
-   "titre": "How does zoning tax affect housing? | Freakonomics Radio"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-angel-next-door/8ff682846f",
-   "question": "Why do women hesitate to make large financial decisions?",
-   "resultat": "ok",
-   "titre": "Why do women hesitate with money? | The Angel Next Door"
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
   },
   {
    "groupe": "connu",
    "cle": "the-bob-lefsetz-podcast/805a59fe13",
    "question": "How do music discovery platforms like YouTube affect guitarist learning and the broader music industry?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "young-and-profiting-with-hala-taha-entrepreneurship/a1b6c3e964",
-   "question": "What is whitelisting in influencer advertising and why is it popular?",
-   "resultat": "ok",
-   "titre": "Why is whitelisting popular in influencer ads? | Listenly"
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
   },
   {
    "groupe": "connu",
    "cle": "masters-of-scale/e859cd4a60",
    "question": "How is AI being used by airlines to discover software vulnerabilities?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "b2b-vault-the-biz-to-biz-podcast/24e85e9f23",
-   "question": "Why is there a generational divide in AI adoption among entrepreneurs and business leaders?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "b2b-vault-the-biz-to-biz-podcast/3d87b8dd33",
-   "question": "What is AI insurance and why do entrepreneurs need it today?",
-   "resultat": "ok",
-   "titre": "Why do entrepreneurs need AI insurance today? | Listenly"
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
   },
   {
    "groupe": "connu",
    "cle": "date-line-nbc/70fe85c6c6",
    "question": "What was Luigi Mangione's mental state according to his defense team's sentencing memorandum regarding his health issues?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "freakonomics-radio/11f6a2c0c6",
-   "question": "What is the relationship between work-from-home policies and fertility rates?",
-   "resultat": "ok"
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
   },
   {
    "groupe": "connu",
    "cle": "guy-kawasaki-s-remarkable-people/025802408d",
    "question": "What did the Department of Justice reveal about using generative AI software Everlaw to redact the Epstein files?",
-   "resultat": "transcription insuffisante"
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
   },
   {
    "groupe": "connu",
    "cle": "masters-of-scale/22c854e2df",
    "question": "How should leaders approach leading without title and developing the next generation of leaders in a remote work environment?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "masters-of-scale/258c0c5eeb",
-   "question": "What are artists' concerns about AI music and licensing agreements with labels?",
-   "resultat": "ok",
-   "titre": "AI music licensing concerns artists? | Masters of Scale"
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
   },
   {
    "groupe": "connu",
    "cle": "the-tim-ferriss-show/8a5815079c",
    "question": "What does gliding mean in product development work?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "young-and-profiting-with-hala-taha-entrepreneurship/d088337ff6",
-   "question": "What is the difference between traditional UGC and modern creator-generated content?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "guy-kawasaki-s-remarkable-people/861413ea5c",
-   "question": "What does sacral agenesis mean and how does it affect people with this condition?",
-   "resultat": "ok",
-   "titre": "What is sacral agenesis and effects? | Listenly"
-  },
-  {
-   "groupe": "connu",
-   "cle": "how-i-built-this-with-guy-raz/83b2479512",
-   "question": "What was the first Wikipedia article ever created?",
-   "resultat": "ok",
-   "titre": "What was the first Wikipedia article? | Listenly"
-  },
-  {
-   "groupe": "connu",
-   "cle": "wait-wait-dont-tell-me/064d4003da",
-   "question": "How were actors cast for Slumdog Millionaire?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "freakonomics-radio/28b09515d0",
-   "question": "Why have Sunbelt cities like Phoenix and Miami seen rapid housing price increases despite abundant land?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "guy-kawasaki-s-remarkable-people/b4ae897f6d",
-   "question": "What improvements does the ADA need to better support disabled people in America?",
-   "resultat": "ok",
-   "titre": "How to improve ADA support for disabled people? | Listenly"
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
   },
   {
    "groupe": "connu",
    "cle": "how-i-built-this-with-guy-raz/3a2ffdf781",
    "question": "What was FarmVille and why did it become so successful on Facebook?",
-   "resultat": "transcription insuffisante"
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
   },
   {
    "groupe": "connu",
    "cle": "the-daily-podcast/5756f1c343",
    "question": "How does running to music change your listening experience compared to listening while stationary?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-diary-of-a-ceo-with-steven-bartlett/5013d1e167",
-   "question": "What role did therapy and anger management play in Emma Grede's personal development?",
-   "resultat": "ok",
-   "titre": "How did therapy help Emma Grede's growth? | Listenly"
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
   },
   {
    "groupe": "connu",
    "cle": "the-diary-of-a-ceo-with-steven-bartlett/f5824bcb56",
    "question": "How does early eyewitness testimony in the Gospels compare to historical evidence for other ancient figures like Alexander the Great?",
-   "resultat": "transcription insuffisante"
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
   },
   {
    "groupe": "connu",
    "cle": "masters-of-scale/40740a647a",
    "question": "Why do customers prefer assigned seating on airlines?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "this-american-life/3bd08e96f0",
-   "question": "What is the typical recovery time for cataract surgery?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "this-american-life/4af2678799",
-   "question": "How long do people typically wait between hearing aid diagnosis and actually getting hearing aids?",
-   "resultat": "ok",
-   "titre": "How long wait for hearing aids? | This American Life"
-  },
-  {
-   "groupe": "connu",
-   "cle": "acq2-by-acquired/2f0f0de98a",
-   "question": "Why did buy now pay later emerge as a payment solution?",
-   "resultat": "ok",
-   "titre": "Why did buy now pay later emerge? | ACQ2 by Acquired"
-  },
-  {
-   "groupe": "connu",
-   "cle": "acq2-by-acquired/3489b0f0a8",
-   "question": "How does the payments industry value chain work and who are the major players?",
-   "resultat": "ok",
-   "titre": "How does payments industry chain work? | ACQ2 by Acquired"
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
   },
   {
    "groupe": "connu",
    "cle": "acq2-by-acquired/5cdf3ea045",
    "question": "How did ARM shift from licensing just the instruction set architecture to also designing and selling full CPUs?",
-   "resultat": "transcription insuffisante"
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
   },
   {
    "groupe": "connu",
    "cle": "date-line-nbc/667ecf7153",
    "question": "Why did the terrorist organization Abu Sayyaf specifically target Jerifa and Kevin during their Philippines vacation?",
-   "resultat": "transcription insuffisante"
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
   },
   {
    "groupe": "connu",
    "cle": "date-line-nbc/dc3cff808a",
    "question": "What challenges do exonerated prisoners face when reintegrating into society?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "guy-kawasaki-s-remarkable-people/5976bdfcc9",
-   "question": "How should parents of disabled children approach their upbringing to promote independence?",
-   "resultat": "ok",
-   "titre": "How to raise disabled children independently? | Listenly"
-  },
-  {
-   "groupe": "connu",
-   "cle": "guy-kawasaki-s-remarkable-people/5c59000f2a",
-   "question": "Why do disability advocates prefer the term 'disabled' over euphemisms like 'special needs'?",
-   "resultat": "ok",
-   "titre": "Why do disability advocates prefer disabled? | Listenly"
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
   },
   {
    "groupe": "connu",
    "cle": "guy-kawasaki-s-remarkable-people/64ee3169c9",
    "question": "How does the Brick phone blocker reduce app addiction?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "masters-of-scale/6bc1f13f93",
-   "question": "What is Suno and how does it work for music creation?",
-   "resultat": "ok",
-   "titre": "How does Suno work for music? | Masters of Scale"
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
   },
   {
    "groupe": "connu",
    "cle": "the-bob-lefsetz-podcast/069c7c13de",
    "question": "What is the difference between regular drones and racing drones in terms of controllability and design?",
-   "resultat": "transcription insuffisante"
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
   },
   {
    "groupe": "connu",
    "cle": "the-bob-lefsetz-podcast/9d64eab22f",
    "question": "What is the Hugging Face incident and why does it demonstrate AI safety risks?",
-   "resultat": "transcription insuffisante"
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
   },
   {
    "groupe": "connu",
    "cle": "the-daily-podcast/a40f084487",
    "question": "What is the hot coffee scandal and how did it affect Grand Theft Auto San Andreas?",
-   "resultat": "transcription insuffisante"
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
   },
   {
    "groupe": "connu",
    "cle": "the-daily-podcast/b1bb3ad232",
    "question": "How did Alice Wong and her husband Kong Wei gain access to advanced NVIDIA AI chips through their company Megaspeed?",
-   "resultat": "transcription insuffisante"
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
   },
   {
    "groupe": "connu",
    "cle": "the-daily-podcast/eafa1f83e2",
    "question": "How did Bad Bunny use his new album tour to make a political statement against Trump's immigration enforcement?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-diary-of-a-ceo-with-steven-bartlett/56127524f4",
-   "question": "How does birth order shape personality and work ethic?",
-   "resultat": "ok",
-   "titre": "Does birth order affect personality? | Listenly"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-diary-of-a-ceo-with-steven-bartlett/bbd5bc5083",
-   "question": "How did Emma Grede's experience of financial hardship in childhood influence her approach to money and responsibility?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-toddle-about-show/c5ea4676fc",
-   "question": "What can expectant parents do to advocate for themselves during labor and delivery?",
-   "resultat": "ok",
-   "titre": "How to advocate during labor? | The Toddle About Show"
-  },
-  {
-   "groupe": "connu",
-   "cle": "this-american-life/45c384c4ee",
-   "question": "What does tinnitus sound like and how does it worsen with hearing loss?",
-   "resultat": "ok",
-   "titre": "What does tinnitus sound like? | This American Life"
-  },
-  {
-   "groupe": "connu",
-   "cle": "this-american-life/b11f909580",
-   "question": "How does cataracts affect color perception and what changes immediately after cataract surgery?",
-   "resultat": "ok",
-   "titre": "How do cataracts affect color vision? | This American Life"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-diary-of-a-ceo-with-steven-bartlett/c1568118e2",
-   "question": "What is Daniel Ek's current philosophy on company culture, and how has his perspective evolved since founding Spotify?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "guy-kawasaki-s-remarkable-people/6150c7b187",
-   "question": "What does the seesaw metaphor mean in Sonja Lyubomirsky's framework for feeling loved?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "guy-kawasaki-s-remarkable-people/dad3407a75",
-   "question": "What are the five mindsets in Sonja Lyubomirsky's framework for feeling loved?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "guy-kawasaki-s-remarkable-people/f4f47b8a02",
-   "question": "What is Vivienne Ming's 'nemesis prompt' technique for using AI?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/c790a2fa36",
-   "question": "What specific policy priorities will Governor-Elect Keisha Lance Bottoms pursue in her first days in office in Georgia?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/797063edb0",
-   "question": "Why did Keisha Lance Bottoms win the Georgia governor's race despite being outspent by Republican rival Rick Jackson?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "masters-of-scale/a989439e86",
-   "question": "Why did Chase Bank block Meta's Muse agent specifically?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "how-i-built-this-with-guy-raz/4c0330f93f",
-   "question": "What was the key difference between Dell computers and IBM computers in the mid-1980s?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "freakonomics-radio/b0b058ace4",
-   "question": "What did James Madison say about the motives behind representative appointments in 1787?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-bob-lefsetz-podcast/1190d3c92f",
-   "question": "What was the Autumn Records label and its connection to early San Francisco rock bands?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "3-take-away/018c6c6260",
-   "question": "Why do great communicators focus on being interested rather than interesting in conversations?",
-   "resultat": "ok",
-   "titre": "Why do good communicators ask questions? | 3 Takeaways™"
-  },
-  {
-   "groupe": "connu",
-   "cle": "3-take-away/3ddba4a825",
-   "question": "Why does memorizing a speech or presentation reduce speaking effectiveness?",
-   "resultat": "ok",
-   "titre": "Why does memorizing speeches hurt delivery? | 3 Takeaways™"
-  },
-  {
-   "groupe": "connu",
-   "cle": "3-take-away/88edff23d6",
-   "question": "What is the most common mistake people make when put on the spot spontaneously?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "3-take-away/c55e783b6f",
-   "question": "How should you manage anxiety when speaking in front of others?",
-   "resultat": "ok",
-   "titre": "How to manage anxiety speaking publicly? | 3 Takeaways™"
-  },
-  {
-   "groupe": "connu",
-   "cle": "guy-kawasaki-s-remarkable-people/792d98cc62",
-   "question": "What percentage of students became 'cyborgs' when using AI in Vivienne Ming's experiment?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "guy-kawasaki-s-remarkable-people/e4bfd8763c",
-   "question": "How does the anterior cingulate cortex contribute to learning from mistakes according to neuroscience?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "masters-of-scale/ebd5aecc5f",
-   "question": "What percentage of AI-generated music is actually downloaded on streaming platforms?",
-   "resultat": "ok",
-   "titre": "How much AI music is downloaded? | Masters of Scale"
-  },
-  {
-   "groupe": "connu",
-   "cle": "money-guy-show/4a0b6f084b",
-   "question": "Should high earners use pre-tax or Roth contributions at $250,000+ household income?",
-   "resultat": "ok"
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
   },
   {
    "groupe": "connu",
    "cle": "the-angel-next-door/f7982a14a0",
    "question": "What is the relationship between financial education and financial literacy for high earners?",
-   "resultat": "transcription insuffisante"
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
   },
   {
    "groupe": "connu",
    "cle": "the-bob-lefsetz-podcast/39b3f59a59",
    "question": "What is the relationship between consistent practice and performance quality for session musicians?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-bob-lefsetz-podcast/ccc856dbdb",
-   "question": "How has remote recording via home studios changed the session music business since COVID?",
-   "resultat": "ok"
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
   },
   {
    "groupe": "connu",
    "cle": "the-daily-podcast/840f06610a",
    "question": "How should you prepare a dry brine for turkey compared to a wet brine method?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-toddle-about-show/db41ac05bb",
-   "question": "What is a doula and what support can they provide during pregnancy and birth?",
-   "resultat": "ok",
-   "titre": "What support do doulas provide? | The Toddle About Show"
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
   },
   {
    "groupe": "connu",
    "cle": "the-toddle-about-show/e43381778b",
    "question": "What is hypnobirthing and why should expectant parents consider learning about it?",
-   "resultat": "transcription insuffisante"
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
   },
   {
    "groupe": "connu",
    "cle": "young-and-profiting-with-hala-taha-entrepreneurship/a903b1db39",
    "question": "What is the prove it again bias that affects women?",
-   "resultat": "transcription insuffisante"
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
   },
   {
    "groupe": "connu",
    "cle": "the-bob-lefsetz-podcast/420b8252ae",
    "question": "How does Andy Frasco adapt his setlist and performance for audiences who don't speak English?",
-   "resultat": "transcription insuffisante"
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
   },
   {
    "groupe": "connu",
    "cle": "the-daily-podcast/704f5c4e9f",
    "question": "What changed the theater industry's approach to streaming live performances after decades of avoiding it?",
-   "resultat": "transcription insuffisante"
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
   },
   {
    "groupe": "connu",
    "cle": "the-daily-podcast/906dbf03d6",
    "question": "What is the legal question about the Supreme Court's authority to intervene in third country deportations under section 1252 of immigration law?",
-   "resultat": "transcription insuffisante"
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
   },
   {
    "groupe": "connu",
    "cle": "the-daily-podcast/9591d95e9c",
    "question": "What specific qualities make Grease 2 a good-bad movie example?",
-   "resultat": "transcription insuffisante"
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-diary-of-a-ceo-with-steven-bartlett/c1568118e2",
+   "question": "What is Daniel Ek's current philosophy on company culture, and how has his perspective evolved since founding Spotify?",
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+  },
+  {
+   "groupe": "connu",
+   "cle": "guy-kawasaki-s-remarkable-people/6150c7b187",
+   "question": "What does the seesaw metaphor mean in Sonja Lyubomirsky's framework for feeling loved?",
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+  },
+  {
+   "groupe": "connu",
+   "cle": "guy-kawasaki-s-remarkable-people/dad3407a75",
+   "question": "What are the five mindsets in Sonja Lyubomirsky's framework for feeling loved?",
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+  },
+  {
+   "groupe": "connu",
+   "cle": "guy-kawasaki-s-remarkable-people/f4f47b8a02",
+   "question": "What is Vivienne Ming's 'nemesis prompt' technique for using AI?",
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+  },
+  {
+   "groupe": "connu",
+   "cle": "guy-kawasaki-s-remarkable-people/792d98cc62",
+   "question": "What percentage of students became 'cyborgs' when using AI in Vivienne Ming's experiment?",
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+  },
+  {
+   "groupe": "connu",
+   "cle": "guy-kawasaki-s-remarkable-people/e4bfd8763c",
+   "question": "How does the anterior cingulate cortex contribute to learning from mistakes according to neuroscience?",
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/c790a2fa36",
+   "question": "What specific policy priorities will Governor-Elect Keisha Lance Bottoms pursue in her first days in office in Georgia?",
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/797063edb0",
+   "question": "Why did Keisha Lance Bottoms win the Georgia governor's race despite being outspent by Republican rival Rick Jackson?",
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+  },
+  {
+   "groupe": "connu",
+   "cle": "masters-of-scale/a989439e86",
+   "question": "Why did Chase Bank block Meta's Muse agent specifically?",
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+  },
+  {
+   "groupe": "connu",
+   "cle": "how-i-built-this-with-guy-raz/4c0330f93f",
+   "question": "What was the key difference between Dell computers and IBM computers in the mid-1980s?",
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+  },
+  {
+   "groupe": "connu",
+   "cle": "freakonomics-radio/b0b058ace4",
+   "question": "What did James Madison say about the motives behind representative appointments in 1787?",
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-bob-lefsetz-podcast/1190d3c92f",
+   "question": "What was the Autumn Records label and its connection to early San Francisco rock bands?",
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
   },
   {
    "groupe": "connu",
    "cle": "the-daily-podcast/e05a0386c3",
    "question": "Why did Abdul El-Sayed back Chris Van Hollen to challenge Chuck Schumer for Senate Majority Leader?",
-   "resultat": "transcription insuffisante"
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
   },
   {
    "groupe": "connu",
    "cle": "the-tim-ferriss-show/44bd66a3a9",
    "question": "How does Basecamp maintain product simplicity and avoid feature creep over 27 years?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "date-line-nbc/66cf3d4242",
-   "question": "What is the manosphere and why are the Tate brothers associated with it?",
-   "resultat": "transcription insuffisante"
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
   },
   {
    "groupe": "connu",
    "cle": "masters-of-scale/9d865d30a3",
    "question": "What is the U.S. box office on track to reach for 2026?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "money-guy-show/0027ab1f6b",
-   "question": "How much more do top earners spend on vacations and entertainment compared to lower earners?",
-   "resultat": "ok",
-   "titre": "Spending on vacations by income level? | Money Guy Show"
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
   },
   {
    "groupe": "connu",
    "cle": "the-daily-podcast/1730fab0d2",
    "question": "What is the most viewed movie on Netflix of all time as of mid-August and what songs from it charted on Billboard?",
-   "resultat": "transcription insuffisante"
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
   },
   {
    "groupe": "connu",
    "cle": "the-daily-podcast/e921d8819b",
    "question": "Why did Lady Gaga's Mayhem album initially receive negative reception before becoming critically reassessed?",
-   "resultat": "transcription insuffisante"
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
   },
   {
    "groupe": "connu",
    "cle": "wait-wait-dont-tell-me/34be7ccdca",
    "question": "What did Teddy Roosevelt's daughter Alice carry in her purse as a child?",
-   "resultat": "transcription insuffisante"
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
   },
   {
    "groupe": "connu",
    "cle": "wait-wait-dont-tell-me/b4877a550c",
    "question": "When did Sterling Harjo win the MacArthur Genius Grant and what was his reaction?",
-   "resultat": "transcription insuffisante"
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
   },
   {
    "groupe": "connu",
    "cle": "date-line-nbc/6fe4cd0321",
    "question": "How did the Boulder Police Department's grand jury theory about JonBenét's death differ from what actually happened?",
-   "resultat": "transcription insuffisante"
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+  },
+  {
+   "groupe": "connu",
+   "cle": "date-line-nbc/c9b51c04cc",
+   "question": "What role did FBI hostage negotiator Daniel Gersh play in the kidnapping negotiations with Abu Sayyaf?",
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+  },
+  {
+   "groupe": "connu",
+   "cle": "freakonomics-radio/d955a601e6",
+   "question": "What is the sociometer theory of self-esteem according to George Loewenstein",
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+  },
+  {
+   "groupe": "connu",
+   "cle": "masters-of-scale/674add5a0a",
+   "question": "Where does Suno stand on AI music versus traditional music technology like drum machines?",
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-bob-lefsetz-podcast/d732129b11",
+   "question": "What is the Iron Byron and how did Pete Wagner use it to test golf equipment?",
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/26605c2b6f",
+   "question": "Why did Jason Blum say the era of cheap horror movies is over?",
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-diary-of-a-ceo-with-steven-bartlett/33648f347f",
+   "question": "What are the 22 messianic prophecies in the Book of Isaiah that Jesus fulfilled?",
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-diary-of-a-ceo-with-steven-bartlett/610976dac7",
+   "question": "What advice does Emma Grede give to people whose partners are unsupportive of their ambitions?",
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-rest-is-history/9f50ba7d79",
+   "question": "How did Richard Nixon's experience in the Pacific during World War II shape his view of Asia?",
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+  },
+  {
+   "groupe": "connu",
+   "cle": "date-line-nbc/52d6fefedc",
+   "question": "What countries did Luigi Mangione travel to while off the grid before returning to plan Brian Thompson's murder?",
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+  },
+  {
+   "groupe": "connu",
+   "cle": "money-guy-show/1b48303101",
+   "question": "What is the 60-40 rule for allocating salary increases and bonuses?",
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+  },
+  {
+   "groupe": "connu",
+   "cle": "money-guy-show/f0aa3c6840",
+   "question": "How much do housing and transportation account for in average household spending?",
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-angel-next-door/587dca7a86",
+   "question": "How much money will women control in the great wealth transfer?",
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-angel-next-door/e23ef2e2fc",
+   "question": "What percentage of financial advisors are female?",
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-bob-lefsetz-podcast/349a8f347a",
+   "question": "Why did Wyclef Jean stop drinking coffee?",
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-ramsey-show/ddef65b061",
+   "question": "How much of annual income should be allocated to vehicle purchases and car payments?",
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+  },
+  {
+   "groupe": "connu",
+   "cle": "wait-wait-dont-tell-me/43a40090a9",
+   "question": "How did Sterling Harjo teach himself filmmaking and video production?",
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/3fc3500fd4",
+   "question": "How did Ryan Murphy respond to Jack Schlossberg's criticism that Love Story exploits the Kennedy family without authorization?",
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/7f0a05196e",
+   "question": "How did the Supreme Court justices question the 24-hour notice requirement for third country deportations during oral arguments?",
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-toddle-about-show/074a1af266",
+   "question": "Why do first-time parents often go to the hospital too early during labor?",
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+  },
+  {
+   "groupe": "connu",
+   "cle": "date-line-nbc/28dff65e47",
+   "question": "What are the charges against Andrew and Tristan Tate in the United Kingdom?",
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/22b283416f",
+   "question": "Which Nightmare on Elm Street film is considered the meta horror predecessor to Scream?",
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+  },
+  {
+   "groupe": "connu",
+   "cle": "wait-wait-dont-tell-me/e2e956c006",
+   "question": "How does Freida Pinto compare family gatherings in India versus America?",
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/d9b71191d8",
+   "question": "Why are 2026 World Cup ticket prices so extraordinarily high compared to previous tournaments?",
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-bob-lefsetz-podcast/e6dd6cee74",
+   "question": "How did Andy Frasco maintain his music career during the COVID-19 lockdown in 2020?",
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+  },
+  {
+   "groupe": "connu",
+   "cle": "up-first-from-npr/6683d83238",
+   "question": "Why did Stephen A. Smith say Donald Trump might have run for president in 2014?",
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+  },
+  {
+   "groupe": "connu",
+   "cle": "date-line-nbc/7f39189f94",
+   "question": "How did Kevin, a 14-year-old American teenager, escape from Abu Sayyaf captivity in the Philippine jungle?",
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/41f80f2234",
+   "question": "What made Grand Theft Auto 3 a cultural turning point compared to earlier GTA games?",
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/496ddcd10a",
+   "question": "How does the National Park Service account TAFS-014-8037-X allow secret donations to federal projects?",
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/5d45f16e92",
+   "question": "What was Cape Verde's historic achievement at the 2026 World Cup against Argentina",
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/a57dfd8236",
+   "question": "What was the engagement announcement made by Taylor Swift and Travis Kelce on Instagram and when did it occur?",
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/a6740df2a9",
+   "question": "What made Carolyn Bessette Kennedy's fashion style from the 1990s become a major cultural trend after Love Story aired?",
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/f3bc41d0cc",
+   "question": "What specific political actions by President Trump escalated tensions between the United States and Canada before the 2026 Winter Olympics?",
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-diary-of-a-ceo-with-steven-bartlett/4e6dbeb45a",
+   "question": "What was the discovery of the Dead Sea Scrolls in 1947 and why is it significant for biblical textual accuracy?",
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-rest-is-history/07d154f212",
+   "question": "How did Richard Nixon become a prominent anti-communist politician in the 1950s?",
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+  },
+  {
+   "groupe": "connu",
+   "cle": "this-american-life/4938dfa519",
+   "question": "What was the U.S.-Dakota War of 1862 and why was it significant in Minnesota history?",
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+  },
+  {
+   "groupe": "connu",
+   "cle": "freakonomics-radio/b123236eff",
+   "question": "What percentage has construction worker productivity fallen since 1970?",
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/1dececa0d7",
+   "question": "What was Bad Bunny's political response to the 2019 Puerto Rico corruption scandal?",
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/33404dd7b0",
+   "question": "Why is Jesse Buckley the frontrunner to win Best Actress at the 2026 Oscars for her role in Hamnet?",
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/827f839a20",
+   "question": "What is Long Story Short and why is it Jim Ponowazik's absolute favorite show of 2025?",
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+  },
+  {
+   "groupe": "connu",
+   "cle": "date-line-nbc/a934cc057f",
+   "question": "Where was JonBenét Ramsey found and what was John Ramsey's initial reaction when he discovered her?",
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+  },
+  {
+   "groupe": "connu",
+   "cle": "date-line-nbc/c9bdc5e7f4",
+   "question": "Where were Andrew and Tristan Tate arrested in 2024?",
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/6eb32eb074",
+   "question": "How much more expensive are 2026 World Cup final tickets compared to the previous tournament in Qatar?",
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+  },
+  {
+   "groupe": "connu",
+   "cle": "wait-wait-dont-tell-me/ecc4e1a651",
+   "question": "Did William Jackson Harper work on Grand Theft Auto 4 and what did he do?",
+   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
   }
  ]
 }

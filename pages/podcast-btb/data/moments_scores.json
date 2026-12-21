@@ -38467,16 +38467,16 @@
 "credibilite": 15,
 "forme": 30,
 "maillage": 5,
-"richesse": 3,
+"richesse": 20,
 "sujet": 5
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "Dateline NBC",
 "podcast": "date-line-nbc",
 "question": "What is the manosphere and why are the Tate brothers associated with it?",
-"score": 58,
-"score_final": 46,
+"score": 75,
+"score_final": 60,
 "t": 266
 },
 "date-line-nbc/6ad40daf53": {
@@ -86907,16 +86907,16 @@
 "credibilite": 15,
 "forme": 30,
 "maillage": 10,
-"richesse": 15,
+"richesse": 6,
 "sujet": 15
 },
-"gate": true,
+"gate": false,
 "impressions": 0,
 "nom": "Masters of Scale",
 "podcast": "masters-of-scale",
 "question": "How should leaders approach leading without title and developing the next generation of leaders in a remote work environment?",
-"score": 85,
-"score_final": 68,
+"score": 76,
+"score_final": 61,
 "t": 868
 },
 "masters-of-scale/258c0c5eeb": {

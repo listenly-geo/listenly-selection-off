@@ -1,5 +1,5 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "mode": "liste a traiter dans Claude + Chrome (demande d'indexation manuelle, validation par page)",
  "repartition": {
   "connu": 10,
@@ -10,56 +10,6 @@
  "existantes": 10,
  "a_rendre_indexables": 0,
  "urls": [
-  {
-   "url": "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/why-did-wikipedia-succeed-but-newpedia-fail",
-   "titre": "Why did Wikipedia succeed over Newpedia? | Listenly",
-   "score_qualite": 100,
-   "source": "connu",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/newpedia-vs-wikipedia-differences",
-   "titre": "What was Newpedia vs Wikipedia? | Listenly",
-   "score_qualite": 92,
-   "source": "connu",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/what-is-the-wiki-concept-and-who-invented-it",
-   "titre": "Who invented wiki concept? | Listenly",
-   "score_qualite": 92,
-   "source": "connu",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/freakonomics-radio/does-home-ownership-affect-fertility-rates",
-   "titre": "How does home ownership affect fertility rates? | Listenly",
-   "score_qualite": 84,
-   "source": "connu",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/acq2-by-acquired/how-did-klarna-expand-globally",
-   "titre": "How did Klarna expand globally? | ACQ2 by Acquired",
-   "score_qualite": 80,
-   "source": "connu",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
   {
    "url": "https://listenly.org/podcast-btb/m/acq2-by-acquired/how-does-factoring-work-in-fintech",
    "titre": "How does factoring work in payments? | ACQ2 by Acquired",
@@ -109,7 +59,63 @@
    "existante": true,
    "noindex": false,
    "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/3-take-away/how-should-restaurants-measure-hospitality",
+   "titre": "How do restaurants measure hospitality? | 3 Takeaways™",
+   "score_qualite": 80,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/can-developers-copy-board-game-mechanics",
+   "titre": "Can you copy board game mechanics? | Listenly",
+   "score_qualite": 80,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/what-was-wikipedias-first-article",
+   "titre": "What was the first Wikipedia article? | Listenly",
+   "score_qualite": 80,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/masters-of-scale/why-do-venture-investors-avoid-african-markets",
+   "titre": "Why do VC investors avoid Africa? | Masters of Scale",
+   "score_qualite": 80,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/this-american-life/how-quickly-are-ai-companies-building-data-center-infrastructure",
+   "titre": "How fast are AI data centers built? | This American Life",
+   "score_qualite": 80,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
   }
  ],
- "ecartees_sens_recherche": []
+ "ecartees_sens_recherche": [
+  {
+   "cle": "acq2-by-acquired/aeda0005ec",
+   "titre": "What does Vercel do? | ACQ2 by Acquired",
+   "raison": "titre trop court ou trop vague pour une recherche"
+  }
+ ]
 }
