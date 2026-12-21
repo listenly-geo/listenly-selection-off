@@ -1554,15 +1554,29 @@
       "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/newpedia-vs-wikipedia-differences",
       "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/what-is-the-wiki-concept-and-who-invented-it",
       "https://listenly.org/podcast-btb/m/freakonomics-radio/does-home-ownership-affect-fertility-rates",
-      "https://listenly.org/podcast-btb/m/acq2-by-acquired/how-did-klarna-expand-globally"
-    ],
-    "urls_en_attente": [
+      "https://listenly.org/podcast-btb/m/acq2-by-acquired/how-did-klarna-expand-globally",
       "https://listenly.org/podcast-btb/m/acq2-by-acquired/how-does-factoring-work-in-fintech",
       "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/how-should-founders-manage-ai-costs",
       "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/why-do-generations-differ-in-ai-adoption",
       "https://listenly.org/podcast-btb/m/young-and-profiting-with-hala-taha-entrepreneurship/why-doesnt-viral-content-convert-to-sales",
       "https://listenly.org/podcast-btb/m/young-and-profiting-with-hala-taha-entrepreneurship/what-makes-short-form-content-convert-on-paid-social-platforms"
     ],
-    "resultat": "20/12 (nuit) : 5 demandes d'indexation acceptées sur 10 (fiches 1 à 5). Arrêt : Chrome s'est déconnecté pendant la fiche 6. Fiches 6 à 10 en attente."
+    "urls_en_attente": [],
+    "resultat": "20/12 : 5 demandes le soir, puis les 5 restantes passées le 21/12 matin (10/10)."
+  },
+  "2026-12-21": {
+    "deja_indexees": 0,
+    "essai": "",
+    "note": "Vague lancee a la main avec Claude in Chrome",
+    "urls_demandees": [
+      "https://listenly.org/podcast-btb/m/3-take-away/how-should-restaurants-measure-hospitality",
+      "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/can-developers-copy-board-game-mechanics"
+    ],
+    "urls_en_attente": [
+      "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/what-was-wikipedias-first-article",
+      "https://listenly.org/podcast-btb/m/masters-of-scale/why-do-venture-investors-avoid-african-markets",
+      "https://listenly.org/podcast-btb/m/this-american-life/how-quickly-are-ai-companies-building-data-center-infrastructure"
+    ],
+    "resultat": "21/12 : 7 demandes acceptées au total ce matin (5 fiches restantes du 20/12 + fiches 6 et 7 de la liste du jour), puis « Quota dépassé » à la fiche 8. Fiches 8 à 10 en attente."
   }
 }
