@@ -336,11 +336,32 @@
   "position": 7.6
  },
  {
+  "page": "https://listenly.org/podcast-btb/the-zenergy-podcast-energy-leadership-fi-podcast.html",
+  "clics": 0,
+  "impressions": 16,
+  "ctr": 0,
+  "position": 10.6
+ },
+ {
+  "page": "https://listenly.org/podcast/show/full-funnel-b2b-marketing-show",
+  "clics": 0,
+  "impressions": 16,
+  "ctr": 0,
+  "position": 6.8
+ },
+ {
   "page": "https://listenly.org/podcast/show/the-strategy-and-leadership-podcast-with-anthony-c-taylor",
   "clics": 0,
   "impressions": 16,
   "ctr": 0,
   "position": 8.3
+ },
+ {
+  "page": "https://listenly.org/podcast-btb/le-si%C3%A8ge-podcast.html",
+  "clics": 1,
+  "impressions": 15,
+  "ctr": 0.0667,
+  "position": 6.7
  },
  {
   "page": "https://listenly.org/podcast-btb/the-bid-an-investing-podcast-from-blackr-podcast.html",
@@ -362,27 +383,6 @@
   "impressions": 15,
   "ctr": 0,
   "position": 28.9
- },
- {
-  "page": "https://listenly.org/podcast-btb/the-zenergy-podcast-energy-leadership-fi-podcast.html",
-  "clics": 0,
-  "impressions": 15,
-  "ctr": 0,
-  "position": 10.8
- },
- {
-  "page": "https://listenly.org/podcast/show/full-funnel-b2b-marketing-show",
-  "clics": 0,
-  "impressions": 15,
-  "ctr": 0,
-  "position": 6.9
- },
- {
-  "page": "https://listenly.org/podcast-btb/le-si%C3%A8ge-podcast.html",
-  "clics": 1,
-  "impressions": 14,
-  "ctr": 0.0714,
-  "position": 6.6
  },
  {
   "page": "https://listenly.org/podcast-btb/hearts-mines-podcast.html",
@@ -728,6 +728,13 @@
   "position": 13
  },
  {
+  "page": "https://listenly.org/podcast/show/hearts-mines",
+  "clics": 0,
+  "impressions": 9,
+  "ctr": 0,
+  "position": 7.2
+ },
+ {
   "page": "https://listenly.org/podcast/show/how-i-built-this-with-guy-raz",
   "clics": 0,
   "impressions": 9,
@@ -824,13 +831,6 @@
   "impressions": 8,
   "ctr": 0,
   "position": 6
- },
- {
-  "page": "https://listenly.org/podcast/show/hearts-mines",
-  "clics": 0,
-  "impressions": 8,
-  "ctr": 0,
-  "position": 6.9
  },
  {
   "page": "https://listenly.org/podcast/show/mcknight-s-podcast",
@@ -978,6 +978,13 @@
   "impressions": 7,
   "ctr": 0,
   "position": 12
+ },
+ {
+  "page": "https://listenly.org/podcast/show/leaders-of-b2b-podcast-interviews-on-business-leadership-b2b-sales-b2b-marketing-and-revenue-growth",
+  "clics": 0,
+  "impressions": 7,
+  "ctr": 0,
+  "position": 7.6
  },
  {
   "page": "https://listenly.org/podcast/show/payments-beats",
@@ -1358,6 +1365,13 @@
   "position": 11.4
  },
  {
+  "page": "https://listenly.org/podcast/show/win-win-an-entrepreneurial-community",
+  "clics": 0,
+  "impressions": 5,
+  "ctr": 0,
+  "position": 6.6
+ },
+ {
   "page": "https://listenly.org/podcast-btb/kingdom-first-podcast-god-s-blueprint-fo-podcast.html",
   "clics": 1,
   "impressions": 4,
@@ -1666,13 +1680,6 @@
   "position": 5
  },
  {
-  "page": "https://listenly.org/podcast/show/leaders-of-b2b-podcast-interviews-on-business-leadership-b2b-sales-b2b-marketing-and-revenue-growth",
-  "clics": 0,
-  "impressions": 4,
-  "ctr": 0,
-  "position": 9.5
- },
- {
   "page": "https://listenly.org/podcast/show/payments-nerds",
   "clics": 0,
   "impressions": 4,
@@ -1692,13 +1699,6 @@
   "impressions": 4,
   "ctr": 0,
   "position": 14.8
- },
- {
-  "page": "https://listenly.org/podcast/show/win-win-an-entrepreneurial-community",
-  "clics": 0,
-  "impressions": 4,
-  "ctr": 0,
-  "position": 7
  },
  {
   "page": "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/14b407be74",
@@ -2581,6 +2581,13 @@
   "impressions": 2,
   "ctr": 0,
   "position": 7.5
+ },
+ {
+  "page": "https://listenly.org/podcast/show/how-i-built-this-small-business-l",
+  "clics": 0,
+  "impressions": 2,
+  "ctr": 0,
+  "position": 10
  },
  {
   "page": "https://listenly.org/podcast/show/kainexus-continuous-improvement-leadership-and-more",
@@ -3610,13 +3617,6 @@
   "impressions": 1,
   "ctr": 0,
   "position": 11
- },
- {
-  "page": "https://listenly.org/podcast/show/how-i-built-this-small-business-l",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 10
  },
  {
   "page": "https://listenly.org/podcast/show/inside-banking",
