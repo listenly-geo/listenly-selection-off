@@ -1,12 +1,12 @@
 {
  "date": "2026-12-21",
  "pages_proposees": 88,
- "inspectees_ce_jour": 64,
+ "inspectees_ce_jour": 66,
  "par_etat": {
   "indexee": 406,
   "explorée_non_indexee": 18,
-  "inconnue": 59,
-  "detectee_non_indexee": 1,
+  "detectee_non_indexee": 2,
+  "inconnue": 58,
   "noindex": 2
  }
 }
