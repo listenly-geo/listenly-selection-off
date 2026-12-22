@@ -763,6 +763,13 @@
   "position": 19
  },
  {
+  "requete": "hearts and mines",
+  "clics": 0,
+  "impressions": 3,
+  "ctr": 0,
+  "position": 9.7
+ },
+ {
   "requete": "hearts mining",
   "clics": 0,
   "impressions": 3,
@@ -1027,13 +1034,6 @@
   "impressions": 2,
   "ctr": 0,
   "position": 35.5
- },
- {
-  "requete": "hearts and mines",
-  "clics": 0,
-  "impressions": 2,
-  "ctr": 0,
-  "position": 9
  },
  {
   "requete": "insurance coffee hotel",

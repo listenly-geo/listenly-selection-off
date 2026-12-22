@@ -40,14 +40,6 @@
   "position": 83.5
  },
  {
-  "requete": "accessibility podcast",
-  "page": "https://listenly.org/podcast-btb/beyond-barriers-an-accessibility-podcast-podcast.html",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 96
- },
- {
   "requete": "agency life",
   "page": "https://listenly.org/podcast-btb/agency-life-podcast.html",
   "clics": 0,
@@ -72,12 +64,12 @@
   "position": 96
  },
  {
-  "requete": "foundr podcast",
-  "page": "https://listenly.org/podcast-btb/the-foundr-podcast-with-nathan-chan-podcast.html",
+  "requete": "hearts and mines",
+  "page": "https://listenly.org/podcast-btb/hearts-mines-podcast.html",
   "clics": 0,
   "impressions": 1,
   "ctr": 0,
-  "position": 64
+  "position": 11
  },
  {
   "requete": "how much dna do we share with neanderthals",

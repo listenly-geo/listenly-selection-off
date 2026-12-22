@@ -19,9 +19,9 @@
   "requete": "commercial real estate podcast",
   "page": "https://listenly.org/podcast-btb/commercial-real-estate-investment-confer-podcast.html",
   "clics": 0,
-  "impressions": 8,
+  "impressions": 7,
   "ctr": 0,
-  "position": 72.4
+  "position": 71.7
  },
  {
   "requete": "clavicular hairline",
@@ -248,14 +248,6 @@
   "position": 32
  },
  {
-  "requete": "commercial real estate podcasts",
-  "page": "https://listenly.org/podcast-btb/commercial-real-estate-investment-confer-podcast.html",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 97
- },
- {
   "requete": "daily podcast new york times",
   "page": "https://listenly.org/podcast-btb/the-daily-podcast-podcast.html",
   "clics": 0,
@@ -278,6 +270,14 @@
   "impressions": 1,
   "ctr": 0,
   "position": 64
+ },
+ {
+  "requete": "hearts and mines",
+  "page": "https://listenly.org/podcast-btb/hearts-mines-podcast.html",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 11
  },
  {
   "requete": "how much dna do we share with neanderthals",
