@@ -301,8 +301,8 @@
  },
  "a16z-crypto-show/2c99222eeb": {
   "page": "https://listenly.org/podcast-btb/m/a16z-crypto-show/what-did-the-lfkn-paper-add-to-proofs",
-  "etat": "detectee_non_indexee",
-  "couverture": "Discovered - currently not indexed",
+  "etat": "inconnue",
+  "couverture": "URL is unknown to Google",
   "verdict": "NEUTRAL",
   "derniere_exploration": "",
   "canonique_google": "",
@@ -1861,12 +1861,8 @@
  },
  "the-daily-podcast/7c74ac3fd6": {
   "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/7c74ac3fd6",
-  "etat": "explorée_non_indexee",
-  "couverture": "Crawled - currently not indexed",
-  "verdict": "NEUTRAL",
-  "derniere_exploration": "2026-11-16T16:34:30Z",
-  "canonique_google": "",
-  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "etat": "erreur",
+  "detail": "500 Server Error: Internal Server Error for url: https://searchconsole.googleapis.com/v1/urlInspection/index:inspect",
   "controle": "2026-12-22"
  },
  "the-daily-podcast/f38107c05b": {
@@ -4161,12 +4157,8 @@
  },
  "acq2-by-acquired/8dbcb9b01f": {
   "page": "https://listenly.org/podcast-btb/m/acq2-by-acquired/how-did-bill-mcdermott-grow-servicenow",
-  "etat": "inconnue",
-  "couverture": "URL is unknown to Google",
-  "verdict": "NEUTRAL",
-  "derniere_exploration": "",
-  "canonique_google": "",
-  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "etat": "erreur",
+  "detail": "500 Server Error: Internal Server Error for url: https://searchconsole.googleapis.com/v1/urlInspection/index:inspect",
   "controle": "2026-12-22"
  },
  "how-i-built-this-with-guy-raz/2d52926c8e": {
