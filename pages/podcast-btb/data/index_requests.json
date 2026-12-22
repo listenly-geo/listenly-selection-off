@@ -1572,11 +1572,26 @@
       "https://listenly.org/podcast-btb/m/3-take-away/how-should-restaurants-measure-hospitality",
       "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/can-developers-copy-board-game-mechanics"
     ],
-    "urls_en_attente": [
+    "urls_en_attente": [],
+    "resultat": "21/12 : 7 demandes acceptées au total ce matin (5 fiches restantes du 20/12 + fiches 6 et 7 de la liste du jour), puis « Quota dépassé » à la fiche 8. Fiches 8 à 10 en attente."
+  },
+  "2026-12-22": {
+    "deja_indexees": 0,
+    "essai": "",
+    "note": "Vague lancee a la main avec Claude in Chrome (accord d'Etienne dans le chat, 22/12 16h44). Chrome a cesse de repondre apres la fiche 3 ; la fiche 4 a ete inspectee mais sa demande n'est pas confirmee.",
+    "urls_demandees": [
       "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/what-was-wikipedias-first-article",
       "https://listenly.org/podcast-btb/m/masters-of-scale/why-do-venture-investors-avoid-african-markets",
       "https://listenly.org/podcast-btb/m/this-american-life/how-quickly-are-ai-companies-building-data-center-infrastructure"
     ],
-    "resultat": "21/12 : 7 demandes acceptées au total ce matin (5 fiches restantes du 20/12 + fiches 6 et 7 de la liste du jour), puis « Quota dépassé » à la fiche 8. Fiches 8 à 10 en attente."
+    "urls_en_attente": [
+      "https://listenly.org/podcast-btb/m/the-toddle-about-show/how-can-new-businesses-build-credibility",
+      "https://listenly.org/podcast-btb/m/the-toddle-about-show/why-display-pricing-for-service-businesses",
+      "https://listenly.org/podcast-btb/m/the-toddle-about-show/how-can-small-businesses-stand-out",
+      "https://listenly.org/podcast-btb/m/the-bob-lefsetz-podcast/what-is-the-relationship-between-consistent-practice",
+      "https://listenly.org/podcast-btb/m/the-diary-of-a-ceo-with-steven-bartlett/how-does-early-eyewitness-testimony-in-the-gospels-compare-to",
+      "https://listenly.org/podcast-btb/m/money-guy-show/what-is-the-60-40-salary-allocation-rule",
+      "https://listenly.org/podcast-btb/m/the-angel-next-door/how-much-money-will-women-control-in-the-great-wealth-transfer"
+    ]
   }
 }
