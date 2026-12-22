@@ -38267,7 +38267,7 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 5,
-"richesse": 3,
+"richesse": 20,
 "sujet": 5
 },
 "gate": false,
@@ -38275,8 +38275,8 @@
 "nom": "Dateline NBC",
 "podcast": "date-line-nbc",
 "question": "What are the charges against Andrew and Tristan Tate in the United Kingdom?",
-"score": 48,
-"score_final": 38,
+"score": 65,
+"score_final": 52,
 "t": 343
 },
 "date-line-nbc/2aa69c211b": {
@@ -38887,16 +38887,16 @@
 "credibilite": 15,
 "forme": 30,
 "maillage": 10,
-"richesse": 6,
+"richesse": 11,
 "sujet": 5
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "Dateline NBC",
 "podcast": "date-line-nbc",
 "question": "What challenges do exonerated prisoners face when reintegrating into society?",
-"score": 66,
-"score_final": 53,
+"score": 71,
+"score_final": 57,
 "t": 1492
 },
 "date-line-nbc/f343b47116": {
@@ -54927,16 +54927,16 @@
 "credibilite": 15,
 "forme": 0,
 "maillage": 10,
-"richesse": 8,
-"sujet": 5
+"richesse": 20,
+"sujet": 15
 },
 "gate": false,
 "impressions": 0,
 "nom": "Freakonomics Radio",
 "podcast": "freakonomics-radio",
 "question": "What percentage has construction worker productivity fallen since 1970?",
-"score": 38,
-"score_final": 31,
+"score": 60,
+"score_final": 49,
 "t": 139
 },
 "freakonomics-radio/b25de913d0": {
@@ -87187,7 +87187,7 @@
 "credibilite": 15,
 "forme": 10,
 "maillage": 10,
-"richesse": 6,
+"richesse": 15,
 "sujet": 15
 },
 "gate": false,
@@ -87195,8 +87195,8 @@
 "nom": "Masters of Scale",
 "podcast": "masters-of-scale",
 "question": "Where does Suno stand on AI music versus traditional music technology like drum machines?",
-"score": 56,
-"score_final": 45,
+"score": 65,
+"score_final": 52,
 "t": 310
 },
 "masters-of-scale/6ae5932850": {
@@ -90207,16 +90207,16 @@
 "credibilite": 15,
 "forme": 15,
 "maillage": 10,
-"richesse": 8,
-"sujet": 5
+"richesse": 20,
+"sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "Money Guy Show",
 "podcast": "money-guy-show",
 "question": "What is the 60-40 rule for allocating salary increases and bonuses?",
-"score": 53,
-"score_final": 42,
+"score": 75,
+"score_final": 60,
 "t": 533
 },
 "money-guy-show/32c3046b1b": {
@@ -90307,7 +90307,7 @@
 "credibilite": 15,
 "forme": 15,
 "maillage": 10,
-"richesse": 8,
+"richesse": 16,
 "sujet": 5
 },
 "gate": false,
@@ -90315,8 +90315,8 @@
 "nom": "Money Guy Show",
 "podcast": "money-guy-show",
 "question": "How much do housing and transportation account for in average household spending?",
-"score": 53,
-"score_final": 42,
+"score": 61,
+"score_final": 49,
 "t": 261
 },
 "money-guy-show/fa65a49575": {
@@ -106079,6 +106079,206 @@
 "score_final": 65,
 "t": 662
 },
+"sex-with-emily/04227fd663": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 3,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "Sex With Emily",
+"podcast": "sex-with-emily",
+"question": "What are the three types of support people need—heard, helped, or hugged?",
+"score": 73,
+"score_final": 58,
+"t": 476
+},
+"sex-with-emily/07f0a861af": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Sex With Emily",
+"podcast": "sex-with-emily",
+"question": "What is the connection between the brain and sexual function?",
+"score": 63,
+"score_final": 50,
+"t": 578
+},
+"sex-with-emily/279d043502": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 11,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Sex With Emily",
+"podcast": "sex-with-emily",
+"question": "What does attentional priming mean and how does it affect your day?",
+"score": 71,
+"score_final": 57,
+"t": 1073
+},
+"sex-with-emily/3120764a0a": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "Sex With Emily",
+"podcast": "sex-with-emily",
+"question": "Why is curiosity a critical daily practice in long-term relationships?",
+"score": 76,
+"score_final": 61,
+"t": 916
+},
+"sex-with-emily/52ad316f90": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Sex With Emily",
+"podcast": "sex-with-emily",
+"question": "What is the difference between being open to sex and feeling pressured into sex?",
+"score": 66,
+"score_final": 53,
+"t": 310
+},
+"sex-with-emily/57dded7f1a": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Sex With Emily",
+"podcast": "sex-with-emily",
+"question": "How does presence function as a trainable skill in relationships?",
+"score": 66,
+"score_final": 53,
+"t": 301
+},
+"sex-with-emily/a7711d770b": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Sex With Emily",
+"podcast": "sex-with-emily",
+"question": "What is responsive desire and how does it differ from spontaneous desire in long-term relationships?",
+"score": 66,
+"score_final": 53,
+"t": 225
+},
+"sex-with-emily/a96eaf8063": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 11,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "Sex With Emily",
+"podcast": "sex-with-emily",
+"question": "What is sleep inertia and how does it affect your morning mental state?",
+"score": 81,
+"score_final": 65,
+"t": 970
+},
+"sex-with-emily/ac428d2243": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Sex With Emily",
+"podcast": "sex-with-emily",
+"question": "How should couples approach quickie sex without prioritizing only penetration?",
+"score": 66,
+"score_final": 53,
+"t": 524
+},
+"sex-with-emily/b0664976ac": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Sex With Emily",
+"podcast": "sex-with-emily",
+"question": "Why do couples stop kissing in long-term relationships and how does it affect intimacy?",
+"score": 66,
+"score_final": 53,
+"t": 655
+},
 "shift-thrive-ceo-insights-on-driving-cha/026148f587": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -115527,16 +115727,16 @@
 "credibilite": 15,
 "forme": 15,
 "maillage": 10,
-"richesse": 8,
-"sujet": 5
+"richesse": 20,
+"sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "The Angel Next Door",
 "podcast": "the-angel-next-door",
 "question": "How much money will women control in the great wealth transfer?",
-"score": 53,
-"score_final": 42,
+"score": 75,
+"score_final": 60,
 "t": 199
 },
 "the-angel-next-door/59d2e2601d": {
@@ -116147,16 +116347,16 @@
 "credibilite": 15,
 "forme": 15,
 "maillage": 10,
-"richesse": 8,
-"sujet": 5
+"richesse": 20,
+"sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "The Angel Next Door",
 "podcast": "the-angel-next-door",
 "question": "What percentage of financial advisors are female?",
-"score": 53,
-"score_final": 42,
+"score": 75,
+"score_final": 60,
 "t": 183
 },
 "the-angel-next-door/e614811025": {
@@ -116227,16 +116427,16 @@
 "credibilite": 15,
 "forme": 30,
 "maillage": 10,
-"richesse": 3,
+"richesse": 15,
 "sujet": 5
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "The Angel Next Door",
 "podcast": "the-angel-next-door",
 "question": "What is the relationship between financial education and financial literacy for high earners?",
-"score": 63,
-"score_final": 50,
+"score": 75,
+"score_final": 60,
 "t": 572
 },
 "the-art-of-estate-planning-podcast/60ba4c491a": {
@@ -118427,16 +118627,16 @@
 "credibilite": 15,
 "forme": 30,
 "maillage": 10,
-"richesse": 3,
+"richesse": 20,
 "sujet": 5
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "The Bob Lefsetz Podcast",
 "podcast": "the-bob-lefsetz-podcast",
 "question": "What is the relationship between consistent practice and performance quality for session musicians?",
-"score": 63,
-"score_final": 50,
+"score": 80,
+"score_final": 64,
 "t": 100
 },
 "the-bob-lefsetz-podcast/41490fb331": {
@@ -118467,16 +118667,16 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 10,
-"richesse": 11,
+"richesse": 20,
 "sujet": 5
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "The Bob Lefsetz Podcast",
 "podcast": "the-bob-lefsetz-podcast",
 "question": "How does Andy Frasco adapt his setlist and performance for audiences who don't speak English?",
-"score": 61,
-"score_final": 49,
+"score": 70,
+"score_final": 56,
 "t": 544
 },
 "the-bob-lefsetz-podcast/4f3d9ddae2": {
@@ -127507,7 +127707,7 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 10,
-"richesse": 6,
+"richesse": 15,
 "sujet": 5
 },
 "gate": false,
@@ -127515,8 +127715,8 @@
 "nom": "The Diary Of A CEO with Steven Bartlett",
 "podcast": "the-diary-of-a-ceo-with-steven-bartlett",
 "question": "What advice does Emma Grede give to people whose partners are unsupportive of their ambitions?",
-"score": 56,
-"score_final": 45,
+"score": 65,
+"score_final": 52,
 "t": 888
 },
 "the-diary-of-a-ceo-with-steven-bartlett/6a3186cb5e": {
@@ -128127,16 +128327,16 @@
 "credibilite": 15,
 "forme": 30,
 "maillage": 10,
-"richesse": 11,
+"richesse": 16,
 "sujet": 5
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "The Diary Of A CEO with Steven Bartlett",
 "podcast": "the-diary-of-a-ceo-with-steven-bartlett",
 "question": "How does early eyewitness testimony in the Gospels compare to historical evidence for other ancient figures like Alexander the Great?",
-"score": 71,
-"score_final": 57,
+"score": 76,
+"score_final": 61,
 "t": 1454
 },
 "the-diary-of-a-ceo-with-steven-bartlett/fcf39b18c4": {
@@ -145899,6 +146099,26 @@
 "score_final": 45,
 "t": 1488
 },
+"the-toddle-about-show/1aa228f206": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Toddle About Show",
+"podcast": "the-toddle-about-show",
+"question": "How can a new business with no reviews build credibility against established competitors?",
+"score": 100,
+"score_final": 80,
+"t": 243
+},
 "the-toddle-about-show/2623ccc23f": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -145958,6 +146178,26 @@
 "score": 90,
 "score_final": 72,
 "t": 142
+},
+"the-toddle-about-show/2ecd85a7c2": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Toddle About Show",
+"podcast": "the-toddle-about-show",
+"question": "How does building a knowledge base on your website improve AI visibility?",
+"score": 90,
+"score_final": 72,
+"t": 1110
 },
 "the-toddle-about-show/3e6e52165c": {
 "bonus_recherche": 0,
@@ -146539,6 +146779,26 @@
 "score_final": 58,
 "t": 1418
 },
+"the-toddle-about-show/cc9dd1756b": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Toddle About Show",
+"podcast": "the-toddle-about-show",
+"question": "Why should service businesses display pricing on their website even if costs vary by client?",
+"score": 95,
+"score_final": 76,
+"t": 1002
+},
 "the-toddle-about-show/d66e5824b1": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -146698,6 +146958,26 @@
 "score": 75,
 "score_final": 60,
 "t": 1177
+},
+"the-toddle-about-show/f051534502": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "The Toddle About Show",
+"podcast": "the-toddle-about-show",
+"question": "How should small businesses differentiate themselves in a commoditized market?",
+"score": 95,
+"score_final": 76,
+"t": 43
 },
 "the-toddle-about-show/f0d7714034": {
 "bonus_recherche": 0,
@@ -149047,7 +149327,7 @@
 "credibilite": 15,
 "forme": 0,
 "maillage": 10,
-"richesse": 11,
+"richesse": 20,
 "sujet": 5
 },
 "gate": false,
@@ -149055,8 +149335,8 @@
 "nom": "This American Life",
 "podcast": "this-american-life",
 "question": "What was the U.S.-Dakota War of 1862 and why was it significant in Minnesota history?",
-"score": 41,
-"score_final": 33,
+"score": 50,
+"score_final": 40,
 "t": 51
 },
 "this-american-life/4af2678799": {
@@ -153899,6 +154179,26 @@
 "score_final": 45,
 "t": 1248
 },
+"wait-wait-dont-tell-me/0c861de6a3": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Wait Wait... Don't Tell Me!",
+"podcast": "wait-wait-dont-tell-me",
+"question": "What is Christopher Walken's real name?",
+"score": 63,
+"score_final": 50,
+"t": 1321
+},
 "wait-wait-dont-tell-me/0e1a942662": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -154359,6 +154659,26 @@
 "score_final": 29,
 "t": 1523
 },
+"wait-wait-dont-tell-me/9d54b67121": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 5,
+"maillage": 10,
+"richesse": 3,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "Wait Wait... Don't Tell Me!",
+"podcast": "wait-wait-dont-tell-me",
+"question": "What was the original name considered for Hot Pockets before it became the beloved brand?",
+"score": 48,
+"score_final": 38,
+"t": 1600
+},
 "wait-wait-dont-tell-me/9e96c3cc8d": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -154539,6 +154859,26 @@
 "score_final": 58,
 "t": 1530
 },
+"wait-wait-dont-tell-me/bed12e7543": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Wait Wait... Don't Tell Me!",
+"podcast": "wait-wait-dont-tell-me",
+"question": "Why do New Yorkers dislike tourists stopping in streets?",
+"score": 58,
+"score_final": 46,
+"t": 1402
+},
 "wait-wait-dont-tell-me/c0403b3a1c": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -154599,6 +154939,26 @@
 "score_final": 60,
 "t": 1277
 },
+"wait-wait-dont-tell-me/d863ef9ea0": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Wait Wait... Don't Tell Me!",
+"podcast": "wait-wait-dont-tell-me",
+"question": "How did John Turturro prepare for his role as a pickpocket in The Only Living Pickpocket in New York?",
+"score": 53,
+"score_final": 42,
+"t": 1463
+},
 "wait-wait-dont-tell-me/e10658d2a4": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -154627,7 +154987,7 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 5,
-"richesse": 3,
+"richesse": 15,
 "sujet": 5
 },
 "gate": false,
@@ -154635,8 +154995,8 @@
 "nom": "Wait Wait... Don't Tell Me!",
 "podcast": "wait-wait-dont-tell-me",
 "question": "How does Freida Pinto compare family gatherings in India versus America?",
-"score": 48,
-"score_final": 38,
+"score": 60,
+"score_final": 48,
 "t": 1368
 },
 "wait-wait-dont-tell-me/eab2fe3682": {

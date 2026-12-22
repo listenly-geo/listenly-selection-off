@@ -1,558 +1,602 @@
 {
- "date": "2026-12-21",
- "cles": [],
+ "date": "2026-12-22",
+ "cles": [
+  "the-toddle-about-show/1aa228f206",
+  "the-toddle-about-show/f051534502",
+  "the-toddle-about-show/2ecd85a7c2",
+  "the-toddle-about-show/cc9dd1756b",
+  "the-diary-of-a-ceo-with-steven-bartlett/f5824bcb56",
+  "date-line-nbc/dc3cff808a",
+  "the-angel-next-door/f7982a14a0",
+  "the-bob-lefsetz-podcast/39b3f59a59",
+  "the-bob-lefsetz-podcast/420b8252ae",
+  "masters-of-scale/674add5a0a",
+  "the-diary-of-a-ceo-with-steven-bartlett/610976dac7",
+  "money-guy-show/1b48303101",
+  "money-guy-show/f0aa3c6840",
+  "the-angel-next-door/587dca7a86",
+  "the-angel-next-door/e23ef2e2fc",
+  "date-line-nbc/28dff65e47",
+  "wait-wait-dont-tell-me/e2e956c006",
+  "this-american-life/4938dfa519",
+  "freakonomics-radio/b123236eff"
+ ],
  "rapport": [
   {
    "groupe": "connu",
    "cle": "the-angel-next-door/13851f65df",
    "question": "Why do venture capitalists and angel investors require startups to be structured as C-corporations instead of LLCs?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "the-bob-lefsetz-podcast/805a59fe13",
    "question": "How do music discovery platforms like YouTube affect guitarist learning and the broader music industry?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-toddle-about-show/1aa228f206",
+   "question": "How can a new business with no reviews build credibility against established competitors?",
+   "resultat": "ok"
   },
   {
    "groupe": "connu",
    "cle": "masters-of-scale/e859cd4a60",
    "question": "How is AI being used by airlines to discover software vulnerabilities?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "date-line-nbc/70fe85c6c6",
    "question": "What was Luigi Mangione's mental state according to his defense team's sentencing memorandum regarding his health issues?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "guy-kawasaki-s-remarkable-people/025802408d",
    "question": "What did the Department of Justice reveal about using generative AI software Everlaw to redact the Epstein files?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "masters-of-scale/22c854e2df",
    "question": "How should leaders approach leading without title and developing the next generation of leaders in a remote work environment?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "the-tim-ferriss-show/8a5815079c",
    "question": "What does gliding mean in product development work?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-toddle-about-show/f051534502",
+   "question": "How should small businesses differentiate themselves in a commoditized market?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-toddle-about-show/2ecd85a7c2",
+   "question": "How does building a knowledge base on your website improve AI visibility?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-toddle-about-show/cc9dd1756b",
+   "question": "Why should service businesses display pricing on their website even if costs vary by client?",
+   "resultat": "ok"
   },
   {
    "groupe": "connu",
    "cle": "how-i-built-this-with-guy-raz/3a2ffdf781",
    "question": "What was FarmVille and why did it become so successful on Facebook?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "the-daily-podcast/5756f1c343",
    "question": "How does running to music change your listening experience compared to listening while stationary?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "the-diary-of-a-ceo-with-steven-bartlett/f5824bcb56",
    "question": "How does early eyewitness testimony in the Gospels compare to historical evidence for other ancient figures like Alexander the Great?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "ok",
+   "titre": "How reliable is early eyewitness testimony? | Listenly"
   },
   {
    "groupe": "connu",
    "cle": "masters-of-scale/40740a647a",
    "question": "Why do customers prefer assigned seating on airlines?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "acq2-by-acquired/5cdf3ea045",
    "question": "How did ARM shift from licensing just the instruction set architecture to also designing and selling full CPUs?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "date-line-nbc/667ecf7153",
    "question": "Why did the terrorist organization Abu Sayyaf specifically target Jerifa and Kevin during their Philippines vacation?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "date-line-nbc/dc3cff808a",
    "question": "What challenges do exonerated prisoners face when reintegrating into society?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "ok"
   },
   {
    "groupe": "connu",
    "cle": "guy-kawasaki-s-remarkable-people/64ee3169c9",
    "question": "How does the Brick phone blocker reduce app addiction?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "the-bob-lefsetz-podcast/069c7c13de",
    "question": "What is the difference between regular drones and racing drones in terms of controllability and design?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "the-bob-lefsetz-podcast/9d64eab22f",
    "question": "What is the Hugging Face incident and why does it demonstrate AI safety risks?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "the-daily-podcast/a40f084487",
    "question": "What is the hot coffee scandal and how did it affect Grand Theft Auto San Andreas?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "the-daily-podcast/b1bb3ad232",
    "question": "How did Alice Wong and her husband Kong Wei gain access to advanced NVIDIA AI chips through their company Megaspeed?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "the-daily-podcast/eafa1f83e2",
    "question": "How did Bad Bunny use his new album tour to make a political statement against Trump's immigration enforcement?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "the-angel-next-door/f7982a14a0",
    "question": "What is the relationship between financial education and financial literacy for high earners?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "ok",
+   "titre": "Financial education vs literacy? | The Angel Next Door"
   },
   {
    "groupe": "connu",
    "cle": "the-bob-lefsetz-podcast/39b3f59a59",
    "question": "What is the relationship between consistent practice and performance quality for session musicians?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "ok"
   },
   {
    "groupe": "connu",
    "cle": "the-daily-podcast/840f06610a",
    "question": "How should you prepare a dry brine for turkey compared to a wet brine method?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "the-toddle-about-show/e43381778b",
    "question": "What is hypnobirthing and why should expectant parents consider learning about it?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "wait-wait-dont-tell-me/0c861de6a3",
+   "question": "What is Christopher Walken's real name?",
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "young-and-profiting-with-hala-taha-entrepreneurship/a903b1db39",
    "question": "What is the prove it again bias that affects women?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "the-bob-lefsetz-podcast/420b8252ae",
    "question": "How does Andy Frasco adapt his setlist and performance for audiences who don't speak English?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "ok"
   },
   {
    "groupe": "connu",
    "cle": "the-daily-podcast/704f5c4e9f",
    "question": "What changed the theater industry's approach to streaming live performances after decades of avoiding it?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/906dbf03d6",
-   "question": "What is the legal question about the Supreme Court's authority to intervene in third country deportations under section 1252 of immigration law?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/9591d95e9c",
-   "question": "What specific qualities make Grease 2 a good-bad movie example?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "the-diary-of-a-ceo-with-steven-bartlett/c1568118e2",
    "question": "What is Daniel Ek's current philosophy on company culture, and how has his perspective evolved since founding Spotify?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "guy-kawasaki-s-remarkable-people/6150c7b187",
    "question": "What does the seesaw metaphor mean in Sonja Lyubomirsky's framework for feeling loved?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "guy-kawasaki-s-remarkable-people/dad3407a75",
    "question": "What are the five mindsets in Sonja Lyubomirsky's framework for feeling loved?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "guy-kawasaki-s-remarkable-people/f4f47b8a02",
    "question": "What is Vivienne Ming's 'nemesis prompt' technique for using AI?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "guy-kawasaki-s-remarkable-people/792d98cc62",
    "question": "What percentage of students became 'cyborgs' when using AI in Vivienne Ming's experiment?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "guy-kawasaki-s-remarkable-people/e4bfd8763c",
    "question": "How does the anterior cingulate cortex contribute to learning from mistakes according to neuroscience?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "the-daily-podcast/c790a2fa36",
    "question": "What specific policy priorities will Governor-Elect Keisha Lance Bottoms pursue in her first days in office in Georgia?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "the-daily-podcast/797063edb0",
    "question": "Why did Keisha Lance Bottoms win the Georgia governor's race despite being outspent by Republican rival Rick Jackson?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "masters-of-scale/a989439e86",
    "question": "Why did Chase Bank block Meta's Muse agent specifically?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "how-i-built-this-with-guy-raz/4c0330f93f",
    "question": "What was the key difference between Dell computers and IBM computers in the mid-1980s?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "freakonomics-radio/b0b058ace4",
    "question": "What did James Madison say about the motives behind representative appointments in 1787?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "the-bob-lefsetz-podcast/1190d3c92f",
    "question": "What was the Autumn Records label and its connection to early San Francisco rock bands?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/906dbf03d6",
+   "question": "What is the legal question about the Supreme Court's authority to intervene in third country deportations under section 1252 of immigration law?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/9591d95e9c",
+   "question": "What specific qualities make Grease 2 a good-bad movie example?",
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "the-daily-podcast/e05a0386c3",
    "question": "Why did Abdul El-Sayed back Chris Van Hollen to challenge Chuck Schumer for Senate Majority Leader?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "the-tim-ferriss-show/44bd66a3a9",
    "question": "How does Basecamp maintain product simplicity and avoid feature creep over 27 years?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "masters-of-scale/9d865d30a3",
    "question": "What is the U.S. box office on track to reach for 2026?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "the-daily-podcast/1730fab0d2",
    "question": "What is the most viewed movie on Netflix of all time as of mid-August and what songs from it charted on Billboard?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "the-daily-podcast/e921d8819b",
    "question": "Why did Lady Gaga's Mayhem album initially receive negative reception before becoming critically reassessed?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "wait-wait-dont-tell-me/34be7ccdca",
    "question": "What did Teddy Roosevelt's daughter Alice carry in her purse as a child?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "wait-wait-dont-tell-me/b4877a550c",
    "question": "When did Sterling Harjo win the MacArthur Genius Grant and what was his reaction?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "wait-wait-dont-tell-me/bed12e7543",
+   "question": "Why do New Yorkers dislike tourists stopping in streets?",
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "date-line-nbc/6fe4cd0321",
    "question": "How did the Boulder Police Department's grand jury theory about JonBenét's death differ from what actually happened?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "date-line-nbc/c9b51c04cc",
    "question": "What role did FBI hostage negotiator Daniel Gersh play in the kidnapping negotiations with Abu Sayyaf?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "freakonomics-radio/d955a601e6",
    "question": "What is the sociometer theory of self-esteem according to George Loewenstein",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "masters-of-scale/674add5a0a",
    "question": "Where does Suno stand on AI music versus traditional music technology like drum machines?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "ok",
+   "titre": "How does suno compare to drum machines? | Masters of Scale"
   },
   {
    "groupe": "connu",
    "cle": "the-bob-lefsetz-podcast/d732129b11",
    "question": "What is the Iron Byron and how did Pete Wagner use it to test golf equipment?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "the-daily-podcast/26605c2b6f",
    "question": "Why did Jason Blum say the era of cheap horror movies is over?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "the-diary-of-a-ceo-with-steven-bartlett/33648f347f",
    "question": "What are the 22 messianic prophecies in the Book of Isaiah that Jesus fulfilled?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "the-diary-of-a-ceo-with-steven-bartlett/610976dac7",
    "question": "What advice does Emma Grede give to people whose partners are unsupportive of their ambitions?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "ok"
   },
   {
    "groupe": "connu",
    "cle": "the-rest-is-history/9f50ba7d79",
    "question": "How did Richard Nixon's experience in the Pacific during World War II shape his view of Asia?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "date-line-nbc/52d6fefedc",
    "question": "What countries did Luigi Mangione travel to while off the grid before returning to plan Brian Thompson's murder?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "money-guy-show/1b48303101",
    "question": "What is the 60-40 rule for allocating salary increases and bonuses?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "ok",
+   "titre": "What is the 60-40 rule salary bonus? | Money Guy Show"
   },
   {
    "groupe": "connu",
    "cle": "money-guy-show/f0aa3c6840",
    "question": "How much do housing and transportation account for in average household spending?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "ok"
   },
   {
    "groupe": "connu",
    "cle": "the-angel-next-door/587dca7a86",
    "question": "How much money will women control in the great wealth transfer?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "ok",
+   "titre": "How much wealth will women control? | The Angel Next Door"
   },
   {
    "groupe": "connu",
    "cle": "the-angel-next-door/e23ef2e2fc",
    "question": "What percentage of financial advisors are female?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "ok"
   },
   {
    "groupe": "connu",
    "cle": "the-bob-lefsetz-podcast/349a8f347a",
    "question": "Why did Wyclef Jean stop drinking coffee?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "the-ramsey-show/ddef65b061",
    "question": "How much of annual income should be allocated to vehicle purchases and car payments?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "wait-wait-dont-tell-me/43a40090a9",
    "question": "How did Sterling Harjo teach himself filmmaking and video production?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "wait-wait-dont-tell-me/d863ef9ea0",
+   "question": "How did John Turturro prepare for his role as a pickpocket in The Only Living Pickpocket in New York?",
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "the-daily-podcast/3fc3500fd4",
    "question": "How did Ryan Murphy respond to Jack Schlossberg's criticism that Love Story exploits the Kennedy family without authorization?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "the-daily-podcast/7f0a05196e",
    "question": "How did the Supreme Court justices question the 24-hour notice requirement for third country deportations during oral arguments?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "the-toddle-about-show/074a1af266",
    "question": "Why do first-time parents often go to the hospital too early during labor?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "date-line-nbc/28dff65e47",
    "question": "What are the charges against Andrew and Tristan Tate in the United Kingdom?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "ok"
   },
   {
    "groupe": "connu",
    "cle": "the-daily-podcast/22b283416f",
    "question": "Which Nightmare on Elm Street film is considered the meta horror predecessor to Scream?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "wait-wait-dont-tell-me/9d54b67121",
+   "question": "What was the original name considered for Hot Pockets before it became the beloved brand?",
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "wait-wait-dont-tell-me/e2e956c006",
    "question": "How does Freida Pinto compare family gatherings in India versus America?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "ok"
   },
   {
    "groupe": "connu",
    "cle": "the-daily-podcast/d9b71191d8",
    "question": "Why are 2026 World Cup ticket prices so extraordinarily high compared to previous tournaments?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "the-bob-lefsetz-podcast/e6dd6cee74",
    "question": "How did Andy Frasco maintain his music career during the COVID-19 lockdown in 2020?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "up-first-from-npr/6683d83238",
    "question": "Why did Stephen A. Smith say Donald Trump might have run for president in 2014?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "date-line-nbc/7f39189f94",
    "question": "How did Kevin, a 14-year-old American teenager, escape from Abu Sayyaf captivity in the Philippine jungle?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "the-daily-podcast/41f80f2234",
    "question": "What made Grand Theft Auto 3 a cultural turning point compared to earlier GTA games?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "the-daily-podcast/496ddcd10a",
    "question": "How does the National Park Service account TAFS-014-8037-X allow secret donations to federal projects?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "the-daily-podcast/5d45f16e92",
    "question": "What was Cape Verde's historic achievement at the 2026 World Cup against Argentina",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "the-daily-podcast/a57dfd8236",
    "question": "What was the engagement announcement made by Taylor Swift and Travis Kelce on Instagram and when did it occur?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "the-daily-podcast/a6740df2a9",
    "question": "What made Carolyn Bessette Kennedy's fashion style from the 1990s become a major cultural trend after Love Story aired?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "the-daily-podcast/f3bc41d0cc",
    "question": "What specific political actions by President Trump escalated tensions between the United States and Canada before the 2026 Winter Olympics?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "the-diary-of-a-ceo-with-steven-bartlett/4e6dbeb45a",
    "question": "What was the discovery of the Dead Sea Scrolls in 1947 and why is it significant for biblical textual accuracy?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "the-rest-is-history/07d154f212",
    "question": "How did Richard Nixon become a prominent anti-communist politician in the 1950s?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "this-american-life/4938dfa519",
    "question": "What was the U.S.-Dakota War of 1862 and why was it significant in Minnesota history?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "ok",
+   "titre": "What was the U.S.-Dakota War of 1862? | This American Life"
   },
   {
    "groupe": "connu",
    "cle": "freakonomics-radio/b123236eff",
    "question": "What percentage has construction worker productivity fallen since 1970?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "ok"
   },
   {
    "groupe": "connu",
    "cle": "the-daily-podcast/1dececa0d7",
    "question": "What was Bad Bunny's political response to the 2019 Puerto Rico corruption scandal?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
    "cle": "the-daily-podcast/33404dd7b0",
    "question": "Why is Jesse Buckley the frontrunner to win Best Actress at the 2026 Oscars for her role in Hamnet?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/827f839a20",
-   "question": "What is Long Story Short and why is it Jim Ponowazik's absolute favorite show of 2025?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
-  },
-  {
-   "groupe": "connu",
-   "cle": "date-line-nbc/a934cc057f",
-   "question": "Where was JonBenét Ramsey found and what was John Ramsey's initial reaction when he discovered her?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
-  },
-  {
-   "groupe": "connu",
-   "cle": "date-line-nbc/c9bdc5e7f4",
-   "question": "Where were Andrew and Tristan Tate arrested in 2024?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/6eb32eb074",
-   "question": "How much more expensive are 2026 World Cup final tickets compared to the previous tournament in Qatar?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
-  },
-  {
-   "groupe": "connu",
-   "cle": "wait-wait-dont-tell-me/ecc4e1a651",
-   "question": "Did William Jackson Harper work on Grand Theft Auto 4 and what did he do?",
-   "resultat": "erreur Claude (HTTP Error 400: Bad Request)"
+   "resultat": "transcription insuffisante"
   }
  ]
 }
