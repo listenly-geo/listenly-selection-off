@@ -81,8 +81,8 @@
  },
  "16-minutes-news-by-a16z/922f63485b": {
   "page": "https://listenly.org/podcast-btb/m/16-minutes-news-by-a16z/do-malaria-vaccines-stop-spread",
-  "etat": "inconnue",
-  "couverture": "URL is unknown to Google",
+  "etat": "detectee_non_indexee",
+  "couverture": "Discovered - currently not indexed",
   "verdict": "NEUTRAL",
   "derniere_exploration": "",
   "canonique_google": "",
@@ -4291,8 +4291,12 @@
  },
  "acq2-by-acquired/343aea85ed": {
   "page": "https://listenly.org/podcast-btb/m/acq2-by-acquired/how-does-vercel-preview-solve-collaboration",
-  "etat": "erreur",
-  "detail": "500 Server Error: Internal Server Error for url: https://searchconsole.googleapis.com/v1/urlInspection/index:inspect",
+  "etat": "inconnue",
+  "couverture": "URL is unknown to Google",
+  "verdict": "NEUTRAL",
+  "derniere_exploration": "",
+  "canonique_google": "",
+  "indexation": "INDEXING_STATE_UNSPECIFIED",
   "controle": "2026-12-22"
  },
  "young-and-profiting-with-hala-taha-entrepreneurship/6183b56e6c": {
