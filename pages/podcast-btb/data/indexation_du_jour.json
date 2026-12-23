@@ -1,54 +1,24 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "mode": "liste a traiter dans Claude + Chrome (demande d'indexation manuelle, validation par page)",
  "repartition": {
   "connu": 10,
   "mot_cle": 0
  },
  "selection": "note seule (volumes non a jour, Keyword Planner en echec)",
- "pretes": 10,
- "existantes": 10,
+ "pretes": 0,
+ "existantes": 0,
  "a_rendre_indexables": 0,
  "urls": [
-  {
-   "url": "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/what-was-wikipedias-first-article",
-   "titre": "What was the first Wikipedia article? | Listenly",
-   "score_qualite": 80,
-   "source": "connu",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/masters-of-scale/why-do-venture-investors-avoid-african-markets",
-   "titre": "Why do VC investors avoid Africa? | Masters of Scale",
-   "score_qualite": 80,
-   "source": "connu",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/this-american-life/how-quickly-are-ai-companies-building-data-center-infrastructure",
-   "titre": "How fast are AI data centers built? | This American Life",
-   "score_qualite": 80,
-   "source": "connu",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
   {
    "url": "https://listenly.org/podcast-btb/m/the-toddle-about-show/how-can-new-businesses-build-credibility",
    "titre": "How can new businesses build credibility? | Listenly",
    "score_qualite": 80,
    "source": "connu",
    "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
+   "existante": false,
+   "noindex": true,
+   "pret_pour_demande": false
   },
   {
    "url": "https://listenly.org/podcast-btb/m/the-toddle-about-show/why-display-pricing-for-service-businesses",
@@ -56,9 +26,9 @@
    "score_qualite": 76,
    "source": "connu",
    "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
+   "existante": false,
+   "noindex": true,
+   "pret_pour_demande": false
   },
   {
    "url": "https://listenly.org/podcast-btb/m/the-toddle-about-show/how-can-small-businesses-stand-out",
@@ -66,9 +36,9 @@
    "score_qualite": 76,
    "source": "connu",
    "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
+   "existante": false,
+   "noindex": true,
+   "pret_pour_demande": false
   },
   {
    "url": "https://listenly.org/podcast-btb/m/the-bob-lefsetz-podcast/what-is-the-relationship-between-consistent-practice",
@@ -76,9 +46,9 @@
    "score_qualite": 64,
    "source": "connu",
    "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
+   "existante": false,
+   "noindex": true,
+   "pret_pour_demande": false
   },
   {
    "url": "https://listenly.org/podcast-btb/m/the-diary-of-a-ceo-with-steven-bartlett/how-does-early-eyewitness-testimony-in-the-gospels-compare-to",
@@ -86,9 +56,9 @@
    "score_qualite": 61,
    "source": "connu",
    "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
+   "existante": false,
+   "noindex": true,
+   "pret_pour_demande": false
   },
   {
    "url": "https://listenly.org/podcast-btb/m/money-guy-show/what-is-the-60-40-salary-allocation-rule",
@@ -96,9 +66,9 @@
    "score_qualite": 60,
    "source": "connu",
    "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
+   "existante": false,
+   "noindex": true,
+   "pret_pour_demande": false
   },
   {
    "url": "https://listenly.org/podcast-btb/m/the-angel-next-door/how-much-money-will-women-control-in-the-great-wealth-transfer",
@@ -106,9 +76,39 @@
    "score_qualite": 60,
    "source": "connu",
    "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
+   "existante": false,
+   "noindex": true,
+   "pret_pour_demande": false
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/acq2-by-acquired/how-can-software-reduce-satellite-costs",
+   "titre": "How can software reduce satellite costs? | Listenly",
+   "score_qualite": 80,
+   "source": "connu",
+   "http": 200,
+   "existante": false,
+   "noindex": true,
+   "pret_pour_demande": false
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/3-take-away/how-do-private-business-owners-use-political-power-to-restrict",
+   "titre": "How do business owners use political power? | 3 Takeaways™",
+   "score_qualite": 72,
+   "source": "connu",
+   "http": 200,
+   "existante": false,
+   "noindex": true,
+   "pret_pour_demande": false
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/acq2-by-acquired/what-is-the-difference-between-new-space",
+   "titre": "New space vs old space companies? | ACQ2 by Acquired",
+   "score_qualite": 72,
+   "source": "connu",
+   "http": 200,
+   "existante": false,
+   "noindex": true,
+   "pret_pour_demande": false
   }
  ],
  "ecartees_sens_recherche": []

@@ -1579,6 +1579,26 @@
 "score_final": 41,
 "t": 264
 },
+"3-take-away/2d7f3cde93": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "3 Takeaways™",
+"podcast": "3-take-away",
+"question": "What types of ordinary businesses create the most millionaires in America?",
+"score": 80,
+"score_final": 64,
+"t": 229
+},
 "3-take-away/2dd4480fd8": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -1659,6 +1679,26 @@
 "score_final": 60,
 "t": 413
 },
+"3-take-away/3e3f06c4a2": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 20,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "3 Takeaways™",
+"podcast": "3-take-away",
+"question": "What percentage of people who escaped poverty became wealthy through entrepreneurship versus elite education?",
+"score": 65,
+"score_final": 52,
+"t": 386
+},
 "3-take-away/3fab26905b": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -1698,6 +1738,26 @@
 "score": 83,
 "score_final": 66,
 "t": 795
+},
+"3-take-away/47414908ff": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "3 Takeaways™",
+"podcast": "3-take-away",
+"question": "How do private business owners use political power to restrict competition?",
+"score": 90,
+"score_final": 72,
+"t": 992
 },
 "3-take-away/4c372f45cd": {
 "bonus_recherche": 0,
@@ -1778,6 +1838,26 @@
 "score": 68,
 "score_final": 54,
 "t": 34
+},
+"3-take-away/6716853ce7": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 10,
+"maillage": 10,
+"richesse": 20,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "3 Takeaways™",
+"podcast": "3-take-away",
+"question": "Who are America's wealthiest people and where does their wealth come from?",
+"score": 60,
+"score_final": 48,
+"t": 76
 },
 "3-take-away/6d1a7e7a3e": {
 "bonus_recherche": 0,
@@ -2139,6 +2219,26 @@
 "score_final": 55,
 "t": 896
 },
+"3-take-away/adce9d4373": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 20,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "3 Takeaways™",
+"podcast": "3-take-away",
+"question": "How many private business owners are in the U.S. Congress?",
+"score": 75,
+"score_final": 60,
+"t": 780
+},
 "3-take-away/b1b17e041c": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -2398,6 +2498,26 @@
 "score": 80,
 "score_final": 64,
 "t": 104
+},
+"3-take-away/fa0635f3e0": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "3 Takeaways™",
+"podcast": "3-take-away",
+"question": "What is the realistic path to business ownership for someone without inherited wealth?",
+"score": 80,
+"score_final": 64,
+"t": 550
 },
 "3-take-away/fe00cf15df": {
 "bonus_recherche": 0,
@@ -5099,6 +5219,26 @@
 "score_final": 52,
 "t": 290
 },
+"acq2-by-acquired/2a62112f34": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "ACQ2 by Acquired",
+"podcast": "acq2-by-acquired",
+"question": "How does autonomous satellite servicing work?",
+"score": 75,
+"score_final": 60,
+"t": 1301
+},
 "acq2-by-acquired/2acc5f3263": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -5118,6 +5258,26 @@
 "score": 65,
 "score_final": 52,
 "t": 138
+},
+"acq2-by-acquired/2bf30521c8": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "ACQ2 by Acquired",
+"podcast": "acq2-by-acquired",
+"question": "What are the main types of satellite orbits and their distances from Earth?",
+"score": 80,
+"score_final": 64,
+"t": 283
 },
 "acq2-by-acquired/2f0f0de98a": {
 "bonus_recherche": 0,
@@ -5218,6 +5378,26 @@
 "score": 90,
 "score_final": 72,
 "t": 1164
+},
+"acq2-by-acquired/3ed710472c": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "ACQ2 by Acquired",
+"podcast": "acq2-by-acquired",
+"question": "What is the difference between new space and old space companies in the aerospace industry?",
+"score": 90,
+"score_final": 72,
+"t": 939
 },
 "acq2-by-acquired/415ec05608": {
 "bonus_recherche": 0,
@@ -5499,6 +5679,26 @@
 "score_final": 47,
 "t": 540
 },
+"acq2-by-acquired/5e9ec108b1": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 8,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "ACQ2 by Acquired",
+"podcast": "acq2-by-acquired",
+"question": "How much does satellite life extension cost?",
+"score": 63,
+"score_final": 50,
+"t": 1492
+},
 "acq2-by-acquired/628b527e53": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -5518,6 +5718,26 @@
 "score": 100,
 "score_final": 80,
 "t": 155
+},
+"acq2-by-acquired/634f866473": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 20,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "ACQ2 by Acquired",
+"podcast": "acq2-by-acquired",
+"question": "How many satellites are currently in low Earth orbit versus geostationary orbit?",
+"score": 75,
+"score_final": 60,
+"t": 548
 },
 "acq2-by-acquired/63c12e601f": {
 "bonus_recherche": 0,
@@ -5898,6 +6118,26 @@
 "score": 74,
 "score_final": 59,
 "t": 1200
+},
+"acq2-by-acquired/c2b50efa9e": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "ACQ2 by Acquired",
+"podcast": "acq2-by-acquired",
+"question": "How can software reduce satellite servicing costs?",
+"score": 100,
+"score_final": 80,
+"t": 1606
 },
 "acq2-by-acquired/c9d9cac743": {
 "bonus_recherche": 0,
@@ -38767,7 +39007,7 @@
 "credibilite": 15,
 "forme": 0,
 "maillage": 10,
-"richesse": 3,
+"richesse": 15,
 "sujet": 5
 },
 "gate": false,
@@ -38775,8 +39015,8 @@
 "nom": "Dateline NBC",
 "podcast": "date-line-nbc",
 "question": "Where was JonBenét Ramsey found and what was John Ramsey's initial reaction when he discovered her?",
-"score": 33,
-"score_final": 26,
+"score": 45,
+"score_final": 36,
 "t": 950
 },
 "date-line-nbc/b8de6c7945": {
@@ -38827,16 +39067,16 @@
 "credibilite": 15,
 "forme": 0,
 "maillage": 5,
-"richesse": 8,
-"sujet": 5
+"richesse": 20,
+"sujet": 15
 },
 "gate": false,
 "impressions": 0,
 "nom": "Dateline NBC",
 "podcast": "date-line-nbc",
 "question": "Where were Andrew and Tristan Tate arrested in 2024?",
-"score": 33,
-"score_final": 26,
+"score": 55,
+"score_final": 44,
 "t": 372
 },
 "date-line-nbc/ce9c48710f": {
@@ -106079,6 +106319,26 @@
 "score_final": 65,
 "t": 662
 },
+"sex-with-emily/019a48c3a5": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Sex With Emily",
+"podcast": "sex-with-emily",
+"question": "Can nipple stimulation alone lead to orgasm for vulva owners?",
+"score": 63,
+"score_final": 50,
+"t": 1314
+},
 "sex-with-emily/04227fd663": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -106199,6 +106459,66 @@
 "score_final": 53,
 "t": 301
 },
+"sex-with-emily/5daeab7255": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Sex With Emily",
+"podcast": "sex-with-emily",
+"question": "What is the G-spot and how do you stimulate it during fingering?",
+"score": 66,
+"score_final": 53,
+"t": 981
+},
+"sex-with-emily/6f5f2900e6": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Sex With Emily",
+"podcast": "sex-with-emily",
+"question": "Why do many vulva owners orgasm more easily from hand play than from penetration?",
+"score": 63,
+"score_final": 50,
+"t": 367
+},
+"sex-with-emily/711b29b251": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "Sex With Emily",
+"podcast": "sex-with-emily",
+"question": "What safety precautions should you take before fingering or hand play during sex?",
+"score": 76,
+"score_final": 61,
+"t": 614
+},
 "sex-with-emily/a7711d770b": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -106278,6 +106598,46 @@
 "score": 66,
 "score_final": 53,
 "t": 655
+},
+"sex-with-emily/c2fbe4f62a": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Sex With Emily",
+"podcast": "sex-with-emily",
+"question": "How many nerve endings does the clitoris contain and why is this important for stimulation?",
+"score": 53,
+"score_final": 42,
+"t": 727
+},
+"sex-with-emily/e961b6b379": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Sex With Emily",
+"podcast": "sex-with-emily",
+"question": "How can arousal gels enhance fingering and foreplay?",
+"score": 66,
+"score_final": 53,
+"t": 674
 },
 "shift-thrive-ceo-insights-on-driving-cha/026148f587": {
 "bonus_recherche": 0,
@@ -142267,16 +142627,16 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 10,
-"richesse": 6,
-"sujet": 5
+"richesse": 20,
+"sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "The Rest Is History",
 "podcast": "the-rest-is-history",
 "question": "How did Richard Nixon's experience in the Pacific during World War II shape his view of Asia?",
-"score": 56,
-"score_final": 45,
+"score": 80,
+"score_final": 64,
 "t": 709
 },
 "the-rest-is-history/b7dc1bb978": {
@@ -146067,7 +146427,7 @@
 "credibilite": 15,
 "forme": 15,
 "maillage": 10,
-"richesse": 6,
+"richesse": 15,
 "sujet": 5
 },
 "gate": false,
@@ -146075,8 +146435,8 @@
 "nom": "The Toddle About Show",
 "podcast": "the-toddle-about-show",
 "question": "Why do first-time parents often go to the hospital too early during labor?",
-"score": 51,
-"score_final": 41,
+"score": 60,
+"score_final": 48,
 "t": 958
 },
 "the-toddle-about-show/104f432db4": {
@@ -158759,6 +159119,26 @@
 "score_final": 56,
 "t": 1272
 },
+"young-and-profiting-with-hala-taha-entrepreneurship/49c899633a": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "Young and Profiting with Hala Taha (Entrepreneurship, Sales, Marketing)",
+"podcast": "young-and-profiting-with-hala-taha-entrepreneurship",
+"question": "How does urinary flow rate indicate prostate health?",
+"score": 80,
+"score_final": 64,
+"t": 562
+},
 "young-and-profiting-with-hala-taha-entrepreneurship/4a1c2e49f7": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -158978,6 +159358,26 @@
 "score": 93,
 "score_final": 88,
 "t": 1427
+},
+"young-and-profiting-with-hala-taha-entrepreneurship/6a543a40ee": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 16,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "Young and Profiting with Hala Taha (Entrepreneurship, Sales, Marketing)",
+"podcast": "young-and-profiting-with-hala-taha-entrepreneurship",
+"question": "What is the difference between FIT tests and Cologuard in terms of compliance rates?",
+"score": 86,
+"score_final": 69,
+"t": 1064
 },
 "young-and-profiting-with-hala-taha-entrepreneurship/6d053f85f7": {
 "bonus_recherche": 0,
@@ -159539,6 +159939,26 @@
 "score_final": 66,
 "t": 660
 },
+"young-and-profiting-with-hala-taha-entrepreneurship/da79af00c6": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 20,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "Young and Profiting with Hala Taha (Entrepreneurship, Sales, Marketing)",
+"podcast": "young-and-profiting-with-hala-taha-entrepreneurship",
+"question": "Why is colorectal cancer rising in the United States and who is most affected?",
+"score": 70,
+"score_final": 56,
+"t": 622
+},
 "young-and-profiting-with-hala-taha-entrepreneurship/dbf8542c23": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -159618,6 +160038,26 @@
 "score": 75,
 "score_final": 60,
 "t": 1492
+},
+"young-and-profiting-with-hala-taha-entrepreneurship/e69a2dd549": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 15,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "Young and Profiting with Hala Taha (Entrepreneurship, Sales, Marketing)",
+"podcast": "young-and-profiting-with-hala-taha-entrepreneurship",
+"question": "What is Throne Science and how does it track health metrics?",
+"score": 85,
+"score_final": 68,
+"t": 247
 },
 "young-and-profiting-with-hala-taha-entrepreneurship/ea2ef5e585": {
 "bonus_recherche": 0,

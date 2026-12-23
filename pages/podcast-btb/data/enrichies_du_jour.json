@@ -1,25 +1,25 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "cles": [
-  "the-toddle-about-show/1aa228f206",
-  "the-toddle-about-show/f051534502",
-  "the-toddle-about-show/2ecd85a7c2",
-  "the-toddle-about-show/cc9dd1756b",
-  "the-diary-of-a-ceo-with-steven-bartlett/f5824bcb56",
-  "date-line-nbc/dc3cff808a",
-  "the-angel-next-door/f7982a14a0",
-  "the-bob-lefsetz-podcast/39b3f59a59",
-  "the-bob-lefsetz-podcast/420b8252ae",
-  "masters-of-scale/674add5a0a",
-  "the-diary-of-a-ceo-with-steven-bartlett/610976dac7",
-  "money-guy-show/1b48303101",
-  "money-guy-show/f0aa3c6840",
-  "the-angel-next-door/587dca7a86",
-  "the-angel-next-door/e23ef2e2fc",
-  "date-line-nbc/28dff65e47",
-  "wait-wait-dont-tell-me/e2e956c006",
-  "this-american-life/4938dfa519",
-  "freakonomics-radio/b123236eff"
+  "3-take-away/47414908ff",
+  "young-and-profiting-with-hala-taha-entrepreneurship/6a543a40ee",
+  "young-and-profiting-with-hala-taha-entrepreneurship/49c899633a",
+  "acq2-by-acquired/2bf30521c8",
+  "3-take-away/fa0635f3e0",
+  "3-take-away/2d7f3cde93",
+  "3-take-away/adce9d4373",
+  "acq2-by-acquired/2a62112f34",
+  "acq2-by-acquired/3ed710472c",
+  "acq2-by-acquired/c2b50efa9e",
+  "young-and-profiting-with-hala-taha-entrepreneurship/da79af00c6",
+  "the-rest-is-history/9f50ba7d79",
+  "young-and-profiting-with-hala-taha-entrepreneurship/e69a2dd549",
+  "3-take-away/3e3f06c4a2",
+  "acq2-by-acquired/634f866473",
+  "3-take-away/6716853ce7",
+  "the-toddle-about-show/074a1af266",
+  "date-line-nbc/a934cc057f",
+  "date-line-nbc/c9bdc5e7f4"
  ],
  "rapport": [
   {
@@ -30,15 +30,29 @@
   },
   {
    "groupe": "connu",
+   "cle": "3-take-away/47414908ff",
+   "question": "How do private business owners use political power to restrict competition?",
+   "resultat": "ok",
+   "titre": "How do business owners use political power? | 3 Takeaways™"
+  },
+  {
+   "groupe": "connu",
    "cle": "the-bob-lefsetz-podcast/805a59fe13",
    "question": "How do music discovery platforms like YouTube affect guitarist learning and the broader music industry?",
    "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
-   "cle": "the-toddle-about-show/1aa228f206",
-   "question": "How can a new business with no reviews build credibility against established competitors?",
-   "resultat": "ok"
+   "cle": "the-diary-of-a-ceo-with-steven-bartlett/c1568118e2",
+   "question": "What is Daniel Ek's current philosophy on company culture, and how has his perspective evolved since founding Spotify?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "young-and-profiting-with-hala-taha-entrepreneurship/6a543a40ee",
+   "question": "What is the difference between FIT tests and Cologuard in terms of compliance rates?",
+   "resultat": "ok",
+   "titre": "FIT vs Cologuard compliance rates? | Listenly"
   },
   {
    "groupe": "connu",
@@ -60,6 +74,18 @@
   },
   {
    "groupe": "connu",
+   "cle": "guy-kawasaki-s-remarkable-people/6150c7b187",
+   "question": "What does the seesaw metaphor mean in Sonja Lyubomirsky's framework for feeling loved?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "guy-kawasaki-s-remarkable-people/dad3407a75",
+   "question": "What are the five mindsets in Sonja Lyubomirsky's framework for feeling loved?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
    "cle": "masters-of-scale/22c854e2df",
    "question": "How should leaders approach leading without title and developing the next generation of leaders in a remote work environment?",
    "resultat": "transcription insuffisante"
@@ -72,21 +98,9 @@
   },
   {
    "groupe": "connu",
-   "cle": "the-toddle-about-show/f051534502",
-   "question": "How should small businesses differentiate themselves in a commoditized market?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-toddle-about-show/2ecd85a7c2",
-   "question": "How does building a knowledge base on your website improve AI visibility?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-toddle-about-show/cc9dd1756b",
-   "question": "Why should service businesses display pricing on their website even if costs vary by client?",
-   "resultat": "ok"
+   "cle": "guy-kawasaki-s-remarkable-people/f4f47b8a02",
+   "question": "What is Vivienne Ming's 'nemesis prompt' technique for using AI?",
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
@@ -102,16 +116,30 @@
   },
   {
    "groupe": "connu",
-   "cle": "the-diary-of-a-ceo-with-steven-bartlett/f5824bcb56",
-   "question": "How does early eyewitness testimony in the Gospels compare to historical evidence for other ancient figures like Alexander the Great?",
+   "cle": "young-and-profiting-with-hala-taha-entrepreneurship/49c899633a",
+   "question": "How does urinary flow rate indicate prostate health?",
    "resultat": "ok",
-   "titre": "How reliable is early eyewitness testimony? | Listenly"
+   "titre": "Does urinary flow rate indicate prostate? | Listenly"
+  },
+  {
+   "groupe": "connu",
+   "cle": "acq2-by-acquired/2bf30521c8",
+   "question": "What are the main types of satellite orbits and their distances from Earth?",
+   "resultat": "ok",
+   "titre": "What are the types of satellite orbits? | ACQ2 by Acquired"
   },
   {
    "groupe": "connu",
    "cle": "masters-of-scale/40740a647a",
    "question": "Why do customers prefer assigned seating on airlines?",
    "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "3-take-away/fa0635f3e0",
+   "question": "What is the realistic path to business ownership for someone without inherited wealth?",
+   "resultat": "ok",
+   "titre": "How to start a business without money? | 3 Takeaways™"
   },
   {
    "groupe": "connu",
@@ -124,12 +152,6 @@
    "cle": "date-line-nbc/667ecf7153",
    "question": "Why did the terrorist organization Abu Sayyaf specifically target Jerifa and Kevin during their Philippines vacation?",
    "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "date-line-nbc/dc3cff808a",
-   "question": "What challenges do exonerated prisoners face when reintegrating into society?",
-   "resultat": "ok"
   },
   {
    "groupe": "connu",
@@ -169,16 +191,55 @@
   },
   {
    "groupe": "connu",
-   "cle": "the-angel-next-door/f7982a14a0",
-   "question": "What is the relationship between financial education and financial literacy for high earners?",
+   "cle": "3-take-away/2d7f3cde93",
+   "question": "What types of ordinary businesses create the most millionaires in America?",
    "resultat": "ok",
-   "titre": "Financial education vs literacy? | The Angel Next Door"
+   "titre": "What businesses create most millionaires? | 3 Takeaways™"
   },
   {
    "groupe": "connu",
-   "cle": "the-bob-lefsetz-podcast/39b3f59a59",
-   "question": "What is the relationship between consistent practice and performance quality for session musicians?",
+   "cle": "3-take-away/adce9d4373",
+   "question": "How many private business owners are in the U.S. Congress?",
+   "resultat": "ok",
+   "titre": "How many business owners in Congress? | 3 Takeaways™"
+  },
+  {
+   "groupe": "connu",
+   "cle": "acq2-by-acquired/2a62112f34",
+   "question": "How does autonomous satellite servicing work?",
+   "resultat": "ok",
+   "titre": "How does satellite servicing work? | ACQ2 by Acquired"
+  },
+  {
+   "groupe": "connu",
+   "cle": "acq2-by-acquired/3ed710472c",
+   "question": "What is the difference between new space and old space companies in the aerospace industry?",
+   "resultat": "ok",
+   "titre": "New space vs old space companies? | ACQ2 by Acquired"
+  },
+  {
+   "groupe": "connu",
+   "cle": "acq2-by-acquired/5e9ec108b1",
+   "question": "How much does satellite life extension cost?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "acq2-by-acquired/c2b50efa9e",
+   "question": "How can software reduce satellite servicing costs?",
    "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "guy-kawasaki-s-remarkable-people/792d98cc62",
+   "question": "What percentage of students became 'cyborgs' when using AI in Vivienne Ming's experiment?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "guy-kawasaki-s-remarkable-people/e4bfd8763c",
+   "question": "How does the anterior cingulate cortex contribute to learning from mistakes according to neuroscience?",
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
@@ -206,86 +267,8 @@
   },
   {
    "groupe": "connu",
-   "cle": "the-bob-lefsetz-podcast/420b8252ae",
-   "question": "How does Andy Frasco adapt his setlist and performance for audiences who don't speak English?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
    "cle": "the-daily-podcast/704f5c4e9f",
    "question": "What changed the theater industry's approach to streaming live performances after decades of avoiding it?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-diary-of-a-ceo-with-steven-bartlett/c1568118e2",
-   "question": "What is Daniel Ek's current philosophy on company culture, and how has his perspective evolved since founding Spotify?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "guy-kawasaki-s-remarkable-people/6150c7b187",
-   "question": "What does the seesaw metaphor mean in Sonja Lyubomirsky's framework for feeling loved?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "guy-kawasaki-s-remarkable-people/dad3407a75",
-   "question": "What are the five mindsets in Sonja Lyubomirsky's framework for feeling loved?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "guy-kawasaki-s-remarkable-people/f4f47b8a02",
-   "question": "What is Vivienne Ming's 'nemesis prompt' technique for using AI?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "guy-kawasaki-s-remarkable-people/792d98cc62",
-   "question": "What percentage of students became 'cyborgs' when using AI in Vivienne Ming's experiment?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "guy-kawasaki-s-remarkable-people/e4bfd8763c",
-   "question": "How does the anterior cingulate cortex contribute to learning from mistakes according to neuroscience?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/c790a2fa36",
-   "question": "What specific policy priorities will Governor-Elect Keisha Lance Bottoms pursue in her first days in office in Georgia?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/797063edb0",
-   "question": "Why did Keisha Lance Bottoms win the Georgia governor's race despite being outspent by Republican rival Rick Jackson?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "masters-of-scale/a989439e86",
-   "question": "Why did Chase Bank block Meta's Muse agent specifically?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "how-i-built-this-with-guy-raz/4c0330f93f",
-   "question": "What was the key difference between Dell computers and IBM computers in the mid-1980s?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "freakonomics-radio/b0b058ace4",
-   "question": "What did James Madison say about the motives behind representative appointments in 1787?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-bob-lefsetz-podcast/1190d3c92f",
-   "question": "What was the Autumn Records label and its connection to early San Francisco rock bands?",
    "resultat": "transcription insuffisante"
   },
   {
@@ -302,6 +285,12 @@
   },
   {
    "groupe": "connu",
+   "cle": "the-daily-podcast/c790a2fa36",
+   "question": "What specific policy priorities will Governor-Elect Keisha Lance Bottoms pursue in her first days in office in Georgia?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
    "cle": "the-daily-podcast/e05a0386c3",
    "question": "Why did Abdul El-Sayed back Chris Van Hollen to challenge Chuck Schumer for Senate Majority Leader?",
    "resultat": "transcription insuffisante"
@@ -311,6 +300,13 @@
    "cle": "the-tim-ferriss-show/44bd66a3a9",
    "question": "How does Basecamp maintain product simplicity and avoid feature creep over 27 years?",
    "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "young-and-profiting-with-hala-taha-entrepreneurship/da79af00c6",
+   "question": "Why is colorectal cancer rising in the United States and who is most affected?",
+   "resultat": "ok",
+   "titre": "Why is colorectal cancer rising in US? | Listenly"
   },
   {
    "groupe": "connu",
@@ -368,13 +364,6 @@
   },
   {
    "groupe": "connu",
-   "cle": "masters-of-scale/674add5a0a",
-   "question": "Where does Suno stand on AI music versus traditional music technology like drum machines?",
-   "resultat": "ok",
-   "titre": "How does suno compare to drum machines? | Masters of Scale"
-  },
-  {
-   "groupe": "connu",
    "cle": "the-bob-lefsetz-podcast/d732129b11",
    "question": "What is the Iron Byron and how did Pete Wagner use it to test golf equipment?",
    "resultat": "transcription insuffisante"
@@ -387,21 +376,41 @@
   },
   {
    "groupe": "connu",
+   "cle": "the-daily-podcast/797063edb0",
+   "question": "Why did Keisha Lance Bottoms win the Georgia governor's race despite being outspent by Republican rival Rick Jackson?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
    "cle": "the-diary-of-a-ceo-with-steven-bartlett/33648f347f",
    "question": "What are the 22 messianic prophecies in the Book of Isaiah that Jesus fulfilled?",
    "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
-   "cle": "the-diary-of-a-ceo-with-steven-bartlett/610976dac7",
-   "question": "What advice does Emma Grede give to people whose partners are unsupportive of their ambitions?",
+   "cle": "the-rest-is-history/9f50ba7d79",
+   "question": "How did Richard Nixon's experience in the Pacific during World War II shape his view of Asia?",
    "resultat": "ok"
   },
   {
    "groupe": "connu",
-   "cle": "the-rest-is-history/9f50ba7d79",
-   "question": "How did Richard Nixon's experience in the Pacific during World War II shape his view of Asia?",
-   "resultat": "transcription insuffisante"
+   "cle": "young-and-profiting-with-hala-taha-entrepreneurship/e69a2dd549",
+   "question": "What is Throne Science and how does it track health metrics?",
+   "resultat": "ok",
+   "titre": "How does Throne Science track health? | Listenly"
+  },
+  {
+   "groupe": "connu",
+   "cle": "3-take-away/3e3f06c4a2",
+   "question": "What percentage of people who escaped poverty became wealthy through entrepreneurship versus elite education?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "acq2-by-acquired/634f866473",
+   "question": "How many satellites are currently in low Earth orbit versus geostationary orbit?",
+   "resultat": "ok",
+   "titre": "How many satellites in low earth orbit? | ACQ2 by Acquired"
   },
   {
    "groupe": "connu",
@@ -411,29 +420,9 @@
   },
   {
    "groupe": "connu",
-   "cle": "money-guy-show/1b48303101",
-   "question": "What is the 60-40 rule for allocating salary increases and bonuses?",
-   "resultat": "ok",
-   "titre": "What is the 60-40 rule salary bonus? | Money Guy Show"
-  },
-  {
-   "groupe": "connu",
-   "cle": "money-guy-show/f0aa3c6840",
-   "question": "How much do housing and transportation account for in average household spending?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-angel-next-door/587dca7a86",
-   "question": "How much money will women control in the great wealth transfer?",
-   "resultat": "ok",
-   "titre": "How much wealth will women control? | The Angel Next Door"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-angel-next-door/e23ef2e2fc",
-   "question": "What percentage of financial advisors are female?",
-   "resultat": "ok"
+   "cle": "masters-of-scale/a989439e86",
+   "question": "Why did Chase Bank block Meta's Muse agent specifically?",
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
@@ -461,6 +450,13 @@
   },
   {
    "groupe": "connu",
+   "cle": "3-take-away/6716853ce7",
+   "question": "Who are America's wealthiest people and where does their wealth come from?",
+   "resultat": "ok",
+   "titre": "Where does america's wealth come from? | 3 Takeaways™"
+  },
+  {
+   "groupe": "connu",
    "cle": "the-daily-podcast/3fc3500fd4",
    "question": "How did Ryan Murphy respond to Jack Schlossberg's criticism that Love Story exploits the Kennedy family without authorization?",
    "resultat": "transcription insuffisante"
@@ -475,13 +471,13 @@
    "groupe": "connu",
    "cle": "the-toddle-about-show/074a1af266",
    "question": "Why do first-time parents often go to the hospital too early during labor?",
-   "resultat": "transcription insuffisante"
+   "resultat": "ok"
   },
   {
    "groupe": "connu",
-   "cle": "date-line-nbc/28dff65e47",
-   "question": "What are the charges against Andrew and Tristan Tate in the United Kingdom?",
-   "resultat": "ok"
+   "cle": "how-i-built-this-with-guy-raz/4c0330f93f",
+   "question": "What was the key difference between Dell computers and IBM computers in the mid-1980s?",
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
@@ -497,14 +493,14 @@
   },
   {
    "groupe": "connu",
-   "cle": "wait-wait-dont-tell-me/e2e956c006",
-   "question": "How does Freida Pinto compare family gatherings in India versus America?",
-   "resultat": "ok"
+   "cle": "the-daily-podcast/d9b71191d8",
+   "question": "Why are 2026 World Cup ticket prices so extraordinarily high compared to previous tournaments?",
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/d9b71191d8",
-   "question": "Why are 2026 World Cup ticket prices so extraordinarily high compared to previous tournaments?",
+   "cle": "freakonomics-radio/b0b058ace4",
+   "question": "What did James Madison say about the motives behind representative appointments in 1787?",
    "resultat": "transcription insuffisante"
   },
   {
@@ -575,16 +571,9 @@
   },
   {
    "groupe": "connu",
-   "cle": "this-american-life/4938dfa519",
-   "question": "What was the U.S.-Dakota War of 1862 and why was it significant in Minnesota history?",
-   "resultat": "ok",
-   "titre": "What was the U.S.-Dakota War of 1862? | This American Life"
-  },
-  {
-   "groupe": "connu",
-   "cle": "freakonomics-radio/b123236eff",
-   "question": "What percentage has construction worker productivity fallen since 1970?",
-   "resultat": "ok"
+   "cle": "the-bob-lefsetz-podcast/1190d3c92f",
+   "question": "What was the Autumn Records label and its connection to early San Francisco rock bands?",
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
@@ -597,6 +586,26 @@
    "cle": "the-daily-podcast/33404dd7b0",
    "question": "Why is Jesse Buckley the frontrunner to win Best Actress at the 2026 Oscars for her role in Hamnet?",
    "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/827f839a20",
+   "question": "What is Long Story Short and why is it Jim Ponowazik's absolute favorite show of 2025?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "date-line-nbc/a934cc057f",
+   "question": "Where was JonBenét Ramsey found and what was John Ramsey's initial reaction when he discovered her?",
+   "resultat": "ok",
+   "titre": "Where was jonbenet ramsey found? | Dateline NBC"
+  },
+  {
+   "groupe": "connu",
+   "cle": "date-line-nbc/c9bdc5e7f4",
+   "question": "Where were Andrew and Tristan Tate arrested in 2024?",
+   "resultat": "ok",
+   "titre": "Where were Andrew Tristan Tate arrested? | Dateline NBC"
   }
  ]
 }
