@@ -1,19 +1,19 @@
 [
  {
-  "requete": "utilities of the future",
-  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html",
-  "clics": 0,
-  "impressions": 4,
-  "ctr": 0,
-  "position": 54.5
- },
- {
   "requete": "the bad art friend",
   "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-is-bad-art-friend-by-robert-kolker",
   "clics": 0,
   "impressions": 3,
   "ctr": 0,
   "position": 86
+ },
+ {
+  "requete": "utilities of the future",
+  "page": "https://listenly.org/podcast-btb/the-future-of-utilities-podcast-podcast.html",
+  "clics": 0,
+  "impressions": 3,
+  "ctr": 0,
+  "position": 39.7
  },
  {
   "requete": "utilities of the future",
@@ -46,14 +46,6 @@
   "impressions": 1,
   "ctr": 0,
   "position": 82
- },
- {
-  "requete": "annika norlin the colony",
-  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-is-the-colony-by-annika-norlin-notable",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 73
  },
  {
   "requete": "dsr network",
@@ -104,14 +96,6 @@
   "position": 65
  },
  {
-  "requete": "journalisme financier qui examine les frais de la gestion de patrimoine",
-  "page": "https://listenly.org/podcast-btb/l-art-de-la-gestion-patrimoniale-podcast.html",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 97
- },
- {
   "requete": "l'art de la gestion patrimoniale",
   "page": "https://listenly.org/podcast-btb/l-art-de-la-gestion-patrimoniale-podcast.html",
   "clics": 0,
@@ -142,5 +126,13 @@
   "impressions": 1,
   "ctr": 0,
   "position": 90
+ },
+ {
+  "requete": "why is gatsby great",
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-is-the-great-gatsby-beautiful-literature",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 82
  }
 ]
