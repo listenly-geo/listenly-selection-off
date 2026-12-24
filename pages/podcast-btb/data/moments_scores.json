@@ -13319,6 +13319,26 @@
 "score_final": 45,
 "t": 651
 },
+"b2b-vault-the-biz-to-biz-podcast/1a74778c71": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 15,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "B2B Vault: The Biz To Biz Podcast",
+"podcast": "b2b-vault-the-biz-to-biz-podcast",
+"question": "How important is a Google Business Profile for local businesses",
+"score": 85,
+"score_final": 68,
+"t": 704
+},
 "b2b-vault-the-biz-to-biz-podcast/1c0825d7b5": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -13438,6 +13458,46 @@
 "score": 78,
 "score_final": 62,
 "t": 782
+},
+"b2b-vault-the-biz-to-biz-podcast/37644fb43d": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "B2B Vault: The Biz To Biz Podcast",
+"podcast": "b2b-vault-the-biz-to-biz-podcast",
+"question": "How can small business owners find customer questions to answer for SEO content",
+"score": 90,
+"score_final": 72,
+"t": 1307
+},
+"b2b-vault-the-biz-to-biz-podcast/3adc58ec8c": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "B2B Vault: The Biz To Biz Podcast",
+"podcast": "b2b-vault-the-biz-to-biz-podcast",
+"question": "What is a backlink and why does it matter for SEO",
+"score": 85,
+"score_final": 68,
+"t": 1373
 },
 "b2b-vault-the-biz-to-biz-podcast/3c65cb5ff6": {
 "bonus_recherche": 0,
@@ -13799,6 +13859,26 @@
 "score_final": 70,
 "t": 258
 },
+"b2b-vault-the-biz-to-biz-podcast/76d906a5f3": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "B2B Vault: The Biz To Biz Podcast",
+"podcast": "b2b-vault-the-biz-to-biz-podcast",
+"question": "What are the most common SEO mistakes business owners make",
+"score": 85,
+"score_final": 68,
+"t": 517
+},
 "b2b-vault-the-biz-to-biz-podcast/770123eeb4": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -13898,6 +13978,26 @@
 "score": 71,
 "score_final": 57,
 "t": 1151
+},
+"b2b-vault-the-biz-to-biz-podcast/95bdfd6cb2": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "B2B Vault: The Biz To Biz Podcast",
+"podcast": "b2b-vault-the-biz-to-biz-podcast",
+"question": "What is the best frequency for posting blog content to rank on Google and AI search engines",
+"score": 95,
+"score_final": 76,
+"t": 1240
 },
 "b2b-vault-the-biz-to-biz-podcast/96a31210ad": {
 "bonus_recherche": 0,
@@ -14118,6 +14218,26 @@
 "score": 56,
 "score_final": 45,
 "t": 555
+},
+"b2b-vault-the-biz-to-biz-podcast/c609b903bc": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "B2B Vault: The Biz To Biz Podcast",
+"podcast": "b2b-vault-the-biz-to-biz-podcast",
+"question": "Should small businesses pay for backlinks",
+"score": 85,
+"score_final": 68,
+"t": 1378
 },
 "b2b-vault-the-biz-to-biz-podcast/d28123c2f9": {
 "bonus_recherche": 0,
@@ -54779,6 +54899,26 @@
 "score_final": 68,
 "t": 361
 },
+"freakonomics-radio/42a1cf5ad3": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 5,
+"maillage": 10,
+"richesse": 20,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Freakonomics Radio",
+"podcast": "freakonomics-radio",
+"question": "What is the general fertility rate in the United States and how has it changed since 1970?",
+"score": 55,
+"score_final": 44,
+"t": 207
+},
 "freakonomics-radio/499d35699d": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -54798,6 +54938,26 @@
 "score": 75,
 "score_final": 60,
 "t": 1528
+},
+"freakonomics-radio/4b09db48f3": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 5
+},
+"gate": true,
+"impressions": 0,
+"nom": "Freakonomics Radio",
+"podcast": "freakonomics-radio",
+"question": "How does intensive parenting contribute to declining fertility rates?",
+"score": 80,
+"score_final": 64,
+"t": 1482
 },
 "freakonomics-radio/523c04d621": {
 "bonus_recherche": 0,
@@ -54999,6 +55159,26 @@
 "score_final": 69,
 "t": 97
 },
+"freakonomics-radio/71b452af1b": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 0,
+"maillage": 10,
+"richesse": 20,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Freakonomics Radio",
+"podcast": "freakonomics-radio",
+"question": "What percentage of 30-year-old women in the United States have not initiated childbearing?",
+"score": 50,
+"score_final": 40,
+"t": 361
+},
 "freakonomics-radio/772840399d": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -55098,6 +55278,26 @@
 "score": 65,
 "score_final": 52,
 "t": 1668
+},
+"freakonomics-radio/99d4058265": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "Freakonomics Radio",
+"podcast": "freakonomics-radio",
+"question": "What is South Korea's current fertility rate and what does it mean for generational size?",
+"score": 100,
+"score_final": 80,
+"t": 904
 },
 "freakonomics-radio/a100597094": {
 "bonus_recherche": 0,
@@ -55199,6 +55399,26 @@
 "score_final": 64,
 "t": 89
 },
+"freakonomics-radio/b55a9fc37a": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 20,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Freakonomics Radio",
+"podcast": "freakonomics-radio",
+"question": "Why has U.S. fertility been declining since 2007 despite economic recovery?",
+"score": 65,
+"score_final": 52,
+"t": 270
+},
 "freakonomics-radio/b7a3ae04d1": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -55278,6 +55498,26 @@
 "score": 56,
 "score_final": 45,
 "t": 969
+},
+"freakonomics-radio/d97817f836": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 15
+},
+"gate": true,
+"impressions": 0,
+"nom": "Freakonomics Radio",
+"podcast": "freakonomics-radio",
+"question": "How does not having children affect people's mental health and well-being in later life?",
+"score": 90,
+"score_final": 72,
+"t": 958
 },
 "freakonomics-radio/d99c42589a": {
 "bonus_recherche": 0,
@@ -87227,16 +87467,16 @@
 "credibilite": 15,
 "forme": 30,
 "maillage": 10,
-"richesse": 8,
-"sujet": 5
+"richesse": 20,
+"sujet": 25
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "Masters of Scale",
 "podcast": "masters-of-scale",
 "question": "Why do customers prefer assigned seating on airlines?",
-"score": 68,
-"score_final": 54,
+"score": 100,
+"score_final": 80,
 "t": 784
 },
 "masters-of-scale/409a276584": {
@@ -106379,6 +106619,46 @@
 "score_final": 50,
 "t": 578
 },
+"sex-with-emily/0957df905e": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Sex With Emily",
+"podcast": "sex-with-emily",
+"question": "What does it mean when a woman touches a man's arm or initiates physical contact during conversation?",
+"score": 66,
+"score_final": 53,
+"t": 280
+},
+"sex-with-emily/186429ffca": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Sex With Emily",
+"podcast": "sex-with-emily",
+"question": "What are the main signs a woman is showing attraction without saying it verbally?",
+"score": 66,
+"score_final": 53,
+"t": 248
+},
 "sex-with-emily/279d043502": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -106398,6 +106678,26 @@
 "score": 71,
 "score_final": 57,
 "t": 1073
+},
+"sex-with-emily/2c7434d65d": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 11,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Sex With Emily",
+"podcast": "sex-with-emily",
+"question": "Do all women show attraction the same way and use the same flirting signals?",
+"score": 71,
+"score_final": 57,
+"t": 1075
 },
 "sex-with-emily/3120764a0a": {
 "bonus_recherche": 0,
@@ -106419,6 +106719,46 @@
 "score_final": 61,
 "t": 916
 },
+"sex-with-emily/496b555e17": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Sex With Emily",
+"podcast": "sex-with-emily",
+"question": "How should men interpret eye contact as a sign of attraction?",
+"score": 63,
+"score_final": 50,
+"t": 200
+},
+"sex-with-emily/4b495ed7a2": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Sex With Emily",
+"podcast": "sex-with-emily",
+"question": "What is the most reliable way to know if a woman is attracted to you?",
+"score": 66,
+"score_final": 53,
+"t": 899
+},
 "sex-with-emily/52ad316f90": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -106438,6 +106778,26 @@
 "score": 66,
 "score_final": 53,
 "t": 310
+},
+"sex-with-emily/53ff704741": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Sex With Emily",
+"podcast": "sex-with-emily",
+"question": "How important is undivided attention as a sign of romantic attraction?",
+"score": 66,
+"score_final": 53,
+"t": 734
 },
 "sex-with-emily/57dded7f1a": {
 "bonus_recherche": 0,
@@ -118967,7 +119327,7 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 10,
-"richesse": 3,
+"richesse": 15,
 "sujet": 5
 },
 "gate": false,
@@ -118975,8 +119335,8 @@
 "nom": "The Bob Lefsetz Podcast",
 "podcast": "the-bob-lefsetz-podcast",
 "question": "Why did Wyclef Jean stop drinking coffee?",
-"score": 53,
-"score_final": 42,
+"score": 65,
+"score_final": 52,
 "t": 1075
 },
 "the-bob-lefsetz-podcast/39b3f59a59": {
@@ -142507,7 +142867,7 @@
 "credibilite": 15,
 "forme": 5,
 "maillage": 10,
-"richesse": 6,
+"richesse": 20,
 "sujet": 5
 },
 "gate": false,
@@ -142515,8 +142875,8 @@
 "nom": "The Rest Is History",
 "podcast": "the-rest-is-history",
 "question": "How did Richard Nixon become a prominent anti-communist politician in the 1950s?",
-"score": 41,
-"score_final": 33,
+"score": 55,
+"score_final": 44,
 "t": 772
 },
 "the-rest-is-history/1d30cea494": {
@@ -155387,16 +155747,16 @@
 "credibilite": 15,
 "forme": 0,
 "maillage": 5,
-"richesse": 8,
-"sujet": 5
+"richesse": 16,
+"sujet": 15
 },
 "gate": false,
 "impressions": 0,
 "nom": "Wait Wait... Don't Tell Me!",
 "podcast": "wait-wait-dont-tell-me",
 "question": "Did William Jackson Harper work on Grand Theft Auto 4 and what did he do?",
-"score": 33,
-"score_final": 26,
+"score": 51,
+"score_final": 41,
 "t": 1324
 },
 "warehouse-automation-matters/01598031d4": {

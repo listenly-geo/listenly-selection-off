@@ -1,25 +1,22 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "cles": [
-  "3-take-away/47414908ff",
-  "young-and-profiting-with-hala-taha-entrepreneurship/6a543a40ee",
-  "young-and-profiting-with-hala-taha-entrepreneurship/49c899633a",
-  "acq2-by-acquired/2bf30521c8",
-  "3-take-away/fa0635f3e0",
-  "3-take-away/2d7f3cde93",
-  "3-take-away/adce9d4373",
-  "acq2-by-acquired/2a62112f34",
-  "acq2-by-acquired/3ed710472c",
-  "acq2-by-acquired/c2b50efa9e",
-  "young-and-profiting-with-hala-taha-entrepreneurship/da79af00c6",
-  "the-rest-is-history/9f50ba7d79",
-  "young-and-profiting-with-hala-taha-entrepreneurship/e69a2dd549",
-  "3-take-away/3e3f06c4a2",
-  "acq2-by-acquired/634f866473",
-  "3-take-away/6716853ce7",
-  "the-toddle-about-show/074a1af266",
-  "date-line-nbc/a934cc057f",
-  "date-line-nbc/c9bdc5e7f4"
+  "masters-of-scale/40740a647a",
+  "b2b-vault-the-biz-to-biz-podcast/37644fb43d",
+  "b2b-vault-the-biz-to-biz-podcast/76d906a5f3",
+  "b2b-vault-the-biz-to-biz-podcast/95bdfd6cb2",
+  "freakonomics-radio/4b09db48f3",
+  "freakonomics-radio/d97817f836",
+  "freakonomics-radio/99d4058265",
+  "b2b-vault-the-biz-to-biz-podcast/3adc58ec8c",
+  "b2b-vault-the-biz-to-biz-podcast/c609b903bc",
+  "b2b-vault-the-biz-to-biz-podcast/1a74778c71",
+  "the-bob-lefsetz-podcast/349a8f347a",
+  "freakonomics-radio/b55a9fc37a",
+  "freakonomics-radio/42a1cf5ad3",
+  "the-rest-is-history/07d154f212",
+  "freakonomics-radio/71b452af1b",
+  "wait-wait-dont-tell-me/ecc4e1a651"
  ],
  "rapport": [
   {
@@ -30,29 +27,9 @@
   },
   {
    "groupe": "connu",
-   "cle": "3-take-away/47414908ff",
-   "question": "How do private business owners use political power to restrict competition?",
-   "resultat": "ok",
-   "titre": "How do business owners use political power? | 3 Takeaways™"
-  },
-  {
-   "groupe": "connu",
    "cle": "the-bob-lefsetz-podcast/805a59fe13",
    "question": "How do music discovery platforms like YouTube affect guitarist learning and the broader music industry?",
    "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-diary-of-a-ceo-with-steven-bartlett/c1568118e2",
-   "question": "What is Daniel Ek's current philosophy on company culture, and how has his perspective evolved since founding Spotify?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "young-and-profiting-with-hala-taha-entrepreneurship/6a543a40ee",
-   "question": "What is the difference between FIT tests and Cologuard in terms of compliance rates?",
-   "resultat": "ok",
-   "titre": "FIT vs Cologuard compliance rates? | Listenly"
   },
   {
    "groupe": "connu",
@@ -74,18 +51,6 @@
   },
   {
    "groupe": "connu",
-   "cle": "guy-kawasaki-s-remarkable-people/6150c7b187",
-   "question": "What does the seesaw metaphor mean in Sonja Lyubomirsky's framework for feeling loved?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "guy-kawasaki-s-remarkable-people/dad3407a75",
-   "question": "What are the five mindsets in Sonja Lyubomirsky's framework for feeling loved?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
    "cle": "masters-of-scale/22c854e2df",
    "question": "How should leaders approach leading without title and developing the next generation of leaders in a remote work environment?",
    "resultat": "transcription insuffisante"
@@ -94,12 +59,6 @@
    "groupe": "connu",
    "cle": "the-tim-ferriss-show/8a5815079c",
    "question": "What does gliding mean in product development work?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "guy-kawasaki-s-remarkable-people/f4f47b8a02",
-   "question": "What is Vivienne Ming's 'nemesis prompt' technique for using AI?",
    "resultat": "transcription insuffisante"
   },
   {
@@ -116,30 +75,9 @@
   },
   {
    "groupe": "connu",
-   "cle": "young-and-profiting-with-hala-taha-entrepreneurship/49c899633a",
-   "question": "How does urinary flow rate indicate prostate health?",
-   "resultat": "ok",
-   "titre": "Does urinary flow rate indicate prostate? | Listenly"
-  },
-  {
-   "groupe": "connu",
-   "cle": "acq2-by-acquired/2bf30521c8",
-   "question": "What are the main types of satellite orbits and their distances from Earth?",
-   "resultat": "ok",
-   "titre": "What are the types of satellite orbits? | ACQ2 by Acquired"
-  },
-  {
-   "groupe": "connu",
    "cle": "masters-of-scale/40740a647a",
    "question": "Why do customers prefer assigned seating on airlines?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "3-take-away/fa0635f3e0",
-   "question": "What is the realistic path to business ownership for someone without inherited wealth?",
-   "resultat": "ok",
-   "titre": "How to start a business without money? | 3 Takeaways™"
+   "resultat": "ok"
   },
   {
    "groupe": "connu",
@@ -191,54 +129,8 @@
   },
   {
    "groupe": "connu",
-   "cle": "3-take-away/2d7f3cde93",
-   "question": "What types of ordinary businesses create the most millionaires in America?",
-   "resultat": "ok",
-   "titre": "What businesses create most millionaires? | 3 Takeaways™"
-  },
-  {
-   "groupe": "connu",
-   "cle": "3-take-away/adce9d4373",
-   "question": "How many private business owners are in the U.S. Congress?",
-   "resultat": "ok",
-   "titre": "How many business owners in Congress? | 3 Takeaways™"
-  },
-  {
-   "groupe": "connu",
-   "cle": "acq2-by-acquired/2a62112f34",
-   "question": "How does autonomous satellite servicing work?",
-   "resultat": "ok",
-   "titre": "How does satellite servicing work? | ACQ2 by Acquired"
-  },
-  {
-   "groupe": "connu",
-   "cle": "acq2-by-acquired/3ed710472c",
-   "question": "What is the difference between new space and old space companies in the aerospace industry?",
-   "resultat": "ok",
-   "titre": "New space vs old space companies? | ACQ2 by Acquired"
-  },
-  {
-   "groupe": "connu",
    "cle": "acq2-by-acquired/5e9ec108b1",
    "question": "How much does satellite life extension cost?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "acq2-by-acquired/c2b50efa9e",
-   "question": "How can software reduce satellite servicing costs?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "guy-kawasaki-s-remarkable-people/792d98cc62",
-   "question": "What percentage of students became 'cyborgs' when using AI in Vivienne Ming's experiment?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "guy-kawasaki-s-remarkable-people/e4bfd8763c",
-   "question": "How does the anterior cingulate cortex contribute to learning from mistakes according to neuroscience?",
    "resultat": "transcription insuffisante"
   },
   {
@@ -267,6 +159,132 @@
   },
   {
    "groupe": "connu",
+   "cle": "the-diary-of-a-ceo-with-steven-bartlett/c1568118e2",
+   "question": "What is Daniel Ek's current philosophy on company culture, and how has his perspective evolved since founding Spotify?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "guy-kawasaki-s-remarkable-people/6150c7b187",
+   "question": "What does the seesaw metaphor mean in Sonja Lyubomirsky's framework for feeling loved?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "guy-kawasaki-s-remarkable-people/dad3407a75",
+   "question": "What are the five mindsets in Sonja Lyubomirsky's framework for feeling loved?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "guy-kawasaki-s-remarkable-people/f4f47b8a02",
+   "question": "What is Vivienne Ming's 'nemesis prompt' technique for using AI?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "guy-kawasaki-s-remarkable-people/792d98cc62",
+   "question": "What percentage of students became 'cyborgs' when using AI in Vivienne Ming's experiment?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "guy-kawasaki-s-remarkable-people/e4bfd8763c",
+   "question": "How does the anterior cingulate cortex contribute to learning from mistakes according to neuroscience?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/c790a2fa36",
+   "question": "What specific policy priorities will Governor-Elect Keisha Lance Bottoms pursue in her first days in office in Georgia?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/797063edb0",
+   "question": "Why did Keisha Lance Bottoms win the Georgia governor's race despite being outspent by Republican rival Rick Jackson?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "masters-of-scale/a989439e86",
+   "question": "Why did Chase Bank block Meta's Muse agent specifically?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "how-i-built-this-with-guy-raz/4c0330f93f",
+   "question": "What was the key difference between Dell computers and IBM computers in the mid-1980s?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "freakonomics-radio/b0b058ace4",
+   "question": "What did James Madison say about the motives behind representative appointments in 1787?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-bob-lefsetz-podcast/1190d3c92f",
+   "question": "What was the Autumn Records label and its connection to early San Francisco rock bands?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "b2b-vault-the-biz-to-biz-podcast/37644fb43d",
+   "question": "How can small business owners find customer questions to answer for SEO content",
+   "resultat": "ok",
+   "titre": "How to find customer questions for SEO? | Listenly"
+  },
+  {
+   "groupe": "connu",
+   "cle": "b2b-vault-the-biz-to-biz-podcast/76d906a5f3",
+   "question": "What are the most common SEO mistakes business owners make",
+   "resultat": "ok",
+   "titre": "What are common SEO mistakes for businesses? | Listenly"
+  },
+  {
+   "groupe": "connu",
+   "cle": "b2b-vault-the-biz-to-biz-podcast/95bdfd6cb2",
+   "question": "What is the best frequency for posting blog content to rank on Google and AI search engines",
+   "resultat": "ok",
+   "titre": "How often should I post blog content for SEO? | Listenly"
+  },
+  {
+   "groupe": "connu",
+   "cle": "freakonomics-radio/4b09db48f3",
+   "question": "How does intensive parenting contribute to declining fertility rates?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "freakonomics-radio/d97817f836",
+   "question": "How does not having children affect people's mental health and well-being in later life?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "freakonomics-radio/99d4058265",
+   "question": "What is South Korea's current fertility rate and what does it mean for generational size?",
+   "resultat": "ok",
+   "titre": "What is South Korea's fertility rate? | Freakonomics Radio"
+  },
+  {
+   "groupe": "connu",
+   "cle": "b2b-vault-the-biz-to-biz-podcast/3adc58ec8c",
+   "question": "What is a backlink and why does it matter for SEO",
+   "resultat": "ok",
+   "titre": "What is a backlink and why does it matter? | Listenly"
+  },
+  {
+   "groupe": "connu",
+   "cle": "b2b-vault-the-biz-to-biz-podcast/c609b903bc",
+   "question": "Should small businesses pay for backlinks",
+   "resultat": "ok",
+   "titre": "Do small businesses need to buy backlinks? | Listenly"
+  },
+  {
+   "groupe": "connu",
    "cle": "the-daily-podcast/704f5c4e9f",
    "question": "What changed the theater industry's approach to streaming live performances after decades of avoiding it?",
    "resultat": "transcription insuffisante"
@@ -285,12 +303,6 @@
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/c790a2fa36",
-   "question": "What specific policy priorities will Governor-Elect Keisha Lance Bottoms pursue in her first days in office in Georgia?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
    "cle": "the-daily-podcast/e05a0386c3",
    "question": "Why did Abdul El-Sayed back Chris Van Hollen to challenge Chuck Schumer for Senate Majority Leader?",
    "resultat": "transcription insuffisante"
@@ -300,13 +312,6 @@
    "cle": "the-tim-ferriss-show/44bd66a3a9",
    "question": "How does Basecamp maintain product simplicity and avoid feature creep over 27 years?",
    "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "young-and-profiting-with-hala-taha-entrepreneurship/da79af00c6",
-   "question": "Why is colorectal cancer rising in the United States and who is most affected?",
-   "resultat": "ok",
-   "titre": "Why is colorectal cancer rising in US? | Listenly"
   },
   {
    "groupe": "connu",
@@ -346,6 +351,13 @@
   },
   {
    "groupe": "connu",
+   "cle": "b2b-vault-the-biz-to-biz-podcast/1a74778c71",
+   "question": "How important is a Google Business Profile for local businesses",
+   "resultat": "ok",
+   "titre": "How important is Google Business Profile? | Listenly"
+  },
+  {
+   "groupe": "connu",
    "cle": "date-line-nbc/6fe4cd0321",
    "question": "How did the Boulder Police Department's grand jury theory about JonBenét's death differ from what actually happened?",
    "resultat": "transcription insuffisante"
@@ -376,41 +388,9 @@
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/797063edb0",
-   "question": "Why did Keisha Lance Bottoms win the Georgia governor's race despite being outspent by Republican rival Rick Jackson?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
    "cle": "the-diary-of-a-ceo-with-steven-bartlett/33648f347f",
    "question": "What are the 22 messianic prophecies in the Book of Isaiah that Jesus fulfilled?",
    "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-rest-is-history/9f50ba7d79",
-   "question": "How did Richard Nixon's experience in the Pacific during World War II shape his view of Asia?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "young-and-profiting-with-hala-taha-entrepreneurship/e69a2dd549",
-   "question": "What is Throne Science and how does it track health metrics?",
-   "resultat": "ok",
-   "titre": "How does Throne Science track health? | Listenly"
-  },
-  {
-   "groupe": "connu",
-   "cle": "3-take-away/3e3f06c4a2",
-   "question": "What percentage of people who escaped poverty became wealthy through entrepreneurship versus elite education?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "acq2-by-acquired/634f866473",
-   "question": "How many satellites are currently in low Earth orbit versus geostationary orbit?",
-   "resultat": "ok",
-   "titre": "How many satellites in low earth orbit? | ACQ2 by Acquired"
   },
   {
    "groupe": "connu",
@@ -420,15 +400,10 @@
   },
   {
    "groupe": "connu",
-   "cle": "masters-of-scale/a989439e86",
-   "question": "Why did Chase Bank block Meta's Muse agent specifically?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
    "cle": "the-bob-lefsetz-podcast/349a8f347a",
    "question": "Why did Wyclef Jean stop drinking coffee?",
-   "resultat": "transcription insuffisante"
+   "resultat": "ok",
+   "titre": "Why did Wyclef Jean quit coffee? | The Bob Lefsetz Podcast"
   },
   {
    "groupe": "connu",
@@ -450,10 +425,10 @@
   },
   {
    "groupe": "connu",
-   "cle": "3-take-away/6716853ce7",
-   "question": "Who are America's wealthiest people and where does their wealth come from?",
+   "cle": "freakonomics-radio/b55a9fc37a",
+   "question": "Why has U.S. fertility been declining since 2007 despite economic recovery?",
    "resultat": "ok",
-   "titre": "Where does america's wealth come from? | 3 Takeaways™"
+   "titre": "Why is US fertility declining? | Freakonomics Radio"
   },
   {
    "groupe": "connu",
@@ -465,18 +440,6 @@
    "groupe": "connu",
    "cle": "the-daily-podcast/7f0a05196e",
    "question": "How did the Supreme Court justices question the 24-hour notice requirement for third country deportations during oral arguments?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-toddle-about-show/074a1af266",
-   "question": "Why do first-time parents often go to the hospital too early during labor?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "how-i-built-this-with-guy-raz/4c0330f93f",
-   "question": "What was the key difference between Dell computers and IBM computers in the mid-1980s?",
    "resultat": "transcription insuffisante"
   },
   {
@@ -493,14 +456,14 @@
   },
   {
    "groupe": "connu",
-   "cle": "the-daily-podcast/d9b71191d8",
-   "question": "Why are 2026 World Cup ticket prices so extraordinarily high compared to previous tournaments?",
-   "resultat": "transcription insuffisante"
+   "cle": "freakonomics-radio/42a1cf5ad3",
+   "question": "What is the general fertility rate in the United States and how has it changed since 1970?",
+   "resultat": "ok"
   },
   {
    "groupe": "connu",
-   "cle": "freakonomics-radio/b0b058ace4",
-   "question": "What did James Madison say about the motives behind representative appointments in 1787?",
+   "cle": "the-daily-podcast/d9b71191d8",
+   "question": "Why are 2026 World Cup ticket prices so extraordinarily high compared to previous tournaments?",
    "resultat": "transcription insuffisante"
   },
   {
@@ -567,13 +530,15 @@
    "groupe": "connu",
    "cle": "the-rest-is-history/07d154f212",
    "question": "How did Richard Nixon become a prominent anti-communist politician in the 1950s?",
-   "resultat": "transcription insuffisante"
+   "resultat": "ok",
+   "titre": "How did nixon become anticommunist? | The Rest Is History"
   },
   {
    "groupe": "connu",
-   "cle": "the-bob-lefsetz-podcast/1190d3c92f",
-   "question": "What was the Autumn Records label and its connection to early San Francisco rock bands?",
-   "resultat": "transcription insuffisante"
+   "cle": "freakonomics-radio/71b452af1b",
+   "question": "What percentage of 30-year-old women in the United States have not initiated childbearing?",
+   "resultat": "ok",
+   "titre": "What percent of 30 year old women? | Freakonomics Radio"
   },
   {
    "groupe": "connu",
@@ -595,17 +560,15 @@
   },
   {
    "groupe": "connu",
-   "cle": "date-line-nbc/a934cc057f",
-   "question": "Where was JonBenét Ramsey found and what was John Ramsey's initial reaction when he discovered her?",
-   "resultat": "ok",
-   "titre": "Where was jonbenet ramsey found? | Dateline NBC"
+   "cle": "the-daily-podcast/6eb32eb074",
+   "question": "How much more expensive are 2026 World Cup final tickets compared to the previous tournament in Qatar?",
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
-   "cle": "date-line-nbc/c9bdc5e7f4",
-   "question": "Where were Andrew and Tristan Tate arrested in 2024?",
-   "resultat": "ok",
-   "titre": "Where were Andrew Tristan Tate arrested? | Dateline NBC"
+   "cle": "wait-wait-dont-tell-me/ecc4e1a651",
+   "question": "Did William Jackson Harper work on Grand Theft Auto 4 and what did he do?",
+   "resultat": "ok"
   }
  ]
 }

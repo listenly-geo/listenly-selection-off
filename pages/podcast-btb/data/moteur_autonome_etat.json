@@ -1,12 +1,12 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "moments_par_jour": 10,
  "raison_rythme": "pas assez de pages inspectees : rythme stable",
  "max_par_podcast": 3,
  "taux_indexation_pct": null,
  "pages_inspectees": 0,
- "moments_qualite": 8037,
- "porte_entree_complete": 1449,
+ "moments_qualite": 8055,
+ "porte_entree_complete": 1459,
  "hubs_candidats": 97,
  "titres_a_valider": 30,
  "recherche_keyword_planner": "non connecte"

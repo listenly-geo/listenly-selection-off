@@ -1,5 +1,5 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "mode": "liste a traiter dans Claude + Chrome (demande d'indexation manuelle, validation par page)",
  "repartition": {
   "connu": 10,
@@ -7,109 +7,115 @@
  },
  "selection": "note seule (volumes non a jour, Keyword Planner en echec)",
  "pretes": 0,
- "existantes": 0,
+ "existantes": 10,
  "a_rendre_indexables": 0,
  "urls": [
   {
-   "url": "https://listenly.org/podcast-btb/m/the-toddle-about-show/how-can-new-businesses-build-credibility",
-   "titre": "How can new businesses build credibility? | Listenly",
+   "url": "https://listenly.org/podcast-btb/m/masters-of-scale/why-do-customers-prefer-assigned-seating-on-airlines",
+   "titre": "Why do customers prefer assigned seating? | Listenly",
    "score_qualite": 80,
    "source": "connu",
-   "http": 200,
-   "existante": false,
-   "noindex": true,
+   "http": 503,
+   "existante": true,
+   "noindex": false,
    "pret_pour_demande": false
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/the-toddle-about-show/why-display-pricing-for-service-businesses",
-   "titre": "Why display pricing service businesses website? | Listenly",
-   "score_qualite": 76,
+   "url": "https://listenly.org/podcast-btb/m/the-bob-lefsetz-podcast/why-did-wyclef-jean-stop-drinking-coffee",
+   "titre": "Why did Wyclef Jean quit coffee? | The Bob Lefsetz Podcast",
+   "score_qualite": 52,
    "source": "connu",
-   "http": 200,
-   "existante": false,
-   "noindex": true,
+   "http": 503,
+   "existante": true,
+   "noindex": false,
    "pret_pour_demande": false
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/the-toddle-about-show/how-can-small-businesses-stand-out",
-   "titre": "How can small businesses differentiate? | Listenly",
-   "score_qualite": 76,
+   "url": "https://listenly.org/podcast-btb/m/the-rest-is-history/how-did-richard-nixon-become-anti-communist",
+   "titre": "How did nixon become anticommunist? | The Rest Is History",
+   "score_qualite": 44,
    "source": "connu",
-   "http": 200,
-   "existante": false,
-   "noindex": true,
+   "http": 503,
+   "existante": true,
+   "noindex": false,
    "pret_pour_demande": false
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/the-bob-lefsetz-podcast/what-is-the-relationship-between-consistent-practice",
-   "titre": "How does practice improve session musicians? | Listenly",
-   "score_qualite": 64,
-   "source": "connu",
-   "http": 200,
-   "existante": false,
-   "noindex": true,
-   "pret_pour_demande": false
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/the-diary-of-a-ceo-with-steven-bartlett/how-does-early-eyewitness-testimony-in-the-gospels-compare-to",
-   "titre": "How reliable is early eyewitness testimony? | Listenly",
-   "score_qualite": 61,
-   "source": "connu",
-   "http": 200,
-   "existante": false,
-   "noindex": true,
-   "pret_pour_demande": false
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/money-guy-show/what-is-the-60-40-salary-allocation-rule",
-   "titre": "What is the 60-40 rule salary bonus? | Money Guy Show",
-   "score_qualite": 60,
-   "source": "connu",
-   "http": 200,
-   "existante": false,
-   "noindex": true,
-   "pret_pour_demande": false
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/the-angel-next-door/how-much-money-will-women-control-in-the-great-wealth-transfer",
-   "titre": "How much wealth will women control? | The Angel Next Door",
-   "score_qualite": 60,
-   "source": "connu",
-   "http": 200,
-   "existante": false,
-   "noindex": true,
-   "pret_pour_demande": false
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/acq2-by-acquired/how-can-software-reduce-satellite-costs",
-   "titre": "How can software reduce satellite costs? | Listenly",
+   "url": "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/how-can-trade-show-exhibitors-use-character-impersonators-to-attract",
+   "titre": "How can exhibitors use impersonators for leads? | Listenly",
    "score_qualite": 80,
    "source": "connu",
-   "http": 200,
-   "existante": false,
-   "noindex": true,
+   "http": 503,
+   "existante": true,
+   "noindex": false,
    "pret_pour_demande": false
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/3-take-away/how-do-private-business-owners-use-political-power-to-restrict",
-   "titre": "How do business owners use political power? | 3 Takeaways™",
-   "score_qualite": 72,
+   "url": "https://listenly.org/podcast-btb/m/the-angel-next-door/what-do-financial-professionals-do-today",
+   "titre": "What do financial professionals do today? | Listenly",
+   "score_qualite": 80,
    "source": "connu",
-   "http": 200,
-   "existante": false,
-   "noindex": true,
+   "http": 503,
+   "existante": true,
+   "noindex": false,
    "pret_pour_demande": false
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/acq2-by-acquired/what-is-the-difference-between-new-space",
-   "titre": "New space vs old space companies? | ACQ2 by Acquired",
-   "score_qualite": 72,
+   "url": "https://listenly.org/podcast-btb/m/young-and-profiting-with-hala-taha-entrepreneurship/why-is-whitelisting-popular-in-influencer-ads",
+   "titre": "Why is whitelisting popular in influencer ads? | Listenly",
+   "score_qualite": 80,
    "source": "connu",
-   "http": 200,
-   "existante": false,
-   "noindex": true,
+   "http": 503,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": false
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/young-and-profiting-with-hala-taha-entrepreneurship/what-military-experience-shaped-nick-bares-approach-to-leadership-in",
+   "titre": "Did military service shape Nick Bare? | Listenly",
+   "score_qualite": 80,
+   "source": "connu",
+   "http": 503,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": false
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/young-and-profiting-with-hala-taha-entrepreneurship/how-does-ugc-differ-from-creator-content",
+   "titre": "How does UGC differ from creator content? | Listenly",
+   "score_qualite": 80,
+   "source": "connu",
+   "http": 503,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": false
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/do-entrepreneurs-need-ai-insurance-today",
+   "titre": "Why do entrepreneurs need AI insurance today? | Listenly",
+   "score_qualite": 76,
+   "source": "connu",
+   "http": 503,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": false
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/what-should-entrepreneurs-do-when-a-client-demands-additional",
+   "titre": "How should entrepreneurs handle insurance? | Listenly",
+   "score_qualite": 76,
+   "source": "connu",
+   "http": 503,
+   "existante": true,
+   "noindex": false,
    "pret_pour_demande": false
   }
  ],
- "ecartees_sens_recherche": []
+ "ecartees_sens_recherche": [
+  {
+   "cle": "acq2-by-acquired/aeda0005ec",
+   "titre": "What does Vercel do? | ACQ2 by Acquired",
+   "raison": "titre trop court ou trop vague pour une recherche"
+  }
+ ]
 }
