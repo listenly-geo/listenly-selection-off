@@ -301,8 +301,8 @@
  },
  "a16z-crypto-show/2c99222eeb": {
   "page": "https://listenly.org/podcast-btb/m/a16z-crypto-show/what-did-the-lfkn-paper-add-to-proofs",
-  "etat": "inconnue",
-  "couverture": "URL is unknown to Google",
+  "etat": "detectee_non_indexee",
+  "couverture": "Discovered - currently not indexed",
   "verdict": "NEUTRAL",
   "derniere_exploration": "",
   "canonique_google": "",
@@ -4891,12 +4891,12 @@
  },
  "the-angel-next-door/587dca7a86": {
   "page": "https://listenly.org/podcast-btb/m/the-angel-next-door/how-much-money-will-women-control-in-the-great-wealth-transfer",
-  "etat": "inconnue",
-  "couverture": "URL is unknown to Google",
-  "verdict": "NEUTRAL",
-  "derniere_exploration": "",
-  "canonique_google": "",
-  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "etat": "indexee",
+  "couverture": "Submitted and indexed",
+  "verdict": "PASS",
+  "derniere_exploration": "2026-12-24T08:59:25Z",
+  "canonique_google": "https://listenly.org/podcast-btb/m/the-angel-next-door/how-much-money-will-women-control-in-the-great-wealth-transfer",
+  "indexation": "INDEXING_ALLOWED",
   "controle": "2026-12-24"
  },
  "3-take-away/47414908ff": {
