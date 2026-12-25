@@ -1,22 +1,23 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "cles": [
-  "masters-of-scale/40740a647a",
-  "b2b-vault-the-biz-to-biz-podcast/37644fb43d",
-  "b2b-vault-the-biz-to-biz-podcast/76d906a5f3",
-  "b2b-vault-the-biz-to-biz-podcast/95bdfd6cb2",
-  "freakonomics-radio/4b09db48f3",
-  "freakonomics-radio/d97817f836",
-  "freakonomics-radio/99d4058265",
-  "b2b-vault-the-biz-to-biz-podcast/3adc58ec8c",
-  "b2b-vault-the-biz-to-biz-podcast/c609b903bc",
-  "b2b-vault-the-biz-to-biz-podcast/1a74778c71",
-  "the-bob-lefsetz-podcast/349a8f347a",
-  "freakonomics-radio/b55a9fc37a",
-  "freakonomics-radio/42a1cf5ad3",
-  "the-rest-is-history/07d154f212",
-  "freakonomics-radio/71b452af1b",
-  "wait-wait-dont-tell-me/ecc4e1a651"
+  "masters-of-scale/5638e219fc",
+  "how-i-built-this-with-guy-raz/43a7ba41a3",
+  "guy-kawasaki-s-remarkable-people/2dbcf3b9e8",
+  "guy-kawasaki-s-remarkable-people/62108d78b8",
+  "how-i-built-this-with-guy-raz/bd5454ba94",
+  "guy-kawasaki-s-remarkable-people/62d8d9b52e",
+  "guy-kawasaki-s-remarkable-people/9cc1a12876",
+  "guy-kawasaki-s-remarkable-people/b5165a2290",
+  "guy-kawasaki-s-remarkable-people/e580ecc81b",
+  "how-i-built-this-with-guy-raz/5478fb013a",
+  "how-i-built-this-with-guy-raz/fe11a41013",
+  "masters-of-scale/97c6c22070",
+  "masters-of-scale/aa215ddff9",
+  "how-i-built-this-with-guy-raz/570c24d97e",
+  "wait-wait-dont-tell-me/d863ef9ea0",
+  "masters-of-scale/4ef46062ae",
+  "the-daily-podcast/6eb32eb074"
  ],
  "rapport": [
   {
@@ -72,12 +73,6 @@
    "cle": "the-daily-podcast/5756f1c343",
    "question": "How does running to music change your listening experience compared to listening while stationary?",
    "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "masters-of-scale/40740a647a",
-   "question": "Why do customers prefer assigned seating on airlines?",
-   "resultat": "ok"
   },
   {
    "groupe": "connu",
@@ -137,24 +132,6 @@
    "groupe": "connu",
    "cle": "the-daily-podcast/840f06610a",
    "question": "How should you prepare a dry brine for turkey compared to a wet brine method?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-toddle-about-show/e43381778b",
-   "question": "What is hypnobirthing and why should expectant parents consider learning about it?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "wait-wait-dont-tell-me/0c861de6a3",
-   "question": "What is Christopher Walken's real name?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "young-and-profiting-with-hala-taha-entrepreneurship/a903b1db39",
-   "question": "What is the prove it again bias that affects women?",
    "resultat": "transcription insuffisante"
   },
   {
@@ -231,57 +208,121 @@
   },
   {
    "groupe": "connu",
-   "cle": "b2b-vault-the-biz-to-biz-podcast/37644fb43d",
-   "question": "How can small business owners find customer questions to answer for SEO content",
-   "resultat": "ok",
-   "titre": "How to find customer questions for SEO? | Listenly"
-  },
-  {
-   "groupe": "connu",
-   "cle": "b2b-vault-the-biz-to-biz-podcast/76d906a5f3",
-   "question": "What are the most common SEO mistakes business owners make",
-   "resultat": "ok",
-   "titre": "What are common SEO mistakes for businesses? | Listenly"
-  },
-  {
-   "groupe": "connu",
-   "cle": "b2b-vault-the-biz-to-biz-podcast/95bdfd6cb2",
-   "question": "What is the best frequency for posting blog content to rank on Google and AI search engines",
-   "resultat": "ok",
-   "titre": "How often should I post blog content for SEO? | Listenly"
-  },
-  {
-   "groupe": "connu",
-   "cle": "freakonomics-radio/4b09db48f3",
-   "question": "How does intensive parenting contribute to declining fertility rates?",
+   "cle": "masters-of-scale/5638e219fc",
+   "question": "How does Canva address the paradox that people love creating with AI but dislike receiving AI-generated content?",
    "resultat": "ok"
   },
   {
    "groupe": "connu",
-   "cle": "freakonomics-radio/d97817f836",
-   "question": "How does not having children affect people's mental health and well-being in later life?",
+   "cle": "how-i-built-this-with-guy-raz/43a7ba41a3",
+   "question": "How to fund product development with limited capital?",
+   "resultat": "ok",
+   "titre": "How to fund product development cheaply? | Listenly"
+  },
+  {
+   "groupe": "connu",
+   "cle": "guy-kawasaki-s-remarkable-people/2dbcf3b9e8",
+   "question": "How does making goals fun instead of efficient improve success rates?",
+   "resultat": "ok",
+   "titre": "How can making goals fun improve success? | Listenly"
+  },
+  {
+   "groupe": "connu",
+   "cle": "guy-kawasaki-s-remarkable-people/62108d78b8",
+   "question": "What is temptation bundling and how does it help achieve goals?",
    "resultat": "ok"
   },
   {
    "groupe": "connu",
-   "cle": "freakonomics-radio/99d4058265",
-   "question": "What is South Korea's current fertility rate and what does it mean for generational size?",
-   "resultat": "ok",
-   "titre": "What is South Korea's fertility rate? | Freakonomics Radio"
+   "cle": "how-i-built-this-with-guy-raz/bd5454ba94",
+   "question": "Why did major vacuum manufacturers like Hoover and Electrolux reject Dyson's cyclone vacuum design?",
+   "resultat": "ok"
   },
   {
    "groupe": "connu",
-   "cle": "b2b-vault-the-biz-to-biz-podcast/3adc58ec8c",
-   "question": "What is a backlink and why does it matter for SEO",
-   "resultat": "ok",
-   "titre": "What is a backlink and why does it matter? | Listenly"
+   "cle": "guy-kawasaki-s-remarkable-people/62d8d9b52e",
+   "question": "What is the fresh start effect and how does it help with goal achievement?",
+   "resultat": "ok"
   },
   {
    "groupe": "connu",
-   "cle": "b2b-vault-the-biz-to-biz-podcast/c609b903bc",
-   "question": "Should small businesses pay for backlinks",
+   "cle": "guy-kawasaki-s-remarkable-people/9cc1a12876",
+   "question": "Why do most people fail New Year's resolutions by March?",
    "resultat": "ok",
-   "titre": "Do small businesses need to buy backlinks? | Listenly"
+   "titre": "Why do people fail New Year's resolutions? | Listenly"
+  },
+  {
+   "groupe": "connu",
+   "cle": "guy-kawasaki-s-remarkable-people/b5165a2290",
+   "question": "What are the main barriers to successful goal pursuit according to behavioral science?",
+   "resultat": "ok",
+   "titre": "What barriers prevent goal success? | Listenly"
+  },
+  {
+   "groupe": "connu",
+   "cle": "guy-kawasaki-s-remarkable-people/e580ecc81b",
+   "question": "Why are people overly optimistic about achieving future goals?",
+   "resultat": "ok",
+   "titre": "Why are people overly optimistic about goals? | Listenly"
+  },
+  {
+   "groupe": "connu",
+   "cle": "how-i-built-this-with-guy-raz/5478fb013a",
+   "question": "What is the fundamental problem with traditional vacuum cleaner bags that James Dyson identified?",
+   "resultat": "ok",
+   "titre": "Why are traditional vacuum bags a problem? | Listenly"
+  },
+  {
+   "groupe": "connu",
+   "cle": "how-i-built-this-with-guy-raz/fe11a41013",
+   "question": "How many prototypes before perfecting cyclone vacuum?",
+   "resultat": "ok",
+   "titre": "How many prototypes for cyclone vacuums? | Listenly"
+  },
+  {
+   "groupe": "connu",
+   "cle": "masters-of-scale/97c6c22070",
+   "question": "What is Cora AI and how does it work?",
+   "resultat": "ok",
+   "titre": "How does Cora AI work? | Masters of Scale"
+  },
+  {
+   "groupe": "connu",
+   "cle": "masters-of-scale/aa215ddff9",
+   "question": "Why do private companies avoid going public?",
+   "resultat": "ok",
+   "titre": "Why do companies avoid IPOs? | Masters of Scale"
+  },
+  {
+   "groupe": "connu",
+   "cle": "masters-of-scale/d796daeff3",
+   "question": "What is Canva's competitive positioning against Adobe, Figma, Microsoft, and Google?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "how-i-built-this-with-guy-raz/570c24d97e",
+   "question": "How does a cyclone work in a vacuum cleaner system?",
+   "resultat": "ok",
+   "titre": "How do cyclones work in vacuum cleaners? | Listenly"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-toddle-about-show/e43381778b",
+   "question": "What is hypnobirthing and why should expectant parents consider learning about it?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "wait-wait-dont-tell-me/0c861de6a3",
+   "question": "What is Christopher Walken's real name?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "young-and-profiting-with-hala-taha-entrepreneurship/a903b1db39",
+   "question": "What is the prove it again bias that affects women?",
+   "resultat": "transcription insuffisante"
   },
   {
    "groupe": "connu",
@@ -351,13 +392,6 @@
   },
   {
    "groupe": "connu",
-   "cle": "b2b-vault-the-biz-to-biz-podcast/1a74778c71",
-   "question": "How important is a Google Business Profile for local businesses",
-   "resultat": "ok",
-   "titre": "How important is Google Business Profile? | Listenly"
-  },
-  {
-   "groupe": "connu",
    "cle": "date-line-nbc/6fe4cd0321",
    "question": "How did the Boulder Police Department's grand jury theory about JonBenét's death differ from what actually happened?",
    "resultat": "transcription insuffisante"
@@ -400,13 +434,6 @@
   },
   {
    "groupe": "connu",
-   "cle": "the-bob-lefsetz-podcast/349a8f347a",
-   "question": "Why did Wyclef Jean stop drinking coffee?",
-   "resultat": "ok",
-   "titre": "Why did Wyclef Jean quit coffee? | The Bob Lefsetz Podcast"
-  },
-  {
-   "groupe": "connu",
    "cle": "the-ramsey-show/ddef65b061",
    "question": "How much of annual income should be allocated to vehicle purchases and car payments?",
    "resultat": "transcription insuffisante"
@@ -421,14 +448,14 @@
    "groupe": "connu",
    "cle": "wait-wait-dont-tell-me/d863ef9ea0",
    "question": "How did John Turturro prepare for his role as a pickpocket in The Only Living Pickpocket in New York?",
-   "resultat": "transcription insuffisante"
+   "resultat": "ok"
   },
   {
    "groupe": "connu",
-   "cle": "freakonomics-radio/b55a9fc37a",
-   "question": "Why has U.S. fertility been declining since 2007 despite economic recovery?",
+   "cle": "masters-of-scale/4ef46062ae",
+   "question": "How much did AI costs decrease in 2024?",
    "resultat": "ok",
-   "titre": "Why is US fertility declining? | Freakonomics Radio"
+   "titre": "AI cost decrease 2024? | Masters of Scale"
   },
   {
    "groupe": "connu",
@@ -453,12 +480,6 @@
    "cle": "wait-wait-dont-tell-me/9d54b67121",
    "question": "What was the original name considered for Hot Pockets before it became the beloved brand?",
    "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "freakonomics-radio/42a1cf5ad3",
-   "question": "What is the general fertility rate in the United States and how has it changed since 1970?",
-   "resultat": "ok"
   },
   {
    "groupe": "connu",
@@ -528,20 +549,6 @@
   },
   {
    "groupe": "connu",
-   "cle": "the-rest-is-history/07d154f212",
-   "question": "How did Richard Nixon become a prominent anti-communist politician in the 1950s?",
-   "resultat": "ok",
-   "titre": "How did nixon become anticommunist? | The Rest Is History"
-  },
-  {
-   "groupe": "connu",
-   "cle": "freakonomics-radio/71b452af1b",
-   "question": "What percentage of 30-year-old women in the United States have not initiated childbearing?",
-   "resultat": "ok",
-   "titre": "What percent of 30 year old women? | Freakonomics Radio"
-  },
-  {
-   "groupe": "connu",
    "cle": "the-daily-podcast/1dececa0d7",
    "question": "What was Bad Bunny's political response to the 2019 Puerto Rico corruption scandal?",
    "resultat": "transcription insuffisante"
@@ -562,12 +569,6 @@
    "groupe": "connu",
    "cle": "the-daily-podcast/6eb32eb074",
    "question": "How much more expensive are 2026 World Cup final tickets compared to the previous tournament in Qatar?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "wait-wait-dont-tell-me/ecc4e1a651",
-   "question": "Did William Jackson Harper work on Grand Theft Auto 4 and what did he do?",
    "resultat": "ok"
   }
  ]
