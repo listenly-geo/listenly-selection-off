@@ -19,6 +19,17 @@ SOURCES = {}   # slug/id -> "connu" | "mot_cle" (08/11/2026 : repartition 50/50 
 QUOTA_CONNU = 5
 QUOTA_MOTCLE = 5
 MAX_PAR_PODCAST = 3
+# 25/12/2026 (Etienne) : les 10 fiches du jour sont d'abord celles des PROSPECTS (la fiche exemple de leur mail), 1 fiche par prospect et par jour.
+# Liste des prospects : data/podcasts_prospects.json (ecrite par la synchro depuis le moteur MarketForge). Fichier absent ou illisible = AUCUN prospect :
+# la selection retombe alors exactement sur l'ancien fonctionnement (podcasts connus + mots-cles).
+QUOTA_PROSPECT = 10
+MAX_PAR_PROSPECT = 1
+PROSPECTS = set()
+try:
+    _pp = json.load(open("pages/podcast-btb/data/podcasts_prospects.json", encoding="utf-8"))
+    PROSPECTS = set(_pp.get("slugs", _pp) if isinstance(_pp, dict) else _pp)
+except Exception:
+    PROSPECTS = set()
 REJETS = []   # 19/11/2026 : fiches ecartees par le filtre « sens dans la recherche »
 
 
@@ -173,7 +184,10 @@ def choisir():
             continue
         lvl = niv.get(key.split("/", 1)[0], "C")
         vol = (demande.get(key) or {}).get("volume", 0)
-        if lvl in ouverts:
+        if key.split("/", 1)[0] in PROSPECTS:
+            SOURCES[key] = "prospect"   # 25/12/2026 : fiche d'un podcast prospect, prioritaire pour Google
+            vol = max(vol, motcle.get(key, 0))
+        elif lvl in ouverts:
             SOURCES[key] = "connu"
         elif lvl not in ouverts:
             # 13/11/2026 : fiche 'mot-cle' = toute fiche validee d'un podcast moins connu (niveaux B/C).
@@ -475,7 +489,7 @@ def main():
         if (slug, mid) in vus or (slug + "/" + mid) in exclues:
             return
         vus.add((slug, mid))
-        if par_podcast.get(slug, 0) >= MAX_PAR_PODCAST:
+        if par_podcast.get(slug, 0) >= (MAX_PAR_PROSPECT if slug in PROSPECTS else MAX_PAR_PODCAST):
             return
         titre = titre_pour(slug, mid, titres)
         if not titre:
@@ -558,7 +572,7 @@ def main():
                 break
             if slug + "/" + mid in RETARD:
                 essayer(slug, mid, score)
-        for src, quota in (("connu", QUOTA_CONNU), ("mot_cle", QUOTA_MOTCLE)):
+        for src, quota in (("prospect", QUOTA_PROSPECT), ("connu", QUOTA_CONNU), ("mot_cle", QUOTA_MOTCLE)):
             for slug, mid, score in liste:
                 if len(chosen) >= N or n_source(src) >= quota:
                     break
@@ -600,8 +614,8 @@ def main():
         volumes_ok = False
     out = {"date": datetime.date.today().isoformat(),
            "mode": "liste a traiter dans Claude + Chrome (demande d'indexation manuelle, validation par page)",
-           "repartition": {"connu": sum(1 for i in items if i.get("source") == "connu"), "mot_cle": sum(1 for i in items if i.get("source") == "mot_cle")},
-           "selection": "50/50 connus + mots-cles ; volumes du jour + note" if volumes_ok else "note seule (volumes non a jour, Keyword Planner en echec)",
+           "repartition": {"prospect": sum(1 for i in items if i.get("source") == "prospect"), "connu": sum(1 for i in items if i.get("source") == "connu"), "mot_cle": sum(1 for i in items if i.get("source") == "mot_cle")},
+           "selection": "prospects d'abord (1 fiche par prospect), puis connus + mots-cles ; volumes du jour + note" if volumes_ok else "note seule (volumes non a jour, Keyword Planner en echec)",
            "pretes": sum(1 for i in items if i["pret_pour_demande"]),
            "existantes": sum(1 for i in items if i.get("existante")),
            "a_rendre_indexables": sum(1 for i in items if i.get("existante") and i.get("noindex")),

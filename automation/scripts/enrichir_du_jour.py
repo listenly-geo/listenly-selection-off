@@ -142,8 +142,10 @@ def main():
 
     c_connu = pool((k for k in keys_connus if niv.get(k.split("/")[0]) == "A"), lambda k, v: v.get("score_final", 0))
     # 13/11/2026 : podcasts moins connus (niveaux B/C) ; le volume Google Ads est un simple bonus de tri
-    c_motcle = pool((k for k in scores if niv.get(k.split("/")[0], "C") != "A" and k not in keys_connus),
+    c_motcle = pool((k for k in scores if niv.get(k.split("/")[0], "C") != "A" and k not in keys_connus and k.split("/")[0] not in ij.PROSPECTS),
                     lambda k, v: motcle.get(k, 0) * 1000 + v.get("score_final", 0))
+    # 25/12/2026 : fiches des PROSPECTS (liste data/podcasts_prospects.json) : rallongees en premier, car ce sont celles proposees a Google en priorite
+    c_prospect = pool((k for k in scores if k.split("/")[0] in ij.PROSPECTS), lambda k, v: v.get("score_final", 0))
 
     # 03/12/2026 (Etienne) : mode « The Daily seulement » (data/selection_reglages.json) : on rallonge UNIQUEMENT les moments de
     # ces podcasts (les 20 nouveaux moments du moteur « moments connus » n'etaient pas dans reservoir_connus.json).
@@ -157,11 +159,12 @@ def main():
     if seuls:
         c_connu = pool((k for k in scores if k.split("/")[0] in seuls), lambda k, v: v.get("score_final", 0))
         c_motcle = []
+        c_prospect = []
         # 12/12/2026 : volume reglable (data/selection_reglages.json) : rallonges_par_jour / reserve / max_rallonge_par_podcast
         PAR_GROUPE, RESERVE = int(_reg.get("rallonges_par_jour") or 20), int(_reg.get("reserve") or 10)
         max_pod = int(_reg.get("max_rallonge_par_podcast") or _reg.get("max_par_podcast") or 20)
     done, par_podcast, rapport = [], {}, []
-    for groupe, cands in (("connu", c_connu), ("mot_cle", c_motcle)):
+    for groupe, cands in (("prospect", c_prospect), ("connu", c_connu), ("mot_cle", c_motcle)):
         ok = 0
         for k in cands:
             if ok >= PAR_GROUPE or len([r for r in rapport if r["groupe"] == groupe]) >= PAR_GROUPE + RESERVE:
