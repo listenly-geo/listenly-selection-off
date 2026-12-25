@@ -48,6 +48,14 @@
   "position": 8.6
  },
  {
+  "requete": "l'art de la gestion patrimoniale",
+  "page": "https://listenly.org/podcast-btb/l-art-de-la-gestion-patrimoniale-podcast.html",
+  "clics": 0,
+  "impressions": 4,
+  "ctr": 0,
+  "position": 82.8
+ },
+ {
   "requete": "second placement",
   "page": "https://listenly.org/podcast-btb/m/the-single-source/secondary-equity-in-investment-portfolios",
   "clics": 0,
@@ -166,14 +174,6 @@
   "impressions": 2,
   "ctr": 0,
   "position": 59
- },
- {
-  "requete": "l'art de la gestion patrimoniale",
-  "page": "https://listenly.org/podcast-btb/l-art-de-la-gestion-patrimoniale-podcast.html",
-  "clics": 0,
-  "impressions": 2,
-  "ctr": 0,
-  "position": 85
  },
  {
   "requete": "staffing mastery",
@@ -456,6 +456,14 @@
   "position": 74
  },
  {
+  "requete": "the colony book",
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-is-the-colony-by-annika-norlin-notable",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 77
+ },
+ {
   "requete": "the daily host michael barbaro",
   "page": "https://listenly.org/podcast-btb/the-daily-podcast-podcast.html",
   "clics": 0,
@@ -470,14 +478,6 @@
   "impressions": 1,
   "ctr": 0,
   "position": 74
- },
- {
-  "requete": "the daily nyt",
-  "page": "https://listenly.org/podcast-btb/the-daily-podcast-podcast.html",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 84
  },
  {
   "requete": "the daily podcast nyt",
@@ -510,14 +510,6 @@
   "impressions": 1,
   "ctr": 0,
   "position": 63
- },
- {
-  "requete": "we study billionaires podcast",
-  "page": "https://listenly.org/podcast-btb/the-investor-s-podcast-we-study-billiona-podcast.html",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 66
  },
  {
   "requete": "what is a texas game warden",

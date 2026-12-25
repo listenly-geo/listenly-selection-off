@@ -112,6 +112,13 @@
   "position": 52.5
  },
  {
+  "requete": "l'art de la gestion patrimoniale",
+  "clics": 0,
+  "impressions": 12,
+  "ctr": 0,
+  "position": 34.2
+ },
+ {
   "requete": "apac b2b agency",
   "clics": 0,
   "impressions": 11,
@@ -152,13 +159,6 @@
   "impressions": 11,
   "ctr": 0,
   "position": 7.2
- },
- {
-  "requete": "l'art de la gestion patrimoniale",
-  "clics": 0,
-  "impressions": 10,
-  "ctr": 0,
-  "position": 25
  },
  {
   "requete": "podcast maladies rares",
@@ -2504,6 +2504,13 @@
   "impressions": 1,
   "ctr": 0,
   "position": 74
+ },
+ {
+  "requete": "the colony book",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 77
  },
  {
   "requete": "the daily host michael barbaro",
