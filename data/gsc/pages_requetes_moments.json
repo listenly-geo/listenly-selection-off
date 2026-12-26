@@ -152,6 +152,14 @@
   "position": 93.5
  },
  {
+  "requete": "the colony book",
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-is-the-colony-by-annika-norlin-notable",
+  "clics": 0,
+  "impressions": 2,
+  "ctr": 0,
+  "position": 78.5
+ },
+ {
   "requete": "wikipedia error",
   "page": "https://listenly.org/podcast-btb/m/guy-kawasaki-s-remarkable-people/f9112357c4",
   "clics": 0,
@@ -246,6 +254,14 @@
   "impressions": 1,
   "ctr": 0,
   "position": 59
+ },
+ {
+  "requete": "how many people have neanderthal dna",
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-much-neanderthal-dna-do-humans-have",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 99
  },
  {
   "requete": "how much dna do we share with neanderthals",
@@ -368,20 +384,20 @@
   "position": 7
  },
  {
+  "requete": "skis composite material",
+  "page": "https://listenly.org/podcast-btb/m/the-bob-lefsetz-podcast/composite-material-structure-ski-golf-clubs",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 95
+ },
+ {
   "requete": "the colony annika norlin",
   "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-is-the-colony-by-annika-norlin-notable",
   "clics": 0,
   "impressions": 1,
   "ctr": 0,
   "position": 74
- },
- {
-  "requete": "the colony book",
-  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-is-the-colony-by-annika-norlin-notable",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 77
  },
  {
   "requete": "the wealth exchange podcast",

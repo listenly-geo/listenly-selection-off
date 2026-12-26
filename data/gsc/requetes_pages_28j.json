@@ -72,14 +72,6 @@
   "position": 85.5
  },
  {
-  "requete": "apac b2b marketing",
-  "page": "https://listenly.org/podcast-btb/apac-s-b2b-growth-podcast-podcast.html",
-  "clics": 0,
-  "impressions": 3,
-  "ctr": 0,
-  "position": 67
- },
- {
   "requete": "business to business podcast",
   "page": "https://listenly.org/podcast-btb/the-business-development-podcast-podcast.html",
   "clics": 0,
@@ -128,14 +120,6 @@
   "position": 81.7
  },
  {
-  "requete": "apac b2b agency",
-  "page": "https://listenly.org/podcast-btb/apac-s-b2b-growth-podcast-podcast.html",
-  "clics": 0,
-  "impressions": 2,
-  "ctr": 0,
-  "position": 83.5
- },
- {
   "requete": "b2b marketing apac",
   "page": "https://listenly.org/podcast-btb/apac-s-b2b-growth-podcast-podcast.html",
   "clics": 0,
@@ -176,20 +160,20 @@
   "position": 59
  },
  {
-  "requete": "staffing mastery",
-  "page": "https://listenly.org/podcast-btb/secrets-of-staffing-success-podcast.html",
-  "clics": 0,
-  "impressions": 2,
-  "ctr": 0,
-  "position": 72
- },
- {
   "requete": "texas game warden qualifications",
   "page": "https://listenly.org/podcast-btb/m/southeast-texas-works/how-to-become-a-texas-game-warden",
   "clics": 0,
   "impressions": 2,
   "ctr": 0,
   "position": 93.5
+ },
+ {
+  "requete": "the colony book",
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-is-the-colony-by-annika-norlin-notable",
+  "clics": 0,
+  "impressions": 2,
+  "ctr": 0,
+  "position": 78.5
  },
  {
   "requete": "we study markets",
@@ -230,6 +214,22 @@
   "impressions": 1,
   "ctr": 0,
   "position": 73
+ },
+ {
+  "requete": "apac b2b agency",
+  "page": "https://listenly.org/podcast-btb/apac-s-b2b-growth-podcast-podcast.html",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 69
+ },
+ {
+  "requete": "apac b2b marketing",
+  "page": "https://listenly.org/podcast-btb/apac-s-b2b-growth-podcast-podcast.html",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 63
  },
  {
   "requete": "best commercial real estate podcast",
@@ -278,6 +278,14 @@
   "impressions": 1,
   "ctr": 0,
   "position": 11
+ },
+ {
+  "requete": "how many people have neanderthal dna",
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-much-neanderthal-dna-do-humans-have",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 99
  },
  {
   "requete": "how much dna do we share with neanderthals",
@@ -352,6 +360,14 @@
   "position": 81
  },
  {
+  "requete": "listenly",
+  "page": "https://listenly.org/",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 5
+ },
+ {
   "requete": "mn hosa",
   "page": "https://listenly.org/podcast-btb/hospital-matters-from-the-minnesota-hosp-podcast.html",
   "clics": 0,
@@ -390,14 +406,6 @@
   "impressions": 1,
   "ctr": 0,
   "position": 93
- },
- {
-  "requete": "ny times daily podcast",
-  "page": "https://listenly.org/podcast-btb/the-daily-podcast-podcast.html",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 100
  },
  {
   "requete": "old man of la chapelle",
@@ -448,20 +456,28 @@
   "position": 94
  },
  {
+  "requete": "skis composite material",
+  "page": "https://listenly.org/podcast-btb/m/the-bob-lefsetz-podcast/composite-material-structure-ski-golf-clubs",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 95
+ },
+ {
+  "requete": "staffing mastery",
+  "page": "https://listenly.org/podcast-btb/secrets-of-staffing-success-podcast.html",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 72
+ },
+ {
   "requete": "the colony annika norlin",
   "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-is-the-colony-by-annika-norlin-notable",
   "clics": 0,
   "impressions": 1,
   "ctr": 0,
   "position": 74
- },
- {
-  "requete": "the colony book",
-  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-is-the-colony-by-annika-norlin-notable",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 77
  },
  {
   "requete": "the daily host michael barbaro",
