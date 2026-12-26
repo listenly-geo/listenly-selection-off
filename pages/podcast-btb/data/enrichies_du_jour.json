@@ -1,23 +1,7 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "cles": [
-  "masters-of-scale/5638e219fc",
-  "how-i-built-this-with-guy-raz/43a7ba41a3",
-  "guy-kawasaki-s-remarkable-people/2dbcf3b9e8",
-  "guy-kawasaki-s-remarkable-people/62108d78b8",
-  "how-i-built-this-with-guy-raz/bd5454ba94",
-  "guy-kawasaki-s-remarkable-people/62d8d9b52e",
-  "guy-kawasaki-s-remarkable-people/9cc1a12876",
-  "guy-kawasaki-s-remarkable-people/b5165a2290",
-  "guy-kawasaki-s-remarkable-people/e580ecc81b",
-  "how-i-built-this-with-guy-raz/5478fb013a",
-  "how-i-built-this-with-guy-raz/fe11a41013",
-  "masters-of-scale/97c6c22070",
-  "masters-of-scale/aa215ddff9",
-  "how-i-built-this-with-guy-raz/570c24d97e",
-  "wait-wait-dont-tell-me/d863ef9ea0",
-  "masters-of-scale/4ef46062ae",
-  "the-daily-podcast/6eb32eb074"
+  "the-ramsey-show/ddef65b061"
  ],
  "rapport": [
   {
@@ -94,6 +78,12 @@
   },
   {
    "groupe": "connu",
+   "cle": "masters-of-scale/d796daeff3",
+   "question": "What is Canva's competitive positioning against Adobe, Figma, Microsoft, and Google?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
    "cle": "the-bob-lefsetz-podcast/069c7c13de",
    "question": "What is the difference between regular drones and racing drones in terms of controllability and design?",
    "resultat": "transcription insuffisante"
@@ -132,6 +122,24 @@
    "groupe": "connu",
    "cle": "the-daily-podcast/840f06610a",
    "question": "How should you prepare a dry brine for turkey compared to a wet brine method?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-toddle-about-show/e43381778b",
+   "question": "What is hypnobirthing and why should expectant parents consider learning about it?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "wait-wait-dont-tell-me/0c861de6a3",
+   "question": "What is Christopher Walken's real name?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "young-and-profiting-with-hala-taha-entrepreneurship/a903b1db39",
+   "question": "What is the prove it again bias that affects women?",
    "resultat": "transcription insuffisante"
   },
   {
@@ -204,124 +212,6 @@
    "groupe": "connu",
    "cle": "the-bob-lefsetz-podcast/1190d3c92f",
    "question": "What was the Autumn Records label and its connection to early San Francisco rock bands?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "masters-of-scale/5638e219fc",
-   "question": "How does Canva address the paradox that people love creating with AI but dislike receiving AI-generated content?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "how-i-built-this-with-guy-raz/43a7ba41a3",
-   "question": "How to fund product development with limited capital?",
-   "resultat": "ok",
-   "titre": "How to fund product development cheaply? | Listenly"
-  },
-  {
-   "groupe": "connu",
-   "cle": "guy-kawasaki-s-remarkable-people/2dbcf3b9e8",
-   "question": "How does making goals fun instead of efficient improve success rates?",
-   "resultat": "ok",
-   "titre": "How can making goals fun improve success? | Listenly"
-  },
-  {
-   "groupe": "connu",
-   "cle": "guy-kawasaki-s-remarkable-people/62108d78b8",
-   "question": "What is temptation bundling and how does it help achieve goals?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "how-i-built-this-with-guy-raz/bd5454ba94",
-   "question": "Why did major vacuum manufacturers like Hoover and Electrolux reject Dyson's cyclone vacuum design?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "guy-kawasaki-s-remarkable-people/62d8d9b52e",
-   "question": "What is the fresh start effect and how does it help with goal achievement?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "guy-kawasaki-s-remarkable-people/9cc1a12876",
-   "question": "Why do most people fail New Year's resolutions by March?",
-   "resultat": "ok",
-   "titre": "Why do people fail New Year's resolutions? | Listenly"
-  },
-  {
-   "groupe": "connu",
-   "cle": "guy-kawasaki-s-remarkable-people/b5165a2290",
-   "question": "What are the main barriers to successful goal pursuit according to behavioral science?",
-   "resultat": "ok",
-   "titre": "What barriers prevent goal success? | Listenly"
-  },
-  {
-   "groupe": "connu",
-   "cle": "guy-kawasaki-s-remarkable-people/e580ecc81b",
-   "question": "Why are people overly optimistic about achieving future goals?",
-   "resultat": "ok",
-   "titre": "Why are people overly optimistic about goals? | Listenly"
-  },
-  {
-   "groupe": "connu",
-   "cle": "how-i-built-this-with-guy-raz/5478fb013a",
-   "question": "What is the fundamental problem with traditional vacuum cleaner bags that James Dyson identified?",
-   "resultat": "ok",
-   "titre": "Why are traditional vacuum bags a problem? | Listenly"
-  },
-  {
-   "groupe": "connu",
-   "cle": "how-i-built-this-with-guy-raz/fe11a41013",
-   "question": "How many prototypes before perfecting cyclone vacuum?",
-   "resultat": "ok",
-   "titre": "How many prototypes for cyclone vacuums? | Listenly"
-  },
-  {
-   "groupe": "connu",
-   "cle": "masters-of-scale/97c6c22070",
-   "question": "What is Cora AI and how does it work?",
-   "resultat": "ok",
-   "titre": "How does Cora AI work? | Masters of Scale"
-  },
-  {
-   "groupe": "connu",
-   "cle": "masters-of-scale/aa215ddff9",
-   "question": "Why do private companies avoid going public?",
-   "resultat": "ok",
-   "titre": "Why do companies avoid IPOs? | Masters of Scale"
-  },
-  {
-   "groupe": "connu",
-   "cle": "masters-of-scale/d796daeff3",
-   "question": "What is Canva's competitive positioning against Adobe, Figma, Microsoft, and Google?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "how-i-built-this-with-guy-raz/570c24d97e",
-   "question": "How does a cyclone work in a vacuum cleaner system?",
-   "resultat": "ok",
-   "titre": "How do cyclones work in vacuum cleaners? | Listenly"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-toddle-about-show/e43381778b",
-   "question": "What is hypnobirthing and why should expectant parents consider learning about it?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "wait-wait-dont-tell-me/0c861de6a3",
-   "question": "What is Christopher Walken's real name?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "young-and-profiting-with-hala-taha-entrepreneurship/a903b1db39",
-   "question": "What is the prove it again bias that affects women?",
    "resultat": "transcription insuffisante"
   },
   {
@@ -436,26 +326,14 @@
    "groupe": "connu",
    "cle": "the-ramsey-show/ddef65b061",
    "question": "How much of annual income should be allocated to vehicle purchases and car payments?",
-   "resultat": "transcription insuffisante"
+   "resultat": "ok",
+   "titre": "How much income to spend on car? | The Ramsey Show"
   },
   {
    "groupe": "connu",
    "cle": "wait-wait-dont-tell-me/43a40090a9",
    "question": "How did Sterling Harjo teach himself filmmaking and video production?",
    "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "wait-wait-dont-tell-me/d863ef9ea0",
-   "question": "How did John Turturro prepare for his role as a pickpocket in The Only Living Pickpocket in New York?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "masters-of-scale/4ef46062ae",
-   "question": "How much did AI costs decrease in 2024?",
-   "resultat": "ok",
-   "titre": "AI cost decrease 2024? | Masters of Scale"
   },
   {
    "groupe": "connu",
@@ -564,12 +442,6 @@
    "cle": "the-daily-podcast/827f839a20",
    "question": "What is Long Story Short and why is it Jim Ponowazik's absolute favorite show of 2025?",
    "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/6eb32eb074",
-   "question": "How much more expensive are 2026 World Cup final tickets compared to the previous tournament in Qatar?",
-   "resultat": "ok"
   }
  ]
 }

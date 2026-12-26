@@ -1,7 +1,8 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "mode": "liste a traiter dans Claude + Chrome (demande d'indexation manuelle, validation par page)",
  "repartition": {
+  "prospect": 0,
   "connu": 10,
   "mot_cle": 0
  },
@@ -11,8 +12,18 @@
  "a_rendre_indexables": 0,
  "urls": [
   {
-   "url": "https://listenly.org/podcast-btb/m/the-toddle-about-show/how-can-new-businesses-build-credibility",
-   "titre": "How can new businesses build credibility? | Listenly",
+   "url": "https://listenly.org/podcast-btb/m/the-ramsey-show/how-much-annual-income-for-car-purchases",
+   "titre": "How much income to spend on car? | The Ramsey Show",
+   "score_qualite": 60,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/how-to-fund-product-development-cheaply",
+   "titre": "How to fund product development cheaply? | Listenly",
    "score_qualite": 80,
    "source": "connu",
    "http": 200,
@@ -21,8 +32,28 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/the-toddle-about-show/why-display-pricing-for-service-businesses",
-   "titre": "Why display pricing service businesses website? | Listenly",
+   "url": "https://listenly.org/podcast-btb/m/masters-of-scale/why-do-private-companies-avoid-going-public",
+   "titre": "Why do companies avoid IPOs? | Masters of Scale",
+   "score_qualite": 80,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/young-and-profiting-with-hala-taha-entrepreneurship/how-do-businesses-make-boring-niches-relevant",
+   "titre": "How to make boring businesses relevant? | Listenly",
+   "score_qualite": 78,
+   "source": "connu",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/what-should-entrepreneurs-do-when-a-client-demands-additional",
+   "titre": "How should entrepreneurs handle insurance? | Listenly",
    "score_qualite": 76,
    "source": "connu",
    "http": 200,
@@ -31,8 +62,8 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/the-toddle-about-show/how-can-small-businesses-stand-out",
-   "titre": "How can small businesses differentiate? | Listenly",
+   "url": "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/how-often-should-i-post-blog-content-for-seo",
+   "titre": "How often should I post blog content for SEO? | Listenly",
    "score_qualite": 76,
    "source": "connu",
    "http": 200,
@@ -41,9 +72,9 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/how-can-trade-show-exhibitors-use-character-impersonators-to-attract",
-   "titre": "How can exhibitors use impersonators for leads? | Listenly",
-   "score_qualite": 80,
+   "url": "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/why-do-trade-show-attendees-stop-at-booths-with-character",
+   "titre": "Why do people stop at trade show booths? | Listenly",
+   "score_qualite": 76,
    "source": "connu",
    "http": 200,
    "existante": true,
@@ -51,9 +82,9 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/freakonomics-radio/what-is-south-koreas-fertility-rate",
-   "titre": "What is South Korea's fertility rate? | Freakonomics Radio",
-   "score_qualite": 80,
+   "url": "https://listenly.org/podcast-btb/m/masters-of-scale/how-does-canva-handle-ai-creation-paradox",
+   "titre": "How does Canva balance AI with users? | Listenly",
+   "score_qualite": 76,
    "source": "connu",
    "http": 200,
    "existante": true,
@@ -61,9 +92,9 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/the-angel-next-door/what-do-financial-professionals-do-today",
-   "titre": "What do financial professionals do today? | Listenly",
-   "score_qualite": 80,
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-are-nvidia-chips-critical-to-ai",
+   "titre": "Why are NVIDIA chips critical to AI? | Listenly",
+   "score_qualite": 76,
    "source": "connu",
    "http": 200,
    "existante": true,
@@ -71,38 +102,8 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/young-and-profiting-with-hala-taha-entrepreneurship/why-is-whitelisting-popular-in-influencer-ads",
-   "titre": "Why is whitelisting popular in influencer ads? | Listenly",
-   "score_qualite": 80,
-   "source": "connu",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/young-and-profiting-with-hala-taha-entrepreneurship/what-military-experience-shaped-nick-bares-approach-to-leadership-in",
-   "titre": "Did military service shape Nick Bare? | Listenly",
-   "score_qualite": 80,
-   "source": "connu",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/young-and-profiting-with-hala-taha-entrepreneurship/how-does-ugc-differ-from-creator-content",
-   "titre": "How does UGC differ from creator content? | Listenly",
-   "score_qualite": 80,
-   "source": "connu",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/do-entrepreneurs-need-ai-insurance-today",
-   "titre": "Why do entrepreneurs need AI insurance today? | Listenly",
+   "url": "https://listenly.org/podcast-btb/m/the-daily-podcast/advanced-chips-exports-to-china-policy",
+   "titre": "Chip export policy to China arguments? | Listenly",
    "score_qualite": 76,
    "source": "connu",
    "http": 200,
