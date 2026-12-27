@@ -1,7 +1,7 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "cles": [
-  "the-ramsey-show/ddef65b061"
+  "wait-wait-dont-tell-me/b4877a550c"
  ],
  "rapport": [
   {
@@ -272,7 +272,7 @@
    "groupe": "connu",
    "cle": "wait-wait-dont-tell-me/b4877a550c",
    "question": "When did Sterling Harjo win the MacArthur Genius Grant and what was his reaction?",
-   "resultat": "transcription insuffisante"
+   "resultat": "ok"
   },
   {
    "groupe": "connu",
@@ -321,13 +321,6 @@
    "cle": "date-line-nbc/52d6fefedc",
    "question": "What countries did Luigi Mangione travel to while off the grid before returning to plan Brian Thompson's murder?",
    "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-ramsey-show/ddef65b061",
-   "question": "How much of annual income should be allocated to vehicle purchases and car payments?",
-   "resultat": "ok",
-   "titre": "How much income to spend on car? | The Ramsey Show"
   },
   {
    "groupe": "connu",

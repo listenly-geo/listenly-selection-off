@@ -156067,16 +156067,16 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 10,
-"richesse": 8,
+"richesse": 20,
 "sujet": 5
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "Wait Wait... Don't Tell Me!",
 "podcast": "wait-wait-dont-tell-me",
 "question": "When did Sterling Harjo win the MacArthur Genius Grant and what was his reaction?",
-"score": 58,
-"score_final": 46,
+"score": 70,
+"score_final": 56,
 "t": 1514
 },
 "wait-wait-dont-tell-me/b6a08b4f34": {
