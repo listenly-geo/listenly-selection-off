@@ -308,6 +308,13 @@
   "position": 37.3
  },
  {
+  "page": "https://listenly.org/podcast/show/full-funnel-b2b-marketing-show",
+  "clics": 0,
+  "impressions": 17,
+  "ctr": 0,
+  "position": 6.6
+ },
+ {
   "page": "https://listenly.org/podcast-btb/le-si%C3%A8ge-podcast.html",
   "clics": 1,
   "impressions": 16,
@@ -348,13 +355,6 @@
   "impressions": 16,
   "ctr": 0,
   "position": 10.6
- },
- {
-  "page": "https://listenly.org/podcast/show/full-funnel-b2b-marketing-show",
-  "clics": 0,
-  "impressions": 16,
-  "ctr": 0,
-  "position": 6.8
  },
  {
   "page": "https://listenly.org/podcast/show/the-strategy-and-leadership-podcast-with-anthony-c-taylor",
@@ -1239,6 +1239,13 @@
   "position": 6.8
  },
  {
+  "page": "https://listenly.org/podcast-btb/m/3-take-away/6eda23f533",
+  "clics": 0,
+  "impressions": 5,
+  "ctr": 0,
+  "position": 25.6
+ },
+ {
   "page": "https://listenly.org/podcast-btb/m/empowering-industry-podcast-a-production/418960b018",
   "clics": 0,
   "impressions": 5,
@@ -1468,13 +1475,6 @@
   "impressions": 4,
   "ctr": 0,
   "position": 7.8
- },
- {
-  "page": "https://listenly.org/podcast-btb/m/3-take-away/6eda23f533",
-  "clics": 0,
-  "impressions": 4,
-  "ctr": 0,
-  "position": 25.2
  },
  {
   "page": "https://listenly.org/podcast-btb/m/ai-a16z/1c61d4bcc8",
@@ -1734,6 +1734,13 @@
   "impressions": 3,
   "ctr": 0.3333,
   "position": 24.7
+ },
+ {
+  "page": "https://listenly.org/",
+  "clics": 0,
+  "impressions": 3,
+  "ctr": 0,
+  "position": 4.7
  },
  {
   "page": "https://listenly.org/podcast-btb/agoracom-small-cap-ceo-interviews-podcast.html",
@@ -2121,13 +2128,6 @@
   "position": 5.7
  },
  {
-  "page": "https://listenly.org/",
-  "clics": 0,
-  "impressions": 2,
-  "ctr": 0,
-  "position": 5.5
- },
- {
   "page": "https://listenly.org/podcast-btb/808-ai-podcast-podcast.html",
   "clics": 0,
   "impressions": 2,
@@ -2350,6 +2350,13 @@
   "impressions": 2,
   "ctr": 0,
   "position": 6.5
+ },
+ {
+  "page": "https://listenly.org/podcast-btb/m/the-bob-lefsetz-podcast/composite-material-structure-ski-golf-clubs",
+  "clics": 0,
+  "impressions": 2,
+  "ctr": 0,
+  "position": 95.5
  },
  {
   "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/justin-bieber-swag-album-dijon-producer",
@@ -3010,6 +3017,13 @@
   "position": 2
  },
  {
+  "page": "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/what-challenges-does-cannabis-face",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 8
+ },
+ {
   "page": "https://listenly.org/podcast-btb/m/beyond-luxury/1a55291ad7",
   "clics": 0,
   "impressions": 1,
@@ -3171,11 +3185,11 @@
   "position": 17
  },
  {
-  "page": "https://listenly.org/podcast-btb/m/the-bob-lefsetz-podcast/composite-material-structure-ski-golf-clubs",
+  "page": "https://listenly.org/podcast-btb/m/the-bob-lefsetz-podcast/what-is-wagner-custom-skis",
   "clics": 0,
   "impressions": 1,
   "ctr": 0,
-  "position": 95
+  "position": 38
  },
  {
   "page": "https://listenly.org/podcast-btb/m/the-conference-room/0d6f05b302",

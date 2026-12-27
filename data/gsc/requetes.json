@@ -1078,6 +1078,13 @@
   "position": 17
  },
  {
+  "requete": "listenly",
+  "clics": 0,
+  "impressions": 2,
+  "ctr": 0,
+  "position": 4
+ },
+ {
   "requete": "logistics podcasts",
   "clics": 0,
   "impressions": 2,
@@ -1181,6 +1188,13 @@
   "impressions": 2,
   "ctr": 0,
   "position": 3
+ },
+ {
+  "requete": "skis composite material",
+  "clics": 0,
+  "impressions": 2,
+  "ctr": 0,
+  "position": 95.5
  },
  {
   "requete": "sme production",
@@ -2051,13 +2065,6 @@
   "position": 81
  },
  {
-  "requete": "listenly",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 5
- },
- {
   "requete": "listentomyvoice",
   "clics": 0,
   "impressions": 1,
@@ -2385,13 +2392,6 @@
   "impressions": 1,
   "ctr": 0,
   "position": 94
- },
- {
-  "requete": "skis composite material",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 95
  },
  {
   "requete": "skyler liechty",
@@ -2756,6 +2756,13 @@
   "impressions": 1,
   "ctr": 0,
   "position": 76
+ },
+ {
+  "requete": "wagner custom skis",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 38
  },
  {
   "requete": "what does tbpn stand for",
