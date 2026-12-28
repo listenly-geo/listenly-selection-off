@@ -87807,16 +87807,16 @@
 "credibilite": 15,
 "forme": 30,
 "maillage": 10,
-"richesse": 6,
+"richesse": 15,
 "sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "Masters of Scale",
 "podcast": "masters-of-scale",
 "question": "How should leaders approach leading without title and developing the next generation of leaders in a remote work environment?",
-"score": 76,
-"score_final": 61,
+"score": 85,
+"score_final": 68,
 "t": 868
 },
 "masters-of-scale/258c0c5eeb": {
@@ -127087,16 +127087,16 @@
 "credibilite": 15,
 "forme": 5,
 "maillage": 5,
-"richesse": 11,
-"sujet": 5
+"richesse": 20,
+"sujet": 15
 },
 "gate": false,
 "impressions": 0,
 "nom": "The Daily",
 "podcast": "the-daily-podcast",
 "question": "What made Carolyn Bessette Kennedy's fashion style from the 1990s become a major cultural trend after Love Story aired?",
-"score": 41,
-"score_final": 33,
+"score": 60,
+"score_final": 48,
 "t": 1220
 },
 "the-daily-podcast/a8cfa28aad": {

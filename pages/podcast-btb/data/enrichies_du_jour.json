@@ -1,12 +1,8 @@
 {
  "date": "2026-12-28",
  "cles": [
-  "acq2-by-acquired/5cdf3ea045",
-  "guy-kawasaki-s-remarkable-people/792d98cc62",
-  "morning-brew-daily/6e46c040a4",
-  "morning-brew-daily/4769e42f3a",
-  "morning-brew-daily/4721eb166c",
-  "morning-brew-daily/e1e30c0bae"
+  "masters-of-scale/22c854e2df",
+  "the-daily-podcast/a6740df2a9"
  ],
  "rapport": [
   {
@@ -43,7 +39,8 @@
    "groupe": "connu",
    "cle": "masters-of-scale/22c854e2df",
    "question": "How should leaders approach leading without title and developing the next generation of leaders in a remote work environment?",
-   "resultat": "transcription insuffisante"
+   "resultat": "ok",
+   "titre": "How to lead without title remotely? | Masters of Scale"
   },
   {
    "groupe": "connu",
@@ -62,13 +59,6 @@
    "cle": "the-daily-podcast/5756f1c343",
    "question": "How does running to music change your listening experience compared to listening while stationary?",
    "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "acq2-by-acquired/5cdf3ea045",
-   "question": "How did ARM shift from licensing just the instruction set architecture to also designing and selling full CPUs?",
-   "resultat": "ok",
-   "titre": "How did ARM start selling CPUs? | ACQ2 by Acquired"
   },
   {
    "groupe": "connu",
@@ -150,6 +140,12 @@
   },
   {
    "groupe": "connu",
+   "cle": "the-daily-podcast/704f5c4e9f",
+   "question": "What changed the theater industry's approach to streaming live performances after decades of avoiding it?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
    "cle": "the-diary-of-a-ceo-with-steven-bartlett/c1568118e2",
    "question": "What is Daniel Ek's current philosophy on company culture, and how has his perspective evolved since founding Spotify?",
    "resultat": "transcription insuffisante"
@@ -171,13 +167,6 @@
    "cle": "guy-kawasaki-s-remarkable-people/f4f47b8a02",
    "question": "What is Vivienne Ming's 'nemesis prompt' technique for using AI?",
    "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "guy-kawasaki-s-remarkable-people/792d98cc62",
-   "question": "What percentage of students became 'cyborgs' when using AI in Vivienne Ming's experiment?",
-   "resultat": "ok",
-   "titre": "How many students became cyborgs using AI Ming? | Listenly"
   },
   {
    "groupe": "connu",
@@ -219,37 +208,6 @@
    "groupe": "connu",
    "cle": "the-bob-lefsetz-podcast/1190d3c92f",
    "question": "What was the Autumn Records label and its connection to early San Francisco rock bands?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "morning-brew-daily/6e46c040a4",
-   "question": "How has social media changed the way restaurants must approach their opening and operations?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "morning-brew-daily/4769e42f3a",
-   "question": "How do restaurant operators balance opening new locations slowly to maintain quality while managing the pressure to generate revenue immediately?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "morning-brew-daily/4721eb166c",
-   "question": "What is the difference between a restaurant that remains popular for one decade versus one that flames out after one year?",
-   "resultat": "ok"
-  },
-  {
-   "groupe": "connu",
-   "cle": "morning-brew-daily/e1e30c0bae",
-   "question": "What profit margins do fine dining restaurants operate at?",
-   "resultat": "ok",
-   "titre": "What are fine dining profit margins? | Morning Brew Daily"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/704f5c4e9f",
-   "question": "What changed the theater industry's approach to streaming live performances after decades of avoiding it?",
    "resultat": "transcription insuffisante"
   },
   {
@@ -430,7 +388,7 @@
    "groupe": "connu",
    "cle": "the-daily-podcast/a6740df2a9",
    "question": "What made Carolyn Bessette Kennedy's fashion style from the 1990s become a major cultural trend after Love Story aired?",
-   "resultat": "transcription insuffisante"
+   "resultat": "ok"
   },
   {
    "groupe": "connu",

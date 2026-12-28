@@ -2,110 +2,110 @@
  "date": "2026-12-28",
  "mode": "liste a traiter dans Claude + Chrome (demande d'indexation manuelle, validation par page)",
  "repartition": {
-  "prospect": 0,
-  "connu": 10,
+  "prospect": 10,
+  "connu": 0,
   "mot_cle": 0
  },
  "selection": "note seule (volumes non a jour, Keyword Planner en echec)",
- "pretes": 8,
+ "pretes": 10,
  "existantes": 10,
  "a_rendre_indexables": 0,
  "urls": [
   {
-   "url": "https://listenly.org/podcast-btb/m/acq2-by-acquired/how-did-arm-start-designing-cpus",
-   "titre": "How did ARM start selling CPUs? | ACQ2 by Acquired",
-   "score_qualite": 72,
-   "source": "connu",
-   "http": 503,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": false
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/freakonomics-radio/how-does-not-having-children-affect-peoples-mental-health",
-   "titre": "How does mental health change with age? | Listenly",
-   "score_qualite": 72,
-   "source": "connu",
-   "http": 503,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": false
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/guy-kawasaki-s-remarkable-people/7ba0b9f953",
-   "titre": "Cyborg mode performance traits Vivienne Ming? | Listenly",
-   "score_qualite": 72,
-   "source": "connu",
+   "url": "https://listenly.org/podcast-btb/m/max-and-the-supplychainheroes/2b93c3598e",
+   "titre": "How can AI improve demand forecasting? | Listenly",
+   "score_qualite": 80,
+   "source": "prospect",
    "http": 200,
    "existante": true,
    "noindex": false,
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/guy-kawasaki-s-remarkable-people/ada-improvements-for-disabled-people",
-   "titre": "How to improve ADA support for disabled people? | Listenly",
-   "score_qualite": 72,
-   "source": "connu",
+   "url": "https://listenly.org/podcast-btb/m/more-2-marketing-podcast-expert-advice-o/b5e889c1b4",
+   "titre": "How can teams increase AI visibility? | Listenly",
+   "score_qualite": 80,
+   "source": "prospect",
    "http": 200,
    "existante": true,
    "noindex": false,
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/how-did-rick-cabot-create-darn-tough-socks",
-   "titre": "How did Rick Cabot save Cabot Hosiery Mills? | Listenly",
-   "score_qualite": 72,
-   "source": "connu",
+   "url": "https://listenly.org/podcast-btb/m/rev-up-accelerating-your-growth/630cb79a28",
+   "titre": "How does revenue operations improve conversion? | Listenly",
+   "score_qualite": 80,
+   "source": "prospect",
    "http": 200,
    "existante": true,
    "noindex": false,
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/how-did-whole-foods-recover-from-a-major-flood",
-   "titre": "How did Whole Foods recover from flood? | Listenly",
-   "score_qualite": 72,
-   "source": "connu",
+   "url": "https://listenly.org/podcast-btb/m/the-cannabis-accounting-podcast/cc175d0307",
+   "titre": "Optimal cannabis inventory aging threshold? | Listenly",
+   "score_qualite": 80,
+   "source": "prospect",
    "http": 200,
    "existante": true,
    "noindex": false,
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/how-did-whole-foods-market-get-its-name",
-   "titre": "Where did Whole Foods Market name come from? | Listenly",
-   "score_qualite": 72,
-   "source": "connu",
+   "url": "https://listenly.org/podcast-btb/m/empowering-industry-podcast-a-production/be01356949",
+   "titre": "How do logistics channels improve shipment? | Listenly",
+   "score_qualite": 78,
+   "source": "prospect",
    "http": 200,
    "existante": true,
    "noindex": false,
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/masters-of-scale/how-does-ai-music-affect-artist-licensing",
-   "titre": "AI music licensing concerns artists? | Masters of Scale",
-   "score_qualite": 72,
-   "source": "connu",
+   "url": "https://listenly.org/podcast-btb/m/coffee-cap-rates-commercial-real-estate/9fe92fe185",
+   "titre": "What CRE indicators should investors monitor? | Listenly",
+   "score_qualite": 77,
+   "source": "prospect",
    "http": 200,
    "existante": true,
    "noindex": false,
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/masters-of-scale/what-unconventional-personal-habits-shaped-warren-buffetts-ability-to",
-   "titre": "How does Buffett find undervalued stocks? | Listenly",
-   "score_qualite": 72,
-   "source": "connu",
+   "url": "https://listenly.org/podcast-btb/m/founders/b62731bd03",
+   "titre": "How should entrepreneurs validate ideas? | Listenly",
+   "score_qualite": 77,
+   "source": "prospect",
    "http": 200,
    "existante": true,
    "noindex": false,
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/masters-of-scale/how-did-calendly-achieve-viral-growth",
-   "titre": "How did Calendly achieve viral growth? | Masters of Scale",
-   "score_qualite": 72,
-   "source": "connu",
+   "url": "https://listenly.org/podcast-btb/m/the-mastering-commercial-real-estate-pod/08353d0c39",
+   "titre": "How do relationships scale real estate? | Listenly",
+   "score_qualite": 77,
+   "source": "prospect",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/the-single-source/0f600a27af",
+   "titre": "How does low-basis acquisition differ in PE? | Listenly",
+   "score_qualite": 77,
+   "source": "prospect",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/the-treppwire-podcast-a-commercial-real/7a27fd3db5",
+   "titre": "How do refinancing patterns change? | Listenly",
+   "score_qualite": 77,
+   "source": "prospect",
    "http": 200,
    "existante": true,
    "noindex": false,
@@ -114,23 +114,23 @@
  ],
  "ecartees_sens_recherche": [
   {
-   "cle": "acq2-by-acquired/aeda0005ec",
-   "titre": "What does Vercel do? | ACQ2 by Acquired",
+   "cle": "the-retirement-ready-show/8993dac98b",
+   "titre": "Revocable vs irrevocable trust? | Listenly",
    "raison": "titre trop court ou trop vague pour une recherche"
   },
   {
-   "cle": "the-mel-robbins-podcast/a3d6681c77",
-   "titre": "Who am I beyond my job? | The Mel Robbins Podcast",
-   "raison": "titre sans lien avec la question (0/2 mots en commun)"
-  },
-  {
-   "cle": "3-take-away/079379b4da",
-   "titre": "Danny Meyer restaurant philosophy? | 3 Takeaways™",
+   "cle": "billion-dollar-backstory/c1e329b50c",
+   "titre": "Relationship roles equal PMs? | Billion Dollar Backstory",
    "raison": "titre trop court ou trop vague pour une recherche"
   },
   {
-   "cle": "guy-kawasaki-s-remarkable-people/2557c54462",
-   "titre": "Korean beauty standards procedures? | Listenly",
+   "cle": "voice-is/2e94c005f3",
+   "titre": "What is the Supreme Court shadow docket? | Listenly",
+   "raison": "le titre parle d'un autre sujet que la question (Supreme, Court)"
+  },
+  {
+   "cle": "building-pa-podcast/e172bf74a4",
+   "titre": "Construction trades program challenges? | Listenly",
    "raison": "titre trop court ou trop vague pour une recherche"
   }
  ]
