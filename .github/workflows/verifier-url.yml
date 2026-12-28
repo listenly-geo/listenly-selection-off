@@ -1,0 +1,24 @@
+name: "Verifier une adresse (lecture seule)"
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: "adresse a tester"
+        default: "https://listenly.org/funding/"
+permissions:
+  contents: read
+jobs:
+  verifier:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Tester
+        run: |
+          u="${{ github.event.inputs.url }}"
+          for i in 1 2 3; do
+            code=$(curl -s -o /tmp/p.html -w "%{http_code}" -A "Mozilla/5.0" "$u?v=$RANDOM")
+            echo "essai $i : HTTP $code, $(wc -c < /tmp/p.html) octets"
+            [ "$code" = "200" ] && break; sleep 20
+          done
+          grep -o "<title>[^<]*</title>" /tmp/p.html | head -1
+          grep -o 'name="robots" content="[^"]*"' /tmp/p.html | head -1
+          grep -o 'rel="canonical" href="[^"]*"' /tmp/p.html | head -1
