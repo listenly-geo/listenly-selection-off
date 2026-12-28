@@ -1,7 +1,12 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "cles": [
-  "wait-wait-dont-tell-me/b4877a550c"
+  "acq2-by-acquired/5cdf3ea045",
+  "guy-kawasaki-s-remarkable-people/792d98cc62",
+  "morning-brew-daily/6e46c040a4",
+  "morning-brew-daily/4769e42f3a",
+  "morning-brew-daily/4721eb166c",
+  "morning-brew-daily/e1e30c0bae"
  ],
  "rapport": [
   {
@@ -62,7 +67,8 @@
    "groupe": "connu",
    "cle": "acq2-by-acquired/5cdf3ea045",
    "question": "How did ARM shift from licensing just the instruction set architecture to also designing and selling full CPUs?",
-   "resultat": "transcription insuffisante"
+   "resultat": "ok",
+   "titre": "How did ARM start selling CPUs? | ACQ2 by Acquired"
   },
   {
    "groupe": "connu",
@@ -170,7 +176,8 @@
    "groupe": "connu",
    "cle": "guy-kawasaki-s-remarkable-people/792d98cc62",
    "question": "What percentage of students became 'cyborgs' when using AI in Vivienne Ming's experiment?",
-   "resultat": "transcription insuffisante"
+   "resultat": "ok",
+   "titre": "How many students became cyborgs using AI Ming? | Listenly"
   },
   {
    "groupe": "connu",
@@ -213,6 +220,31 @@
    "cle": "the-bob-lefsetz-podcast/1190d3c92f",
    "question": "What was the Autumn Records label and its connection to early San Francisco rock bands?",
    "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "morning-brew-daily/6e46c040a4",
+   "question": "How has social media changed the way restaurants must approach their opening and operations?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "morning-brew-daily/4769e42f3a",
+   "question": "How do restaurant operators balance opening new locations slowly to maintain quality while managing the pressure to generate revenue immediately?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "morning-brew-daily/4721eb166c",
+   "question": "What is the difference between a restaurant that remains popular for one decade versus one that flames out after one year?",
+   "resultat": "ok"
+  },
+  {
+   "groupe": "connu",
+   "cle": "morning-brew-daily/e1e30c0bae",
+   "question": "What profit margins do fine dining restaurants operate at?",
+   "resultat": "ok",
+   "titre": "What are fine dining profit margins? | Morning Brew Daily"
   },
   {
    "groupe": "connu",
@@ -267,12 +299,6 @@
    "cle": "wait-wait-dont-tell-me/34be7ccdca",
    "question": "What did Teddy Roosevelt's daughter Alice carry in her purse as a child?",
    "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "wait-wait-dont-tell-me/b4877a550c",
-   "question": "When did Sterling Harjo win the MacArthur Genius Grant and what was his reaction?",
-   "resultat": "ok"
   },
   {
    "groupe": "connu",

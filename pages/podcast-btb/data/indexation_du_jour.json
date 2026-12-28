@@ -1,5 +1,5 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "mode": "liste a traiter dans Claude + Chrome (demande d'indexation manuelle, validation par page)",
  "repartition": {
   "prospect": 0,
@@ -7,33 +7,33 @@
   "mot_cle": 0
  },
  "selection": "note seule (volumes non a jour, Keyword Planner en echec)",
- "pretes": 10,
+ "pretes": 8,
  "existantes": 10,
  "a_rendre_indexables": 0,
  "urls": [
   {
-   "url": "https://listenly.org/podcast-btb/m/wait-wait-dont-tell-me/when-did-sterling-harjo-win-macarthur-grant",
-   "titre": "When did Sterling Harjo win MacArthur Grant? | Listenly",
-   "score_qualite": 56,
+   "url": "https://listenly.org/podcast-btb/m/acq2-by-acquired/how-did-arm-start-designing-cpus",
+   "titre": "How did ARM start selling CPUs? | ACQ2 by Acquired",
+   "score_qualite": 72,
    "source": "connu",
-   "http": 200,
+   "http": 503,
    "existante": true,
    "noindex": false,
-   "pret_pour_demande": true
+   "pret_pour_demande": false
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/young-and-profiting-with-hala-taha-entrepreneurship/why-do-content-creators-struggle-when-niching-down-too-aggressively",
-   "titre": "Why do creators struggle with niching? | Listenly",
-   "score_qualite": 74,
+   "url": "https://listenly.org/podcast-btb/m/freakonomics-radio/how-does-not-having-children-affect-peoples-mental-health",
+   "titre": "How does mental health change with age? | Listenly",
+   "score_qualite": 72,
    "source": "connu",
-   "http": 200,
+   "http": 503,
    "existante": true,
    "noindex": false,
-   "pret_pour_demande": true
+   "pret_pour_demande": false
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/3-take-away/why-did-apple-open-mall-stores",
-   "titre": "Why did Apple open stores in malls? | 3 Takeaways™",
+   "url": "https://listenly.org/podcast-btb/m/guy-kawasaki-s-remarkable-people/7ba0b9f953",
+   "titre": "Cyborg mode performance traits Vivienne Ming? | Listenly",
    "score_qualite": 72,
    "source": "connu",
    "http": 200,
@@ -42,8 +42,8 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/acq2-by-acquired/what-was-hugging-face-before-ai",
-   "titre": "What was Hugging Face before? | ACQ2 by Acquired",
+   "url": "https://listenly.org/podcast-btb/m/guy-kawasaki-s-remarkable-people/ada-improvements-for-disabled-people",
+   "titre": "How to improve ADA support for disabled people? | Listenly",
    "score_qualite": 72,
    "source": "connu",
    "http": 200,
@@ -52,8 +52,8 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/how-can-small-business-owners-find-customer-questions-to-answer-for",
-   "titre": "How to find customer questions for SEO? | Listenly",
+   "url": "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/how-did-rick-cabot-create-darn-tough-socks",
+   "titre": "How did Rick Cabot save Cabot Hosiery Mills? | Listenly",
    "score_qualite": 72,
    "source": "connu",
    "http": 200,
@@ -62,8 +62,8 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/why-do-cannabis-related-businesses-face-high-merchant-processing-rates",
-   "titre": "How can cannabis businesses lower payment fees? | Listenly",
+   "url": "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/how-did-whole-foods-recover-from-a-major-flood",
+   "titre": "How did Whole Foods recover from flood? | Listenly",
    "score_qualite": 72,
    "source": "connu",
    "http": 200,
@@ -72,8 +72,8 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/date-line-nbc/what-is-the-impact-of-wrongful-convictions-on-families-of-murder",
-   "titre": "How do wrongful convictions affect families? | Listenly",
+   "url": "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/how-did-whole-foods-market-get-its-name",
+   "titre": "Where did Whole Foods Market name come from? | Listenly",
    "score_qualite": 72,
    "source": "connu",
    "http": 200,
@@ -82,8 +82,8 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/date-line-nbc/how-long-do-wrongfully-convicted-prisoners-serve",
-   "titre": "How long do wrongfully convicted serve? | Listenly",
+   "url": "https://listenly.org/podcast-btb/m/masters-of-scale/how-does-ai-music-affect-artist-licensing",
+   "titre": "AI music licensing concerns artists? | Masters of Scale",
    "score_qualite": 72,
    "source": "connu",
    "http": 200,
@@ -92,8 +92,8 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/freakonomics-radio/why-have-sunbelt-cities-like-phoenix",
-   "titre": "Why have Sunbelt cities like Phoenix? | Listenly",
+   "url": "https://listenly.org/podcast-btb/m/masters-of-scale/what-unconventional-personal-habits-shaped-warren-buffetts-ability-to",
+   "titre": "How does Buffett find undervalued stocks? | Listenly",
    "score_qualite": 72,
    "source": "connu",
    "http": 200,
@@ -102,8 +102,8 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/freakonomics-radio/what-is-the-zoning-tax-on-housing",
-   "titre": "How does zoning tax affect housing? | Freakonomics Radio",
+   "url": "https://listenly.org/podcast-btb/m/masters-of-scale/how-did-calendly-achieve-viral-growth",
+   "titre": "How did Calendly achieve viral growth? | Masters of Scale",
    "score_qualite": 72,
    "source": "connu",
    "http": 200,
@@ -126,6 +126,11 @@
   {
    "cle": "3-take-away/079379b4da",
    "titre": "Danny Meyer restaurant philosophy? | 3 Takeaways™",
+   "raison": "titre trop court ou trop vague pour une recherche"
+  },
+  {
+   "cle": "guy-kawasaki-s-remarkable-people/2557c54462",
+   "titre": "Korean beauty standards procedures? | Listenly",
    "raison": "titre trop court ou trop vague pour une recherche"
   }
  ]

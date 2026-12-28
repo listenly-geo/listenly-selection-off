@@ -5627,16 +5627,16 @@
 "credibilite": 15,
 "forme": 30,
 "maillage": 10,
-"richesse": 6,
-"sujet": 5
+"richesse": 20,
+"sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "ACQ2 by Acquired",
 "podcast": "acq2-by-acquired",
 "question": "How did ARM shift from licensing just the instruction set architecture to also designing and selling full CPUs?",
-"score": 66,
-"score_final": 53,
+"score": 90,
+"score_final": 72,
 "t": 123
 },
 "acq2-by-acquired/5cf40ca698": {
@@ -45419,6 +45419,106 @@
 "score_final": 54,
 "t": 823
 },
+"eggs-the-podcast/29a0768023": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 3,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "EGGS! The Podcast",
+"podcast": "eggs-the-podcast",
+"question": "What is an FDD and what process is required to establish a franchise?",
+"score": 73,
+"score_final": 58,
+"t": 1361
+},
+"eggs-the-podcast/923881a29d": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 5,
+"maillage": 10,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "EGGS! The Podcast",
+"podcast": "eggs-the-podcast",
+"question": "Why did FlatStick Pub split its licensing structure during the COVID-19 pandemic?",
+"score": 38,
+"score_final": 30,
+"t": 1228
+},
+"eggs-the-podcast/e9d652486a": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "EGGS! The Podcast",
+"podcast": "eggs-the-podcast",
+"question": "Should entrepreneurs without industry experience start a business independently or through a franchise or license?",
+"score": 63,
+"score_final": 50,
+"t": 1303
+},
+"eggs-the-podcast/f37f9163c1": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "EGGS! The Podcast",
+"podcast": "eggs-the-podcast",
+"question": "How did Brandon Robinson use industry knowledge from Groupon to enter the aesthetics business?",
+"score": 53,
+"score_final": 42,
+"t": 1459
+},
+"eggs-the-podcast/f8ea356e49": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 8,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "EGGS! The Podcast",
+"podcast": "eggs-the-podcast",
+"question": "What is the advantage of opening a business as a franchise or licensee versus starting independently?",
+"score": 78,
+"score_final": 62,
+"t": 1386
+},
 "elite-expert-insider-podcast/15773e2f4d": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -61247,16 +61347,16 @@
 "credibilite": 15,
 "forme": 15,
 "maillage": 10,
-"richesse": 8,
+"richesse": 20,
 "sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "Guy Kawasaki's Remarkable People",
 "podcast": "guy-kawasaki-s-remarkable-people",
 "question": "What percentage of students became 'cyborgs' when using AI in Vivienne Ming's experiment?",
-"score": 63,
-"score_final": 50,
+"score": 75,
+"score_final": 60,
 "t": 1140
 },
 "guy-kawasaki-s-remarkable-people/7ba0b9f953": {
@@ -91379,6 +91479,106 @@
 "score_final": 33,
 "t": 1020
 },
+"moneyneversleeps/3e05e3ad2b": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "MoneyNeverSleeps",
+"podcast": "moneyneversleeps",
+"question": "How does using Bitcoin as collateral on Aave differ from selling assets to get liquidity?",
+"score": 76,
+"score_final": 61,
+"t": 248
+},
+"moneyneversleeps/a395d14085": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 10,
+"maillage": 10,
+"richesse": 11,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "MoneyNeverSleeps",
+"podcast": "moneyneversleeps",
+"question": "Where should regulation be applied within the technology stack according to DeFi regulation principles?",
+"score": 61,
+"score_final": 49,
+"t": 377
+},
+"moneyneversleeps/b8b5bf3f75": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 11,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "MoneyNeverSleeps",
+"podcast": "moneyneversleeps",
+"question": "Why is the FCA's hard line on DeFi based on the Binance hack a misapplication of regulatory logic?",
+"score": 81,
+"score_final": 65,
+"t": 448
+},
+"moneyneversleeps/c757ea2808": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 11,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "MoneyNeverSleeps",
+"podcast": "moneyneversleeps",
+"question": "What is the difference between how Aave protocol handles market freezes through risk guardians versus centralized exchange control after a hack?",
+"score": 81,
+"score_final": 65,
+"t": 517
+},
+"moneyneversleeps/cc6eed2aa9": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 3,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "MoneyNeverSleeps",
+"podcast": "moneyneversleeps",
+"question": "What is the fundamental conflict within UK government policy on digital assets and DeFi?",
+"score": 73,
+"score_final": 58,
+"t": 561
+},
 "more-2-marketing-podcast-expert-advice-o/0c3c5a10c2": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -91779,6 +91979,46 @@
 "score_final": 54,
 "t": 610
 },
+"morning-brew-daily/4721eb166c": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "Morning Brew Daily",
+"podcast": "morning-brew-daily",
+"question": "What is the difference between a restaurant that remains popular for one decade versus one that flames out after one year?",
+"score": 100,
+"score_final": 80,
+"t": 242
+},
+"morning-brew-daily/4769e42f3a": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "Morning Brew Daily",
+"podcast": "morning-brew-daily",
+"question": "How do restaurant operators balance opening new locations slowly to maintain quality while managing the pressure to generate revenue immediately?",
+"score": 100,
+"score_final": 80,
+"t": 478
+},
 "morning-brew-daily/512f53bce6": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -91819,6 +92059,26 @@
 "score_final": 94,
 "t": 323
 },
+"morning-brew-daily/6e46c040a4": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 2,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 20,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "Morning Brew Daily",
+"podcast": "morning-brew-daily",
+"question": "How has social media changed the way restaurants must approach their opening and operations?",
+"score": 100,
+"score_final": 82,
+"t": 514
+},
 "morning-brew-daily/a404ebcb41": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -91858,6 +92118,26 @@
 "score": 93,
 "score_final": 94,
 "t": 891
+},
+"morning-brew-daily/e1e30c0bae": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 15,
+"sujet": 25
+},
+"gate": true,
+"impressions": 0,
+"nom": "Morning Brew Daily",
+"podcast": "morning-brew-daily",
+"question": "What profit margins do fine dining restaurants operate at?",
+"score": 95,
+"score_final": 76,
+"t": 1275
 },
 "morning-brew-daily/f6b60b708c": {
 "bonus_recherche": 0,
@@ -107179,6 +107459,26 @@
 "score_final": 61,
 "t": 916
 },
+"sex-with-emily/394e30da33": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "Sex With Emily",
+"podcast": "sex-with-emily",
+"question": "How does dopamine from AI and technology compare to dopamine earned through effort?",
+"score": 76,
+"score_final": 61,
+"t": 206
+},
 "sex-with-emily/496b555e17": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -107279,6 +107579,26 @@
 "score_final": 53,
 "t": 301
 },
+"sex-with-emily/5b96ce4cc8": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Sex With Emily",
+"podcast": "sex-with-emily",
+"question": "How does cognitive rigidity affect long-term relationships?",
+"score": 66,
+"score_final": 53,
+"t": 1915
+},
 "sex-with-emily/5daeab7255": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -107298,6 +107618,26 @@
 "score": 66,
 "score_final": 53,
 "t": 981
+},
+"sex-with-emily/6bb60bf0ef": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 11,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Sex With Emily",
+"podcast": "sex-with-emily",
+"question": "Why did Kodak and Blockbuster fail to adapt to technological change?",
+"score": 71,
+"score_final": 57,
+"t": 1848
 },
 "sex-with-emily/6f5f2900e6": {
 "bonus_recherche": 0,
@@ -107439,6 +107779,26 @@
 "score_final": 53,
 "t": 655
 },
+"sex-with-emily/b49c97d778": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 25
+},
+"gate": false,
+"impressions": 0,
+"nom": "Sex With Emily",
+"podcast": "sex-with-emily",
+"question": "What is the concern about AI replacing human critical thinking and decision-making?",
+"score": 86,
+"score_final": 69,
+"t": 1270
+},
 "sex-with-emily/b7a4f1c835": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -107459,6 +107819,26 @@
 "score_final": 50,
 "t": 338
 },
+"sex-with-emily/c05f57b29b": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Sex With Emily",
+"podcast": "sex-with-emily",
+"question": "What is cognitive offloading and how does it affect memory and intelligence?",
+"score": 66,
+"score_final": 53,
+"t": 364
+},
 "sex-with-emily/c2fbe4f62a": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -107478,6 +107858,26 @@
 "score": 53,
 "score_final": 42,
 "t": 727
+},
+"sex-with-emily/d3dfe703e4": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "Sex With Emily",
+"podcast": "sex-with-emily",
+"question": "How does AI affect people's patience and tolerance in relationships?",
+"score": 76,
+"score_final": 61,
+"t": 251
 },
 "sex-with-emily/e4c2cc5ec3": {
 "bonus_recherche": 0,
@@ -107538,6 +107938,86 @@
 "score": 63,
 "score_final": 50,
 "t": 372
+},
+"shaun-newman-podcast/6722dc288e": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "Shaun Newman Podcast",
+"podcast": "shaun-newman-podcast",
+"question": "Why is there unprecedented individual opportunity in the modern era compared to previous generations?",
+"score": 76,
+"score_final": 61,
+"t": 1489
+},
+"shaun-newman-podcast/6af031f4e1": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Shaun Newman Podcast",
+"podcast": "shaun-newman-podcast",
+"question": "What does Scripture say about the world's condition before Christ returns and how should believers live in response?",
+"score": 66,
+"score_final": 53,
+"t": 1764
+},
+"shaun-newman-podcast/9df9ba1be7": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 6,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "Shaun Newman Podcast",
+"podcast": "shaun-newman-podcast",
+"question": "How does C.S. Lewis's concept of Willing Slaves of the Welfare State apply to modern technology and AI?",
+"score": 66,
+"score_final": 53,
+"t": 1696
+},
+"shaun-newman-podcast/c3d53dd386": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Shaun Newman Podcast",
+"podcast": "shaun-newman-podcast",
+"question": "What does C.S. Lewis say about living in an atomic age and how should we respond to fear of technological catastrophe?",
+"score": 66,
+"score_final": 53,
+"t": 1653
 },
 "shift-thrive-ceo-insights-on-driving-cha/026148f587": {
 "bonus_recherche": 0,
@@ -135798,6 +136278,86 @@
 "score": 66,
 "score_final": 56,
 "t": 1200
+},
+"the-last-dinosaur-maritime-shipping-in-t/72f0ffafa5": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 3,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Last Dinosaur - Maritime Shipping In the Digital Age",
+"podcast": "the-last-dinosaur-maritime-shipping-in-t",
+"question": "Why do ship owners need to rapidly update policies to keep pace with technological change in maritime operations?",
+"score": 73,
+"score_final": 58,
+"t": 810
+},
+"the-last-dinosaur-maritime-shipping-in-t/80a2365dd1": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Last Dinosaur - Maritime Shipping In the Digital Age",
+"podcast": "the-last-dinosaur-maritime-shipping-in-t",
+"question": "What is the toxicity level of ammonia as a maritime fuel and what are the safety risks if leaked?",
+"score": 68,
+"score_final": 54,
+"t": 1095
+},
+"the-last-dinosaur-maritime-shipping-in-t/d73bca4541": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 3,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Last Dinosaur - Maritime Shipping In the Digital Age",
+"podcast": "the-last-dinosaur-maritime-shipping-in-t",
+"question": "What are the multiple alternative fuels competing in maritime shipping rather than a single dominant fuel?",
+"score": 73,
+"score_final": 58,
+"t": 1069
+},
+"the-last-dinosaur-maritime-shipping-in-t/fe1ed1d5b7": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 3,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Last Dinosaur - Maritime Shipping In the Digital Age",
+"podcast": "the-last-dinosaur-maritime-shipping-in-t",
+"question": "How does alarm fatigue and mental overload from digital tools affect seafarer safety on board ships?",
+"score": 73,
+"score_final": 58,
+"t": 924
 },
 "the-law-firm-growth-acceleration-podcast/51dbb45a79": {
 "bonus_recherche": 0,
