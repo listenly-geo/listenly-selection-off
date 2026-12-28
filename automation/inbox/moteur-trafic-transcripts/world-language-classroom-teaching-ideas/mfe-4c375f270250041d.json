@@ -1,0 +1,59 @@
+{
+  "episode_guid": "Buzzsprout-20176122",
+  "source_kind": "marketforge_engine",
+  "source_url": "https://www.buzzsprout.com/1819109/episodes/20176122-the-evolving-role-of-textbooks-in-language-teaching.mp3",
+  "episode_title": "The Evolving Role of Textbooks in Language Teaching",
+  "pubdate": "Mon, 14 Dec 2026 02:00:00 -0500",
+  "real_qa": [
+    {
+      "q": "How should language textbook publishers integrate AI while maintaining human editorial oversight and authentic cultural content?",
+      "r": "Cloud World Languages believes AI can help from an editorial perspective, but there is no way AI can replace a good editor or author. AI can give ideas and contribute to certain types of activities, but for important things like sequence planning and lesson planning, the human team of editors is essential. The company wants to keep it human with the help of technology, using AI to help teachers save time and students practice in low-stakes environments, but not replacing the core authentic materials.",
+      "start_seconds": 653,
+      "end_seconds": 896,
+      "score": 7,
+      "requete": "AI integration textbook publishers authentic content",
+      "start_exact": true
+    },
+    {
+      "q": "Why are authentic resources and not AI-generated materials essential for building cultural knowledge in language learning textbooks?",
+      "r": "Authentic resources created by real people in the target culture are selected to give students the opportunity to build cultural knowledge as a path of cultural discovery. While AI-created materials are well done and imitate real things, they are not real. AI-generated materials cannot replace authentic resources, which are comprehensible and fit into lesson sequences. AI can only help by giving more opportunities for practice, but the core essence of language learning depends on authentic, non-AI-created materials.",
+      "start_seconds": 745,
+      "end_seconds": 896,
+      "score": 8,
+      "requete": "authentic resources vs AI generated language learning",
+      "start_exact": true
+    },
+    {
+      "q": "What challenges do language textbook publishers face integrating AI technology with school district LMS requirements and security standards?",
+      "r": "Teachers and districts are very demanding when it comes to platform requirements, security issues, and progress tracking. Integrations are very important now and everything has to be integrated into different LMS systems that schools and districts are using. This is a challenge because technology is evolving so fast, faster than what teachers, districts, and publishers can absorb. Publishers must integrate AI in a sound way that helps teachers and students while meeting these technical and security requirements.",
+      "start_seconds": 543,
+      "end_seconds": 757,
+      "score": 7,
+      "requete": "textbook publishers LMS security integration requirements",
+      "start_exact": true
+    }
+  ],
+  "guest": {
+    "prenom": "",
+    "nom": "",
+    "titre": "",
+    "entreprise": "",
+    "titre_secondaire": "",
+    "entreprise_secondaire": "",
+    "bio_context": ""
+  },
+  "real_quote": "We want to keep it human with the help of technology here and there, but we want to keep it human.",
+  "key_stats": [
+    "In 2026, AI tech companies in education are strong on the tech side but lack editorial expertise in language teaching",
+    "Publishers have been building authentic educational materials for many years as the basis of everything they do"
+  ],
+  "entities": [
+    "Cloud World Languages",
+    "Actful",
+    "LMS (Learning Management Systems)",
+    "AI-generated materials",
+    "Authentic cultural resources"
+  ],
+  "transcript_full": "All of those things that for us, they are natural because we've been doing them following those approaches for many years. I think that most publishers are taking that seriously and trying to do that in a proper way. Of course, I mean, the digital component is also very important. And I've seen we've come a long way. Teachers are very demanding and districts are very demanding when it comes to platform requirements, security issues, progress tracking. I don't know. I mean, we're learning so much from the tech part of the business that integrations are very important now. And everything has to be integrated into different LMSs that schools and districts are using. So it's a challenge because new things come up. Now there's the advent of AI that is all of a sudden changing things for teachers. Teachers are using AI. Students are using AI. How should a publisher integrate all of those challenges? It's not easy. We're doing things step by step, but it's very hard because technology is evolving so fast, faster than what we can absorb and what districts can absorb and teachers can absorb. So now it's really challenging to be able to integrate AI in a way that is sound, that helps teachers and can help students. But we're doing a few steps and we're taking things a little step by step. But that is a major challenge that it was impossible to think like five years ago So do you think there a place for integrating using AI in language learning in terms of how textbook publishers are using AI as they creating their textbooks for students In our company, in Cloud World Languages, we think that AI can help us and is starting to help us from an editorial perspective. But I mean, there's always like a human team leading that. It's interesting to understand how AI works and how it can help us, but there's no way AI can replace a good editor, a good author. It can help us. It can give ideas. It can, for certain types of activities, maybe it can contribute, but for the important things, for the sequence planning, for the lesson planning, one of the important factors of Cloud World Languages is the team of editors, and we need everybody. And we want to keep it human with the help of technology here and there. Yes, for sure. But we want to keep it human. Another thing is how AI in the platforms can help teachers save time, can help maybe students practice more freely in a maybe low stakes environment and all of that. Those things are interesting. And that's what we are analyzing to incorporate a few of the things. But we are a human company and our strength is the people within the company. And we want to keep that. Yeah. As a teacher in the classroom myself for many years and seeing the advent of more AI, I definitely use it for some things. But I think when we focus on the authentic cultural pieces you can see really quickly when it contrived and it created by AI And so I think what I hearing from you with the human side of the editors and putting this together it's the real culture and those real pieces. How important is that authentic voice in everything that happens in Klet resources? Yeah, thanks for that because we talked about this a little bit this morning. We had an event with users and it was very interesting. And absolutely, we think that our textbook should give the students the opportunity to build cultural knowledge and should be like a path of cultural discovery. And one way we do that is through authentic resources. So we select those resources that are not AI created, that are authentic, created by real people in the target culture. culture and we select those that are comprehensible, that adapt to our needs, that can fit into a lesson, a sequence. We take a lot of time finding those because they're not easy to find. But once we have them, they are an important part of the sequence. We don't want to and we cannot replace that by AI-created materials because AI feels, I mean, it feels, it's well done, of course. It imitates a real thing, but it is not real. We don't see AI helping us that way. We only see AI helping us in the sense of giving more opportunities for practice because that something that AI never gets tired of So we can complement our materials with some tools like this but the core the essence of what we do it can be support for certain things, but not really the core things. In looking at the workshops and sessions that are going on here at Actful, are you seeing a lot of AI in there? And how do you feel about that? I'm sensing that is a thing that is growing for sure and that teachers are using themselves. But I'm very curious to see how, you know, AI tech companies within the educational world are, you know, introducing themselves and how they are presenting themselves and what do they have to offer. I think that what I'm seeing, at least today in 2026, what I'm seeing is that there's an expertise within publishers like Cloud World Languages in the team that these companies, they're great from a tech side. Amazing. And we can learn. We can collaborate with them. But honestly, what I'm seeing is maybe they lack a little bit of that. We can complement each other, but I don't see any... I wouldn't like that an AI company like this takes over and people just only focus on AI-created materials and replaces. I don't think that's going to happen. I think that what they have been building for many years is very important, and it's the basis of everything we do. And technology is something that can help, but not replace. When I see a lot of AI clearly generated video...",
+  "extracted_date": "2026-12-28"
+}

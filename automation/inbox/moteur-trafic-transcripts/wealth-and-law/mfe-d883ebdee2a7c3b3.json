@@ -1,0 +1,55 @@
+{
+  "episode_guid": "https://wealthandlaw.com/?p=4272",
+  "source_kind": "marketforge_engine",
+  "source_url": "https://media.blubrry.com/wealthandlaw/content.blubrry.com/wealthandlaw/Differences_Between_the_US_and_Korea.mp3",
+  "episode_title": "Differences Between the US and Korea",
+  "pubdate": "Fri, 18 Dec 2026 18:41:48 +0000",
+  "real_qa": [
+    {
+      "q": "What are the main differences between US real estate transactions and Korean real estate transactions?",
+      "r": "In Korea, a real estate purchase requires just a one-page contract, while in the US, buyers must sign multiple DocuSigns for the offer, counteroffer, and every single document received. US transactions involve title companies, lender policies, surveys, and multiple private parties, creating what the guest describes as 'document hell'. Korea has no title report issued by the government and a much simpler process overall.",
+      "start_seconds": 664,
+      "end_seconds": 845,
+      "score": 7,
+      "requete": "US real estate vs Korea differences",
+      "start_exact": true
+    },
+    {
+      "q": "Why do US mortgage lenders require title insurance policies and surveys in real estate transactions?",
+      "r": "When a bank is involved in a US transaction, the title company's requirements focus on protecting the lender's interests. Title policies are issued to the lender, closings are structured for the lender's benefit, and everything is driven by the need to address the lender's concerns before they release funds. Depending on property type, surveys may be required before closing, which adds more costs and brings additional parties into the transaction.",
+      "start_seconds": 756,
+      "end_seconds": 845,
+      "score": 7,
+      "requete": "why US lenders require title insurance surveys",
+      "start_exact": true
+    },
+    {
+      "q": "How do Korean lawyers maintain their bar license while living in the United States?",
+      "r": "Korean lawyers living abroad must pay bar dues and complete CLE (Continuing Legal Education) requirements, which can be completed online. There are no additional special requirements such as maintaining a physical office in Korea.",
+      "start_seconds": 941,
+      "end_seconds": 971,
+      "score": 5,
+      "requete": "Korean bar license maintenance abroad",
+      "start_exact": true
+    }
+  ],
+  "guest": {
+    "prenom": "",
+    "nom": "",
+    "titre": "",
+    "entreprise": "",
+    "titre_secondaire": "",
+    "entreprise_secondaire": "",
+    "bio_context": ""
+  },
+  "real_quote": "In Korea, it was just one-page contract, and I just signed. That's it.",
+  "key_stats": [],
+  "entities": [
+    "DocuSign",
+    "CLE (Continuing Legal Education)",
+    "Korea",
+    "United States"
+  ],
+  "transcript_full": "you know, get a loan or set up mortgage here in the U.S. because it would have complicated the process more, you know. And already this straightforward transaction of buying in all cash was so complicated for me. I couldn't believe, like, how many docusigns I had to sign. In Korea, it was just one-page contract, and I just signed. That's it. Yeah. Even adjusting the price, you have to sign that by DocuSign offer, counteroffer, and so forth, initialing every single document you receive. And I just thought, like, this is document hell. Yeah, it is kind of document hell. Absolutely is. Yeah, well, when you have a bank involved, then the other crazy thing that frequently confuses my international clients is that the transaction and the title company's requirements become about taking care of the needs of the bank. You're issuing title policies to the lender. You're closing in certain ways for the lender, and everything is almost driven by the need to soothe the concerns of the lender so they actually put money in the account so you can close it and secure the loan So that the other thing that I find frequently with my clients who aren accustomed to U real estate transactions that they're like, what is going on? What is this policy? What is this lender policy they keep talking about? Why is that part of this transaction? Like, well, because money, that's the bottom line. Yeah, I think there's a higher standard for some kind of insurance if the lender is involved. Yeah, higher standards of policies, and sometimes it means that you have to get policies with certain types of endorsements on them. And depending on the type of property, that might require surveys of the property before you can close, which, of course, then that just adds more costs and it brings in more people into the transaction. It's just layers and layers and layers of document hell, as you say. Right, right. The document and people involved and everything like peace, like all the private parties involved. I thought it's very similar to like maybe litigation. and even enrolling my son for school, that required so much document and other people put someone as an emergency contact and so forth. Those kind of things are all very different from Korea. So I thought like, yes this real estate transaction this is really a microcosm of the society It kind of reflects how the litigation would go how your everyday life would go Right. So, okay, so you brought this up, or you opened this door. What do you do in Korea? There's no emergency contact? What if your child is sick at school and they can't contact you? well the other parent okay well that does make sense two people yes two people mom and dad but what if both mom and dad aren't available oh what are you going to do I mean even even in the US let's say we have emergency content but what if that person doesn't is not accessible Yeah, that's true. care physicians contact there as well And I never had a primary care physician in my whole life in Korea And now I have to find one just to enroll my son to school So that is another culture of child gets lost Yeah, that's amazing. So what is the process? Because you said you're licensed in Korea. How do you maintain your licensure there when you're living here? is there anything special you have to do? Just pay the bar dues and complete the CLE requirement which can be done online. Okay. So they don't have some wacky... Because doesn't New York have a rule that you have to have a physical office in New York? Yeah. No, it didn't. You just have to complete the CLE requirement. Okay. Maybe I was thinking of something else perhaps. Well, that's good. So that's at least that, hopefully that part is relatively straightforward. And the most important thing is paying the bar dues. Oh, yes. They don't forget about that, I've noticed. They're very quick to remind you if you haven't paid and the due date is coming up. Yeah. Well, what other big surprises did you experience in that transition? So first of all, no title report by the company, by the government, and then the document held. And then the third one, I mean,",
+  "extracted_date": "2026-12-28"
+}

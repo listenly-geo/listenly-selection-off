@@ -1,0 +1,71 @@
+{
+  "episode_guid": "7b7441b7-1ee8-4621-85cd-ca9081c4c2d4",
+  "source_kind": "marketforge_engine",
+  "source_url": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/c524a237-0583-40dd-9ad3-e99f64f964e4/Ep_145_Jacob.mp3?dest-id=3343181",
+  "episode_title": "Episode 145: Jacob Damgaard, Head of Loss Prevention, Britannia P&I Club",
+  "pubdate": "Tue, 17 Nov 2026 09:30:00 +0000",
+  "real_qa": [
+    {
+      "q": "What is the toxicity level of ammonia as a maritime fuel and what are the safety risks if leaked?",
+      "r": "According to Jacob Damgaard, ammonia is very toxic and 0.5% concentration in the atmosphere can kill you. If leaked, the concern is not primarily environmental since ammonia evaporates or disappears, but rather the need to evacuate certain populated areas. This creates potential public relations and regulatory challenges for ports considering ammonia-fueled ships.",
+      "start_seconds": 1095,
+      "end_seconds": 1130,
+      "score": 9,
+      "requete": "ammonia maritime fuel toxicity safety risk",
+      "start_exact": true
+    },
+    {
+      "q": "How does alarm fatigue and mental overload from digital tools affect seafarer safety on board ships?",
+      "r": "Damgaard explains that crews face significant mental overload from the proliferation of gadgets and systems on bridges, leading to alarm fatigue where crews become overwhelmed by information. He emphasizes that excessive AI tools and digital systems can distract from essential observations like looking out the window while docking, which remains the most precise way to monitor ship movement.",
+      "start_seconds": 924,
+      "end_seconds": 1057,
+      "score": 8,
+      "requete": "alarm fatigue digital tools seafarer safety",
+      "start_exact": true
+    },
+    {
+      "q": "Why do ship owners need to rapidly update policies to keep pace with technological change in maritime operations?",
+      "r": "Damgaard notes that ship owners must be more aware that technology is changing at breakneck speeds and their policies need to evolve accordingly. The challenge combines new IT risks, cyber risks, alternative fuels, navigation requirements, and crew well-being—all demanding simultaneous policy and operational updates.",
+      "start_seconds": 810,
+      "end_seconds": 882,
+      "score": 7,
+      "requete": "ship owners policy technology change maritime",
+      "start_exact": true
+    },
+    {
+      "q": "What are the multiple alternative fuels competing in maritime shipping rather than a single dominant fuel?",
+      "r": "Damgaard explains that there will not be one future fuel, but rather many different fuels, because there is simply not enough supply of any single fuel to serve all shipping needs. The question also remains open whether nuclear should be part of that equation, with ammonia being one serious contender despite its safety concerns.",
+      "start_seconds": 1069,
+      "end_seconds": 1101,
+      "score": 7,
+      "requete": "alternative maritime fuels ammonia nuclear shipping",
+      "start_exact": true
+    }
+  ],
+  "guest": {
+    "prenom": "Jacob",
+    "nom": "Damgaard",
+    "titre": "Head of Loss Prevention",
+    "entreprise": "Britannia P&I Club",
+    "titre_secondaire": "",
+    "entreprise_secondaire": "",
+    "bio_context": "Jacob Damgaard has experience as a seafarer, including a stint as a cadet on a military sea level command ship where he gained practical navigation experience through the Straits of Gibraltar. He now works in loss prevention for a P&I club, advising ship owners and crews on emerging risks including cybersecurity, digitalization, and alternative fuel safety."
+  },
+  "real_quote": "We need good tools to assist the members, but I get contacted every day with AI products and there's one guy on the bridge—how much mental overload can he get from all these gadgets?",
+  "key_stats": [
+    "Ammonia toxicity threshold: 0.5% concentration in atmosphere can kill",
+    "Crew levels on board: stable for some years, not decreased despite efficiency pressures"
+  ],
+  "entities": [
+    "Britannia P&I Club",
+    "Straits of Gibraltar",
+    "Hamburg Harbor",
+    "Ammonia (alternative fuel)",
+    "AI fatigue (referenced via Harvard Business Review article)",
+    "Nuclear propulsion",
+    "War risk and trade changes",
+    "Autonomous shipping"
+  ],
+  "transcript_full": "At one point, there were so many people in the room and we had a guy that was an ex-Army medic. And I'm like, yeah, I'll just go wait for the ambulance. What's his blood pressure? OK. And that was about my thing. I think the next day it was like, OK, go restock the little hospital area with bandages and make sure it was clean and things like that. You joke about it, but looking at it in context of being an IT officer, certainly the younger generations have more understanding of how it works. and safety and rules and things like that. But you're right in the sense the ship owners have to be more aware that even this is changing at breakneck speeds and their policies need to go along with it. But what I want to pivot to is something really interesting. And you talked about this earlier, especially from the risk. Every time we talk about risk, it's all these things that are far away, but yet it's the seafarers. How do you see all of this being with the seafarers managing more and more? What's your take on all this? Because the seafarers have to manage, you mentioned the IT risk, cyber risk. Oh, we're going to put a new tool on to increase efficiency. Oh, by the way, we're going to have a new set of fuels. How does that play out from your point of view on the P&I club side? Because I think you're adding a lot of asks. And then, by the way, you have to navigate or you have to run the engine room, right? So you have to do all this and here all these new things What the view there What are you hearing from your clients and others in the industry Well I think that things go back to the crew well-being, which again is an issue because there's so many things you have to. One thing is all the regulations and things that all the technologies and then you have to do the navigation and then you're away from work, away from home. So many things, so many stress factors And that's obviously where the new digitalization is probably necessary because the crew is not getting, they're not getting more and more people on board. I haven't seen it decreased. I think it's been fairly stable for some years, but now people talk about autonomous and all that kind of stuff, which is a similar thing. But we need good tools to assist the members. And that's why I say with these AI products, I get contacted every day. It's like, okay, this, I can see a point, but this one, has that ever been an issue? And again, there's one guy on the bridge. How much mental overload can he get from all these kind of gadgets you put up there? And we have seen incidents with alarm fatigue or they simply just get connected overloaded by all these kind of information. And I was also like, I can help the captain dock the ship. And I'm like, why does he need that? He can look out the window, of course. That's the best way to see if the ship is moving. If the captain is docking a ship and he's looking into this instead of out the window, I think from a P&I he might be given a lot of guilt or fault there because it's like what are you looking at that system you have to look out the window it the most precise observation you can get so threat goes back we need some systems good systems to assist our crews on board Right now I just feel like it a bit of jungle Let's just buy as many gadgets we can and put gadgets everywhere. And that's not helpful at all, in my opinion. I read a Harvard Business Review article last week talking about AI and how people can get this AI fatigue. Right. Yes. AI makes their job more efficient, but they're still getting a level of burnout because of trying to manage all these little things at the same time, which I feel is very, very relevant for what's happening or could be happening to seafarers if asked to manage all these different systems. or here's a tool that can give you a little bit more efficiency or what have you. I think you're right in some that will be very good and be very clear winners. But there's going to be a lot of digital tools that I feel you have to be very careful on about too much information. And I go back to very early on in my seafarer career. I spent a short while as a cadet on a military sea level command ship. Remember, we were going through the Straits of Gibraltar at night and the captain was getting frustrated with some stuff. I was just kind of doing some navigating and he's like, I want you to stop for a second. He was talking to the third mate. He goes, stop for a second, stop looking at the radar and look out the window for a minute because the truth is out there And I think that that what you getting to is like okay we have all these cool technologies but the truth is looking over the side when you anchoring or docking or whatever rather than being buried in some sort of some sort of platform And then the other big piece that I think right now with all of the issues around war risk and safeties and change in trade, but the other big piece obviously is the environmental side. And you touched upon this a little bit. I'd love to hear your thinking about the safety of all of these alternative fuels that, yes, may be a lesser impact on the environment, but is a massive safety concern for the end users. Yeah, obviously the question is which one is going to be the future fuel. I guess the question is, or the answer is not there's going to be one, there's going to be a lot of them because there's simply not enough to provide everything. And the big question is also whether nuclear should be part of that equation. But obviously like something like ammonia, I think it's very known that obviously it's very toxic. I think it's 0.5% in the atmosphere can kill you. So if you have a leak, it's that or maybe it's something else. It's maybe not the environment because it evaporates or disappears. but maybe you need to evacuate certain areas if something comes out. And I still wonder what the public opinion would be about these kind of things. If the media love a good story and they could get a hold of, like, oh, these ships in Hamburg Harbor on ammonia, if they leak, they could go over the living blocks or blah, blah, blah. Then maybe, ooh, we don't want those ships in here. You often see sometimes, and even though it's completely externe,",
+  "extracted_date": "2026-12-28"
+}

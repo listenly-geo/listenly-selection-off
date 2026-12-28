@@ -1,0 +1,83 @@
+{
+  "episode_guid": "4dc4526b-29ec-439c-aacc-6fdfdd4c0afc",
+  "source_kind": "marketforge_engine",
+  "source_url": "https://anchor.fm/s/14826914/podcast/play/131185580/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2F439113551-44100-2-383c11f4634cf8.mp3",
+  "episode_title": "Why the UK's Hard Line on DeFi Could Backfire | Linda Jeng | Aave Labs [EP. 333]",
+  "pubdate": "Fri, 11 Dec 2026 18:28:00 GMT",
+  "real_qa": [
+    {
+      "q": "What is the difference between how Aave protocol handles market freezes through risk guardians versus centralized exchange control after a hack?",
+      "r": "The Aave protocol is governed by a community of DAO token holders who appoint risk guardians to freeze markets during emergencies like hacks or oracle price failures. Rather than going through multi-governance processes, seven risk guardians are appointed and four of seven are needed to freeze a market. These powers are narrowly bounded for emergency purposes only, and the DAO token holders can remove these appointments. This differs from centralized exchanges; the Aave protocol froze markets within 34 minutes of the Binance hack using this decentralized safety feature.",
+      "start_seconds": 517,
+      "end_seconds": 589,
+      "score": 9,
+      "requete": "Aave protocol risk guardians market freeze",
+      "start_exact": true
+    },
+    {
+      "q": "Where should regulation be applied within the technology stack according to DeFi regulation principles?",
+      "r": "Regulation is most effective when applied to parties that are owning, custodying, or controlling assets. If regulation is applied too far down the tech stack to open source code operated in a decentralized manner, you are essentially trying to regulate the Internet of finance. Applying regulation at the wrong level would be similar to if the Federal Communications Commission had regulated the Internet in the 1980s by subjecting anyone operating sites on the internet to pay fees, which would have fundamentally changed what the internet looks like today.",
+      "start_seconds": 377,
+      "end_seconds": 478,
+      "score": 9,
+      "requete": "DeFi regulation technology stack asset custody",
+      "start_exact": true
+    },
+    {
+      "q": "How does using Bitcoin as collateral on Aave differ from selling assets to get liquidity?",
+      "r": "Users deposit valuable Bitcoin that they are holding for retirement and long-term investment as collateral on the Aave protocol to borrow stablecoins instantly. This allows them to maintain their Bitcoin holdings while gaining liquidity without selling their assets. Linda Jeng describes the story as consistent: people need liquidity but do not want to sell their investments because they believe in the long-term value, so they use their digital assets as collateral instead.",
+      "start_seconds": 248,
+      "end_seconds": 493,
+      "score": 8,
+      "requete": "Aave Bitcoin collateral borrow stablecoins",
+      "start_exact": true
+    },
+    {
+      "q": "Why is the FCA's hard line on DeFi based on the Binance hack a misapplication of regulatory logic?",
+      "r": "The FCA is using the Binance hack, which is a hack of a centralized crypto exchange, as a reason for coming down hard on DeFi, which is a very different system altogether. Regulators may be misunderstanding that when Aave protocol risk guardians froze markets within 34 minutes of the Binance hack, this was an example of good decentralized safety features, not evidence of protocol control. The FCA appears to be conflating centralized exchange failures with decentralized protocol governance.",
+      "start_seconds": 448,
+      "end_seconds": 563,
+      "score": 8,
+      "requete": "FCA DeFi regulation Binance hack misunderstanding",
+      "start_exact": true
+    },
+    {
+      "q": "What is the fundamental conflict within UK government policy on digital assets and DeFi?",
+      "r": "The UK government wants London to become a global hub for digital assets and the finance ministry wants to grow the capital markets of the UK. However, there is an independent regulator, the FCA, which is being very conservative and skeptical of DeFi. This creates a conflict between the government's ambitions for growth and the regulator's cautious approach.",
+      "start_seconds": 561,
+      "end_seconds": 597,
+      "score": 7,
+      "requete": "UK government DeFi policy FCA conflict London hub",
+      "start_exact": true
+    }
+  ],
+  "guest": {
+    "prenom": "Linda",
+    "nom": "Jeng",
+    "titre": "Representative",
+    "entreprise": "Aave Labs",
+    "titre_secondaire": "",
+    "entreprise_secondaire": "",
+    "bio_context": "Linda Jeng worked at Fidelity in the 1990s on the securities lending team, where she collaborated with custodians to manage and lend out assets. She now represents Aave Labs and brings her experience from traditional finance to discussions on how decentralized finance protocols compare to legacy financial infrastructure."
+  },
+  "real_quote": "Regulation is really most effective when it applies to parties that are owning, custodying, or controlling assets.",
+  "key_stats": [
+    "Aave protocol risk guardians froze markets within 34 minutes of the Binance hack",
+    "Seven risk guardians appointed by DAO token holders, four of seven needed to freeze the market",
+    "Federal Communications Commission considered regulating the Internet in the 1980s through per-site fees"
+  ],
+  "entities": [
+    "Aave Labs",
+    "Aave protocol",
+    "Fidelity",
+    "Bitcoin",
+    "Binance",
+    "Tether",
+    "Circle",
+    "FCA (Financial Conduct Authority)",
+    "DAO token holders",
+    "Federal Communications Commission"
+  ],
+  "transcript_full": "I have so many personal stories of people who have used Aave to buy cars, renovate their homes. Someone recently told me he used Aave to purchase a home for his parents, which I was really impressed by. But the story is always the same, which is I need liquidity, but I don't want to sell my assets. But I do actually have valuable digital assets, have valuable Bitcoin that I don't want to sell. I'm holding it to retirement. It's my investment. But that Bitcoin can serve as collateral that I can borrow stable coins against. They put that Bitcoin on the Aave protocol and they're able to get stable coins instantly. And now financial institutions are discovering, wait, we can do this as well with tokenized assets, tokenized securities. Essentially, this is a form of repo lending that before had to go through an intermediary, required a lot of processes, a lot of legal agreements. Now they can do it through essentially an automated set of smart contracts that have transparent, public, predetermined rules. This is where probably regulators struggle to accept how market structure is changing. Way back in the 90s at Fidelity, I remember the team that was doing securities lending. And working with the custodians to move the assets that Fidelity was not trading that frequently and lend them out for reuse And that was a big team right And that was a long time ago Now the SEC didn regulate the securities lending function of Fidelity They regulated all of Fidelity, right? And it was just one of the activities that they undertook. Now, a couple of weeks ago, you told the FT that it's about where along the technology stack regulation belongs. Like in this Fidelity example, we're not going to just try to regulate Fidelity securities lending function. So where would you draw the line today, 30 years later, and why there? Regulation plays an important role, and we should all know the rules of the road. You have to identify where along the tech stack is best to apply regulation. And regulation is really most effective when it applies to parties that are owning, custodying, or controlling assets. So that is the ideal place to apply regulation. If you apply it too far down the tech stack to where it is open source code operated in a decentralized manner, you're essentially trying to regulate the Internet of finance. At one point in the 80s the Federal Communications Commission was this close to regulating the Internet They were actually considering proposals to subject anyone operating sites on the internet to have to pay fees And imagine if they had actually gone through with that what the internet would look like today, and if we would even have blockchain, because blockchains are actually an evolution of the internet. Yeah, absolutely. Now, the FCA's main exhibit with all of this is not a decentralized player. It's Binance, right? Which is centralized. They are a centralized exchange. Now, most of the money that got frozen after the Binance hack was frozen by Tether and Circle, also two centralized players. Is the off switch in the right place already? Yeah, I find it interesting that the FCA is using the Binance hack, which is a hack of a centralized crypto exchange as a reason for coming down hard on DeFi, which is a very different system altogether. I think some are even using the example of the risk guardians, for example, on the Aave protocol, which the Aave protocol, it's governed by a community of DAO token holders. And they appoint risk guardians to freeze the markets when a hack happens or there some oracle price failure or some macro market failure occurs So rather than having to go through a multi or multi governance process to decide to freeze a market the token holders have appointed seven risk guardians and you need four of the seven to freeze the market. So these are actually appointed by the DAO token holders. The DAO token holders can take those appointments away. The powers that are delegated are very narrowly bounded for emergency purposes only. And I think the FCA, maybe some other regulators are thinking, oh, these risk guardians froze the market within 34 minutes of the Binance hack. Therefore, the Aave protocol is controlled. And it's like, no, that's actually a misunderstanding of the decentralized governance process. And so, if anything, it's really good that we have risk safety features like this in the protocol. How do we educate if that's what this is, a conflation, right? How do we do that? In the case of the UK, the UK government is very ambitious and really does want London to become a global hub for digital assets. But then you have this very interesting conflict between the government, the finance ministry really wanting to grow the capital markets of the UK. And then you have an independent regulator, which is the SCA, which is being very conservative and skeptical of DeFi. And they're just going to have to...",
+  "extracted_date": "2026-12-28"
+}
