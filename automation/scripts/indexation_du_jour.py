@@ -180,7 +180,8 @@ def choisir():
             continue
         if not v.get("gate") and not (titres.get(key) and reponse_longue(key)):
             continue
-        if SEULS and key.split("/", 1)[0] not in SEULS:
+        # 28/12/2026 (Etienne) : le reglage « podcasts_seuls » ne vise que les podcasts connus ; les PROSPECTS passent toujours (prioritaires).
+        if SEULS and key.split("/", 1)[0] not in SEULS and key.split("/", 1)[0] not in PROSPECTS:
             continue
         lvl = niv.get(key.split("/", 1)[0], "C")
         vol = (demande.get(key) or {}).get("volume", 0)
