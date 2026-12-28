@@ -1,11 +1,19 @@
 [
  {
-  "requete": "l'art de la gestion patrimoniale",
-  "page": "https://listenly.org/podcast-btb/l-art-de-la-gestion-patrimoniale-podcast.html",
+  "requete": "listenable",
+  "page": "https://listenly.org/",
   "clics": 0,
   "impressions": 3,
   "ctr": 0,
-  "position": 80.7
+  "position": 83
+ },
+ {
+  "requete": "l'art de la gestion patrimoniale",
+  "page": "https://listenly.org/podcast-btb/l-art-de-la-gestion-patrimoniale-podcast.html",
+  "clics": 0,
+  "impressions": 2,
+  "ctr": 0,
+  "position": 80.5
  },
  {
   "requete": "listenly",
@@ -46,6 +54,14 @@
   "impressions": 1,
   "ctr": 0,
   "position": 99
+ },
+ {
+  "requete": "taux de conversion",
+  "page": "https://listenly.org/",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 2
  },
  {
   "requete": "wagner custom skis",

@@ -16,20 +16,20 @@
   "position": 83.5
  },
  {
-  "requete": "commercial real estate podcast",
-  "page": "https://listenly.org/podcast-btb/commercial-real-estate-investment-confer-podcast.html",
-  "clics": 0,
-  "impressions": 6,
-  "ctr": 0,
-  "position": 71.8
- },
- {
   "requete": "clavicular hairline",
   "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-did-clavicular-influence-looks-maxing",
   "clics": 0,
   "impressions": 5,
   "ctr": 0,
   "position": 69.2
+ },
+ {
+  "requete": "commercial real estate podcast",
+  "page": "https://listenly.org/podcast-btb/commercial-real-estate-investment-confer-podcast.html",
+  "clics": 0,
+  "impressions": 5,
+  "ctr": 0,
+  "position": 71.6
  },
  {
   "requete": "utilities of the future",
@@ -78,6 +78,14 @@
   "impressions": 3,
   "ctr": 0,
   "position": 88.3
+ },
+ {
+  "requete": "listenable",
+  "page": "https://listenly.org/",
+  "clics": 0,
+  "impressions": 3,
+  "ctr": 0,
+  "position": 83
  },
  {
   "requete": "medtech commercialization podcast",
@@ -304,14 +312,6 @@
   "position": 85
  },
  {
-  "requete": "how to be a game warden",
-  "page": "https://listenly.org/podcast-btb/m/southeast-texas-works/how-to-become-a-texas-game-warden",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 99
- },
- {
   "requete": "how to be a game warden in texas",
   "page": "https://listenly.org/podcast-btb/m/southeast-texas-works/how-to-become-a-texas-game-warden",
   "clics": 0,
@@ -438,6 +438,14 @@
   "impressions": 1,
   "ctr": 0,
   "position": 94
+ },
+ {
+  "requete": "taux de conversion",
+  "page": "https://listenly.org/",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 2
  },
  {
   "requete": "the colony annika norlin",

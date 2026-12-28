@@ -805,6 +805,13 @@
   "position": 88.3
  },
  {
+  "requete": "listenable",
+  "clics": 0,
+  "impressions": 3,
+  "ctr": 0,
+  "position": 83
+ },
+ {
   "requete": "logistics podcast",
   "clics": 0,
   "impressions": 3,
@@ -2483,6 +2490,13 @@
   "impressions": 1,
   "ctr": 0,
   "position": 10
+ },
+ {
+  "requete": "taux de conversion",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 2
  },
  {
   "requete": "tbpn",
