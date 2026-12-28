@@ -460,6 +460,15 @@ def main():
     except Exception:
         tok = None
     cands, titres = choisir()
+    # 28/12/2026 (Etienne) : stock de fiches prospects disponibles, lu par le moteur d'extraction (moteur-marketforge-gha) pour decider
+    # s'il doit extraire des podcasts connus (seulement si le stock est sous le seuil). Fichier public : data/stock_prospects.json.
+    try:
+        _pc = [c for c in cands if c[0] in PROSPECTS]
+        json.dump({"date": datetime.date.today().isoformat(), "fiches": len(_pc), "podcasts": len({c[0] for c in _pc}),
+                   "note": "fiches prospects proposables (notees, jamais demandees a Google) au moment du choix du jour"},
+                  open(f"{PAGES}/data/stock_prospects.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+    except Exception:
+        pass
     sonder_lot([a + "/" + b for a, b, _ in cands], 400)
     def _en_ligne(c):
         return (EN_LIGNE.get(c[0] + "/" + c[1]) or {}).get("status") == 200
