@@ -420,6 +420,13 @@
   "position": 12.4
  },
  {
+  "page": "https://listenly.org/podcast/show/the-crexi-commercial-real-estate-podcast",
+  "clics": 0,
+  "impressions": 14,
+  "ctr": 0,
+  "position": 11.6
+ },
+ {
   "page": "https://listenly.org/podcast/show/zendesk-insights-exploring-the-trends-technologies-and-innovations-shaping-the-future-of-customer-service",
   "clics": 0,
   "impressions": 14,
@@ -441,18 +448,18 @@
   "position": 43.5
  },
  {
+  "page": "https://listenly.org/podcast-btb/the-rest-is-history-podcast.html",
+  "clics": 0,
+  "impressions": 13,
+  "ctr": 0,
+  "position": 25.8
+ },
+ {
   "page": "https://listenly.org/podcast-btb/vivlio-health-improving-the-medical-reco-podcast.html",
   "clics": 0,
   "impressions": 13,
   "ctr": 0,
   "position": 8.6
- },
- {
-  "page": "https://listenly.org/podcast/show/the-crexi-commercial-real-estate-podcast",
-  "clics": 0,
-  "impressions": 13,
-  "ctr": 0,
-  "position": 12.1
  },
  {
   "page": "https://listenly.org/podcast-btb/b2b-healthcare-marketing-strategies-to-b-podcast.html",
@@ -476,13 +483,6 @@
   "position": 7.7
  },
  {
-  "page": "https://listenly.org/podcast-btb/the-rest-is-history-podcast.html",
-  "clics": 0,
-  "impressions": 12,
-  "ctr": 0,
-  "position": 27.8
- },
- {
   "page": "https://listenly.org/podcast-btb/the-rev-up-podcast.html",
   "clics": 0,
   "impressions": 12,
@@ -502,6 +502,13 @@
   "impressions": 11,
   "ctr": 0.0909,
   "position": 13.7
+ },
+ {
+  "page": "https://listenly.org/",
+  "clics": 0,
+  "impressions": 11,
+  "ctr": 0,
+  "position": 39.7
  },
  {
   "page": "https://listenly.org/podcast-btb/m/the-toddle-about-show/ca6f9f1469",
@@ -642,13 +649,6 @@
   "impressions": 9,
   "ctr": 0.1111,
   "position": 19.7
- },
- {
-  "page": "https://listenly.org/",
-  "clics": 0,
-  "impressions": 9,
-  "ctr": 0,
-  "position": 30.1
  },
  {
   "page": "https://listenly.org/podcast-btb/animation-industry-podcast-podcast.html",
@@ -3029,6 +3029,13 @@
   "impressions": 1,
   "ctr": 0,
   "position": 8
+ },
+ {
+  "page": "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/why-do-generations-differ-in-ai-adoption",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 84
  },
  {
   "page": "https://listenly.org/podcast-btb/m/beyond-luxury/1a55291ad7",

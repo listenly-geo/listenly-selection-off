@@ -469,6 +469,13 @@
   "position": 29.2
  },
  {
+  "requete": "listenable",
+  "clics": 0,
+  "impressions": 5,
+  "ctr": 0,
+  "position": 83
+ },
+ {
   "requete": "medtech commercialization podcast",
   "clics": 0,
   "impressions": 5,
@@ -803,13 +810,6 @@
   "impressions": 3,
   "ctr": 0,
   "position": 88.3
- },
- {
-  "requete": "listenable",
-  "clics": 0,
-  "impressions": 3,
-  "ctr": 0,
-  "position": 83
  },
  {
   "requete": "logistics podcast",
