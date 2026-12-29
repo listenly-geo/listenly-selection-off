@@ -1688,5 +1688,25 @@
   "essai": "",
   "resultat": "",
   "note": "Liste du jour archivee automatiquement"
+ },
+ "2026-12-29": {
+  "urls_demandees": [
+   "https://listenly.org/podcast-btb/m/the-trimetric-roadmap-podcast-with-scott/bd88b38d9a",
+   "https://listenly.org/podcast-btb/m/building-pa-podcast/e172bf74a4",
+   "https://listenly.org/podcast-btb/m/conpulse-the-construction-podcast-by-pal/2f930812fc",
+   "https://listenly.org/podcast-btb/m/driven-for-success/ad36b79c69",
+   "https://listenly.org/podcast-btb/m/sorry-we-re-closed-with-pat-light/f65f18e239",
+   "https://listenly.org/podcast-btb/m/the-conference-room/0172e39a39",
+   "https://listenly.org/podcast-btb/m/proven-podcast/2e7a4f9849",
+   "https://listenly.org/podcast-btb/m/the-aerospace-executive-podcast/def52469dc"
+  ],
+  "urls_en_attente": [],
+  "deja_indexees": [
+   "https://listenly.org/podcast-btb/m/the-single-source/3c4058f378",
+   "https://listenly.org/podcast-btb/m/wired-stories-of-impactful-women/3b25ca0049"
+  ],
+  "essai": "",
+  "resultat": "8 demandes faites dans Search Console le 29/12 (Indexation demandee) ; 2 fiches deja sur Google (non redemandees)",
+  "note": "Vague du 29/12 faite avec Claude in Chrome apres accord d Etienne"
  }
 }
