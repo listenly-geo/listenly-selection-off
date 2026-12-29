@@ -4359,6 +4359,106 @@
 "score_final": 45,
 "t": 248
 },
+"abstract-essay/365518c09f": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Abstract Essay",
+"podcast": "abstract-essay",
+"question": "How does frequency healing affect nonverbal autistic children's behavior and communication?",
+"score": 63,
+"score_final": 50,
+"t": 776
+},
+"abstract-essay/7c15f43913": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 11,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Abstract Essay",
+"podcast": "abstract-essay",
+"question": "What are the autism rates in children today compared to Rita Dickinson's childhood?",
+"score": 71,
+"score_final": 57,
+"t": 707
+},
+"abstract-essay/7dc4c9394e": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Abstract Essay",
+"podcast": "abstract-essay",
+"question": "What is frequency healing and how does the technology work for beginners?",
+"score": 63,
+"score_final": 50,
+"t": 554
+},
+"abstract-essay/7e73121ea3": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Abstract Essay",
+"podcast": "abstract-essay",
+"question": "Why does frequency healing sometimes address different health areas than a patient's initial complaint?",
+"score": 51,
+"score_final": 41,
+"t": 600
+},
+"abstract-essay/c66438ebf2": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Abstract Essay",
+"podcast": "abstract-essay",
+"question": "What is the leading cause of divorce among parents in America according to frequency healing practitioners?",
+"score": 63,
+"score_final": 50,
+"t": 802
+},
 "access-granted/025d55dfaa": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -52498,6 +52598,86 @@
 "score": 86,
 "score_final": 69,
 "t": 1131
+},
+"fitness-technology/061998a035": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 3,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "Fitness + Technology",
+"podcast": "fitness-technology",
+"question": "Why do integrators in fitness businesses often get dismissed as curmudgeons rather than strategic realists?",
+"score": 73,
+"score_final": 58,
+"t": 904
+},
+"fitness-technology/4a12c8082b": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Fitness + Technology",
+"podcast": "fitness-technology",
+"question": "What is the core challenge preventing fitness business scaling according to Shannon Fable?",
+"score": 66,
+"score_final": 53,
+"t": 718
+},
+"fitness-technology/e3670a1cd5": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 25
+},
+"gate": false,
+"impressions": 0,
+"nom": "Fitness + Technology",
+"podcast": "fitness-technology",
+"question": "How does fitness technology adoption driven by FOMO and lack of discipline harm business outcomes?",
+"score": 86,
+"score_final": 69,
+"t": 1011
+},
+"fitness-technology/f756ea864f": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Fitness + Technology",
+"podcast": "fitness-technology",
+"question": "What is the EOS entrepreneurial operating system and how does it help fitness business leaders avoid visionary whiplash?",
+"score": 66,
+"score_final": 53,
+"t": 859
 },
 "flavors-unknown-podcast/01b56f16b4": {
 "bonus_recherche": 0,
@@ -102219,6 +102399,106 @@
 "score_final": 61,
 "t": 1351
 },
+"ransomware-rewind/37b74f47ee": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 3,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "Ransomware Rewind",
+"podcast": "ransomware-rewind",
+"question": "What guardrails and testing methods should developers use to ensure code security for end users?",
+"score": 73,
+"score_final": 58,
+"t": 820
+},
+"ransomware-rewind/675d4de30b": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 3,
+"sujet": 25
+},
+"gate": false,
+"impressions": 0,
+"nom": "Ransomware Rewind",
+"podcast": "ransomware-rewind",
+"question": "What types of industries beyond healthcare and finance contain private information that could be exposed through AI workflows?",
+"score": 83,
+"score_final": 66,
+"t": 1012
+},
+"ransomware-rewind/9929f4a23b": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 3,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "Ransomware Rewind",
+"podcast": "ransomware-rewind",
+"question": "How does data protection software block personally identifiable information from reaching large language models while still allowing AI workflows to function?",
+"score": 73,
+"score_final": 58,
+"t": 1027
+},
+"ransomware-rewind/b3ec783379": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 8,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "Ransomware Rewind",
+"podcast": "ransomware-rewind",
+"question": "What percentage of AI employee workers have pasted personally identifiable information into ChatGPT or Claude according to IBM research?",
+"score": 63,
+"score_final": 50,
+"t": 908
+},
+"ransomware-rewind/bdda1334a7": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 3,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "Ransomware Rewind",
+"podcast": "ransomware-rewind",
+"question": "Why should AI agents be configured with specific tasks and narrow scope rather than unrestricted access to language models?",
+"score": 73,
+"score_final": 58,
+"t": 875
+},
 "raptor-report/02808d6757": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -108018,6 +108298,66 @@
 "score": 66,
 "score_final": 53,
 "t": 1653
+},
+"sheep-fever/0c7ef480cf": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 5,
+"maillage": 5,
+"richesse": 11,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Sheep Fever",
+"podcast": "sheep-fever",
+"question": "What was the bighorn sheep permit payment dispute that Wild Sheep Foundation faced after selling two tags?",
+"score": 41,
+"score_final": 33,
+"t": 1829
+},
+"sheep-fever/4a768dc21d": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 8,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "Sheep Fever",
+"podcast": "sheep-fever",
+"question": "What did Terry predict about Wild Sheep Foundation leadership longevity when Greg started?",
+"score": 63,
+"score_final": 50,
+"t": 1717
+},
+"sheep-fever/4a8a4467d9": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 8,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "Sheep Fever",
+"podcast": "sheep-fever",
+"question": "When did Wild Sheep Foundation change its name and what were the early operational challenges?",
+"score": 63,
+"score_final": 50,
+"t": 1618
 },
 "shift-thrive-ceo-insights-on-driving-cha/026148f587": {
 "bonus_recherche": 0,
@@ -120987,7 +121327,7 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 10,
-"richesse": 6,
+"richesse": 15,
 "sujet": 5
 },
 "gate": false,
@@ -120995,8 +121335,8 @@
 "nom": "The Bob Lefsetz Podcast",
 "podcast": "the-bob-lefsetz-podcast",
 "question": "What is the Iron Byron and how did Pete Wagner use it to test golf equipment?",
-"score": 56,
-"score_final": 45,
+"score": 65,
+"score_final": 52,
 "t": 638
 },
 "the-bob-lefsetz-podcast/e6810db1d5": {
@@ -131819,6 +132159,106 @@
 "score_final": 69,
 "t": 429
 },
+"the-foster-friendly-podcast/15b2bfbbee": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Foster Friendly Podcast",
+"podcast": "the-foster-friendly-podcast",
+"question": "What do kids in foster care really need according to Cory McKinney?",
+"score": 63,
+"score_final": 50,
+"t": 1118
+},
+"the-foster-friendly-podcast/422a9880b9": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Foster Friendly Podcast",
+"podcast": "the-foster-friendly-podcast",
+"question": "What is one key characteristic of a good foster parent according to Cory McKinney?",
+"score": 63,
+"score_final": 50,
+"t": 1095
+},
+"the-foster-friendly-podcast/65ccb01678": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Foster Friendly Podcast",
+"podcast": "the-foster-friendly-podcast",
+"question": "How should foster parents meet children exactly where they are emotionally?",
+"score": 76,
+"score_final": 61,
+"t": 925
+},
+"the-foster-friendly-podcast/6eaef4e29d": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 3,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Foster Friendly Podcast",
+"podcast": "the-foster-friendly-podcast",
+"question": "Why do foster children struggle to process and express their emotions when entering a new home?",
+"score": 73,
+"score_final": 58,
+"t": 1085
+},
+"the-foster-friendly-podcast/dc627f7282": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Foster Friendly Podcast",
+"podcast": "the-foster-friendly-podcast",
+"question": "What is a critical mistake new foster parents make when children first arrive in their home?",
+"score": 48,
+"score_final": 38,
+"t": 1162
+},
 "the-fractional-cmo-podcast/38f5d85b1b": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -140898,6 +141338,106 @@
 "score": 63,
 "score_final": 50,
 "t": 1260
+},
+"the-people-s-conversation-with-santiago/436ac86244": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 11,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The People’s Conversation with Santiago Avila, Jr.",
+"podcast": "the-people-s-conversation-with-santiago",
+"question": "What does Florida's law prohibit regarding sexual education in elementary grades?",
+"score": 71,
+"score_final": 57,
+"t": 540
+},
+"the-people-s-conversation-with-santiago/44ba352444": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The People’s Conversation with Santiago Avila, Jr.",
+"podcast": "the-people-s-conversation-with-santiago",
+"question": "Should parents have equal rights in education regardless of sexual orientation or family structure?",
+"score": 66,
+"score_final": 53,
+"t": 587
+},
+"the-people-s-conversation-with-santiago/5fdbfc4d0e": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The People’s Conversation with Santiago Avila, Jr.",
+"podcast": "the-people-s-conversation-with-santiago",
+"question": "Does Florida's education law remove rights from LGBTQ+ families according to Susana?",
+"score": 66,
+"score_final": 53,
+"t": 600
+},
+"the-people-s-conversation-with-santiago/bae25f48aa": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The People’s Conversation with Santiago Avila, Jr.",
+"podcast": "the-people-s-conversation-with-santiago",
+"question": "What specific book content was taught in Florida schools that concerned parents?",
+"score": 63,
+"score_final": 50,
+"t": 773
+},
+"the-people-s-conversation-with-santiago/bd721bf16a": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The People’s Conversation with Santiago Avila, Jr.",
+"podcast": "the-people-s-conversation-with-santiago",
+"question": "What is the purpose of inclusive sexual education for LGBTQ+ children according to community advocates?",
+"score": 63,
+"score_final": 50,
+"t": 854
 },
 "the-perpetual-wealth-podcast/076670be06": {
 "bonus_recherche": 0,
@@ -152359,6 +152899,106 @@
 "score_final": 64,
 "t": 798
 },
+"trek-through-time/236828c4f4": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 0,
+"maillage": 10,
+"richesse": 11,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Trek Through Time",
+"podcast": "trek-through-time",
+"question": "Who was identified in the Jesse James gang escape as the wounded 'blackleg' and how was identity confusion resolved?",
+"score": 41,
+"score_final": 33,
+"t": 1939
+},
+"trek-through-time/95c90773f1": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Trek Through Time",
+"podcast": "trek-through-time",
+"question": "What role did Cole Younger play as a source for Jesse James gang mythology and how reliable was his account?",
+"score": 56,
+"score_final": 45,
+"t": 1858
+},
+"trek-through-time/bd09b182ba": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 11,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Trek Through Time",
+"podcast": "trek-through-time",
+"question": "What is the Friday night raid event format used by Trek Through Time for historical reenactments?",
+"score": 61,
+"score_final": 49,
+"t": 2128
+},
+"trek-through-time/d703c6aaba": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 5,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Trek Through Time",
+"podcast": "trek-through-time",
+"question": "Why is eyewitness testimony about the Jesse James bank raid unreliable for determining the exact number of robbers?",
+"score": 41,
+"score_final": 33,
+"t": 1881
+},
+"trek-through-time/f2a1e2e75b": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 0,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Trek Through Time",
+"podcast": "trek-through-time",
+"question": "How many men were actually involved in the September 7, 1876 bank robbery on which the Jesse James gang mythology is based?",
+"score": 36,
+"score_final": 29,
+"t": 1798
+},
 "tried-and-tested-podcast/2235152e18": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -161658,6 +162298,66 @@
 "score": 93,
 "score_final": 74,
 "t": 1044
+},
+"your-employment-matters-with-beverly-wil/6abd7064a3": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Your Employment Matters with Beverly Williams",
+"podcast": "your-employment-matters-with-beverly-wil",
+"question": "How did Dr. Allen Lycka discover he had chronic Lyme disease instead of ALS?",
+"score": 51,
+"score_final": 41,
+"t": 723
+},
+"your-employment-matters-with-beverly-wil/ad62bd0d67": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Your Employment Matters with Beverly Williams",
+"podcast": "your-employment-matters-with-beverly-wil",
+"question": "What is Dr. Allen Lycka's philosophy on dealing with life challenges and adversity?",
+"score": 51,
+"score_final": 41,
+"t": 981
+},
+"your-employment-matters-with-beverly-wil/e798fe6315": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 5,
+"maillage": 5,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Your Employment Matters with Beverly Williams",
+"podcast": "your-employment-matters-with-beverly-wil",
+"question": "What is Live with the Famous Unshakeable Dr. Al and how many listeners does it reach?",
+"score": 38,
+"score_final": 30,
+"t": 1032
 },
 "your-next-dollar-money-management-for-hi/013645a7dd": {
 "bonus_recherche": 0,

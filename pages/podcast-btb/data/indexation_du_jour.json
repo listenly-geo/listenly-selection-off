@@ -1,5 +1,5 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "mode": "liste a traiter dans Claude + Chrome (demande d'indexation manuelle, validation par page)",
  "repartition": {
   "prospect": 10,
@@ -12,8 +12,8 @@
  "a_rendre_indexables": 0,
  "urls": [
   {
-   "url": "https://listenly.org/podcast-btb/m/max-and-the-supplychainheroes/2b93c3598e",
-   "titre": "How can AI improve demand forecasting? | Listenly",
+   "url": "https://listenly.org/podcast-btb/m/the-trimetric-roadmap-podcast-with-scott/bd88b38d9a",
+   "titre": "What's the difference in credit types? | Listenly",
    "score_qualite": 80,
    "source": "prospect",
    "http": 200,
@@ -22,48 +22,8 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/more-2-marketing-podcast-expert-advice-o/b5e889c1b4",
-   "titre": "How can teams increase AI visibility? | Listenly",
-   "score_qualite": 80,
-   "source": "prospect",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/rev-up-accelerating-your-growth/630cb79a28",
-   "titre": "How does revenue operations improve conversion? | Listenly",
-   "score_qualite": 80,
-   "source": "prospect",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/the-cannabis-accounting-podcast/cc175d0307",
-   "titre": "Optimal cannabis inventory aging threshold? | Listenly",
-   "score_qualite": 80,
-   "source": "prospect",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/empowering-industry-podcast-a-production/be01356949",
-   "titre": "How do logistics channels improve shipment? | Listenly",
-   "score_qualite": 78,
-   "source": "prospect",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/coffee-cap-rates-commercial-real-estate/9fe92fe185",
-   "titre": "What CRE indicators should investors monitor? | Listenly",
+   "url": "https://listenly.org/podcast-btb/m/building-pa-podcast/e172bf74a4",
+   "titre": "What challenges face TechCentro trades? | Listenly",
    "score_qualite": 77,
    "source": "prospect",
    "http": 200,
@@ -72,8 +32,8 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/founders/b62731bd03",
-   "titre": "How should entrepreneurs validate ideas? | Listenly",
+   "url": "https://listenly.org/podcast-btb/m/the-single-source/3c4058f378",
+   "titre": "How should LPs allocate capital to real estate? | Listenly",
    "score_qualite": 77,
    "source": "prospect",
    "http": 200,
@@ -82,9 +42,9 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/the-mastering-commercial-real-estate-pod/08353d0c39",
-   "titre": "How do relationships scale real estate? | Listenly",
-   "score_qualite": 77,
+   "url": "https://listenly.org/podcast-btb/m/conpulse-the-construction-podcast-by-pal/2f930812fc",
+   "titre": "How do prices affect buying behavior? | Listenly",
+   "score_qualite": 76,
    "source": "prospect",
    "http": 200,
    "existante": true,
@@ -92,9 +52,9 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/the-single-source/0f600a27af",
-   "titre": "How does low-basis acquisition differ in PE? | Listenly",
-   "score_qualite": 77,
+   "url": "https://listenly.org/podcast-btb/m/driven-for-success/ad36b79c69",
+   "titre": "How does driver tracking improve decisions? | Listenly",
+   "score_qualite": 76,
    "source": "prospect",
    "http": 200,
    "existante": true,
@@ -102,9 +62,49 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/the-treppwire-podcast-a-commercial-real/7a27fd3db5",
-   "titre": "How do refinancing patterns change? | Listenly",
-   "score_qualite": 77,
+   "url": "https://listenly.org/podcast-btb/m/sorry-we-re-closed-with-pat-light/f65f18e239",
+   "titre": "How does social media affect bar behavior? | Listenly",
+   "score_qualite": 76,
+   "source": "prospect",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/the-conference-room/0172e39a39",
+   "titre": "What is digital transformation definition? | Listenly",
+   "score_qualite": 76,
+   "source": "prospect",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/proven-podcast/2e7a4f9849",
+   "titre": "What is the cost of drug pricing? | Listenly",
+   "score_qualite": 75,
+   "source": "prospect",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/the-aerospace-executive-podcast/def52469dc",
+   "titre": "What electronic components are scarce from AI? | Listenly",
+   "score_qualite": 75,
+   "source": "prospect",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/wired-stories-of-impactful-women/3b25ca0049",
+   "titre": "What are Rotary governor responsibilities? | Listenly",
+   "score_qualite": 75,
    "source": "prospect",
    "http": 200,
    "existante": true,
@@ -129,8 +129,8 @@
    "raison": "le titre parle d'un autre sujet que la question (Supreme, Court)"
   },
   {
-   "cle": "building-pa-podcast/e172bf74a4",
-   "titre": "Construction trades program challenges? | Listenly",
+   "cle": "powerline-podcast/fbe819448a",
+   "titre": "What are the relationship? | Listenly",
    "raison": "titre trop court ou trop vague pour une recherche"
   }
  ]

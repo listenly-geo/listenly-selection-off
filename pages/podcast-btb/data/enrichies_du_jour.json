@@ -1,8 +1,7 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "cles": [
-  "masters-of-scale/22c854e2df",
-  "the-daily-podcast/a6740df2a9"
+  "the-bob-lefsetz-podcast/d732129b11"
  ],
  "rapport": [
   {
@@ -34,13 +33,6 @@
    "cle": "guy-kawasaki-s-remarkable-people/025802408d",
    "question": "What did the Department of Justice reveal about using generative AI software Everlaw to redact the Epstein files?",
    "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "masters-of-scale/22c854e2df",
-   "question": "How should leaders approach leading without title and developing the next generation of leaders in a remote work environment?",
-   "resultat": "ok",
-   "titre": "How to lead without title remotely? | Masters of Scale"
   },
   {
    "groupe": "connu",
@@ -146,6 +138,12 @@
   },
   {
    "groupe": "connu",
+   "cle": "the-daily-podcast/906dbf03d6",
+   "question": "What is the legal question about the Supreme Court's authority to intervene in third country deportations under section 1252 of immigration law?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
    "cle": "the-diary-of-a-ceo-with-steven-bartlett/c1568118e2",
    "question": "What is Daniel Ek's current philosophy on company culture, and how has his perspective evolved since founding Spotify?",
    "resultat": "transcription insuffisante"
@@ -208,12 +206,6 @@
    "groupe": "connu",
    "cle": "the-bob-lefsetz-podcast/1190d3c92f",
    "question": "What was the Autumn Records label and its connection to early San Francisco rock bands?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/906dbf03d6",
-   "question": "What is the legal question about the Supreme Court's authority to intervene in third country deportations under section 1252 of immigration law?",
    "resultat": "transcription insuffisante"
   },
   {
@@ -286,7 +278,7 @@
    "groupe": "connu",
    "cle": "the-bob-lefsetz-podcast/d732129b11",
    "question": "What is the Iron Byron and how did Pete Wagner use it to test golf equipment?",
-   "resultat": "transcription insuffisante"
+   "resultat": "ok"
   },
   {
    "groupe": "connu",
@@ -383,12 +375,6 @@
    "cle": "the-daily-podcast/a57dfd8236",
    "question": "What was the engagement announcement made by Taylor Swift and Travis Kelce on Instagram and when did it occur?",
    "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/a6740df2a9",
-   "question": "What made Carolyn Bessette Kennedy's fashion style from the 1990s become a major cultural trend after Love Story aired?",
-   "resultat": "ok"
   },
   {
    "groupe": "connu",
