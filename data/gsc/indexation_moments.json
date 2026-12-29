@@ -81,8 +81,8 @@
  },
  "16-minutes-news-by-a16z/922f63485b": {
   "page": "https://listenly.org/podcast-btb/m/16-minutes-news-by-a16z/do-malaria-vaccines-stop-spread",
-  "etat": "detectee_non_indexee",
-  "couverture": "Discovered - currently not indexed",
+  "etat": "inconnue",
+  "couverture": "URL is unknown to Google",
   "verdict": "NEUTRAL",
   "derniere_exploration": "",
   "canonique_google": "",
@@ -5431,12 +5431,12 @@
  },
  "proven-podcast/2e7a4f9849": {
   "page": "https://listenly.org/podcast-btb/m/proven-podcast/2e7a4f9849",
-  "etat": "inconnue",
-  "couverture": "URL is unknown to Google",
-  "verdict": "NEUTRAL",
-  "derniere_exploration": "",
-  "canonique_google": "",
-  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "etat": "indexee",
+  "couverture": "Submitted and indexed",
+  "verdict": "PASS",
+  "derniere_exploration": "2026-12-29T09:08:27Z",
+  "canonique_google": "https://listenly.org/podcast-btb/m/proven-podcast/2e7a4f9849",
+  "indexation": "INDEXING_ALLOWED",
   "controle": "2026-12-29"
  },
  "coffee-cap-rates-commercial-real-estate/9fe92fe185": {
