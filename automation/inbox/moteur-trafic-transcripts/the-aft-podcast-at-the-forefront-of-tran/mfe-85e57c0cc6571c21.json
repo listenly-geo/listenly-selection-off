@@ -1,0 +1,71 @@
+{
+  "episode_guid": "5f06fb39-93a6-481c-b2f0-d50801eef124",
+  "source_kind": "marketforge_engine",
+  "source_url": "https://anchor.fm/s/11e958d4/podcast/play/131099109/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F71e2e8ec-af94-d9ab-d8b4-f7e973a8c47e.mp3",
+  "episode_title": "Enabling payments makes your product sticky.",
+  "pubdate": "Thu, 10 Dec 2026 17:09:49 GMT",
+  "real_qa": [
+    {
+      "q": "Why do companies choose not to monetize payments directly and instead use them as a customer acquisition tool?",
+      "r": "Companies can choose to give away payments for free to acquire and retain customers longer, then monetize through other avenues like lending or interchange routes. This strategy creates sticky products with strong net revenue retention rates. As the speaker states, you can either make a dollar from a customer and leave a sour taste, or keep them for 10 years.",
+      "start_seconds": 558,
+      "end_seconds": 592,
+      "score": 7,
+      "requete": "monetize payments free customer retention",
+      "start_exact": true
+    },
+    {
+      "q": "What are the advantages of using stablecoins for international payments instead of SWIFT?",
+      "r": "Stablecoins enable money movement in 10 minutes or less compared to SWIFT, which is costly and slow. With SWIFT, correspondent banks clip fees along the route without visibility, and the vendor receives less money than sent. Stablecoins provide faster, cheaper, and more transparent cross-border transfers with better customer experience, making SWIFT largely unnecessary for most international payment cases.",
+      "start_seconds": 653,
+      "end_seconds": 731,
+      "score": 8,
+      "requete": "stablecoins international payments versus SWIFT",
+      "start_exact": true
+    },
+    {
+      "q": "Why are stablecoins not practical for domestic US-to-US payments?",
+      "r": "Stablecoins for domestic US payments are largely pointless because on-ramp and off-ramp costs money and is not free. Existing domestic payment rails like RTP and FedNow already provide good infrastructure. The only domestic use cases for stablecoins tend to involve shady or near-legal operations trying to obscure fraudulent activities.",
+      "start_seconds": 748,
+      "end_seconds": 780,
+      "score": 7,
+      "requete": "stablecoins domestic payments US why not",
+      "start_exact": true
+    },
+    {
+      "q": "How does FedNow and RTP change the payments landscape for domestic transactions?",
+      "r": "FedNow and RTP are emerging as good domestic payment rails that reduce the need for alternative solutions like stablecoins. The speaker expresses hope and excitement about FedNow's adoption, viewing it as part of technology's promise that things get cheaper and faster.",
+      "start_seconds": 588,
+      "end_seconds": 637,
+      "score": 6,
+      "requete": "FedNow RTP domestic payments",
+      "start_exact": true
+    }
+  ],
+  "guest": {
+    "prenom": "",
+    "nom": "",
+    "titre": "",
+    "entreprise": "",
+    "titre_secondaire": "",
+    "entreprise_secondaire": "",
+    "bio_context": ""
+  },
+  "real_quote": "You can make a dollar out for the customer and leave a sour taste in their mouth. Or you can keep them for 10 years.",
+  "key_stats": [
+    "Stablecoin international transfers: 10 minutes or less",
+    "SWIFT correspondent bank fees: $10 to $15 per transaction clipped along the route",
+    "RTP and FedNow as emerging domestic payment rails"
+  ],
+  "entities": [
+    "SWIFT",
+    "FedNow",
+    "RTP (Real-Time Payments)",
+    "ACH (Automated Clearing House)",
+    "Stablecoins",
+    "Net Revenue Retention (NRR)",
+    "Correspondent banks"
+  ],
+  "transcript_full": "um so it's and this is a very challenging thing for us because you know we're kind of like whipsawing between these different groups uh and it can be confusing so the best way to think about it just like hey the product is the product here all these three ingredients go into it and you know our time will be spent on separate areas yep um but you know big part for us is we're not really monetizing the payments. We're not really monetizing the accounting stuff, but that's enabling us to have a very sticky product where we could have good NRRs, net revenue retention rates. And the way we're just monetizing that is throughout other avenues. So similar way how like someone might monetize through having a credit card and going through the interchange route, we're kind of doing that on the lending side where that's how we're really going to monetize because, you know, I could nickel and dime someone for, you know, five cents a year. Yeah. Here. But in the grand scheme of things, if I can make a hundred bucks on the lending side, then that's that's how I'm really going to monetize these businesses. And that is honestly great use of payments, which is, well, making as I said earlier, it's beauty and horror of the payments industry, which is once you integrate with someone, Don't really move unless something Happens And that is a very clever way Of using that So just to be clear you are passing along the costs you not eating the cost of money movement correct uh primarily with the cost yeah oh wow yeah that is a surprising wow i'm surprised to hear that actually especially since you know i think i think the you know you know when we started off it might have been very low competition but now i think it's very high competition and you have banks themselves or like neo-banks themselves coming along and offering ACH for free and things like that because they're able to monetize the bank interest rates, interest fees that they're accruing. So just think as competition continues to increase, which it will, then you'll just kind of be more of a race to the bottom on the payment side. so historically in our past we were but it was always never a meaningful revenue stream for us so for the sake of just being able to acquire more customers and retain them for longer we made the trade off just like hey let's give away the payments for free and we'll not otherwise a great call honestly and a lot more businesses should do that you can make a dollar out for the customer and leave a sour taste in their mouth Or you can keep them for 10 years. That is the promise of technology right Things get cheaper That it is cheaper and faster And I mean objectively we are going that way especially with FedNow coming out And actually starting to be adopted, which is exciting, but we don't really see that just yet. So the hopes are high. And, well, we're here for that as people in payment space. Speaking of payments, you mentioned earlier and during our pre-interview call, you mentioned stable coins as another feature that is coming along. why and how are you going to use it? Great question. It's not really on the domestic side of the house. I kind of feel like the U.S. has a lot of good rails there, especially with RTP and FedNow, that the sake of doing stable coin payments here is probably, there's no real benefit. But on the international side, I think there definitely is. Today, we primarily use SWIFT. I think most international payment providers also use that. And it's costly. It's slow. The worst part is you don't actually know exactly what path the money is going to go through. You know, your bank might use some correspondent banks along the way. Those banks might be clipping $10 here, $15 here for their work that route. And you don't know what's happening. You just know the vendor Whoever is receiving the money is receiving less Yeah Those kind of combinations lead us to view okay we could actually just move this money fairly instantly like you know 10 minutes or less with stable coins into a wallet and then off-ramp it. Then that's an actual much greater customer experience for the vendor. And if the vendor's happy, the payer's happy, and everybody wins, and it's cheaper. So in that view, I think that's the real use case for it. And just kind of getting off the SWIFT network, which is a little bit unpredictable. Yeah, yeah. For cross-border, I 100% agree stablecoins are it. There's no reason to use SWIFT. The vast majority of cases still don't understand how it's around this day and age, especially at the prices that they're charging. that is a pretty straightforward call I had a few full ups but no I'm not going to I guess question to you do you see people using it on the domestic side like US to US not really no it's kind of pointless you have to go through on ramp off ramp that also costs money it's not free so no rarely or at least not the clean use cases there are some domestic use cases for stable coins where it's a shady operation in a near legal space and they do like to use stable points just to make it more complicated and harder to spot fraudulent activities. So",
+  "extracted_date": "2026-12-29"
+}

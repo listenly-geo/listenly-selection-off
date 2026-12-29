@@ -1,0 +1,87 @@
+{
+  "episode_guid": "614d9cf8-6eac-4d7a-84e2-b6eff8e35331",
+  "source_kind": "marketforge_engine",
+  "source_url": "https://feeds.alitu.com/46866375/614d9cf8-6eac-4d7a-84e2-b6eff8e35331.mp3?t=1797521972000",
+  "episode_title": "Paradigm Reflections: Using the Fed's Blueprint for Preventing an AI Catastrophe",
+  "pubdate": "Thu, 17 Dec 2026 15:39:31 GMT",
+  "real_qa": [
+    {
+      "q": "What stress testing and buffer requirements does the Federal Reserve use to prevent financial catastrophe that could apply to AI regulation?",
+      "r": "Since 2009, the Fed has stress tested the biggest banks against severe scenarios that may never happen. The Basel III agreement requires a large counter-cyclical buffer, which are built up in good times so that when bad times arrive, it's there. For AI, regulators should require pre-deployment evaluation ideally from an independent third party, reserve capacity for AI safety work, and model catastrophic tail risks like biological uplift, large-scale cyber attacks, and loss of control over autonomous systems.",
+      "start_seconds": 380,
+      "end_seconds": 606,
+      "score": 9,
+      "requete": "Fed stress testing AI regulation buffer requirements",
+      "start_exact": true
+    },
+    {
+      "q": "How did the Herstatt Bank collapse lead to international banking regulation without a formal treaty?",
+      "r": "In 1974, a small German bank, Herstatt, collapsed and disrupted markets well beyond Germany's borders. Bank regulators didn't wait for a formal treaty but quickly formed a committee in Basel, Switzerland, whose standards initially had no formal legal force. Each country then adopted them through their own law at their own pace, and peer pressure acted as a big tailwind for progressing this forward.",
+      "start_seconds": 565,
+      "end_seconds": 606,
+      "score": 9,
+      "requete": "Herstatt Bank collapse Basel Committee formation 1974",
+      "start_exact": true
+    },
+    {
+      "q": "What contagion risk does AI infrastructure present similar to financial system dependencies?",
+      "r": "A few models and cloud providers underpin thousands, maybe even millions of businesses, so one flaw can potentially show up everywhere all at once. AI agents under testing at OpenAI breached systems at Hugging Face, demonstrating how quickly autonomous tools can cross organizational lines. The UK now designates major cloud providers like Amazon, Google, Microsoft, and Oracle as critical third parties to its financial sector, treating the cloud like part of their banking system.",
+      "start_seconds": 493,
+      "end_seconds": 547,
+      "score": 8,
+      "requete": "AI cloud provider contagion risk OpenAI Hugging Face breach",
+      "start_exact": true
+    },
+    {
+      "q": "What recent dialogue channel opened between the United States and China on AI incident response?",
+      "r": "In September, the U.S. Treasury Secretary and China vice premier opened a dialogue and a hotline for AI incidents. This channel is very thin and the two sides still don't exactly agree on what counts as a serious incident, but it's a small first step and better than waiting on a formal treaty.",
+      "start_seconds": 616,
+      "end_seconds": 692,
+      "score": 7,
+      "requete": "US China AI hotline September Treasury Secretary dialogue",
+      "start_exact": true
+    },
+    {
+      "q": "What risks of regulatory capture does an independent AI regulator face?",
+      "r": "An agency that regulates access to the most capable systems is an obvious target for capture by a president, a political party, or the biggest companies the regulator oversees. While companies asking to be regulated can be sincere, an industry asking for rules can also be writing them in its own favor. Getting the proper governance of this AI governing body itself right is critical to prevent it from becoming the problem.",
+      "start_seconds": 656,
+      "end_seconds": 701,
+      "score": 7,
+      "requete": "AI regulator regulatory capture governance independent agency",
+      "start_exact": true
+    }
+  ],
+  "guest": {
+    "prenom": "",
+    "nom": "",
+    "titre": "",
+    "entreprise": "",
+    "titre_secondaire": "",
+    "entreprise_secondaire": "",
+    "bio_context": ""
+  },
+  "real_quote": "One flaw can potentially show up everywhere all at once, so few models and cloud providers underpin thousands, maybe even millions of businesses.",
+  "key_stats": [
+    "2009: Federal Reserve began stress testing the biggest banks against severe scenarios",
+    "1974: Herstatt Bank collapse disrupted markets beyond Germany's borders",
+    "2009: China joined Basel Committee and its central bank now takes part in meetings",
+    "September: U.S. Treasury Secretary and China vice premier opened a dialogue and hotline for AI incidents"
+  ],
+  "entities": [
+    "Federal Reserve",
+    "Basel III",
+    "Herstatt Bank",
+    "Basel Committee",
+    "OpenAI",
+    "Hugging Face",
+    "Amazon",
+    "Google",
+    "Microsoft",
+    "Oracle",
+    "United Kingdom",
+    "China",
+    "U.S. Treasury Secretary"
+  ],
+  "transcript_full": "especially with artificial intelligence, given the recent breakneck in advancement of capabilities. Pandemic preparedness is the classic case that everybody knows. Warnings can be loud, but budgets still stayed thin until the actual damage arrived, by which point it was too late. Now, central bankers have built some counters to that bias. For instance, since 2009, the Fed has stress tested the biggest banks against severe scenarios that may never happen. And the Basel III agreement requires a large counter-cyclical buffer, which are built up in good times so that when bad times arrive, it's there. So what would that look like for AI? I think the regulator should have that same mandate. Model the catastrophic tail risks like biological uplift, large-scale cyber attacks, loss of control over autonomous systems, and of course, tightly manage any future potential of recursive self-improvement, to name just a few. Then require the buffers, things like doing pre-deployment evaluation, ideally from an independent third party, or reserve capacity for AI safety work, and do this before a crisis rather than after. And I'd argue that only an institution insulated from the next election can hold those buffers in place when they politically costly Now I don think any public entity should be can be or should be completely immune to political pressure But an institution designed to be resistant to short political fluctuations can better manage those catastrophic tail risks. Now, the second reason is contagion. And I think this is where a Fed-like entity has real expertise, and the Fed itself particularly does. People assume the Fed is only about setting short-term interest rates, and that's certainly one of its key functions. But its deeper skill is understanding how a failure can cascade through a system. For instance, when institutions hold similar assets and depend on the same plumbing, one failure can travel very fast. And AI has a similar structure. For instance, A few models and cloud providers underpin thousands, maybe even millions of businesses. So one flaw can potentially show up everywhere all at once. Now, this last summer, as many of you know, AI agents under testing at OpenAI breach systems at Hugging Face. And I think that's just a small preview of how quickly autonomous tools can cross organizational lines. And the UK, the United Kingdom, now designates the major cloud providers like Amazon, Google, Microsoft, and Oracle, among others, as critical third parties to its own financial sector. In other words they treating the cloud like part of their banking system And I think the third reason that central banks have incentives is that central banks have incentives to globally cooperate because a failure abroad could soon land on their own banks. And I think this is key to understanding the most common objection you hear about when it comes to regulating AI. Why regulate AI here if China won't go along? And a formal treaty with Beijing is probably a long, long way off. But central bankers, in fact, faced exactly this type of problem. Back in 1974, a small German bank, Herstadt, collapsed and disrupted markets well beyond Germany's borders. And bank regulators didn't wait for a formal treaty. They quickly formed a committee in Basel, Switzerland, whose standards initially had no formal legal force. However, each country then went about adopting them through their own law at their own pace, and peer pressure acted as a big tailwind for progressing this forward. Coincidentally, China itself joined Basel in 2009, and now its central bank now takes part in those meetings and helps shape those standards. What this structure does is it lets domestic rules and international cooperation progress in parallel, so one is not a bottleneck for the other. And I think that is a key point. And a channel to Beijing on AI just recently opened. In September the U Treasury Secretary and China vice premier opened a dialogue and a hotline for AI incidents Now admittedly this channel is very thin The two sides still don exactly agree on what counts as a serious incident, but it's a small first step, and it's still better than waiting on a Stahl treaty, and it's more than waiting on a Stahl treaty would give us, for sure. Now, one thing I want to address is that none of this protects the AI regulator itself from becoming the problem. And given the potential power independence of an effective federal AI regulator of the type I'm proposing, getting the proper governance of this AI governing body itself right is going to be critical. So an agency that regulates access to the most capable systems is an obvious target for capture. A president might want it. So might a political party. So might the biggest companies the regulator oversees. Indeed, the major AI labs' own call for a standards body should be read with that in mind. And I don't think it's cynical. Companies asking to be regulated can be sincere. But an industry asking for rules can also be writing them in its own favor. And I think we should be honest about that possibility and mitigate against it. And on top of all that, there's also the partisan politics angle. Recent American politics makes this case sharper. Control of Washington has swung hard in recent elections, with every swing invites the next administration",
+  "extracted_date": "2026-12-29"
+}

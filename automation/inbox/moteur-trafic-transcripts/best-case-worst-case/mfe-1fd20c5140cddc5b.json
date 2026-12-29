@@ -1,0 +1,57 @@
+{
+  "episode_guid": "gid://art19-episode-locator/V0/1l4LD-TzRElSEsos7BC2UulwFka8OIxfvD5qMKLBkAg",
+  "source_kind": "marketforge_engine",
+  "source_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/t7yC0rGPUqahTF4et8YD/rss.art19.com/episodes/f041d7d6-e20d-46fd-b04d-9c920ff55f5c.mp3?rss_browser=BAhJIgxNb3ppbGxhBjoGRVQ%3D--4f04cd103bfdd3e94cbbb356ead53321a4d63e94",
+  "episode_title": "518| Delphi Murders UNSOLVED!",
+  "pubdate": "Fri, 25 Dec 2026 08:00:00 -0000",
+  "real_qa": [
+    {
+      "q": "What is the issue with Richard Allen's defense in the Delphi murders case regarding ballistic evidence?",
+      "r": "The defense was not afforded an opportunity to refute the prosecution's ballistic evidence by presenting other evidence. Microscopically matched shell casings can leave unique impressions through the firing pin and ejection arm, but the judge shut down the defense's ability to challenge this testimony, which is not how the system is supposed to work for a vigorous defense.",
+      "start_seconds": 772,
+      "end_seconds": 1002,
+      "score": 7,
+      "requete": "Richard Allen Delphi murders ballistic evidence defense",
+      "start_exact": true
+    },
+    {
+      "q": "What did the Court of Appeals find regarding Richard Allen's prison confession in the Delphi case?",
+      "r": "The Court of Appeals found that the defense's allegation that Allen was going through psychosis at the time of his prison confession should have been considered. Allen was in solitary confinement, drinking toilet water and exhibiting concerning behaviors, and had convinced himself he committed the crime while under psychosis—evidence the court said should not have been used.",
+      "start_seconds": 977,
+      "end_seconds": 1056,
+      "score": 8,
+      "requete": "Richard Allen Delphi murders Court of Appeals prison confession psychosis",
+      "start_exact": true
+    },
+    {
+      "q": "How has ballistic matching technology through shell casings been used as evidence in criminal cases?",
+      "r": "Shell casings leave unique impressions through the firing pin, which can develop more defects over time, and through the ejection arm—a metal arm that latches onto the rim and flips it out. These impressions can be matched microscopically, a technology that goes back several decades.",
+      "start_seconds": 760,
+      "end_seconds": 1002,
+      "score": 6,
+      "requete": "shell casing ballistic matching firing pin ejection arm",
+      "start_exact": true
+    }
+  ],
+  "guest": {
+    "prenom": "",
+    "nom": "",
+    "titre": "",
+    "entreprise": "",
+    "titre_secondaire": "",
+    "entreprise_secondaire": "",
+    "bio_context": ""
+  },
+  "real_quote": "That is not a vigorous defense. And the judge just shut him down.",
+  "key_stats": [
+    "One week course training more than a decade earlier claimed as basis for expert qualification",
+    "Court of Appeals ruling on Richard Allen's psychosis-induced prison confession appeal"
+  ],
+  "entities": [
+    "Richard Allen",
+    "Delphi murders",
+    "Court of Appeals"
+  ],
+  "transcript_full": "It's not unique in any way, in my opinion. shell casing, it makes an indentation that's unique for that weapon. And it can change over time because that pin can have more and more and more defects as time goes on. The same thing with the ejection arm. It's a metal arm that latches onto the rim of the shell casing and flips it out when you rack it back. And so that can leave unique impressions on the shell casing. And I'm assuming that that's exactly what happened. And they were able to microscopically match it. This is technology that goes back several decades. Right. And just to be clear, I'm not refuting the prosecution's evidence. I think it's probably very factual. But my issue with the whole that whole part of the case is that Mr Allen team was not afforded an opportunity to refute it by presenting other evidence And that not the way our system is supposed to work That is not a vigorous defense. And the judge just shut him down. I just wonder, because I've been in a situation very recently in a case where an expert was offered and the expert had absolutely not only no expertise in that area, but absolutely no experience at all in that area. This is someone who literally had an honorary doctorate degree, who never had any degree but called themselves a doctor, and never had any law enforcement experience, any investigative experience, any behavioral analysis experience, but called themselves an expert in all those fields and basically was a teacher taught and that's it. And claimed all this incredible expertise without having actually any training or experience. In fact the only training that person had was one one week course more than a decade earlier and the claim was made that well all that stuff was covered in there somewhere That does not make an expert, and I'm just wondering if the expert that the defense put forward, Actually, that may have been the issue, that the expert didn't really have a legitimate set of experiences and a CV that backed up that person's expertise. Right. So, yeah. And I've seen experts testify in court on a couple of occasions that I didn't feel was qualified, but yet the judge would allow the testimony. And as you know, it's the jury's job to weigh the credibility of witnesses and to weigh the evidence. And the judge did not afford the jury the opportunity to do that with respect to the bullet casing or the expended bullet. Yeah. So that that's. Yeah. Yeah. Well, yeah. The ejected. Yeah. Right. Ejected. That's what I was looking for. So, yeah, but the issue on appeal that actually was successful was about his prison confession. And the defense alleged that he was going through psychosis at the time and had you know among other things was drinking toilet water and playing with his feces and had convinced himself at that time in solitary confinement that he had committed the crime. But, you know, so now the Court of Appeals has said that that using that confession while he was under. In throes of psychosis, that should not have done been done. And what do you think about that, given the fact that he had made statements before and after? and the statements that he made while he was in psychosis, at least according to the argument of the prosecution, that they were all consistent. Hey, Jim, how you doing? Hey, Maureen, how you doing? Good. Let's be honest. You don't really find out what a piece of clothing is worth when you buy it. You find out when it gets cold, whether you're heading to work or going out or keeping things casual. Winter shows you which things in your closet you can actually count on. And that's why I like to shop at Quince. Me too. Quince focuses on high-quality staples made with premium materials like 100% Mongolian cashmere, 14-karat gold, and Italian leather. All timeless, versatile pieces that become everyday favorites. Yeah, and their cashmere sweaters star.",
+  "extracted_date": "2026-12-29"
+}

@@ -1,0 +1,59 @@
+{
+  "episode_guid": "Buzzsprout-20196698",
+  "source_kind": "marketforge_engine",
+  "source_url": "https://www.buzzsprout.com/2301762/episodes/20196698-why-i-pulled-six-episodes-ep-100.mp3",
+  "episode_title": "Why I Pulled Six Episodes - Ep. 100",
+  "pubdate": "Sun, 29 Nov 2026 15:00:00 -0500",
+  "real_qa": [
+    {
+      "q": "What is DD420 app and what does it do for military sexual trauma survivors?",
+      "r": "DD420 is a private app created by Sean Wright that tracks cannabis use. Wright developed it after experiencing military sexual trauma and found that cannabis helped him cope with continuing trauma after receiving various medications. The app is very private and available on the app store.",
+      "start_seconds": 1468,
+      "end_seconds": 1483,
+      "score": 7,
+      "requete": "DD420 app cannabis military trauma",
+      "start_exact": true
+    },
+    {
+      "q": "Why did The VetsConnection Podcast remove six episodes after reaching episode 100?",
+      "r": "The host pulled six episodes because one guest's story was fabricated. The guest claimed to be a military sexual trauma survivor but was allegedly kicked out of the army for insurance fraud. Additionally, the same guest ran a scam platform promising to reach 5,000 veterans but never paid employees who quit their jobs to work there, including an executive director and PR lady.",
+      "start_seconds": 1320,
+      "end_seconds": 1620,
+      "score": 8,
+      "requete": "VetsConnection Podcast removed episodes fraud"
+    },
+    {
+      "q": "What connection did The VetsConnection Podcast host make between Sean Wright and a scam artist?",
+      "r": "The host interviewed Sean Wright, who created the DD420 app. The host then connected Wright with another recent guest who claimed to have a veteran platform. Two to three weeks later, the host learned that this other guest was a scam artist who never paid employees and ghosted everyone who had quit their jobs to work there.",
+      "start_seconds": 1559,
+      "end_seconds": 1574,
+      "score": 6,
+      "requete": "Sean Wright DD420 platform scam connection",
+      "start_exact": true
+    }
+  ],
+  "guest": {
+    "prenom": "",
+    "nom": "",
+    "titre": "",
+    "entreprise": "",
+    "titre_secondaire": "",
+    "entreprise_secondaire": "",
+    "bio_context": ""
+  },
+  "real_quote": "I listen for the little things that people say that they gloss over because I believe there's always a story in there.",
+  "key_stats": [
+    "90 minutes: length of one episode interview",
+    "5,000 minimum people: claimed reach of the veteran-focused platform",
+    "2 to 3 weeks: timeframe between job connection and scam revelation"
+  ],
+  "entities": [
+    "Sean Wright",
+    "DD420",
+    "Spotify",
+    "Apple",
+    "Amazon"
+  ],
+  "transcript_full": "a I don't know, over 90 minutes. And the guy was he's a good talker, he had an interesting story. And I'm thinking, this was a great episode. This was a great episode. One of those ones where you walk away and you're like, wow, because you you have guests, or I have Guests. Some guests, I engage the conversation, and there's inevitably a rabbit hole that I like to go down. And that leads to more questions. It's kind of my interview style. I listen for the little things that people say that they gloss over because I believe there's always a story in there. They gloss over it, maybe they're sick of talking about it, but it's something I find interesting. But this guy was just a he was just a good talker. And okay, I'm like, great episode. He's like, yeah, I want to get you on my uh platform and you know, go sign up. And it took me, I don't know, a couple days to sign up. Um I'm not really interested in that. But he's like, oh, you'll your podcast will be out there in front of 5,000. I have you know a minimum 5,000 people in there, and da-da-da-da. And it's a veteran, it's it's all veteran-based. And maybe, or at least there's a veteran section in there. And it has to do with transition before you get out, da-da-da-da-da. It's kind of this whole complete way to help you transition. And I think that's important. So I mentioned to him about a guest that I had interviewed a week prior to him. And uh me and and that guy became friends. That was a very, very uh uh hard interview. That interview was very hard. I I can get into certain episodes that this one was a very hard. And I'll just tell you if you want to go listen to it, his name is uh Sean Wright, and Sean's story is as an interviewer, it was hard to just sit and listen to him, but we have to. And he was more than willing to tell the story, and it's a very hard story to hear, and it has nothing to do with combat and everything to do with military sexual trauma. And he was he was uh strong enough to tell that story, but he also had created an app called DD420, and what it does is a very private app that tracks your cannabis use because that's how he started coping. He had gotten all the medications, and I think you all veterans know what I'm talking about. And he wasn't a big, you know, uh pot smoker growing up, but he found that this cannabis helped him through the continuing trauma that he's dealing with. And um, and it's it's a great app. I don't I don't do cannabis, but I looked it over and it's a very good app. It's very private, DD420. It's on the app store. He built it. So I tell this person who I just get done interviewing, oh, I I just interviewed. And he's like, Oh, I was wanting to talk to him. I saw that app. Can you put us in touch? I'm like, yeah, sure. So I put him in touch. And uh I get an email from my buddy saying, hey, thanks for the connection. I I'm getting a job and he's hiring me, and da-da-da-da-da. And I'm like, there you go. It works, it's perfect, right? That's what we do, right? Well, until I get an email, uh two to three weeks later, saying, hey, just want to let you know that so-and-so is a scam artist. And he hasn't paid anybody, he hasn't paid me. I quit my job. Uh, the the executive director had quit his job. The PR lady, you know, quit her job to all come to work here, and nobody's getting paid. I'm like, oh no. Oh boy. So now I feel guilty about this. And uh I call, I call my buddy, and I'm like, what's up? And he goes, he ghosted everybody, and da-da-da-da-da. So I I send the guy a text, I'm like, what's up with this? And I send the email and I leave the name off. He goes, Oh, this is wrong. Oh, and by the way, uh find out he he evidently, he allegedly, I'm not pointing fingers, but his story wasn't what he said it was. He got allegedly kicked out of the army for insurance fraud. Now I'm like, ah, see, see, you can't now I'm like, this this episode. And this was getting a lot of this was getting a lot of views. So there it is again. It's getting a lot of views, it's getting a lot of downloads on Spotify and Apple and Amazon and blah, blah, blah. What do you do? What do you do? Do you keep it up? Do you keep it up because it's it it helps the algorithm? It helps get the podcast out there. There's all these behind the scenes things that make a podcast part of",
+  "extracted_date": "2026-12-28"
+}

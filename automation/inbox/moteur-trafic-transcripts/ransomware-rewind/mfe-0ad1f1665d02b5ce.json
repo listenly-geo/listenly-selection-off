@@ -1,0 +1,80 @@
+{
+  "episode_guid": "844d7119-287f-4a8b-a8b1-803d268f238d",
+  "source_kind": "marketforge_engine",
+  "source_url": "https://traffic.libsyn.com/secure/10d31dcf-2599-4c6a-818b-c4547298bd9c/RYAN_GREENLEE1.mp3?dest-id=4655402",
+  "episode_title": "Is Your Team Pasting PII Into ChatGPT? How to Stop AI Data Leaks",
+  "pubdate": "Mon, 07 Dec 2026 19:42:00 +0000",
+  "real_qa": [
+    {
+      "q": "What percentage of AI employee workers have pasted personally identifiable information into ChatGPT or Claude according to IBM research?",
+      "r": "An IBM study found that 77% of AI employee workers have put some kind of personally identifiable information into Claude, ChatGPT, Grok, or similar large language models, depending on which service they use.",
+      "start_seconds": 908,
+      "end_seconds": 1000,
+      "score": 9,
+      "requete": "IBM 77% AI workers personal identifiable information ChatGPT",
+      "start_exact": true
+    },
+    {
+      "q": "How does data protection software block personally identifiable information from reaching large language models while still allowing AI workflows to function?",
+      "r": "The software blocks PII on the other side while allowing users to input data into their workflows. It identifies personal identifiable information and prevents it from reaching the AI, while still allowing the LLM to perform its job on safe data like numbers and calculations, then returns fully sanitized results to the user or their system.",
+      "start_seconds": 1027,
+      "end_seconds": 1066,
+      "score": 8,
+      "requete": "block personally identifiable information ChatGPT while keep AI working",
+      "start_exact": true
+    },
+    {
+      "q": "What types of industries beyond healthcare and finance contain private information that could be exposed through AI workflows?",
+      "r": "Private information exists across many industries—not just healthcare, finance, and law firms, but also real estate, loans, and virtually any business sector that handles sensitive data in their operations.",
+      "start_seconds": 1012,
+      "end_seconds": 1046,
+      "score": 6,
+      "requete": "industries private information real estate loans AI",
+      "start_exact": true
+    },
+    {
+      "q": "What guardrails and testing methods should developers use to ensure code security for end users?",
+      "r": "Developers should implement guardrails, review code thoroughly, and conduct extensive testing by running different scenarios in the terminal. This involves writing code, performing small test runs, and then repeating the process iteratively to catch potential security issues.",
+      "start_seconds": 820,
+      "end_seconds": 856,
+      "score": 7,
+      "requete": "code security testing terminal guardrails developers",
+      "start_exact": true
+    },
+    {
+      "q": "Why should AI agents be configured with specific tasks and narrow scope rather than unrestricted access to language models?",
+      "r": "If you don't put guardrails or define a specific task for an AI agent to perform, it will go off-script and produce crazy answers. By keeping everything as deterministic as possible and confining agents to narrow scope—for example, only scheduling appointments—you prevent unpredictable behavior and data leaks.",
+      "start_seconds": 875,
+      "end_seconds": 909,
+      "score": 8,
+      "requete": "AI agents guardrails narrow scope deterministic prevent leaks",
+      "start_exact": true
+    }
+  ],
+  "guest": {
+    "prenom": "Mike",
+    "nom": "",
+    "titre": "Founder",
+    "entreprise": "AI startup (data protection product)",
+    "titre_secondaire": "",
+    "entreprise_secondaire": "",
+    "bio_context": "Mike founded an AI startup focused on protecting sensitive data from leaking into large language models. His product uses a database-agnostic architecture that allows businesses to safely use AI workflows containing private information without exposing personally identifiable information to external AI services."
+  },
+  "real_quote": "If you don't put guardrails, if you don't put in a specific task it's supposed to do, it will go off and come back with some crazy answers.",
+  "key_stats": [
+    "IBM study: 77% of AI employee workers have put personally identifiable information into Claude, ChatGPT, Grok, or similar LLMs",
+    "Nine dollar course mentioned as low-risk learning option for skills development"
+  ],
+  "entities": [
+    "ChatGPT",
+    "Claude",
+    "Grok",
+    "OpenAI",
+    "IBM",
+    "Ransomware Rewind (podcast)",
+    "Harvard",
+    "Wharton School"
+  ],
+  "transcript_full": "nine dollar course because it's like not too much risk or do you like reading reviews or how did you pick what course to take i just kind of did basic basic reviews and watched youtube videos tried to do the free ones as many free ones as possible try and not not waste my money because obviously there's everyone that apparently everyone online selling selling courses just courses now especially the influencers and stuff exactly but but yeah but but but yeah um just basic basic corset so courses that are pretty much for for for free or just youtube do videos online or like books even or just or just kind of asking ai on stuff i mean pretty basic no like formal certification course like uh like some harvard where like or wharton school of or what or whatever those things are like not some like crazy like ten thousand dollar course where you gotta gotta risk it all i never dropped a ton of money on that i i just watched youtube videos all the time and just kind of kind of asked ai and did some little courses but just kind of flared youtube university everyone Go check it out. You can learn a lot about cybersecurity, too, on Ransomware Rewind. Don't forget to subscribe. Smash that like button. Nice. Ryan one question that comes up when anyone talks about vibe coding and I know you not a vibe coder you a real coder and everything but how do you get cybersecurity into the code How do you make sure that your code's safe for the users? Yeah, so I pretty much have a lot of guardrails on it and stuff. and just like I kind of like to like to review it like to review it in every in everything and like in it's honestly just kind of like just just testing it keep on testing it running it in in the terminal running it in the terminal like making like trying different scenarios in in the terminal with with the code and just like just kind of like little little test runs is how I do it I I write it, and then I kind of do like little test runs, and then just kind of repeat from there. So you're kind of like your own auditor in a sense. Yeah. Mike, is that what you do? How do you make sure that your AI startup is safe? I go to the knowledge base, so every agent has a knowledge base instead of just going straight to the LOM, and then obviously test the agents before they're in a production environment. But I'm a big believer in just not setting up a situation where it's random. Try to keep everything as deterministic as possible, and then have everything be within a narrow scope For example if the agent job is to schedule an appointment it just does that Because if you don put guardrails if you don put in a specific task it supposed to do it will go off. And they'll come back with some crazy answers. Yeah, I mean, I think there was an IBM study that 77% of AI employee workers have put some kind of personal identifiable information into Claude or ChatGPT or Grok or whatever one that you're using, depending on your political stance, of course. Which AR are you? Yeah, so I actually don't really have a brain behind mine because my product obviously is supposed to protect the data from leaking to the brain. So it's like if I'm using a brain and I'm supposed to protect the data from leaking into the brain. It just doesn't really make sense. But if I had to choose, it would probably... I'll say I definitely don't trust OpenAI or anything. I heard they're just trying to steal your ideas and stuff. So definitely not them. But yeah, mine doesn't really have a brain. It just kind of has a database base because like mine is a basic product that accommodates to whatever brain the users are using my product is using So whether that Claude Grot Somebody puts in their data into a workflow that they have set up and they put in something that your software identifies as personal identifiable information and it says, like, don't put this in? Or does it just, like, block it on the other side but lets them put it in? Where does it? Yes. Yeah, so it blocks it on the other side and kind of lets it put it in Because obviously, like, with the way, like, AI is moving, obviously businesses are going to want to operate a lot more efficiently. And some of that stuff is, like, involves, like, creating AI workflows that are going to contain private information and stuff. And there's private information in any industry, really. It's not just healthcare. It's not just finance. It's not just law firms. I mean, it can be in real estate, like loans or anything, really. So once it gets to the other side, that's kind of where it blocks it. And it still allows the AI to do its job, right, like the numbers and stuff, calculations. But then it makes it fully safe, and then it comes back to the user or whatever system they have in place. That's great. that lets you actually do the work. Sometimes I'm putting stuff into Claude and he's like, well, that looks like a trademark logo, so you really shouldn't be putting this in there for your reporting.",
+  "extracted_date": "2026-12-29"
+}

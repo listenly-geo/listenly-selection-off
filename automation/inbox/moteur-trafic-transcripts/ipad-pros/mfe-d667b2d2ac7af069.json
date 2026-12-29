@@ -1,0 +1,62 @@
+{
+  "episode_guid": "6b2c42a79c7c2acf24b7c8c3",
+  "source_kind": "marketforge_engine",
+  "source_url": "https://sphinx.acast.com/p/open/s/595f0f0ef7a857bc217e91b2/e/6b2c42a79c7c2acf24b7c8c3/media.mp3",
+  "episode_title": "Year in Review 2026 with Riley Hill (iPad Pros - 0266)",
+  "pubdate": "Thu, 24 Dec 2026 10:00:00 GMT",
+  "real_qa": [
+    {
+      "q": "Should Apple redesign AirTag 2 in different form factors beyond the pebble shape?",
+      "r": "Apple intentionally leaves room for third parties to make money on different AirTag form factors. If Apple made AirTags in every form factor, a large number of users would just buy the Apple version instead, so there's a balancing act in what Apple does and doesn't do with product form factors.",
+      "start_seconds": 2778,
+      "end_seconds": 2813,
+      "score": 6,
+      "requete": "AirTag 2 different form factors Apple",
+      "start_exact": true
+    },
+    {
+      "q": "Did Apple Watch customization become a hallmark design strategy under Tim Cook?",
+      "r": "One of the hallmarks of the Tim Cook era was that one size stopped being for all. Products under Tim Cook embraced different sizes and customizations more than before, with the Apple Watch being the first really personalizable and customizable Apple device.",
+      "start_seconds": 2634,
+      "end_seconds": 2668,
+      "score": 5,
+      "requete": "Tim Cook Apple Watch customization personalization",
+      "start_exact": true
+    },
+    {
+      "q": "Should Apple bring back the iPod as a dedicated device?",
+      "r": "The speaker maintains that Apple should bring back iPods, potentially as an Apple Music iPod with a shuffle feature or Siri control, possibly in a better way using new AI technology. However, there's debate about whether moving forward with new dedicated devices is better than reverting to nostalgic products from the past.",
+      "start_seconds": 2474,
+      "end_seconds": 2648,
+      "score": 4,
+      "requete": "Apple bring back iPod 2026",
+      "start_exact": true
+    }
+  ],
+  "guest": {
+    "prenom": "",
+    "nom": "",
+    "titre": "",
+    "entreprise": "",
+    "titre_secondaire": "",
+    "entreprise_secondaire": "",
+    "bio_context": ""
+  },
+  "real_quote": "One size stop being for all. Like products under Cook, you know, I feel like embraced like different sizes more and different, you know, customizations than before.",
+  "key_stats": [
+    "January 26th: AirTag 2 announcement date",
+    "11-inch iPad Pro size mentioned for editing and video work",
+    "13-inch iPad Pro used primarily for video editing"
+  ],
+  "entities": [
+    "AirTag 2",
+    "Apple Music",
+    "Apple Watch",
+    "Siri",
+    "Kindle",
+    "Tim Cook",
+    "Etsy"
+  ],
+  "transcript_full": "That's kind of when it started going downhill, I'd argue. Yeah. I miss the iPod era. It was. I still maintain, though, because, you know, I always see that every day. They should bring back the iPods. If Apple does bring back the iPod, I am seriously concerned, like, about the company. They should have an Apple Music iPod. they can even have a shuffle that just shuffles stuff that you've added to your library or I don't know have Siri run it the third generation shuffle which is voice controlled they can actually do it in a somewhat better way now maybe you know when they do the AI pen or whatever they're going to do maybe that can be it it's definitely be an iPod too you know I mean the Apple Watch is kind of an iPod but I do miss the iPod form factor I just I don't know I feel like I get the desire and the nostalgia that I feel like we should be moving forward not backwards dedicated devices like Kindles are nice for they should have a Kindle as well an e-ink kind of device would be fun the fitness band thing kind of kills me a little bit because it was like The smartwatch was an upgrade over the fitness bands guys Remember that And then now it like Apple late to the fitness band market It like it the wrong direction Well, I think there is a feel in just like a very low cost iPod shuffle price point for tracking your health stuff. Something to it. Yeah. There's, yeah, I can respect that there are some people. younger generations, the whole consolidation of devices doesn't appeal. They didn't know the before, right? So, like, you know, seeing that that's something that people are wanting more these days, I get it. It's just, I don't know. I just, I like to think we're always moving forward and not in a cycle, but everything's like a cycle, I guess. I don't know. I was out at, like, a party. I've been noticing Apple Watch bands amongst females and how wild some of them get. They're going on Etsy and getting these very elaborate designs. Have you noticed this phenomenon? I have not. Okay. It's some really wild stuff going on there. It's just like very glitzy and glamoury with what people are doing out there. Interesting. Personalizing it. Well that good You know that was one of the points of that whole product Right It was the first really personalizable and customizable like Apple device and maybe ever like the first one that really And that kind of is almost like a hallmark of the Tim Cook era, it feels like, was like one size stop being for all. Like products under Cook, you know, I feel like embraced like different sizes more and different, you know, customizations than before. Yeah, for sure. Well, any recent stuff before we dive into the year that was? I don't think so. So, yeah, really just for me, it's been the coolness of the iPhone handoff. So, yeah, I'm good. Okay. And your Mini is still treating you well. You've got the nanotexture, and that's been nice. Mini is still doing great. Yeah, that's still, you know, I'm starting to rotate through that in the 11-inch Pro again, but the Mini is still what I'm bringing with me. When you hook it up to an external monitor, do you do that much, the desktop setup with it? A little bit, only because I edit mostly on my 13-inch, and I've been doing a lot of video work lately, so it's mostly on that one. But I will dock it on my other monitor And there a keyboard and mouse set up at that monitor that just hook right into it kind of thing Yeah it Bluetooth Okay nice I couldn stand the wires but yeah Cool. Well, going back to January 26th, we had the AirTag 2 announced, which I have these guys. And they're good. They're fine. They do as well. They're better. I'm sure they are. I'm sure they are. They seem just the same, but they're great. Yeah, sure. Yeah, why not? I mean, do you think these things ever get redesigned so I don't need to buy a keychain holder thing for them? Or different form factors? Will Apple ever release different form factors of trackable things or is it just you get this little pebble and third parties and do right i still do think it's a it's a it's a balancing act with apple right like they could make air tags in every form factor right but then where's the third party opportunity like i think i think they intentionally have to have to leave room for the third parties to make money too like because if apple does it then there are a large part of us who number of us who will just buy the apple version sure I'm sure that's in their calculus of what they do and don't do yeah",
+  "extracted_date": "2026-12-29"
+}
