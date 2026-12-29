@@ -81,8 +81,8 @@
  },
  "16-minutes-news-by-a16z/922f63485b": {
   "page": "https://listenly.org/podcast-btb/m/16-minutes-news-by-a16z/do-malaria-vaccines-stop-spread",
-  "etat": "inconnue",
-  "couverture": "URL is unknown to Google",
+  "etat": "detectee_non_indexee",
+  "couverture": "Discovered - currently not indexed",
   "verdict": "NEUTRAL",
   "derniere_exploration": "",
   "canonique_google": "",
@@ -5451,12 +5451,12 @@
  },
  "conpulse-the-construction-podcast-by-pal/2f930812fc": {
   "page": "https://listenly.org/podcast-btb/m/conpulse-the-construction-podcast-by-pal/2f930812fc",
-  "etat": "inconnue",
-  "couverture": "URL is unknown to Google",
-  "verdict": "NEUTRAL",
-  "derniere_exploration": "",
-  "canonique_google": "",
-  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "etat": "indexee",
+  "couverture": "Submitted and indexed",
+  "verdict": "PASS",
+  "derniere_exploration": "2026-12-29T09:46:17Z",
+  "canonique_google": "https://listenly.org/podcast-btb/m/conpulse-the-construction-podcast-by-pal/2f930812fc",
+  "indexation": "INDEXING_ALLOWED",
   "controle": "2026-12-29"
  }
 }
