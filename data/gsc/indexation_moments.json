@@ -5461,12 +5461,12 @@
  },
  "commercially-speaking-podcast-commercial/45e28e5941": {
   "page": "https://listenly.org/podcast-btb/m/commercially-speaking-podcast-commercial/45e28e5941",
-  "etat": "inconnue",
-  "couverture": "URL is unknown to Google",
-  "verdict": "NEUTRAL",
-  "derniere_exploration": "",
-  "canonique_google": "",
-  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "etat": "indexee",
+  "couverture": "Submitted and indexed",
+  "verdict": "PASS",
+  "derniere_exploration": "2026-12-30T11:25:35Z",
+  "canonique_google": "https://listenly.org/podcast-btb/m/commercially-speaking-podcast-commercial/45e28e5941",
+  "indexation": "INDEXING_ALLOWED",
   "controle": "2026-12-30"
  },
  "digital-construction-podcast/5d27350e06": {
@@ -5501,12 +5501,12 @@
  },
  "building-pa-podcast/36625f02c9": {
   "page": "https://listenly.org/podcast-btb/m/building-pa-podcast/36625f02c9",
-  "etat": "inconnue",
-  "couverture": "URL is unknown to Google",
-  "verdict": "NEUTRAL",
-  "derniere_exploration": "",
-  "canonique_google": "",
-  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "etat": "indexee",
+  "couverture": "Submitted and indexed",
+  "verdict": "PASS",
+  "derniere_exploration": "2026-12-30T11:08:45Z",
+  "canonique_google": "https://listenly.org/podcast-btb/m/building-pa-podcast/36625f02c9",
+  "indexation": "INDEXING_ALLOWED",
   "controle": "2026-12-30"
  },
  "beyond-the-plan/59f2202fea": {
