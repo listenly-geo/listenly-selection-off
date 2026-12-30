@@ -1,5 +1,5 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "mode": "liste a traiter dans Claude + Chrome (demande d'indexation manuelle, validation par page)",
  "repartition": {
   "prospect": 10,
@@ -12,38 +12,8 @@
  "a_rendre_indexables": 0,
  "urls": [
   {
-   "url": "https://listenly.org/podcast-btb/m/the-trimetric-roadmap-podcast-with-scott/bd88b38d9a",
-   "titre": "What's the difference in credit types? | Listenly",
-   "score_qualite": 80,
-   "source": "prospect",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/building-pa-podcast/e172bf74a4",
-   "titre": "What challenges face TechCentro trades? | Listenly",
-   "score_qualite": 77,
-   "source": "prospect",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/the-single-source/3c4058f378",
-   "titre": "How should LPs allocate capital to real estate? | Listenly",
-   "score_qualite": 77,
-   "source": "prospect",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/conpulse-the-construction-podcast-by-pal/2f930812fc",
-   "titre": "How do prices affect buying behavior? | Listenly",
+   "url": "https://listenly.org/podcast-btb/m/building-pa-podcast/36625f02c9",
+   "titre": "How does mentorship shape construction careers? | Listenly",
    "score_qualite": 76,
    "source": "prospect",
    "http": 200,
@@ -52,38 +22,8 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/driven-for-success/ad36b79c69",
-   "titre": "How does driver tracking improve decisions? | Listenly",
-   "score_qualite": 76,
-   "source": "prospect",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/sorry-we-re-closed-with-pat-light/f65f18e239",
-   "titre": "How does social media affect bar behavior? | Listenly",
-   "score_qualite": 76,
-   "source": "prospect",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/the-conference-room/0172e39a39",
-   "titre": "What is digital transformation definition? | Listenly",
-   "score_qualite": 76,
-   "source": "prospect",
-   "http": 200,
-   "existante": true,
-   "noindex": false,
-   "pret_pour_demande": true
-  },
-  {
-   "url": "https://listenly.org/podcast-btb/m/proven-podcast/2e7a4f9849",
-   "titre": "What is the cost of drug pricing? | Listenly",
+   "url": "https://listenly.org/podcast-btb/m/pegasus-radio/89f59a1b4a",
+   "titre": "How do senior construction jobs differ? | Listenly",
    "score_qualite": 75,
    "source": "prospect",
    "http": 200,
@@ -92,8 +32,8 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/the-aerospace-executive-podcast/def52469dc",
-   "titre": "What electronic components are scarce from AI? | Listenly",
+   "url": "https://listenly.org/podcast-btb/m/powerline-podcast/fbe819448a",
+   "titre": "What causes suicide risk in construction? | Listenly",
    "score_qualite": 75,
    "source": "prospect",
    "http": 200,
@@ -102,9 +42,69 @@
    "pret_pour_demande": true
   },
   {
-   "url": "https://listenly.org/podcast-btb/m/wired-stories-of-impactful-women/3b25ca0049",
-   "titre": "What are Rotary governor responsibilities? | Listenly",
-   "score_qualite": 75,
+   "url": "https://listenly.org/podcast-btb/m/beyond-the-plan/59f2202fea",
+   "titre": "How does pressure change project management? | Listenly",
+   "score_qualite": 74,
+   "source": "prospect",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/car-dealership-guy-podcast/e176179a66",
+   "titre": "How can salespeople improve performance? | Listenly",
+   "score_qualite": 74,
+   "source": "prospect",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/coffee-cap-rates-commercial-real-estate/1f6315a520",
+   "titre": "How do multifamily valuations compare to peaks? | Listenly",
+   "score_qualite": 74,
+   "source": "prospect",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/commercially-speaking-podcast-commercial/45e28e5941",
+   "titre": "Does hand craftsmanship benefit mental health? | Listenly",
+   "score_qualite": 74,
+   "source": "prospect",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/conpulse-the-construction-podcast-by-pal/56c9c1ac6a",
+   "titre": "What is the U.S. e-commerce market size? | Listenly",
+   "score_qualite": 74,
+   "source": "prospect",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/digital-construction-podcast/5d27350e06",
+   "titre": "What value does shared reality capture provide? | Listenly",
+   "score_qualite": 74,
+   "source": "prospect",
+   "http": 200,
+   "existante": true,
+   "noindex": false,
+   "pret_pour_demande": true
+  },
+  {
+   "url": "https://listenly.org/podcast-btb/m/embracing-marketing-mistakes/58a4bea0c6",
+   "titre": "How to deliver feedback at work? | Listenly",
+   "score_qualite": 74,
    "source": "prospect",
    "http": 200,
    "existante": true,
@@ -127,11 +127,6 @@
    "cle": "voice-is/2e94c005f3",
    "titre": "What is the Supreme Court shadow docket? | Listenly",
    "raison": "le titre parle d'un autre sujet que la question (Supreme, Court)"
-  },
-  {
-   "cle": "powerline-podcast/fbe819448a",
-   "titre": "What are the relationship? | Listenly",
-   "raison": "titre trop court ou trop vague pour une recherche"
   }
  ]
 }

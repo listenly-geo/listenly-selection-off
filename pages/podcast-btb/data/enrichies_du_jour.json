@@ -1,8 +1,6 @@
 {
- "date": "2026-12-29",
- "cles": [
-  "the-bob-lefsetz-podcast/d732129b11"
- ],
+ "date": "2026-12-30",
+ "cles": [],
  "rapport": [
   {
    "groupe": "connu",
@@ -102,48 +100,6 @@
   },
   {
    "groupe": "connu",
-   "cle": "acq2-by-acquired/5e9ec108b1",
-   "question": "How much does satellite life extension cost?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/840f06610a",
-   "question": "How should you prepare a dry brine for turkey compared to a wet brine method?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-toddle-about-show/e43381778b",
-   "question": "What is hypnobirthing and why should expectant parents consider learning about it?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "wait-wait-dont-tell-me/0c861de6a3",
-   "question": "What is Christopher Walken's real name?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "young-and-profiting-with-hala-taha-entrepreneurship/a903b1db39",
-   "question": "What is the prove it again bias that affects women?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/704f5c4e9f",
-   "question": "What changed the theater industry's approach to streaming live performances after decades of avoiding it?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/906dbf03d6",
-   "question": "What is the legal question about the Supreme Court's authority to intervene in third country deportations under section 1252 of immigration law?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
    "cle": "the-diary-of-a-ceo-with-steven-bartlett/c1568118e2",
    "question": "What is Daniel Ek's current philosophy on company culture, and how has his perspective evolved since founding Spotify?",
    "resultat": "transcription insuffisante"
@@ -164,12 +120,6 @@
    "groupe": "connu",
    "cle": "guy-kawasaki-s-remarkable-people/f4f47b8a02",
    "question": "What is Vivienne Ming's 'nemesis prompt' technique for using AI?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "guy-kawasaki-s-remarkable-people/e4bfd8763c",
-   "question": "How does the anterior cingulate cortex contribute to learning from mistakes according to neuroscience?",
    "resultat": "transcription insuffisante"
   },
   {
@@ -206,6 +156,54 @@
    "groupe": "connu",
    "cle": "the-bob-lefsetz-podcast/1190d3c92f",
    "question": "What was the Autumn Records label and its connection to early San Francisco rock bands?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "acq2-by-acquired/5e9ec108b1",
+   "question": "How much does satellite life extension cost?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "guy-kawasaki-s-remarkable-people/e4bfd8763c",
+   "question": "How does the anterior cingulate cortex contribute to learning from mistakes according to neuroscience?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/840f06610a",
+   "question": "How should you prepare a dry brine for turkey compared to a wet brine method?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-toddle-about-show/e43381778b",
+   "question": "What is hypnobirthing and why should expectant parents consider learning about it?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "wait-wait-dont-tell-me/0c861de6a3",
+   "question": "What is Christopher Walken's real name?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "young-and-profiting-with-hala-taha-entrepreneurship/a903b1db39",
+   "question": "What is the prove it again bias that affects women?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/704f5c4e9f",
+   "question": "What changed the theater industry's approach to streaming live performances after decades of avoiding it?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/906dbf03d6",
+   "question": "What is the legal question about the Supreme Court's authority to intervene in third country deportations under section 1252 of immigration law?",
    "resultat": "transcription insuffisante"
   },
   {
@@ -273,12 +271,6 @@
    "cle": "freakonomics-radio/d955a601e6",
    "question": "What is the sociometer theory of self-esteem according to George Loewenstein",
    "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-bob-lefsetz-podcast/d732129b11",
-   "question": "What is the Iron Byron and how did Pete Wagner use it to test golf equipment?",
-   "resultat": "ok"
   },
   {
    "groupe": "connu",
