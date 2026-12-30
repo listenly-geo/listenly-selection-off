@@ -5471,12 +5471,12 @@
  },
  "digital-construction-podcast/5d27350e06": {
   "page": "https://listenly.org/podcast-btb/m/digital-construction-podcast/5d27350e06",
-  "etat": "inconnue",
-  "couverture": "URL is unknown to Google",
-  "verdict": "NEUTRAL",
-  "derniere_exploration": "",
-  "canonique_google": "",
-  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "etat": "indexee",
+  "couverture": "Submitted and indexed",
+  "verdict": "PASS",
+  "derniere_exploration": "2026-12-30T11:14:28Z",
+  "canonique_google": "https://listenly.org/podcast-btb/m/digital-construction-podcast/5d27350e06",
+  "indexation": "INDEXING_ALLOWED",
   "controle": "2026-12-30"
  },
  "coffee-cap-rates-commercial-real-estate/1f6315a520": {
