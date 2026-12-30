@@ -3,10 +3,10 @@
  "pages_proposees": 88,
  "inspectees_ce_jour": 65,
  "par_etat": {
-  "indexee": 443,
+  "indexee": 444,
   "explorée_non_indexee": 18,
-  "inconnue": 90,
-  "detectee_non_indexee": 1,
+  "detectee_non_indexee": 2,
+  "inconnue": 88,
   "noindex": 3
  }
 }
