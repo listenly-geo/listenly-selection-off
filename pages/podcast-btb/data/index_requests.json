@@ -1708,5 +1708,25 @@
   "essai": "",
   "resultat": "8 demandes faites dans Search Console le 29/12 (Indexation demandee) ; 2 fiches deja sur Google (non redemandees)",
   "note": "Vague du 29/12 faite avec Claude in Chrome apres accord d Etienne"
+ },
+ "2026-12-30": {
+  "urls_demandees": [
+   "https://listenly.org/podcast-btb/m/building-pa-podcast/36625f02c9",
+   "https://listenly.org/podcast-btb/m/powerline-podcast/fbe819448a",
+   "https://listenly.org/podcast-btb/m/beyond-the-plan/59f2202fea",
+   "https://listenly.org/podcast-btb/m/car-dealership-guy-podcast/e176179a66",
+   "https://listenly.org/podcast-btb/m/coffee-cap-rates-commercial-real-estate/1f6315a520",
+   "https://listenly.org/podcast-btb/m/commercially-speaking-podcast-commercial/45e28e5941",
+   "https://listenly.org/podcast-btb/m/conpulse-the-construction-podcast-by-pal/56c9c1ac6a",
+   "https://listenly.org/podcast-btb/m/digital-construction-podcast/5d27350e06",
+   "https://listenly.org/podcast-btb/m/embracing-marketing-mistakes/58a4bea0c6"
+  ],
+  "urls_en_attente": [],
+  "deja_indexees": [
+   "https://listenly.org/podcast-btb/m/pegasus-radio/89f59a1b4a"
+  ],
+  "essai": "",
+  "resultat": "9 demandes faites dans Search Console le 30/12 (Indexation demandee) ; 1 fiche deja sur Google (non redemandee)",
+  "note": "Vague du 30/12 faite avec Claude in Chrome apres accord d Etienne"
  }
 }
