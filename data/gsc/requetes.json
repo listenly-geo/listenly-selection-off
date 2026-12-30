@@ -854,6 +854,13 @@
   "position": 37.3
  },
  {
+  "requete": "skis composite material",
+  "clics": 0,
+  "impressions": 3,
+  "ctr": 0,
+  "position": 95.7
+ },
+ {
   "requete": "tbpm",
   "clics": 0,
   "impressions": 3,
@@ -1197,13 +1204,6 @@
   "position": 3
  },
  {
-  "requete": "skis composite material",
-  "clics": 0,
-  "impressions": 2,
-  "ctr": 0,
-  "position": 95.5
- },
- {
   "requete": "sme production",
   "clics": 0,
   "impressions": 2,
@@ -1230,6 +1230,13 @@
   "impressions": 2,
   "ctr": 0,
   "position": 10
+ },
+ {
+  "requete": "taux de conversion",
+  "clics": 0,
+  "impressions": 2,
+  "ctr": 0,
+  "position": 2
  },
  {
   "requete": "tbpn podcast",
@@ -2490,13 +2497,6 @@
   "impressions": 1,
   "ctr": 0,
   "position": 10
- },
- {
-  "requete": "taux de conversion",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 2
  },
  {
   "requete": "tbpn",

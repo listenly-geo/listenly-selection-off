@@ -47,7 +47,7 @@
   "derniere_exploration": "2026-10-17T14:21:35Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/freakonomics-radio/6a08767543",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-29"
+  "controle": "2026-12-30"
  },
  "the-conference-room/0d6f05b302": {
   "page": "https://listenly.org/podcast-btb/m/the-conference-room/0d6f05b302",
@@ -81,13 +81,13 @@
  },
  "16-minutes-news-by-a16z/922f63485b": {
   "page": "https://listenly.org/podcast-btb/m/16-minutes-news-by-a16z/do-malaria-vaccines-stop-spread",
-  "etat": "detectee_non_indexee",
-  "couverture": "Discovered - currently not indexed",
+  "etat": "inconnue",
+  "couverture": "URL is unknown to Google",
   "verdict": "NEUTRAL",
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-29"
+  "controle": "2026-12-30"
  },
  "3-take-away/6eda23f533": {
   "page": "https://listenly.org/podcast-btb/m/3-take-away/6eda23f533",
@@ -207,7 +207,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-29"
+  "controle": "2026-12-30"
  },
  "3-take-away/ebb311cf70": {
   "page": "https://listenly.org/podcast-btb/m/3-take-away/ebb311cf70",
@@ -247,7 +247,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-29"
+  "controle": "2026-12-30"
  },
  "freakonomics-radio/d99c42589a": {
   "page": "https://listenly.org/podcast-btb/m/freakonomics-radio/d99c42589a",
@@ -301,13 +301,13 @@
  },
  "a16z-crypto-show/2c99222eeb": {
   "page": "https://listenly.org/podcast-btb/m/a16z-crypto-show/what-did-the-lfkn-paper-add-to-proofs",
-  "etat": "detectee_non_indexee",
-  "couverture": "Discovered - currently not indexed",
+  "etat": "inconnue",
+  "couverture": "URL is unknown to Google",
   "verdict": "NEUTRAL",
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-29"
+  "controle": "2026-12-30"
  },
  "ai-a16z/60c6ec4dbd": {
   "page": "https://listenly.org/podcast-btb/m/ai-a16z/60c6ec4dbd",
@@ -987,7 +987,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-29"
+  "controle": "2026-12-30"
  },
  "the-tim-ferriss-show/2c165b4253": {
   "page": "https://listenly.org/podcast-btb/m/the-tim-ferriss-show/2c165b4253",
@@ -1197,7 +1197,7 @@
   "derniere_exploration": "2026-11-04T08:56:36Z",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-29"
+  "controle": "2026-12-30"
  },
  "the-daily-podcast/1509e26669": {
   "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/1509e26669",
@@ -1677,7 +1677,7 @@
   "derniere_exploration": "2026-11-14T10:41:28Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/wait-wait-dont-tell-me/ba071d9aa4",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-29"
+  "controle": "2026-12-30"
  },
  "the-mel-robbins-podcast/e86eb12ca4": {
   "page": "https://listenly.org/podcast-btb/m/the-mel-robbins-podcast/e86eb12ca4",
@@ -1747,7 +1747,7 @@
   "derniere_exploration": "2026-11-15T12:45:25Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/dailycyber-the-truth-about-cyber-securit/ef9efa1a69",
   "indexation": "BLOCKED_BY_META_TAG",
-  "controle": "2026-12-29"
+  "controle": "2026-12-30"
  },
  "the-angel-next-door/54f084bbc3": {
   "page": "https://listenly.org/podcast-btb/m/the-angel-next-door/54f084bbc3",
@@ -1907,7 +1907,7 @@
   "derniere_exploration": "2026-11-16T16:36:31Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/black-women-s-health/2a1eefdf6b",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-29"
+  "controle": "2026-12-30"
  },
  "3-take-away/3feaa89738": {
   "page": "https://listenly.org/podcast-btb/m/3-take-away/3feaa89738",
@@ -2057,7 +2057,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-29"
+  "controle": "2026-12-30"
  },
  "the-diary-of-a-ceo-with-steven-bartlett/9ed9bf7833": {
   "page": "https://listenly.org/podcast-btb/m/the-diary-of-a-ceo-with-steven-bartlett/9ed9bf7833",
@@ -2167,7 +2167,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-29"
+  "controle": "2026-12-30"
  },
  "executive-wins-podcast/e6e987421e": {
   "page": "https://listenly.org/podcast-btb/m/executive-wins-podcast/e6e987421e",
@@ -2207,7 +2207,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-29"
+  "controle": "2026-12-30"
  },
  "blueprint-for-wealth/9618154123": {
   "page": "https://listenly.org/podcast-btb/m/blueprint-for-wealth/9618154123",
@@ -2217,7 +2217,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-29"
+  "controle": "2026-12-30"
  },
  "b2b-vault-the-biz-to-biz-podcast/90e238f7c5": {
   "page": "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/90e238f7c5",
@@ -2237,7 +2237,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-29"
+  "controle": "2026-12-30"
  },
  "airdrie-inside/105b4c1418": {
   "page": "https://listenly.org/podcast-btb/m/airdrie-inside/105b4c1418",
@@ -2527,7 +2527,7 @@
   "derniere_exploration": "2026-11-23T16:06:15Z",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-29"
+  "controle": "2026-12-30"
  },
  "restaurant-rockstars-podcast/c61627d858": {
   "page": "https://listenly.org/podcast-btb/m/restaurant-rockstars-podcast/restaurant-sale-with-vs-without-real-estate",
@@ -2657,7 +2657,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-29"
+  "controle": "2026-12-30"
  },
  "creative-genius-podcast/c1b464ec08": {
   "page": "https://listenly.org/podcast-btb/m/creative-genius-podcast/metal-vs-plexiglass-for-fine-art-photos",
@@ -2687,7 +2687,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-29"
+  "controle": "2026-12-30"
  },
  "federal-tech-podcast-for-innovators-entr/c9c6a07784": {
   "page": "https://listenly.org/podcast-btb/m/federal-tech-podcast-for-innovators-entr/what-is-attack-surface-management",
@@ -2697,7 +2697,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-29"
+  "controle": "2026-12-30"
  },
  "more-than-commas/4b67d7caf2": {
   "page": "https://listenly.org/podcast-btb/m/more-than-commas/can-gambling-losses-offset-winnings-for-taxes",
@@ -2717,7 +2717,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-29"
+  "controle": "2026-12-30"
  },
  "the-jay-maymi-talk-show/c782d2ed34": {
   "page": "https://listenly.org/podcast-btb/m/the-jay-maymi-talk-show/when-did-solar-tax-credits-end",
@@ -2727,7 +2727,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-29"
+  "controle": "2026-12-30"
  },
  "more-than-commas/bd2e69ee3c": {
   "page": "https://listenly.org/podcast-btb/m/more-than-commas/can-losses-offset-gambling-gains",
@@ -2767,7 +2767,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-29"
+  "controle": "2026-12-30"
  },
  "lcr-media-podcast/b5d5d43569": {
   "page": "https://listenly.org/podcast-btb/m/lcr-media-podcast/b5d5d43569",
@@ -3117,7 +3117,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-29"
+  "controle": "2026-12-30"
  },
  "ai-a16z/6018102d0f": {
   "page": "https://listenly.org/podcast-btb/m/ai-a16z/when-did-open-source-ai-become-critical",
@@ -3177,7 +3177,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-29"
+  "controle": "2026-12-30"
  },
  "sorry-we-re-closed-with-pat-light/9a0b5335b5": {
   "page": "https://listenly.org/podcast-btb/m/sorry-we-re-closed-with-pat-light/9a0b5335b5",
@@ -3357,7 +3357,7 @@
   "derniere_exploration": "2026-12-04T10:19:20Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/1f211ae527",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-29"
+  "controle": "2026-12-30"
  },
  "the-daily-podcast/8f819761ab": {
   "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/8f819761ab",
@@ -3457,7 +3457,7 @@
   "derniere_exploration": "2026-12-05T10:45:40Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-does-love-on-the-spectrum-protect-consent",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-29"
+  "controle": "2026-12-30"
  },
  "the-daily-podcast/3d7e5bc3dd": {
   "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/3d7e5bc3dd",
@@ -3547,7 +3547,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-29"
+  "controle": "2026-12-30"
  },
  "the-daily-podcast/2265da8883": {
   "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-is-the-core-theme-of-disclosure-day",
@@ -3587,7 +3587,7 @@
   "derniere_exploration": "2026-12-06T13:54:56Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/the-daily-podcast/what-is-rejection-resilience-loss",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-29"
+  "controle": "2026-12-30"
  },
  "the-daily-podcast/32606d0b45": {
   "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-did-olivia-rodrigo-shift-to-new-wave",
@@ -4067,7 +4067,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-29"
+  "controle": "2026-12-30"
  },
  "the-daily-podcast/975050c6ef": {
   "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-did-epic-universe-cost-7-billion",
@@ -4227,7 +4227,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-29"
+  "controle": "2026-12-30"
  },
  "b2b-vault-the-biz-to-biz-podcast/f4e221db9e": {
   "page": "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/why-is-seo-harder-and-slower-now",
@@ -4247,7 +4247,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-29"
+  "controle": "2026-12-30"
  },
  "young-and-profiting-with-hala-taha-entrepreneurship/639feba7f1": {
   "page": "https://listenly.org/podcast-btb/m/young-and-profiting-with-hala-taha-entrepreneurship/what-is-katie-lees-restaurant-profit-margin",
@@ -4257,7 +4257,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-29"
+  "controle": "2026-12-30"
  },
  "acq2-by-acquired/f13add4dff": {
   "page": "https://listenly.org/podcast-btb/m/acq2-by-acquired/f13add4dff",
@@ -4267,7 +4267,7 @@
   "derniere_exploration": "2026-10-16T09:22:05Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/acq2-by-acquired/f13add4dff",
   "indexation": "BLOCKED_BY_META_TAG",
-  "controle": "2026-12-29"
+  "controle": "2026-12-30"
  },
  "how-i-built-this-with-guy-raz/f431bf304a": {
   "page": "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/why-did-troy-carter-sell-irving-wonder",
@@ -4277,7 +4277,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-29"
+  "controle": "2026-12-30"
  },
  "how-i-built-this-with-guy-raz/80362fa8eb": {
   "page": "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/when-did-troy-carter-discover-lady-gaga",
@@ -4287,7 +4287,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-29"
+  "controle": "2026-12-30"
  },
  "acq2-by-acquired/343aea85ed": {
   "page": "https://listenly.org/podcast-btb/m/acq2-by-acquired/how-does-vercel-preview-solve-collaboration",
@@ -4297,7 +4297,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-29"
+  "controle": "2026-12-30"
  },
  "young-and-profiting-with-hala-taha-entrepreneurship/6183b56e6c": {
   "page": "https://listenly.org/podcast-btb/m/young-and-profiting-with-hala-taha-entrepreneurship/katie-lee-frozen-pizza-revenue-2026",
@@ -4307,7 +4307,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-29"
+  "controle": "2026-12-30"
  },
  "acq2-by-acquired/442d0cd0a6": {
   "page": "https://listenly.org/podcast-btb/m/acq2-by-acquired/xerox-business-model-1983-bill-mcdermott",
@@ -4317,7 +4317,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-29"
+  "controle": "2026-12-30"
  },
  "pod-save-america/0215b81b1f": {
   "page": "https://listenly.org/podcast-btb/m/pod-save-america/jensen-huang-nvidia-management-structure",
@@ -4337,7 +4337,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-29"
+  "controle": "2026-12-30"
  },
  "pod-save-america/1d1d453987": {
   "page": "https://listenly.org/podcast-btb/m/pod-save-america/why-are-nvidia-chips-the-market-leader-for-ai",
@@ -4347,7 +4347,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-29"
+  "controle": "2026-12-30"
  },
  "masters-of-scale/3a8a5ec473": {
   "page": "https://listenly.org/podcast-btb/m/masters-of-scale/warren-buffetts-early-investment-strategy",
@@ -4357,7 +4357,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-29"
+  "controle": "2026-12-30"
  },
  "the-angel-next-door/6506eef3e2": {
   "page": "https://listenly.org/podcast-btb/m/the-angel-next-door/kachua-impact-fund-cooperative-structure",
@@ -4387,7 +4387,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-29"
+  "controle": "2026-12-30"
  },
  "the-angel-next-door/951b31a0d3": {
   "page": "https://listenly.org/podcast-btb/m/the-angel-next-door/kachua-impact-fund-minimum-investment-returns",
@@ -4397,7 +4397,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-29"
+  "controle": "2026-12-30"
  },
  "the-bob-lefsetz-podcast/9ca9662892": {
   "page": "https://listenly.org/podcast-btb/m/the-bob-lefsetz-podcast/why-is-cultural-diversity-collapsing-globally",
@@ -4407,7 +4407,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-29"
+  "controle": "2026-12-30"
  },
  "pod-save-america/d563c9a266": {
   "page": "https://listenly.org/podcast-btb/m/pod-save-america/how-does-nvidia-use-circular-financing-with-ai",
@@ -4417,7 +4417,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-29"
+  "controle": "2026-12-30"
  },
  "b2b-vault-the-biz-to-biz-podcast/2683e8c070": {
   "page": "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/how-much-do-service-dog-organizations-charge",
@@ -4587,7 +4587,7 @@
   "derniere_exploration": "2026-12-17T18:59:11Z",
   "canonique_google": "https://listenly.org/podcast-btb/m/freakonomics-radio/what-is-a-moral-entrepreneur-shibilsky",
   "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-29"
+  "controle": "2026-12-30"
  },
  "the-bob-lefsetz-podcast/ca8be24313": {
   "page": "https://listenly.org/podcast-btb/m/the-bob-lefsetz-podcast/composite-material-structure-ski-golf-clubs",
@@ -4617,7 +4617,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-29"
+  "controle": "2026-12-30"
  },
  "b2b-vault-the-biz-to-biz-podcast/4cd8f1fc50": {
   "page": "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/why-is-visa-and-mastercard-not-processing-payments-for-the-cannabis",
@@ -5107,7 +5107,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-29"
+  "controle": "2026-12-30"
  },
  "masters-of-scale/5638e219fc": {
   "page": "https://listenly.org/podcast-btb/m/masters-of-scale/how-does-canva-handle-ai-creation-paradox",
@@ -5117,7 +5117,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-29"
+  "controle": "2026-12-30"
  },
  "how-i-built-this-with-guy-raz/43a7ba41a3": {
   "page": "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/how-to-fund-product-development-cheaply",
@@ -5127,7 +5127,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-29"
+  "controle": "2026-12-30"
  },
  "b2b-vault-the-biz-to-biz-podcast/95bdfd6cb2": {
   "page": "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/how-often-should-i-post-blog-content-for-seo",
@@ -5137,7 +5137,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-29"
+  "controle": "2026-12-30"
  },
  "the-ramsey-show/ddef65b061": {
   "page": "https://listenly.org/podcast-btb/m/the-ramsey-show/how-much-annual-income-for-car-purchases",
@@ -5167,7 +5167,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-29"
+  "controle": "2026-12-30"
  },
  "b2b-vault-the-biz-to-biz-podcast/f2316e7a0b": {
   "page": "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/why-do-trade-show-attendees-stop-at-booths-with-character",
@@ -5187,7 +5187,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-29"
+  "controle": "2026-12-30"
  },
  "young-and-profiting-with-hala-taha-entrepreneurship/243f829f13": {
   "page": "https://listenly.org/podcast-btb/m/young-and-profiting-with-hala-taha-entrepreneurship/why-do-content-creators-struggle-when-niching-down-too-aggressively",
@@ -5197,7 +5197,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-29"
+  "controle": "2026-12-30"
  },
  "acq2-by-acquired/fcc875d30a": {
   "page": "https://listenly.org/podcast-btb/m/acq2-by-acquired/what-was-hugging-face-before-ai",
@@ -5207,7 +5207,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-29"
+  "controle": "2026-12-30"
  },
  "date-line-nbc/79ea5bc6d4": {
   "page": "https://listenly.org/podcast-btb/m/date-line-nbc/what-is-the-impact-of-wrongful-convictions-on-families-of-murder",
@@ -5217,7 +5217,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-29"
+  "controle": "2026-12-30"
  },
  "3-take-away/6fff2779a9": {
   "page": "https://listenly.org/podcast-btb/m/3-take-away/why-did-apple-open-mall-stores",
@@ -5227,7 +5227,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-29"
+  "controle": "2026-12-30"
  },
  "date-line-nbc/95be80f400": {
   "page": "https://listenly.org/podcast-btb/m/date-line-nbc/how-long-do-wrongfully-convicted-prisoners-serve",
@@ -5247,7 +5247,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-29"
+  "controle": "2026-12-30"
  },
  "wait-wait-dont-tell-me/b4877a550c": {
   "page": "https://listenly.org/podcast-btb/m/wait-wait-dont-tell-me/when-did-sterling-harjo-win-macarthur-grant",
@@ -5257,7 +5257,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-29"
+  "controle": "2026-12-30"
  },
  "b2b-vault-the-biz-to-biz-podcast/37644fb43d": {
   "page": "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/how-can-small-business-owners-find-customer-questions-to-answer-for",
@@ -5277,7 +5277,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-29"
+  "controle": "2026-12-30"
  },
  "freakonomics-radio/28b09515d0": {
   "page": "https://listenly.org/podcast-btb/m/freakonomics-radio/why-have-sunbelt-cities-like-phoenix",
@@ -5287,7 +5287,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-29"
+  "controle": "2026-12-30"
  },
  "the-conference-room/0172e39a39": {
   "page": "https://listenly.org/podcast-btb/m/the-conference-room/0172e39a39",
@@ -5327,7 +5327,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-29"
+  "controle": "2026-12-30"
  },
  "the-aerospace-executive-podcast/def52469dc": {
   "page": "https://listenly.org/podcast-btb/m/the-aerospace-executive-podcast/def52469dc",
@@ -5357,7 +5357,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-29"
+  "controle": "2026-12-30"
  },
  "the-mastering-commercial-real-estate-pod/08353d0c39": {
   "page": "https://listenly.org/podcast-btb/m/the-mastering-commercial-real-estate-pod/08353d0c39",
@@ -5387,7 +5387,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-29"
+  "controle": "2026-12-30"
  },
  "empowering-industry-podcast-a-production/be01356949": {
   "page": "https://listenly.org/podcast-btb/m/empowering-industry-podcast-a-production/be01356949",
@@ -5417,7 +5417,7 @@
   "derniere_exploration": "",
   "canonique_google": "",
   "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-29"
+  "controle": "2026-12-30"
  },
  "driven-for-success/ad36b79c69": {
   "page": "https://listenly.org/podcast-btb/m/driven-for-success/ad36b79c69",
