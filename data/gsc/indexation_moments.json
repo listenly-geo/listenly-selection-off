@@ -5481,12 +5481,12 @@
  },
  "coffee-cap-rates-commercial-real-estate/1f6315a520": {
   "page": "https://listenly.org/podcast-btb/m/coffee-cap-rates-commercial-real-estate/1f6315a520",
-  "etat": "inconnue",
-  "couverture": "URL is unknown to Google",
-  "verdict": "NEUTRAL",
-  "derniere_exploration": "",
-  "canonique_google": "",
-  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "etat": "indexee",
+  "couverture": "Submitted and indexed",
+  "verdict": "PASS",
+  "derniere_exploration": "2026-12-30T11:20:10Z",
+  "canonique_google": "https://listenly.org/podcast-btb/m/coffee-cap-rates-commercial-real-estate/1f6315a520",
+  "indexation": "INDEXING_ALLOWED",
   "controle": "2026-12-30"
  },
  "car-dealership-guy-podcast/e176179a66": {
@@ -5521,12 +5521,12 @@
  },
  "powerline-podcast/fbe819448a": {
   "page": "https://listenly.org/podcast-btb/m/powerline-podcast/fbe819448a",
-  "etat": "inconnue",
-  "couverture": "URL is unknown to Google",
-  "verdict": "NEUTRAL",
-  "derniere_exploration": "",
-  "canonique_google": "",
-  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "etat": "indexee",
+  "couverture": "Submitted and indexed",
+  "verdict": "PASS",
+  "derniere_exploration": "2026-12-30T11:05:53Z",
+  "canonique_google": "https://listenly.org/podcast-btb/m/powerline-podcast/fbe819448a",
+  "indexation": "INDEXING_ALLOWED",
   "controle": "2026-12-30"
  },
  "conpulse-the-construction-podcast-by-pal/56c9c1ac6a": {
@@ -5541,12 +5541,12 @@
  },
  "embracing-marketing-mistakes/58a4bea0c6": {
   "page": "https://listenly.org/podcast-btb/m/embracing-marketing-mistakes/58a4bea0c6",
-  "etat": "inconnue",
-  "couverture": "URL is unknown to Google",
-  "verdict": "NEUTRAL",
-  "derniere_exploration": "",
-  "canonique_google": "",
-  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "etat": "indexee",
+  "couverture": "Submitted and indexed",
+  "verdict": "PASS",
+  "derniere_exploration": "2026-12-30T11:17:20Z",
+  "canonique_google": "https://listenly.org/podcast-btb/m/embracing-marketing-mistakes/58a4bea0c6",
+  "indexation": "INDEXING_ALLOWED",
   "controle": "2026-12-30"
  }
 }
