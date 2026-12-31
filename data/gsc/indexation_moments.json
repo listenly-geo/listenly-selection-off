@@ -271,8 +271,12 @@
  },
  "the-conference-room/2687274a29": {
   "page": "https://listenly.org/podcast-btb/m/the-conference-room/2687274a29",
-  "etat": "erreur",
-  "detail": "500 Server Error: Internal Server Error for url: https://searchconsole.googleapis.com/v1/urlInspection/index:inspect",
+  "etat": "inconnue",
+  "couverture": "URL is unknown to Google",
+  "verdict": "NEUTRAL",
+  "derniere_exploration": "",
+  "canonique_google": "",
+  "indexation": "INDEXING_STATE_UNSPECIFIED",
   "controle": "2026-12-31"
  },
  "the-daily-podcast/34addf4256": {
@@ -2237,12 +2241,8 @@
  },
  "airdrie-inside/105b4c1418": {
   "page": "https://listenly.org/podcast-btb/m/airdrie-inside/105b4c1418",
-  "etat": "inconnue",
-  "couverture": "URL is unknown to Google",
-  "verdict": "NEUTRAL",
-  "derniere_exploration": "",
-  "canonique_google": "",
-  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "etat": "erreur",
+  "detail": "HTTPSConnectionPool(host='searchconsole.googleapis.com', port=443): Read timed out. (read timeout=20)",
   "controle": "2026-12-31"
  },
  "profits-with-pajak/18d246d296": {
@@ -2717,12 +2717,8 @@
  },
  "the-jay-maymi-talk-show/c782d2ed34": {
   "page": "https://listenly.org/podcast-btb/m/the-jay-maymi-talk-show/when-did-solar-tax-credits-end",
-  "etat": "inconnue",
-  "couverture": "URL is unknown to Google",
-  "verdict": "NEUTRAL",
-  "derniere_exploration": "",
-  "canonique_google": "",
-  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "etat": "erreur",
+  "detail": "HTTPSConnectionPool(host='searchconsole.googleapis.com', port=443): Read timed out. (read timeout=20)",
   "controle": "2026-12-31"
  },
  "more-than-commas/bd2e69ee3c": {
@@ -5253,22 +5249,22 @@
  },
  "beyond-the-plan/6cee39b0c9": {
   "page": "https://listenly.org/podcast-btb/m/beyond-the-plan/6cee39b0c9",
-  "etat": "inconnue",
-  "couverture": "URL is unknown to Google",
-  "verdict": "NEUTRAL",
-  "derniere_exploration": "",
-  "canonique_google": "",
-  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "etat": "indexee",
+  "couverture": "Submitted and indexed",
+  "verdict": "PASS",
+  "derniere_exploration": "2026-12-31T11:13:35Z",
+  "canonique_google": "https://listenly.org/podcast-btb/m/beyond-the-plan/6cee39b0c9",
+  "indexation": "INDEXING_ALLOWED",
   "controle": "2026-12-31"
  },
  "executive-wins-podcast/45e6744594": {
   "page": "https://listenly.org/podcast-btb/m/executive-wins-podcast/45e6744594",
-  "etat": "inconnue",
-  "couverture": "URL is unknown to Google",
-  "verdict": "NEUTRAL",
-  "derniere_exploration": "",
-  "canonique_google": "",
-  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "etat": "indexee",
+  "couverture": "Submitted and indexed",
+  "verdict": "PASS",
+  "derniere_exploration": "2026-12-31T11:39:30Z",
+  "canonique_google": "https://listenly.org/podcast-btb/m/executive-wins-podcast/45e6744594",
+  "indexation": "INDEXING_ALLOWED",
   "controle": "2026-12-31"
  },
  "embracing-marketing-mistakes/8ffd59bf17": {
