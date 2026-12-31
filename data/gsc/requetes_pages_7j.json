@@ -8,12 +8,28 @@
   "position": 83
  },
  {
+  "requete": "listenly",
+  "page": "https://listenly.org/",
+  "clics": 0,
+  "impressions": 4,
+  "ctr": 0,
+  "position": 6.2
+ },
+ {
   "requete": "skis composite material",
   "page": "https://listenly.org/podcast-btb/m/the-bob-lefsetz-podcast/composite-material-structure-ski-golf-clubs",
   "clics": 0,
-  "impressions": 3,
+  "impressions": 4,
   "ctr": 0,
-  "position": 95.7
+  "position": 95.8
+ },
+ {
+  "requete": "how do they practice",
+  "page": "https://listenly.org/podcast-btb/m/the-bob-lefsetz-podcast/what-is-the-relationship-between-consistent-practice",
+  "clics": 0,
+  "impressions": 2,
+  "ctr": 0,
+  "position": 68
  },
  {
   "requete": "l'art de la gestion patrimoniale",
@@ -22,14 +38,6 @@
   "impressions": 2,
   "ctr": 0,
   "position": 80.5
- },
- {
-  "requete": "listenly",
-  "page": "https://listenly.org/",
-  "clics": 0,
-  "impressions": 2,
-  "ctr": 0,
-  "position": 4
  },
  {
   "requete": "taux de conversion",
@@ -48,6 +56,14 @@
   "position": 78.5
  },
  {
+  "requete": "heardly",
+  "page": "https://listenly.org/",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 82
+ },
+ {
   "requete": "how many people have neanderthal dna",
   "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/how-much-neanderthal-dna-do-humans-have",
   "clics": 0,
@@ -62,13 +78,5 @@
   "impressions": 1,
   "ctr": 0,
   "position": 38
- },
- {
-  "requete": "why is gatsby great",
-  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-is-the-great-gatsby-beautiful-literature",
-  "clics": 0,
-  "impressions": 1,
-  "ctr": 0,
-  "position": 82
  }
 ]

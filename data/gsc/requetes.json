@@ -588,6 +588,13 @@
   "position": 78
  },
  {
+  "requete": "listenly",
+  "clics": 0,
+  "impressions": 4,
+  "ctr": 0,
+  "position": 6.2
+ },
+ {
   "requete": "road to autonomy youtube",
   "clics": 0,
   "impressions": 4,
@@ -614,6 +621,13 @@
   "impressions": 4,
   "ctr": 0,
   "position": 8.5
+ },
+ {
+  "requete": "skis composite material",
+  "clics": 0,
+  "impressions": 4,
+  "ctr": 0,
+  "position": 95.8
  },
  {
   "requete": "staffing podcasts",
@@ -854,13 +868,6 @@
   "position": 37.3
  },
  {
-  "requete": "skis composite material",
-  "clics": 0,
-  "impressions": 3,
-  "ctr": 0,
-  "position": 95.7
- },
- {
   "requete": "tbpm",
   "clics": 0,
   "impressions": 3,
@@ -1050,6 +1057,13 @@
   "position": 35.5
  },
  {
+  "requete": "how do they practice",
+  "clics": 0,
+  "impressions": 2,
+  "ctr": 0,
+  "position": 68
+ },
+ {
   "requete": "insurance coffee hotel",
   "clics": 0,
   "impressions": 2,
@@ -1090,13 +1104,6 @@
   "impressions": 2,
   "ctr": 0,
   "position": 17
- },
- {
-  "requete": "listenly",
-  "clics": 0,
-  "impressions": 2,
-  "ctr": 0,
-  "position": 4
  },
  {
   "requete": "logistics podcasts",
@@ -1860,6 +1867,13 @@
   "impressions": 1,
   "ctr": 0,
   "position": 80
+ },
+ {
+  "requete": "heardly",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 82
  },
  {
   "requete": "housing experts podcast",
