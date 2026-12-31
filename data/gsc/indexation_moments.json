@@ -271,12 +271,8 @@
  },
  "the-conference-room/2687274a29": {
   "page": "https://listenly.org/podcast-btb/m/the-conference-room/2687274a29",
-  "etat": "inconnue",
-  "couverture": "URL is unknown to Google",
-  "verdict": "NEUTRAL",
-  "derniere_exploration": "",
-  "canonique_google": "",
-  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "etat": "erreur",
+  "detail": "500 Server Error: Internal Server Error for url: https://searchconsole.googleapis.com/v1/urlInspection/index:inspect",
   "controle": "2026-12-31"
  },
  "the-daily-podcast/34addf4256": {
@@ -301,8 +297,8 @@
  },
  "a16z-crypto-show/2c99222eeb": {
   "page": "https://listenly.org/podcast-btb/m/a16z-crypto-show/what-did-the-lfkn-paper-add-to-proofs",
-  "etat": "inconnue",
-  "couverture": "URL is unknown to Google",
+  "etat": "detectee_non_indexee",
+  "couverture": "Discovered - currently not indexed",
   "verdict": "NEUTRAL",
   "derniere_exploration": "",
   "canonique_google": "",
@@ -4421,12 +4417,8 @@
  },
  "b2b-vault-the-biz-to-biz-podcast/2683e8c070": {
   "page": "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/how-much-do-service-dog-organizations-charge",
-  "etat": "inconnue",
-  "couverture": "URL is unknown to Google",
-  "verdict": "NEUTRAL",
-  "derniere_exploration": "",
-  "canonique_google": "",
-  "indexation": "INDEXING_STATE_UNSPECIFIED",
+  "etat": "erreur",
+  "detail": "500 Server Error: Internal Server Error for url: https://searchconsole.googleapis.com/v1/urlInspection/index:inspect",
   "controle": "2026-12-31"
  },
  "the-daily-podcast/2a88c622e8": {
@@ -5089,206 +5081,6 @@
   "indexation": "INDEXING_ALLOWED",
   "controle": "2026-12-25"
  },
- "b2b-vault-the-biz-to-biz-podcast/58a58b9c8b": {
-  "page": "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/what-should-entrepreneurs-do-when-a-client-demands-additional",
-  "etat": "inconnue",
-  "couverture": "URL is unknown to Google",
-  "verdict": "NEUTRAL",
-  "derniere_exploration": "",
-  "canonique_google": "",
-  "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-31"
- },
- "the-daily-podcast/d32e2e8c4b": {
-  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/advanced-chips-exports-to-china-policy",
-  "etat": "inconnue",
-  "couverture": "URL is unknown to Google",
-  "verdict": "NEUTRAL",
-  "derniere_exploration": "",
-  "canonique_google": "",
-  "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-31"
- },
- "masters-of-scale/5638e219fc": {
-  "page": "https://listenly.org/podcast-btb/m/masters-of-scale/how-does-canva-handle-ai-creation-paradox",
-  "etat": "inconnue",
-  "couverture": "URL is unknown to Google",
-  "verdict": "NEUTRAL",
-  "derniere_exploration": "",
-  "canonique_google": "",
-  "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-31"
- },
- "how-i-built-this-with-guy-raz/43a7ba41a3": {
-  "page": "https://listenly.org/podcast-btb/m/how-i-built-this-with-guy-raz/how-to-fund-product-development-cheaply",
-  "etat": "inconnue",
-  "couverture": "URL is unknown to Google",
-  "verdict": "NEUTRAL",
-  "derniere_exploration": "",
-  "canonique_google": "",
-  "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-31"
- },
- "b2b-vault-the-biz-to-biz-podcast/95bdfd6cb2": {
-  "page": "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/how-often-should-i-post-blog-content-for-seo",
-  "etat": "inconnue",
-  "couverture": "URL is unknown to Google",
-  "verdict": "NEUTRAL",
-  "derniere_exploration": "",
-  "canonique_google": "",
-  "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-31"
- },
- "the-ramsey-show/ddef65b061": {
-  "page": "https://listenly.org/podcast-btb/m/the-ramsey-show/how-much-annual-income-for-car-purchases",
-  "etat": "inconnue",
-  "couverture": "URL is unknown to Google",
-  "verdict": "NEUTRAL",
-  "derniere_exploration": "",
-  "canonique_google": "",
-  "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-31"
- },
- "young-and-profiting-with-hala-taha-entrepreneurship/9843f56e7b": {
-  "page": "https://listenly.org/podcast-btb/m/young-and-profiting-with-hala-taha-entrepreneurship/how-do-businesses-make-boring-niches-relevant",
-  "etat": "inconnue",
-  "couverture": "URL is unknown to Google",
-  "verdict": "NEUTRAL",
-  "derniere_exploration": "",
-  "canonique_google": "",
-  "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-31"
- },
- "the-daily-podcast/c89f32c49a": {
-  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-are-nvidia-chips-critical-to-ai",
-  "etat": "inconnue",
-  "couverture": "URL is unknown to Google",
-  "verdict": "NEUTRAL",
-  "derniere_exploration": "",
-  "canonique_google": "",
-  "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-31"
- },
- "b2b-vault-the-biz-to-biz-podcast/f2316e7a0b": {
-  "page": "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/why-do-trade-show-attendees-stop-at-booths-with-character",
-  "etat": "inconnue",
-  "couverture": "URL is unknown to Google",
-  "verdict": "NEUTRAL",
-  "derniere_exploration": "",
-  "canonique_google": "",
-  "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-31"
- },
- "masters-of-scale/aa215ddff9": {
-  "page": "https://listenly.org/podcast-btb/m/masters-of-scale/why-do-private-companies-avoid-going-public",
-  "etat": "inconnue",
-  "couverture": "URL is unknown to Google",
-  "verdict": "NEUTRAL",
-  "derniere_exploration": "",
-  "canonique_google": "",
-  "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-31"
- },
- "young-and-profiting-with-hala-taha-entrepreneurship/243f829f13": {
-  "page": "https://listenly.org/podcast-btb/m/young-and-profiting-with-hala-taha-entrepreneurship/why-do-content-creators-struggle-when-niching-down-too-aggressively",
-  "etat": "inconnue",
-  "couverture": "URL is unknown to Google",
-  "verdict": "NEUTRAL",
-  "derniere_exploration": "",
-  "canonique_google": "",
-  "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-31"
- },
- "acq2-by-acquired/fcc875d30a": {
-  "page": "https://listenly.org/podcast-btb/m/acq2-by-acquired/what-was-hugging-face-before-ai",
-  "etat": "inconnue",
-  "couverture": "URL is unknown to Google",
-  "verdict": "NEUTRAL",
-  "derniere_exploration": "",
-  "canonique_google": "",
-  "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-31"
- },
- "date-line-nbc/79ea5bc6d4": {
-  "page": "https://listenly.org/podcast-btb/m/date-line-nbc/what-is-the-impact-of-wrongful-convictions-on-families-of-murder",
-  "etat": "inconnue",
-  "couverture": "URL is unknown to Google",
-  "verdict": "NEUTRAL",
-  "derniere_exploration": "",
-  "canonique_google": "",
-  "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-31"
- },
- "3-take-away/6fff2779a9": {
-  "page": "https://listenly.org/podcast-btb/m/3-take-away/why-did-apple-open-mall-stores",
-  "etat": "inconnue",
-  "couverture": "URL is unknown to Google",
-  "verdict": "NEUTRAL",
-  "derniere_exploration": "",
-  "canonique_google": "",
-  "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-31"
- },
- "date-line-nbc/95be80f400": {
-  "page": "https://listenly.org/podcast-btb/m/date-line-nbc/how-long-do-wrongfully-convicted-prisoners-serve",
-  "etat": "inconnue",
-  "couverture": "URL is unknown to Google",
-  "verdict": "NEUTRAL",
-  "derniere_exploration": "",
-  "canonique_google": "",
-  "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-31"
- },
- "freakonomics-radio/772840399d": {
-  "page": "https://listenly.org/podcast-btb/m/freakonomics-radio/what-is-the-zoning-tax-on-housing",
-  "etat": "inconnue",
-  "couverture": "URL is unknown to Google",
-  "verdict": "NEUTRAL",
-  "derniere_exploration": "",
-  "canonique_google": "",
-  "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-31"
- },
- "wait-wait-dont-tell-me/b4877a550c": {
-  "page": "https://listenly.org/podcast-btb/m/wait-wait-dont-tell-me/when-did-sterling-harjo-win-macarthur-grant",
-  "etat": "inconnue",
-  "couverture": "URL is unknown to Google",
-  "verdict": "NEUTRAL",
-  "derniere_exploration": "",
-  "canonique_google": "",
-  "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-31"
- },
- "b2b-vault-the-biz-to-biz-podcast/37644fb43d": {
-  "page": "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/how-can-small-business-owners-find-customer-questions-to-answer-for",
-  "etat": "inconnue",
-  "couverture": "URL is unknown to Google",
-  "verdict": "NEUTRAL",
-  "derniere_exploration": "",
-  "canonique_google": "",
-  "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-31"
- },
- "b2b-vault-the-biz-to-biz-podcast/770123eeb4": {
-  "page": "https://listenly.org/podcast-btb/m/b2b-vault-the-biz-to-biz-podcast/why-do-cannabis-related-businesses-face-high-merchant-processing-rates",
-  "etat": "inconnue",
-  "couverture": "URL is unknown to Google",
-  "verdict": "NEUTRAL",
-  "derniere_exploration": "",
-  "canonique_google": "",
-  "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-31"
- },
- "freakonomics-radio/28b09515d0": {
-  "page": "https://listenly.org/podcast-btb/m/freakonomics-radio/why-have-sunbelt-cities-like-phoenix",
-  "etat": "inconnue",
-  "couverture": "URL is unknown to Google",
-  "verdict": "NEUTRAL",
-  "derniere_exploration": "",
-  "canonique_google": "",
-  "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-31"
- },
  "the-conference-room/0172e39a39": {
   "page": "https://listenly.org/podcast-btb/m/the-conference-room/0172e39a39",
   "etat": "indexee",
@@ -5308,26 +5100,6 @@
   "canonique_google": "https://listenly.org/podcast-btb/m/the-trimetric-roadmap-podcast-with-scott/bd88b38d9a",
   "indexation": "INDEXING_ALLOWED",
   "controle": "2026-12-29"
- },
- "rev-up-accelerating-your-growth/630cb79a28": {
-  "page": "https://listenly.org/podcast-btb/m/rev-up-accelerating-your-growth/630cb79a28",
-  "etat": "noindex",
-  "couverture": "Excluded by ‘noindex’ tag",
-  "verdict": "NEUTRAL",
-  "derniere_exploration": "2026-10-16T05:57:54Z",
-  "canonique_google": "https://listenly.org/podcast-btb/m/rev-up-accelerating-your-growth/630cb79a28",
-  "indexation": "BLOCKED_BY_META_TAG",
-  "controle": "2026-12-31"
- },
- "max-and-the-supplychainheroes/2b93c3598e": {
-  "page": "https://listenly.org/podcast-btb/m/max-and-the-supplychainheroes/2b93c3598e",
-  "etat": "inconnue",
-  "couverture": "URL is unknown to Google",
-  "verdict": "NEUTRAL",
-  "derniere_exploration": "",
-  "canonique_google": "",
-  "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-31"
  },
  "the-aerospace-executive-podcast/def52469dc": {
   "page": "https://listenly.org/podcast-btb/m/the-aerospace-executive-podcast/def52469dc",
@@ -5349,26 +5121,6 @@
   "indexation": "INDEXING_ALLOWED",
   "controle": "2026-12-29"
  },
- "more-2-marketing-podcast-expert-advice-o/b5e889c1b4": {
-  "page": "https://listenly.org/podcast-btb/m/more-2-marketing-podcast-expert-advice-o/b5e889c1b4",
-  "etat": "inconnue",
-  "couverture": "URL is unknown to Google",
-  "verdict": "NEUTRAL",
-  "derniere_exploration": "",
-  "canonique_google": "",
-  "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-31"
- },
- "the-mastering-commercial-real-estate-pod/08353d0c39": {
-  "page": "https://listenly.org/podcast-btb/m/the-mastering-commercial-real-estate-pod/08353d0c39",
-  "etat": "indexee",
-  "couverture": "Submitted and indexed",
-  "verdict": "PASS",
-  "derniere_exploration": "2026-12-20T04:03:08Z",
-  "canonique_google": "https://listenly.org/podcast-btb/m/the-mastering-commercial-real-estate-pod/08353d0c39",
-  "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-29"
- },
  "building-pa-podcast/e172bf74a4": {
   "page": "https://listenly.org/podcast-btb/m/building-pa-podcast/e172bf74a4",
   "etat": "indexee",
@@ -5378,46 +5130,6 @@
   "canonique_google": "https://listenly.org/podcast-btb/m/building-pa-podcast/e172bf74a4",
   "indexation": "INDEXING_ALLOWED",
   "controle": "2026-12-29"
- },
- "the-treppwire-podcast-a-commercial-real/7a27fd3db5": {
-  "page": "https://listenly.org/podcast-btb/m/the-treppwire-podcast-a-commercial-real/7a27fd3db5",
-  "etat": "inconnue",
-  "couverture": "URL is unknown to Google",
-  "verdict": "NEUTRAL",
-  "derniere_exploration": "",
-  "canonique_google": "",
-  "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-31"
- },
- "empowering-industry-podcast-a-production/be01356949": {
-  "page": "https://listenly.org/podcast-btb/m/empowering-industry-podcast-a-production/be01356949",
-  "etat": "indexee",
-  "couverture": "Submitted and indexed",
-  "verdict": "PASS",
-  "derniere_exploration": "2026-12-20T12:21:56Z",
-  "canonique_google": "https://listenly.org/podcast-btb/m/empowering-industry-podcast-a-production/be01356949",
-  "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-29"
- },
- "founders/b62731bd03": {
-  "page": "https://listenly.org/podcast-btb/m/founders/b62731bd03",
-  "etat": "indexee",
-  "couverture": "Submitted and indexed",
-  "verdict": "PASS",
-  "derniere_exploration": "2026-10-16T20:18:12Z",
-  "canonique_google": "https://listenly.org/podcast-btb/m/founders/b62731bd03",
-  "indexation": "INDEXING_ALLOWED",
-  "controle": "2026-12-29"
- },
- "the-cannabis-accounting-podcast/cc175d0307": {
-  "page": "https://listenly.org/podcast-btb/m/the-cannabis-accounting-podcast/cc175d0307",
-  "etat": "inconnue",
-  "couverture": "URL is unknown to Google",
-  "verdict": "NEUTRAL",
-  "derniere_exploration": "",
-  "canonique_google": "",
-  "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-31"
  },
  "driven-for-success/ad36b79c69": {
   "page": "https://listenly.org/podcast-btb/m/driven-for-success/ad36b79c69",
@@ -5438,16 +5150,6 @@
   "canonique_google": "https://listenly.org/podcast-btb/m/proven-podcast/2e7a4f9849",
   "indexation": "INDEXING_ALLOWED",
   "controle": "2026-12-29"
- },
- "coffee-cap-rates-commercial-real-estate/9fe92fe185": {
-  "page": "https://listenly.org/podcast-btb/m/coffee-cap-rates-commercial-real-estate/9fe92fe185",
-  "etat": "inconnue",
-  "couverture": "URL is unknown to Google",
-  "verdict": "NEUTRAL",
-  "derniere_exploration": "",
-  "canonique_google": "",
-  "indexation": "INDEXING_STATE_UNSPECIFIED",
-  "controle": "2026-12-31"
  },
  "conpulse-the-construction-podcast-by-pal/2f930812fc": {
   "page": "https://listenly.org/podcast-btb/m/conpulse-the-construction-podcast-by-pal/2f930812fc",
