@@ -1,0 +1,84 @@
+{
+  "episode_guid": "https://api.spreaker.com/episode/76219925",
+  "source_kind": "marketforge_engine",
+  "source_url": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76219925/110626mixdown.mp3",
+  "episode_title": "The Coach Bert Bathiany Show - Season 4 Episode 08",
+  "pubdate": "Fri, 06 Nov 2026 20:07:23 +0000",
+  "real_qa": [
+    {
+      "q": "What was Phil Bailey's performance against Martin Luther King High School in the Moeller football playoffs?",
+      "r": "Against Martin Luther King, Phil Bailey had 260 rushing yards and three touchdowns on the ground. He also blocked a punt that went for a touchdown, making him part of all four scores minus the defensive touchdown. Bailey played on defense, offense, punt coverage, kickoff return, and blocking assignments throughout the game.",
+      "start_seconds": 630,
+      "end_seconds": 665,
+      "score": 7,
+      "requete": "Phil Bailey Martin Luther King 260 rushing yards",
+      "start_exact": true
+    },
+    {
+      "q": "What is the Moeller High School senior burn ceremony and how does it prepare players for playoff football?",
+      "r": "The senior burn is a bonfire ceremony held on the last Thursday practice before playoffs where seniors address the entire team in alphabetical order, with captains speaking last. The symbolic burning represents letting go of anything holding the team back so players can be their best selves for the next five weeks. This tradition started in Bathiany's first year as head coach and is now in its fourth year, with current seniors having participated as freshmen.",
+      "start_seconds": 732,
+      "end_seconds": 826,
+      "score": 8,
+      "requete": "Moeller High School senior burn ceremony tradition",
+      "start_exact": true
+    },
+    {
+      "q": "How is AI being used in game preparation for high school football broadcast and coaching?",
+      "r": "According to Mo Barrett, AI tools now enable easy game prep by typing in questions and receiving word-for-word pregame preparation content that can sound professionally produced, comparable to NBC's Ian Eagle. AI allows coaches and broadcasters to work with data subsets and ask quality questions efficiently, making pregame show preparation significantly easier than before.",
+      "start_seconds": 588,
+      "end_seconds": 795,
+      "score": 6,
+      "requete": "AI game preparation high school football coaches",
+      "start_exact": true
+    },
+    {
+      "q": "What team is Moeller High School facing in their upcoming playoff game?",
+      "r": "Moeller High School is facing Winton Woods High School in their upcoming playoff matchup. The coaching staff has been scouting Winton Woods and preparing tactical team readiness for what could be a one-and-done or advance scenario in the playoffs.",
+      "start_seconds": 478,
+      "end_seconds": 679,
+      "score": 7,
+      "requete": "Moeller Winton Woods playoff football game",
+      "start_exact": true
+    },
+    {
+      "q": "How does Moeller High School use visual program continuity to build team culture during the season?",
+      "r": "On Sunday night, Moeller printed out 293 different pictures representing 293 days that the team and program have been together. This visual documentation is used as part of their cultural program building to help players reflect on their journey together during the season and playoff run.",
+      "start_seconds": 677,
+      "end_seconds": 698,
+      "score": 5,
+      "requete": "Moeller football 293 pictures team culture",
+      "start_exact": true
+    }
+  ],
+  "guest": {
+    "prenom": "Bert",
+    "nom": "Bathiany",
+    "titre": "Head Coach",
+    "entreprise": "Moeller High School Football",
+    "titre_secondaire": "",
+    "entreprise_secondaire": "",
+    "bio_context": "Bert Bathiany is the head coach of Moeller High School football in Cincinnati. He has implemented unique cultural practices such as the senior burn ceremony, which is now in its fourth year of tradition at the program. His team competes in the greater Cincinnati football scene and recently advanced through playoff competitions including matchups against St. Ed's and Martin Luther King High School."
+  },
+  "real_quote": "He's on everything. And he's the Energizer bunny. I don't think he knows any other speed besides 100%. But he's special, man.",
+  "key_stats": [
+    "Phil Bailey: 260 rushing yards against Martin Luther King High School",
+    "Phil Bailey: 3 touchdowns on the ground against Martin Luther King High School",
+    "Phil Bailey: 1 blocked punt for a touchdown against Martin Luther King High School",
+    "293 pictures printed representing 293 days of Moeller football program continuity",
+    "Senior burn ceremony tradition at Moeller: now in its fourth year"
+  ],
+  "entities": [
+    "Moeller High School",
+    "Winton Woods High School",
+    "Martin Luther King High School",
+    "St. Edward High School",
+    "Montgomery Inn",
+    "Cincinnati",
+    "Ohio River",
+    "NBC",
+    "Ian Eagle"
+  ],
+  "transcript_full": "believe all the student ticket sales go on sale here this afternoon at 4 o'clock. But we are back. We just talked a little bit briefly about scouting Winton Woods. At this point, let's talk tactical team readiness. Let's talk about an under-the-radar player that has stepped up over the last couple of weeks, whether maybe it's dating back to St. Ed's, MLK, or even just some bi-week energy, effort, attitude. Who's a player or players that have stepped up over the last couple of weeks? Man, I think if you ask anyone on our team, anyone on our staff, or anyone watching our game, it's Phil Bailey. I mean, what a dynamic player. Dollar Bill Phil. Just unbelievable. He is just money everywhere. I mean, we were, when he came to us, right? Like, we talked about his story, but you get a good athlete like that, you're just trying to find, like, the best spot for him. So we played him on defense. When we played, when was the last time he was playing corner? He was playing corner because we're trying to get him get him on the field and figure out a way. And then he also had a touchdown as a receiver. So he was playing corner against Wentwoods. And then he also was a receiver making big plays. And I may interject here. We talk about under the radar players that have stepped up. We're actually joined in the studio here briefly, I would assume, by the mouth of the Midwest. It is Big Mo Barrett. He can know it. He's going to jump in here in a second. He's just taking some time to get the headset on. It's not like him. He's usually done this before. But here we go. We're going to try to get him loaded up. Big Mo Barrett. There you go. You've got to turn the mic on first. I was just coming here to critique you. Oh, man. And just take notes. That's all I was going to do. Please. How's he doing, Bert? He's pretty dang good. We got two legends in here. Yeah, I mean, do you do a lot of homework for this? That's what I want to know, like prep work? Because I do none. Do you really? None, literally. It's like a natural skill set just to open the mic and start talking. I'll tell you what, TG for AI, because sit there and be able to go back and forth with data subsets and ask some quality questions. That's about all that's helped me get here. I tell these kids now, and I'll get you back. to talking here in a minute, but I tell these guys now, game prep now is so easy with the addition of AI. All you have to do is just type in your question. I could go in right now, give me a prep, a pregame prep for the pregame show tonight between Moeller and Winton Woods, and it'll give you word for word. It'll make you sound like you're... Ian Eagle from NBC. It's unbelievable. That's why I was able to catch up as quickly as I did to you. Thank you very much. You guys sound great. Hey, enjoy your lunch, bud. Again, that's the mouth of the Midwest. Big Mo Barrett joined us in the studio. We'll get back to the under-the-radar players, as we mentioned, about Big Mo Barrett. But we were on Phil Bailey. Phil Bailey, just a dynamic presence for the football team. We started him on defense. He's now on offense. He's a little bit of plug and play everywhere we've made him to be. Well, then last week against Martin Luther King, he has 260 rushing yards. He had three touchdowns on the ground. And then he blocked a punt that went for a touchdown. So he was a part of all four scores minus the defensive touchdown. But, I mean, he's on punt. He's on kickoff return. He's on block. He's on kick. I mean, he's on everything. And he's the Energizer bunny. I don't think he knows any other speed besides 100%. But he's special, man. So we're really lucky to have him. And I know this week in practice, obviously, you're gearing up for a potential one and done or advance or survive an advanced type of week. But you've also done some really, really cool and unique things that build up the program just a little bit further. I know on Sunday night, I'll call myself out here. We printed out 293 different pictures that have occurred over the course of the last 293 days. This team, this program has been together. last night we've had our senior burn here do you want to just talk about some of the cultural nuances and the depth that we have to this program that just people may not have a chance to see on. The day-to-day yeah I think during this time you're always trying to find a way to reach the guys and kind of get their mindset of like what the seriousness of this these playoffs are but then also to look back and be grateful for all the good times that you have as well so at this time we do what we call a senior burn going into what could potentially be your, your last game, whatever that is. And our guys are able to gather together and our seniors are able to address the team. So on our last practice on Thursday, we have a bonfire together and we symbolically burn away anything that's holding us back so we can be our best selves for the next five weeks. That's the mindset, right? So, Every senior goes in alphabetical order and our captains speak last. And I tell you what, they did a phenomenal job last night. I was blown away by just what our guys were able to say and deliver a great message to our juniors and our sophomores and our freshmen who are going to be there in just a little bit. And this all started at my first year we did this and now it's going on year four. So when those guys were freshmen, now they're seniors. And in the blink of an eye, it's happened. So A pretty special night for Mueller football. And I think our guys are ready to let it all rip tomorrow. Can't wait. Today, I guess. Normally we're Thursday. Today's Friday. Thursday. We just had a little technical difficulty yesterday. We pushed it back. We're going to take it one last break. We're going to come back with coach bath. The Andy on the coach bath. The Andy show. The Burr Pantheon Coaches Show is proudly presented by our friends at Montgomery Inn. Since 1951, Montgomery Inn has been serving Cincinnati's legendary ribs, award-winning barbecue, and unforgettable hospitality. Visit the original Montgomery Inn in Montgomery or the boathouse on the Ohio River. It's Montgomery Inn. Welcome to the Ribs King. And we're back. Playoff week two, the greater Cincinnati football scene. We cannot wait. But it's Coach's favorite time of the week for the podcast. It's the mailbox items, baby. So from across the country, we've got a bunch of different items this week. Man, they keep coming in. So please keep sending your suggestions in. But we're coming off the heels of not only just having a few days off for the bye week, but Halloween.",
+  "extracted_date": "2026-12-31"
+}

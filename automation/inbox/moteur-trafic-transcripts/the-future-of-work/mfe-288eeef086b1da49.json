@@ -1,0 +1,68 @@
+{
+  "episode_guid": "bc1e89cb-34eb-4874-85d1-cfafb5f32098",
+  "source_kind": "marketforge_engine",
+  "source_url": "https://traffic.libsyn.com/secure/24bd92eb-ec5f-40ed-a957-aabd888174be/2026M853_Future_of_Work_Podcast_-_December_Podcast.mp3?dest-id=3341375",
+  "episode_title": "AI Adoption: The Human Equation",
+  "pubdate": "Wed, 23 Dec 2026 17:29:00 +0000",
+  "real_qa": [
+    {
+      "q": "What is the training wheels approach for teaching employees to use Claude effectively in insurance claims workflows?",
+      "r": "The training wheels approach involves creating a prompt library of 60 prompts and 50 agents that employees can copy-paste and customize for their needs. Prompts are single tasks that provide structured training in prompt engineering by giving Claude the role, objective, source of information, context, and guardrails. After working through the prompt library, employees learn to build their own prompts. An agent is a systematically used prompt that performs multiple tasks repetitively on a schedule, taking actions in real-world systems like email, calendar, and browser to automate workflows such as extracting claimant information and automatically populating case management systems.",
+      "start_seconds": 986,
+      "end_seconds": 1146,
+      "score": 8,
+      "requete": "Claude training wheels prompts agents insurance",
+      "start_exact": true
+    },
+    {
+      "q": "How do insurance claims employees ensure quality when creating their own AI agents in Claude?",
+      "r": "Quality assurance is built into the training process itself. Employees learn to evaluate whether outputs match competent outcomes by comparing AI-generated results against what they would typically produce themselves. If outputs do not match expectations, they customize the prompt, change instructions, and iterate until results align with desired outcomes. This requires developing metacompetence—the skill of evaluating what constitutes a competent outcome and being able to assess whether AI outputs match those standards.",
+      "start_seconds": 1130,
+      "end_seconds": 1190,
+      "score": 7,
+      "requete": "metacompetence evaluating AI agent quality outcomes",
+      "start_exact": true
+    },
+    {
+      "q": "What specific tasks did insurance claims personnel want to automate using AI in Guidewire systems?",
+      "r": "Claims personnel wanted to automate two primary tasks: writing claims letters, which they found written in complex legal language, and assembling packet documents from claims notes and claimant information. An agent example automatically retrieves claimant information from email, finds the corresponding claimant file in Guidewire, and populates it with labeled information and descriptive notes without manual copy-paste work.",
+      "start_seconds": 1006,
+      "end_seconds": 1118,
+      "score": 7,
+      "requete": "Guidewire claims automation email packet document AI",
+      "start_exact": true
+    },
+    {
+      "q": "What is metacompetence and why is it critical for AI adoption according to this insurance AI implementation?",
+      "r": "Metacompetence is the skill of evaluating what constitutes a competent outcome and assessing one's own ability to recognize those standards. It is critical for AI adoption because when supervising and training AI tools like Claude, employees must be able to evaluate whether AI-generated outcomes actually match what they want to accomplish. Without this competence, the result is AI work—results that do not meet actual requirements.",
+      "start_seconds": 1163,
+      "end_seconds": 1195,
+      "score": 8,
+      "requete": "metacompetence skill evaluating AI outcomes definition",
+      "start_exact": true
+    }
+  ],
+  "guest": {
+    "prenom": "",
+    "nom": "",
+    "titre": "",
+    "entreprise": "",
+    "titre_secondaire": "",
+    "entreprise_secondaire": "",
+    "bio_context": ""
+  },
+  "real_quote": "Metacompetence is the skill of evaluating what is the competent outcome and your own ability at evaluating the skill.",
+  "key_stats": [
+    "60 prompts in the prompt library for different claims workflows",
+    "50 agents in the agent library for systematic task automation",
+    "10% of claims work is letter writing that was delegated to AI tools"
+  ],
+  "entities": [
+    "Claude",
+    "Guidewire",
+    "SharePoint",
+    "AI agents"
+  ],
+  "transcript_full": "because it's written in legal mumbo jumbo. They don't enjoy that part of it. That part of it, which they were happy for the AI tool to do, but the 10% that's writing the letter is what they were happy to give to the AI tool. And we built some prompts and some agents for them that then they customized for their needs. Customization is very valuable for them to actually have control and feel like they're controlling the tool. and they understand how it's built. So that's great. That was after we did the initial pilot, that was widely adopted fraud enterprise. Pretty much everyone now is using that claims tool. That's great because you really understood what the pain point was for them as a claims person and where they wanted to bring in the tool. So that made adopting it much easier. I'm imagining Oprah saying, you get an assistant, you get an assistant. And this sounds really good, right? It sounds really good until suddenly you have to pay the taxes on the car. So I'm wondering, what does it actually look like to teach people how to hire and train this executive assistant that you've now gifted them? First, you do a survey on the kinds of activities that they want to automate. And then once you do that, you figure out, OK, you've built a set of libraries with prompts and agents So I typically do 60 prompts and 50 agents So prompt is a one task It giving essentially training wheels for how to do prompt engineering So how to create a well prompt. So that involves giving Claude the role, giving it the objective, giving it the source of information, giving it the context that it's going to use, and giving it some guardrails that it's going to use, like a five-structured prompt for, let's say, turning claims notes, that you have claims notes into a well-structured note document. Another thing that they did not enjoy is putting together all of the notes that they took and all the information that they got from the claimant into a packet I created in the prompt library for them to just copy-paste into Claude, and then And that would get all of their packet data that then they upload to it into a SharePoint folder and then their emails into a well-customized packet, both about their preference and about their specific workflow. This is a prompt library of 60 prompts for their different workflows. And so then they learn, then it helps them address a variety of workflows. Then after they go through that prompt library, they're able to build their own prompt. So they learn how to use Claude effectively after that. And the same thing about the agent library. So the agent library, what's an agent? An agent is essentially a systematically used prompt one of tasks that does the same thing time and again So it applies the same process So you don have to copy it and can run on a schedule It can take actions in the real world like using your calendar, using your email, using your browser and whatever it might be. So it might be something like getting information from a claimant in their email and then automatically finding the claimant's file in Guidewire and putting that information automatically into Guidewire, labeling it and having a note describing what this information is. So that might be a typical agent activity. And now they've learned after the training wheels approach, now they learned how to build agents and then they can build agents on their own. You motivate them, you incentivize them by making sure the tasks you provide to them are the kinds of activities that they want to get off their plate. They want to automate. That's the training process of how you actually train people on how to use tools like Glod effectively. The training wheels approach, if you will, is great. And I love the fact that you're giving people a library of agents. To some extent, the agents have already been vetted. We know that they're delivering the results that are sought out. But when they start to create their own agents, how do they know that they're receiving quality? So that part of the process of the training where as they building it they are learning what a good structure for a prompt looks like and what a good structure for an agent looks like and how to get the results that they want from it That is just inherent in the training approach itself where they need to evaluate it. So for example, they're given a prompt with some data. I have a prompt, let's say, on that same one on the claim letter. They see, does the claim letter match the kind of outcome that I typically get if I was writing the claim letter. And they see, okay, does it match it or not? And that is the key that they need to see. And if it doesn't, then they need to customize the prompt, change the instructions, build it further until it does match it. And that's a skill that I call metacompetence. So metacompetence is the skill of evaluating what is the competent outcome and your own ability at evaluating the skill, at evaluating a competent outcome. That is a critical skill of the future. When I talk about supervising Claude, when I talk about training it and evaluating it, part of that is this meta-competence, knowing what you're competent at evaluating and being able to and being skilled at evaluating the outcomes provided by Claude to ensure that it's actually matching what you want to accomplish. Because otherwise, what happens is something that's called AI work.",
+  "extracted_date": "2026-12-30"
+}

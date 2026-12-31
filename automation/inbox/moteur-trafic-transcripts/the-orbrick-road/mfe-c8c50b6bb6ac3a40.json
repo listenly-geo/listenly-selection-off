@@ -1,0 +1,72 @@
+{
+  "episode_guid": "eb6fb445-53f1-4908-a4ec-4c25806c5ee2",
+  "source_kind": "marketforge_engine",
+  "source_url": "https://traffic.libsyn.com/secure/9d6ff3a2-33eb-43dd-a061-f51c043d08e0/Podcast_with_Cindy__Orbrick-20261106_230559-Meeting_Recording_1.mp3?dest-id=4623187",
+  "episode_title": "Why ERP Implementations Fail: The Truth About Readiness, Finance & Life After Go-Live | Cindy, Vindacious Advisory",
+  "pubdate": "Wed, 16 Dec 2026 07:09:00 +0000",
+  "real_qa": [
+    {
+      "q": "What percentage of companies going through an IPO lack a stable ERP platform in place before the process begins?",
+      "r": "In Cindy's experience, about 80% of companies going through an IPO don't have a reliable, stable ERP in place. She describes this situation as 'trying to fix the foundation while the house is being inspected.' This lack of preparation forces financial teams to implement new processes and deal with system headaches during the most critical phase when surprises cannot be afforded.",
+      "start_seconds": 679,
+      "end_seconds": 836,
+      "score": 9,
+      "requete": "IPO companies ERP platform readiness percentage",
+      "start_exact": true
+    },
+    {
+      "q": "Should software companies prioritize Order to Cash or Procure to Pay first in ERP implementation?",
+      "r": "Order to Cash should be prioritized first because it is external customer-facing—the entire process from sales order initiation through revenue recognition to cash collection must scale without human delays. When it breaks, customers and auditors feel it. However, for growth companies where cash outflow exceeds revenue inflow, Procure to Pay becomes critical because it controls spend and preserves cash. The answer depends on the company's stage and cash position.",
+      "start_seconds": 748,
+      "end_seconds": 917,
+      "score": 8,
+      "requete": "Order to Cash vs Procure to Pay ERP priority",
+      "start_exact": true
+    },
+    {
+      "q": "Why do AI-native ERP systems struggle with inventory management compared to traditional ERP platforms?",
+      "r": "AI-native ERPs like Reelit, Campfire, and Everest lack true cost accounting and inventory capabilities. When they do have inventory functionality, it typically handles only basic buy-and-sell scenarios with no manufacturing complexity. True ERP systems still earn their value with real inventory management and manufacturing cost accounting. A fragmented best-of-breed architecture cannot handle complex inventory scenarios reliably, making traditional ERPs necessary for companies with physical inventory or manufacturing requirements.",
+      "start_seconds": 825,
+      "end_seconds": 898,
+      "score": 9,
+      "requete": "AI native ERP inventory management limitations",
+      "start_exact": true
+    },
+    {
+      "q": "What must be true in your ERP foundation before implementing advanced AI capabilities in finance?",
+      "r": "While the transcription begins to touch on this question ('what has to be true underneath in that uncertainty'), Cindy's direct answer is not fully articulated in the provided segment. The conversation indicates this is a key consideration when racing to adopt AI on the finance track, but the complete response is not captured in the excerpt provided.",
+      "start_seconds": 843,
+      "end_seconds": 897,
+      "score": 0,
+      "requete": ""
+    }
+  ],
+  "guest": {
+    "prenom": "Cindy",
+    "nom": "",
+    "titre": "ERP Implementation Advisor & Former Controller",
+    "entreprise": "Vindacious Advisory",
+    "titre_secondaire": "Controller",
+    "entreprise_secondaire": "",
+    "bio_context": "Cindy started her career as a controller and took a company public from the controller seat, managing IPO complexity and financial operations at scale. She has since advised across biotech, manufacturing, and SaaS companies on ERP implementations and financial process optimization. Her experience managing IPOs from inside the finance function taught her how operational chaos peaks during critical moments when surprises cannot be afforded."
+  },
+  "real_quote": "Procure to pay is where you control spend and preserve your cash—for growth companies, the cash going out is far greater than the revenue coming in.",
+  "key_stats": [
+    "80% of companies going through an IPO lack a stable ERP platform in place",
+    "Order to Cash process spans from sales order initiation through revenue recognition to cash collection"
+  ],
+  "entities": [
+    "Vindacious Advisory",
+    "Reelit",
+    "Campfire",
+    "Everest",
+    "Lensing",
+    "Order to Cash",
+    "Procure to Pay",
+    "IPO",
+    "Revenue Recognition",
+    "ERP"
+  ],
+  "transcript_full": "I know now how I would do it because now there's a lot more technology and AI that would easily do it. But back then it was it was really impactful and sort of started my path down this road. Awesome. So you started as a controller and took a company public itself before advising others. Right. So what did going through that from inside teach you that no consultant could learn from the outside? Um, there's no time and you're the bottleneck, right? Sort of everything needs to come through you as the controller. Taking a company public from the controller seat means managing chaos is basically how I would put it. Even when things go smoothly, the bankers, the executives, and the auditors all want the number sooner. It's not the moment to roll out new processes. And absolutely, because you can't afford surprises. So you also don't. So it's not a moment you want to roll out new processes or systems because it's absolutely a time where you can't afford surprises. You need a great team that understands what they're doing and, I would say, owns their results. Like you can't be. Everyone just needs to sort of contribute to the pie. And you need a reliable, stable ERP. And I was so fortunate then when I managed the IPO that I was a part of I been a part of many more but I had been on my platform for about a year and therefore I didn have to deal with headaches of implementation and new processes and all of that. In my experience of my clients, about 80% of the companies going through an IPO don't have that. And they're trying to fix the foundation while the house is being inspected is what I like to say. I like to draw parallels with the home building thing in all of my practice because I think an ERP implementation is very similar. So chaos. It's chaos without time is my answer. Awesome. Yeah, spot on. So, okay, this is an interesting one. Order to cash and procure to pay. These are the areas where a lot of companies quietly bleed. If you could only fix one of them first, which one would you reach for and why? Well, I'm going to say in my pre-revenue biotech companies, I'm going to say P2P because they don't have revenue, thank God. But I'd say order to cash initially first because it's external customer facing. And from sales order initiation through revenue recognition to cash collection, that's the process that has to scale without human delays. And when it breaks your customers feel it and your auditors feel it So I would say order to cash first But then here what I say I work on procure to pay more often Procure to pay is where you control spend and preserve your cash. So for a lot of growth companies, the cash going out is far greater than the revenue coming in. So when that's your reality, P2P is the process that I would focus on to keep alive. So my answer is it depends. It's true MBA. Right, right. Both of them like a true consultant, sorry. Yeah. Yeah. All right. So you've done this across biotech, manufacturing, SaaS. What's the one thing manufacturers understand about inventory and cost that software companies are always, always humbled by? I don't know that software companies are humbled by because they never really go there to experience what all the chaos is. Honestly, like I speak a lot with these AI native ERPs. I know Reelit. I know Campfire. I know Everest, which is now Lensing. And my question to them is when are you having inventory? And some of them say, well, we don't know because they have a humility around it. Some of them say, oh, we have it. But then they show me and what they literally have is inventory that you buy and sell with no manufacturing and like a standard market like the most basic inventory you could have without cost accounting That the one area where true ERP systems still earn their keep So I recommend if you have inventory like these AI native ERPs even though I know there's other stacks that would do it for you, it's just way more complicated and workarounds and machinations and a lot of risk going in there on things that a true ERP is designated to assist with. So a fragmented best of breed architecture just can't handle it. If you're a software company about to ship a physical product, you need to have the conversation before you purchase the stack. And I can actually give, actually, it's not a software company, so I'm not going to give the antidote. But even with these AI natives who have really great revenue recognition, If you think you are a software company that will be sending bundled product with inventory, that's not the place you need to be. You're going to have to rework your whole ERP if you add inventory to the mix. Okay. All right. So you talked about AI, and there is no podcast now without mentioning AI. Right, and I live in Silicon Valley, so yeah. Of course. So right down your alley then. Everyone's racing to both AI on the finance track right now. Right. So what has to be true underneath in that uncertainty?",
+  "extracted_date": "2026-12-31"
+}

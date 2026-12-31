@@ -1,0 +1,75 @@
+{
+  "episode_guid": "1df856c1-1739-44fd-9226-10a6afb4595f",
+  "source_kind": "marketforge_engine",
+  "source_url": "https://traffic.megaphone.fm/APO8386254932.mp3",
+  "episode_title": "Why 2027 Is The Year The Bull Market Gets Unleashed | Phil Rosen",
+  "pubdate": "Mon, 28 Dec 2026 21:30:00 GMT",
+  "real_qa": [
+    {
+      "q": "Why should investors avoid buying Anthropic and OpenAI when they go public according to AI market analysis?",
+      "r": "Token costs for AI are falling faster than electricity, lithium batteries, DNA sequencing, and compute throughout history. The speaker argues that frontier labs like Anthropic and OpenAI are betting their future on being the toll booth collector, but open weight models are coming to market and token costs represent a questionable business model. Instead of frontier labs, investors should focus on the hardware side, infrastructure side, or semiconductor side where the economics of the AI economy are shifting.",
+      "start_seconds": 693,
+      "end_seconds": 814,
+      "score": 8,
+      "requete": "Should you buy Anthropic OpenAI when public",
+      "start_exact": true
+    },
+    {
+      "q": "What is the investment thesis for cybersecurity stocks in 2027 as AI threats increase?",
+      "r": "Cybersecurity is positioned as the biggest second order winner of AI becoming smarter. As AI improves, AI attacks will proliferate, and companies are already investing heavily in cyber defenses following major incidents at banks and Fortune 500 companies. Cybersecurity ETFs like BUG, CIBR, and HACK have all risen 50% or more this year, and this secular trend is expected to continue as all major companies raise their CapEx into cybersecurity for the next indefinite years.",
+      "start_seconds": 833,
+      "end_seconds": 938,
+      "score": 9,
+      "requete": "Cybersecurity stocks AI bull market 2027",
+      "start_exact": true
+    },
+    {
+      "q": "Why are semiconductor companies like Micron positioned to benefit from AI CapEx spending in coming years?",
+      "r": "Semiconductor demand is severely undersupplied relative to AI infrastructure buildout, with demand-to-supply ratios around five to one or eight to one for these products. Companies like Micron have fallen to multi-year lows in valuation despite this tailwind. Memory chip suppliers in the United States and South Korea will perform extremely well over the coming years as the massive capital expenditure into the AI boom requires consistent semiconductor supply.",
+      "start_seconds": 767,
+      "end_seconds": 922,
+      "score": 8,
+      "requete": "Micron semiconductors AI demand 2027",
+      "start_exact": true
+    },
+    {
+      "q": "What does the falling price of AI tokens suggest about the future of AI frontier companies versus infrastructure providers?",
+      "r": "AI token costs are falling faster than any other revolutionary technology in history, which signals that investors should not position themselves on the side of frontier labs. This rapid cost reduction suggests that the business model of token-based pricing for AI services is unsustainable and that the real value creation will occur in hardware, infrastructure, and semiconductor companies supporting the AI economy rather than in the AI labs themselves.",
+      "start_seconds": 693,
+      "end_seconds": 814,
+      "score": 7,
+      "requete": "AI token prices falling infrastructure winners",
+      "start_exact": true
+    }
+  ],
+  "guest": {
+    "prenom": "",
+    "nom": "",
+    "titre": "",
+    "entreprise": "",
+    "titre_secondaire": "",
+    "entreprise_secondaire": "",
+    "bio_context": ""
+  },
+  "real_quote": "If you're an investor, run towards the boom. When the music's playing, make sure you're dancing, right?",
+  "key_stats": [
+    "AI token costs falling faster than electricity, lithium batteries, DNA sequencing, and compute throughout history",
+    "Semiconductor demand-to-supply ratio approximately 5 to 1 or 8 to 1 for AI products",
+    "Cybersecurity ETFs BUG, CIBR, and HACK all up 50% or more in 2024",
+    "Trillions of dollars expected to be spent on AI infrastructure over the next five years"
+  ],
+  "entities": [
+    "Anthropic",
+    "OpenAI",
+    "Google",
+    "Amazon",
+    "Micron",
+    "BUG (cybersecurity ETF)",
+    "CIBR (cybersecurity ETF)",
+    "HACK (cybersecurity ETF)",
+    "Fortune 500 companies",
+    "South Korea (semiconductor suppliers)"
+  ],
+  "transcript_full": "they're going to expect trillions of spend over the next five years. If we don't see free cash flow turn positive at some point and start to see that ROI, then you could get a lot more investors turning bearish on some of these names. I personally, I think that if you're not trusting Google and Amazon to make good decisions with their capital, as they've done for decades, you shouldn't trust any other company in the market because they're some of the best businesses in the world in history. They made more money than God over the existence of these businesses. They made a bunch of millionaires in the market. I would trust them to know what they're doing as far as how they're investing in innovation and new technology. It doesn't really worry me as far as seeing negative free cash flow. But at the same time, I think you could point to this chart as one of the biggest bear cases for the next couple of years. If that chart is the bear case, the bull case is this chart here, which is showing us that intelligence, the price of intelligence is falling off a cliff. It is falling very severely and very quickly. What I find fascinating about that is there is a bull market in AI. There is a boom going on. If you're an investor, run towards the boom. When the music's playing, make sure you're dancing, right? I think if you don have exposure to the AI trade you doing yourself a severe disservice But then it becomes a question of OK where do you want to allocate capital within the AI economy And if we see token prices for AI falling so dramatically it's falling faster than electricity, lithium batteries, DNA sequencing, and compute throughout history. So these are revolutionary technologies. AI token costs are falling faster than all of those things. To me, that tells me you don't want to be on the side of the frontier labs. I personally probably would not buy Anthropic, for example, or OpenAI once they come public. I don't know if their moats are as strong as people think because there's a lot of open weight models that are coming to market and token costs are a questionable business model. I would say that very conservatively. I think you could take that way more extreme and say it's a bad business model, but Anthropic is still going to make money, I'm sure. but they're betting their future on essentially everyone going with them as the toll booth collector. I don't expect that to last. They're going to figure it out. I'm sure they'll have other ways to bring in revenue, but I do think that this chart tells us that the economics of the AI economy are shifting dramatically. So you probably want to get on the hardware side, or you want to get on the infrastructure side, or you want to get on the semiconductor side. And I know semiconductors have kind of taken a hit recent months, but I still think they're coming back. Look there no way that we can expect to pour this much CapEx into the AI boom and semiconductors do not benefit We still deeply undersupplied Demand is something like five to one or eight to one for these products And you have companies like Micron that have fallen to multi-year lows in valuation. I still own Micron. I'm very bullish on it long-term. And I think Micron and its peers in South Korea will do extremely well over the next coming years in the memory side of things. Semis will keep up as well. So when we look at areas that are not hardware related, but have been very well treated or have this big kind of tailwind behind it, cybersecurity, we keep hearing major labs talking about cybersecurity incidents. We keep hearing about quantum threats. It's all like fear porn nonstop. Cybersecurity stocks have exploded. Fear porn is super good for the people that are benefiting from fear. Right. So if you expect AI to improve, which I think we both do, then you should probably expect AI attacks to proliferate. And we've already seen that in the fourth quarter. We saw a bunch of cybersecurity threats or maybe attacks on some of the biggest banks. We've seen regional banks have some reports of cyber attacks. And there's a bunch of massive Fortune 500 companies that are trying to upgrade their cyber defenses. So if you want to put capital where all those companies are going to be investing in, you would buy cybersecurity. And there's a few ETFs that I use to sort of track the theme. There's Bug, B that done very well There CIBR cybersecurity as well done super well And there Hack which is again cybersecurity but I think that an equal weighted ETF So it gives you balanced exposure across a bunch of different cyber names whereas the other two are market cap weighted, I believe. I have to double check that. But all three of them are up 50% or more this year. So that will probably outperform in the year ahead. I don't see why this, what I see as a secular trend, would suddenly stop. Because if you think about cybersecurity, it's very hard to imagine a bigger theme to bet on than cybersecurity. Sure, you can bet on AI broadly, but I think probably the biggest second order winner of AI becoming smarter and smarter is the need for cybersecurity. Because if every single company that we can think of, they are probably all raising their CapEx into cybersecurity for the next indefinite years. I'm probably going to do that in my personal life, right? So all these big companies are going to spend more and more on some of these big cyber funds or cyber names. So the ETFs should appreciate pretty dramatically. I don't know if I have a bigger theme than cybersecurity for the year ahead. You think that's the big focus? If not cybersecurity, maybe we see a resurgence in like semis again or memory. but even those, they feel like a smaller deal than cybersecurity as a theme, right? Maybe they outperform, maybe not, but I think those are probably much more at risk of being",
+  "extracted_date": "2026-12-30"
+}

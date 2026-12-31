@@ -1,0 +1,73 @@
+{
+  "episode_guid": "27b4fe86-61f2-4fc2-b814-34cef0b51ed7",
+  "source_kind": "marketforge_engine",
+  "source_url": "https://traffic.libsyn.com/secure/bf6d2897-8ccd-4369-bd2e-8993fe70da07/Michael_Kamins_Episode.mp3?dest-id=4516753",
+  "episode_title": "Michael Kamins",
+  "pubdate": "Mon, 07 Dec 2026 19:05:00 +0000",
+  "real_qa": [
+    {
+      "q": "How does Pivot use AI in the hiring and sorting process without replacing human judgment?",
+      "r": "Pivot uses AI to surface and organize information, not to make the final decision about a person. It uses Google Gemini to interpret resume and job information and support candidate and role matching based on skills, experience, and values rather than keywords. AI assessments are treated as signals, not verdicts, and humans remain responsible for interviews, judgment, and hiring decisions.",
+      "start_seconds": 1283,
+      "end_seconds": 1364,
+      "score": 9,
+      "requete": "Pivot AI hiring sorting process",
+      "start_exact": true
+    },
+    {
+      "q": "What is broken about current job application sorting processes on major job boards?",
+      "r": "The sorting process is functionally broken on many job application sites. AI-driven sorting mechanisms typically use keywords or previous job descriptions to decide yes or no without understanding the human component, and it is not a human making the decision. This rejection happens without conversation or explanation, leaving candidates frustrated.",
+      "start_seconds": 1178,
+      "end_seconds": 1280,
+      "score": 8,
+      "requete": "job application sorting process broken AI",
+      "start_exact": true
+    },
+    {
+      "q": "Why did Pivot focus specifically on the CPG (Consumer Packaged Goods) industry for talent matching?",
+      "r": "Pivot chose to start in CPG because they had incredible knowledge and could make the most impact there. People's decisions in CPG have very real consequences—products must reach shelves, supply chains must hold together, and brand promises must survive contact with the real world. CPG has its own language and career paths in brand management, supply chain, and sales, so great talent is lost when generic job boards lump all roles together.",
+      "start_seconds": 1018,
+      "end_seconds": 1121,
+      "score": 9,
+      "requete": "Pivot CPG Consumer Packaged Goods industry focus",
+      "start_exact": true
+    },
+    {
+      "q": "How does Pivot detect and flag AI-generated content in job applications?",
+      "r": "Pivot flags possible AI-generated content so real voices and real work stand out. However, an AI content flag is something to look into—it is not proof that someone was necessarily dishonest. The AI assessment serves as a signal to investigate further rather than an automatic rejection.",
+      "start_seconds": 1326,
+      "end_seconds": 1358,
+      "score": 7,
+      "requete": "Pivot AI-generated content detection flag applications",
+      "start_exact": true
+    },
+    {
+      "q": "What specific skills can be identified in CPG retail roles that may not appear on a resume?",
+      "r": "A retail employee resolving a difficult customer situation demonstrates conflict management and leadership without having 'manager' in their title. Someone in supply chain who can walk through how they handled a disruption demonstrates thinking that may tell you more than the name of their last employer. These practical judgment, collaboration, and adaptability skills are hard to show on a resume.",
+      "start_seconds": 1066,
+      "end_seconds": 1117,
+      "score": 7,
+      "requete": "CPG retail supply chain leadership skills resume",
+      "start_exact": true
+    }
+  ],
+  "guest": {
+    "prenom": "Michael",
+    "nom": "Kamins",
+    "titre": "Founder",
+    "entreprise": "Pivot",
+    "titre_secondaire": "",
+    "entreprise_secondaire": "",
+    "bio_context": "Michael Kamins has been entrepreneurial throughout his career and has limited time in the job application space. He has recently been applying for jobs himself to understand and experience the hiring process firsthand, not because he is actively seeking employment but to recognize the challenges candidates face."
+  },
+  "real_quote": "An AI assessment is a signal. It's not a verdict. It can miss context, there's misunderstanding of answers or imperfect recommendations.",
+  "key_stats": [],
+  "entities": [
+    "Pivot",
+    "CPG (Consumer Packaged Goods)",
+    "Google Gemini",
+    "Harry Potter sorting hat"
+  ],
+  "transcript_full": "Um, what we realized though, is we couldn't boil the ocean. We needed to start somewhere that we had incredible knowledge and could make the most impact. And people's decisions in the CPG world have very real consequences. Uh, for instance, a product has to reach a shelf. So it's Thanksgiving that we're, we're doing this podcast right now. There's gravy or cranberry sauce that needs to get there. You know, a store has to serve a customer. A supply chain has to hold together in order for that to happen. A brand promise has to survive contact with the real world. So success often depends on things that a resume struggles to show. Practical judgment, collaboration, adaptability, and understanding of how the parts of a business connect. So with retail and CPG, if you think about a retail employee who resolves a difficult customer situation, so think about the conflict management of that. They train a new colleague. They keep things moving during a shift. That person may be showing leadership every day without quote unquote manager in their title. Or think about someone in supply chain who can walk through how they handled a disruption. Their thinking may tell you more than the name of their last employer. So going narrow was a deliberate choice for us with CPG, and we believe it's a strength. It has its own language and career paths There brand and category management trade and shopper marketing supply chain revenue growth key accounts sales generic job boards lump all of that together and then great talent is lost. So we decided to change that. So in the sorting process for the organization, and I've been very entrepreneurial my whole career, so my time in the job application space is very limited, but a lot of what I hear about is people that are very frustrated. They feel like, you know, they spend hours and hours and weeks and weeks creating the perfect resume, and then it goes into this, like, sorting process where no human being is even seeing it. It's just being, you know, kicked out of the system for whatever, you know. Is Pivot getting involved right from the beginning, or is Pivot more a tool that organizations are using to sort out the best candidates that come from that initial sort? Because it seems to me that initial sort is very frustrating for the applicants and probably for the companies too, because they're having to deal with so many applications for a good position. A hundred percent. And Pivot, that's a really valuable question that you ask. And there's a lot of different ways to respond to it. So let me start by saying the sorting process right now is functionally broken on many of the job application sites. I don't know if you're a Harry Potter fan, but I am and my daughter is now into it. I think about the sorting hat, you know, and whether the sorting hat going to choose to put this person forward or not And more often because of the advent of AI and the way that these sorting mechanisms work they take keywords or previous job descriptions and they sort them into yes, we'll move this person forward or we'll not. And they do it without understanding anything about the human component. And it's not a human making the decision. Recently, I've been applying for jobs to understand what it means for me, not because I'm looking for a job, although I think my wife would probably say hey um but if you happen to if you happen to come across something interesting but i wanted i wanted to experience it i wanted to feel it and i wanted to recognize and i think i think my cv my resume is pretty pretty solid so i i would think i would qualify for certain things and i've been doing different levels of applications to see what what happens and it is maddening it is maddening. And I worry that the AI function on some of these matching companies are working in a way that is not value-based, not human-based. And now just to touch on what role AI plays in what we're doing and how the sorting actually works, I understand why people are uneasy about AI and hiring. If you've already been rejected without a conversation or an explanation, another invisible system judging you isn't reassuring. Hiring AI has become a bit of an arms race You know candidates use AI to write applications companies use AI to filter them and nobody actually is then meeting in the middle Our approach is to use AI to surface and organize information, not to make the final decision about a person. We've been very open about Pivot uses Google Gemini, and we use that to interpret resume and job information, and we use it to support candidate and role matching based on skills, experience, and values, not keywords, not just keywords. We review portfolio content with our AI. We give feedback on projects, custom projects, or interview responses with our AI that can help someone recognize a skill they haven't explained well. We flag possible AI-generated content so real voices and real work stand out. But But an AI assessment is a signal. It's not a verdict. It can miss context. There's misunderstanding of answers or imperfect recommendations. And even an AI content flag is something to look into. It's not proof that someone was necessarily dishonest. So humans stay responsible for the interviews, judgment and hiring decisions with Pivot. Candidates need to be able to explain their work in their own words. Employers need to ask follow up questions instead of handing their responsibility to a score. So looking forward, AI will make polished applications easier for almost anyone to",
+  "extracted_date": "2026-12-30"
+}

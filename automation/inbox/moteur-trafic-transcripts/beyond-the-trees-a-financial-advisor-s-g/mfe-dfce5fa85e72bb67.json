@@ -1,0 +1,70 @@
+{
+  "episode_guid": "d46a957c-9fef-49a9-82d7-4d045cba873f",
+  "source_kind": "marketforge_engine",
+  "source_url": "https://api.riverside.com/hosting-analytics/media/128493ebd3166cec9f92595547f2e5fc4b6b962d1989f1db460eca11daa77e91/eyJlcGlzb2RlSWQiOiJkNDZhOTU3Yy05ZmVmLTQ5YTktODJkNy00ZDA0NWNiYTg3M2YiLCJwb2RjYXN0SWQiOiI5MzM0YmY3NC0yZWRkLTRkMGUtODBiMi0wODJkYjU3N2IwNTYiLCJhY2NvdW50SWQiOiI2ODExMzk4OWI0MmQyOTc0OTkzY2Y3YzYiLCJwYXRoIjoibWVkaWEvY2xpcHMvNmIxMzIwMTNkYWUxNjhhYzkwN2Q4MzY0L2RvbWluZ28tcmFtb3NzLXN0dWRpby0yMDI2LTEyLTRfXzIwLTE4LTI5Lm1wMyJ9.mp3",
+  "episode_title": "Beyond the Trees S2 Ep 10: The Trust Is Signed. Now What? | With David Haughton",
+  "pubdate": "Thu, 17 Dec 2026 23:30:00 GMT",
+  "real_qa": [
+    {
+      "q": "What are the main reasons to retitle a property into a revocable trust during estate planning?",
+      "r": "The primary reasons are avoiding probate, ensuring the property flows to beneficiaries as intended through the estate plan, and simplifying property management if you become incapacitated. When incapacitated, transferring property through a trust is much simpler than through a power of attorney, which have heavy regulations due to concerns about elder abuse. Additionally, if property ends up in probate, it will eventually flow through the trust anyway via a pour-over will, making it more cost-effective to retitle it upfront rather than pay expensive probate fees.",
+      "start_seconds": 911,
+      "end_seconds": 1061,
+      "score": 8,
+      "requete": "retitle property revocable trust reasons benefits",
+      "start_exact": true
+    },
+    {
+      "q": "What is the parachute analogy David Haughton uses to describe the risks of self-preparing estate documents?",
+      "r": "Haughton compares preparing your own deed or estate plan to packing your own parachute: you have no idea if it will work until it is too late, either when you have passed away or become incapacitated. The implications of doing it wrong will likely be discovered by your family rather than by you, making it critical to have a trustworthy and reputable professional prepare these documents upfront.",
+      "start_seconds": 829,
+      "end_seconds": 975,
+      "score": 7,
+      "requete": "parachute analogy estate planning self-prepared documents risk",
+      "start_exact": true
+    },
+    {
+      "q": "How does redeeding a house into a trust affect homeowners insurance coverage in Massachusetts?",
+      "r": "If your house burns down after transferring it to a revocable trust, homeowners insurance should still cover it even if you have not notified the insurance company about the transfer. However, taking a belt-and-suspenders approach by notifying the homeowners insurance company about the property transfer to the trust is advisable to ensure continued coverage and avoid potential complications.",
+      "start_seconds": 757,
+      "end_seconds": 962,
+      "score": 7,
+      "requete": "revocable trust homeowners insurance property transfer notification",
+      "start_exact": true
+    },
+    {
+      "q": "What is the Massachusetts homestead exemption and why is it important when transferring property into a trust?",
+      "r": "Massachusetts has a homestead exemption that protects a homeowner's house up to a certain value if they are sued. Retaining this homestead protection when transferring property to a revocable trust is important and may require additional language in the deed or additional filing depending on the state. Working with a reputable professional who understands state-specific rules is essential to preserve this protection during the transfer.",
+      "start_seconds": 737,
+      "end_seconds": 962,
+      "score": 6,
+      "requete": "Massachusetts homestead exemption revocable trust property transfer",
+      "start_exact": true
+    },
+    {
+      "q": "Should taxable brokerage accounts be transferred into a revocable trust and what are the ownership implications?",
+      "r": "In most circumstances, if you have created a revocable trust, you should transfer taxable brokerage accounts into the trust by changing the ownership from the individual to the trustee of the revocable trust through custodian paperwork. There can be drawbacks to this approach depending on specific situations, such as whether spouses have created a joint trust and hold a joint account, which affects how the transfer process works.",
+      "start_seconds": 1041,
+      "end_seconds": 1080,
+      "score": 6,
+      "requete": "taxable brokerage account revocable trust transfer ownership",
+      "start_exact": true
+    }
+  ],
+  "guest": {
+    "prenom": "David",
+    "nom": "Haughton",
+    "titre": "Financial Advisor",
+    "entreprise": "Beyond the Trees",
+    "titre_secondaire": "",
+    "entreprise_secondaire": "",
+    "bio_context": "David Haughton is a financial advisor who specializes in estate planning, trust structures, and wealth transfer strategies. He has extensive experience advising clients on the complexities of property deeds, revocable trusts, and incapacity planning."
+  },
+  "real_quote": "Preparing your deed or estate plan is like packing your parachute: you have no idea if it's going to work until it's too late.",
+  "key_stats": [],
+  "entities": [
+    "Massachusetts"
+  ],
+  "transcript_full": "typically because you're dealing with a situation with a deed where you don't know if there's going to be an issue with it until you go to sell the property or if you pass away until your kids go to sell the property, you really want to make sure that you have someone reputable preparing that deed and making sure the transfer is valid so that you don't get yourself into trouble. And like I mentioned earlier, there are side elements to this. Like I live in Massachusetts. We have what's called a homestead exemption. So that means that if I were to be sued, my house is protected up to a certain value because I have homestead protection. Retaining that homestead protection is important and that may require an additional language in the deed or may require additional filing depending on where you live. And the other thing is, if my house were to burn down, will it continue to be covered by my homeowners policy if I haven't notified the homeowners insurance company about the transfer to the revocable trust? The answer is they probably still should cover it. But if you want to do a belt and suspenders approach, you should be notifying the homeowners insurance. So having somebody reputable who knows all these rules in your state, I think is important to make sure that everything is done the right way. Okay. Yeah. So that sounds like we should be very cautious with that in particular the redeeding and probably use an attorney for that and be cautious with tools that are online Would you say that right Absolutely Yeah Because I mean creating a deed is very easy. Filing it is usually very easy. But I talked about this, and this would apply to deeds, but I talk about this when it comes to estate plans too, is having someone prepare your deed or having someone prepare your estate plan, or if you prepare yourself, it's like packing your parachute. You have no idea if it's going to work until it's too late, right? Until you're either passed away or you're incapacitated. So, you know, the implications of doing it wrong, you're probably not going to find that out. Your family is probably the ones who are going to find that out. so knowing that you have someone who's trustworthy and reputable to do it up front is usually the best path that makes sense yeah so when you say this feels you know as a non-attorney as a client i think this feels a little intimidating so what is the biggest reason that somebody would do it what's the biggest pro to redeeding the house redeeding the house in particular? Yeah, I think there, you know, number one would be if you create a trust, everything is going to end up flowing through it anyways because that usually how the estate plan works is you have the trust and then you have what called a pour over will So anything that goes through the probate process or goes through court is going to end up in the trust anyways And so you're really just wasting money to not just get it in ahead of time. Because otherwise, it's going to end up in the trust of the probate process, which is going to probably be much more expensive than asking an attorney to create a deed up front and paying the filing fees. The other thing is, if you become, so avoiding probate, that is a huge aspect of it. The other aspect of it is making sure that the property is going to flow the way that you want through your estate plan to the beneficiaries. But then also, if you become incapacitated, it's much easier to transfer a property through a trust than it is through a power of attorney. Power of attorneys have such heavy regulations on them. Everyone is worried about elder abuse and inappropriate use of powers of attorney to transfer property. When you've created a contract like a trust, and if I become incapacitated, the next trustee steps in, usually administratively, operationally, that is a much simpler process. whether it be with a custodian, with a brokerage account, or it be with like a registry of deeds. It usually a much simpler process during lifetime So when we think about estate planning most people are thinking about well what happens to my property when I die One of the biggest aspects of it because a lot of us aren just going to drop dead unfortunately, we're going to have a period of incapacity before that. One of the biggest aspects of estate planning is what happens during incapacity and can the person who I've designated be able to handle my property efficiently? Okay. Yeah, that is. And I've come across many situations like that throughout my career. So is that another reason why individual accounts or joint accounts, taxable accounts would have the trustee as a beneficiary? Or when does that come into play? Because obviously IRAs are different, but taxable accounts, where does the trust come into play there within capacity and what's able to be used? Yeah, I think in most circumstances, you just want – if you have a revocable trust, you've created a revocable trust. Usually you just want to transfer the asset, the brokerage account, the taxable account into the trust. So change the ownership. So actually let the custodian paperwork transfer the ownership from the individual to the trustee of the revocable trust. There can be drawbacks to that. A couple of situations could be depending on if you have a joint trust. so spouses they may create one trust for the two of them and if they have a joint account well that's easy right they transfer a",
+  "extracted_date": "2026-12-31"
+}

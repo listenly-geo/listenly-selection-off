@@ -1,0 +1,81 @@
+{
+  "episode_guid": "610ef373-6e1d-455a-ae6f-925cbeca94f9",
+  "source_kind": "marketforge_engine",
+  "source_url": "https://anchor.fm/s/fce5c750/podcast/play/127420659/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-13%2F434097180-44100-2-69968651be849.mp3",
+  "episode_title": "Transforming the Revenue Cycle With Smarter Healthcare Payments.",
+  "pubdate": "Wed, 14 Oct 2026 13:00:00 GMT",
+  "real_qa": [
+    {
+      "q": "What is Bill Flush's pricing model and how does it differ from competitors?",
+      "r": "Bill Flush uses a transactional-based pricing model with no long-term contracts — you only pay for what you use. For example, if you send 100 bills, you get billed for 100 bills. This straightforward approach contrasts with competitors who may require fixed contracts or bundled services.",
+      "start_seconds": 238,
+      "end_seconds": 429,
+      "score": 7,
+      "requete": "Bill Flush pricing model transactional",
+      "start_exact": true
+    },
+    {
+      "q": "How many EMR applications does Bill Flush integrate with?",
+      "r": "Bill Flush integrates with more than 150 different EMR applications, allowing practices to continue using their existing EMR and practice management systems while benefiting from Bill Flush services directly within their current system.",
+      "start_seconds": 267,
+      "end_seconds": 363,
+      "score": 8,
+      "requete": "Bill Flush EMR integrations how many",
+      "start_exact": true
+    },
+    {
+      "q": "What is Bill Flush's customer support resolution rate?",
+      "r": "Bill Flush offers a three-day 98% resolution rate for customer support issues, with calls routed to the company's Utah office where customers speak with real people rather than automated IVR systems, which is considered a differentiator in the healthcare space.",
+      "start_seconds": 333,
+      "end_seconds": 429,
+      "score": 7,
+      "requete": "Bill Flush customer support resolution rate 98%",
+      "start_exact": true
+    },
+    {
+      "q": "How much can electronic bill notices reduce days to payment in medical billing?",
+      "r": "Electronic bill notices combined with pay reminder services have reduced days to payment from an average of 20 days in the typical billing cycle down to 9 days. This improvement occurs because patients receive immediate notifications via text or email that their bill is available to pay, rather than waiting for mail delivery.",
+      "start_seconds": 427,
+      "end_seconds": 548,
+      "score": 9,
+      "requete": "electronic bill notices reduce days payment 20 to 9",
+      "start_exact": true
+    },
+    {
+      "q": "What is FlexPay and what are its minimum financing thresholds?",
+      "r": "FlexPay is Bill Flush's patient financing service that allows patients to finance balances as low as $60 with credit scores as low as 500. This addresses the growing trend of increased patient financial responsibility as insurance covers less, particularly in areas like physical therapy, behavioral health, cosmetic procedures, and dental.",
+      "start_seconds": 561,
+      "end_seconds": 598,
+      "score": 8,
+      "requete": "FlexPay Bill Flush patient financing $60",
+      "start_exact": true
+    }
+  ],
+  "guest": {
+    "prenom": "",
+    "nom": "",
+    "titre": "",
+    "entreprise": "",
+    "titre_secondaire": "",
+    "entreprise_secondaire": "",
+    "bio_context": ""
+  },
+  "real_quote": "Everything is in one place. It is easy to understand what impact your billing and payment processing is having because the reports are right there, and you do not have to try and aggregate data across multiple systems.",
+  "key_stats": [
+    "Bill Flush integrates with more than 150 different EMR applications",
+    "Three-day 98% customer support resolution rate",
+    "Electronic bill notices reduced days to payment from 20 days average down to 9 days",
+    "FlexPay minimum financing threshold: $60",
+    "FlexPay minimum credit score accepted: 500"
+  ],
+  "entities": [
+    "Bill Flush",
+    "FlexPay",
+    "EMR applications",
+    "HIPAA compliance",
+    "Utah office",
+    "RCM (Revenue Cycle Management)"
+  ],
+  "transcript_full": "services you do is pretty unique, but anything particular that stands out when people choose you, what is it that really kind of draws them in? Yeah, I think there's a few different things. So one of the things is that our pricing model is very, very simple. You only pay for what you use. So everything's transactional based. There's no long-term contracts. So you send 100 bills, you get billed for 100 bills. So that is very straightforward and easy to understand, and people appreciate that. I'd say the other thing is the flexibility. You don't have to take all of our services. You can pick and choose and build your own perfect billing cadence. So whether you just want to send mail statements or maybe you only need us for payment processing, you can pick and choose a la carte what services you want to use. And then the other thing is the integrations that we have. So we integrate with more than 150 different EMR applications. And so you can still use the EMR, the practice management system that you're used to, and get the benefits of using Bill Flush right within your system. So the integration work that we've done is a pretty big differentiator in the market. Love that. I would imagine there's a lot of different point solutions out there, right? And your ability to bring a lot of those point solutions into one umbrella, I imagine, has driven efficiency, reduced complexity for groups. you maybe talked about a little bit yeah that's actually huge and a really good point so because we bringing all of these services into one platform all of a sudden you don have six different vendors that you have to contact when something goes wrong You have one main customer support number. You call that number and you're going to reach someone in our Utah office. You're not going to get locked on an IVR system trying to talk to a robot. You speak to someone in our office and, you know, our customer support is really one of the differentiators that we also offer. You know, we have like a three-day 98% resolution, which is great and kind of unique in this kind of a healthcare space. But yeah, the consolidated reporting, so you're not accessing reports from three different systems. Everything's in one place. It's easy to understand what impact your billing and payment processing is having because the reports are right there, and you don't have to try and aggregate data across multiple systems. So that's a great point, Jeremy. What are, you know, without obviously probably naming clients specifically, but curious, you know, over the years that you've been there, as you've continued to grow Bill Flash. What are some of your favorite maybe stories or successful outcomes that you've seen from a client that really stand out? Yeah, so PIPA compliancy, not a big deal. We can talk, right? No, just kidding. No, so let me just speak in generic terms then because I can't obviously mean anyone specifically. But one of the studies that we've seen that's been really a great number to share with others is the use of e notices and how that has taken the days of payment reduced it significantly for our customers So when you think about the process of mailing a bill you know a patient receives a bill and they probably put it aside with their pile of bills for the month that they come back to in a week or two when they go to pay their bills. Well, eBill notices speeds that process up significantly. So now, you know, you can see a patient in office and that same day you can be sending them a notification that their bill is available to you and pay, you know, by a text or email where they're already at. You know, everybody's on their phones constantly. And so we've seen a reduction in days of payment from 20 being the average typical in the billing cycle down to nine with an e-bill notice. And that's even further reduced once we've added pay reminders into that. And our pay reminder service automatically sends those e-bill notifications like, hey, Mr. Jones, you haven't paid your bill yet. You know, here's another reminder. And that has significantly reduced the time to payment. So I think it just really speaks to how electronic billing is kind of transforming the billing space for health care providers. Love that. That's a that's a great. I could just speak personally as you were talking through that. I've seen in with, you know, the providers I go to, whether it's, you know, dental or. Yeah, I do. It's bringing them to the doctor. You know, I've seen that shift in that trend. You know, maybe for me, it's like I'm paying a little quicker. I'm not holding on to my own money a little quicker. But for the practice, that's good, right? I know getting a statement in the mail certainly takes me a lot longer to go online And you just forget about it And it not easy Now I getting emails and texts right And it easy because everybody using Apple Pay They paying on their phone anyway. It's easier to just click that link, go on there, hit, hey, I need to pay my balance and you're done. It is simple for everybody. So that's a great point and great insight. And speaking of that, you know, that's obviously a trend, right? The e-bills and the online, you know, the ease of payments for patients. Are there any other major changes or trends when you look at the RCM market as a whole, medical billing, you know, it's continuing to grow, continuing to evolve, you know, with technology. Any other major trends that you're seeing out there that people should be aware of? So there's a couple of things, you know, we've seen patient obligation continuing to increase where our insurance is paying less and patients are responsible for paying more. And so patient financing has become far more prevalent. And we have a service called FlexPay, and it allows patients to finance balances as low as $60 with credit scores as low as 500. And that sounds crazy. It sounds like, well, who would need to finance $60? But you'd be surprised, especially in areas like physical therapy where their insurance may only pay for 10 visits, but they have to continue going, or behavioral health, or cosmetic procedures, or dental, especially where there's a shift to collecting payment ahead of the visit.",
+  "extracted_date": "2026-12-31"
+}

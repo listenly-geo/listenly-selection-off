@@ -1,0 +1,78 @@
+{
+  "episode_guid": "b2574e35-c515-4752-b1e8-e682ac158ca4",
+  "source_kind": "marketforge_engine",
+  "source_url": "https://anchor.fm/s/9cf98c/podcast/play/130403103/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-30%2F438027426-44100-2-be6eed122c1588.mp3",
+  "episode_title": "Stripping the Tech Hype to Build Efficiency in Enterprise Contracting (with Lucy Bassli and Aneta Baranowska) NTMLS Season 16 Episode3",
+  "pubdate": "Mon, 30 Nov 2026 20:06:31 GMT",
+  "real_qa": [
+    {
+      "q": "What is the Legal Icon Dictionary and why was it created?",
+      "r": "The Legal Icon Dictionary is a tool created by Aneta Baranowska to help lawyers select standardized icons for legal documents. The project started after Baranowska validated lawyer interest through LinkedIn research and realized that lawyers struggled to choose appropriate icons from thousands of generic options while maintaining document clarity and precision. The tool addresses the gap between wanting to use visual design elements in legal documents and having practical resources to do so effectively.",
+      "start_seconds": 822,
+      "end_seconds": 977,
+      "score": 7,
+      "requete": "Legal Icon Dictionary tool lawyers",
+      "start_exact": true
+    },
+    {
+      "q": "How does the ISO norm on plain language connect visual elements and linguistic rules?",
+      "r": "According to the discussion, the ISO norm on plain language is not limited to linguistic elements alone; usability is actually the first rule, requiring that people find information quickly and easily. There is no strict separation between plain language rules and visual elements—both must be mixed according to the needs of the user being served. This integration demonstrates that legal clarity depends on combining textual and visual design strategies.",
+      "start_seconds": 744,
+      "end_seconds": 824,
+      "score": 7,
+      "requete": "ISO norm plain language visual elements",
+      "start_exact": true
+    },
+    {
+      "q": "Why are enterprise legal teams still resistant to visual mapping and icons in contract workflows?",
+      "r": "Lucy Bassli explains that the legal profession moves toward better visualization too slowly and remains heavily anchored in black and white documents and words. Lawyers often perceive that using imagery or visualization makes documents seem less serious, creating a natural reflex resistance to these changes. Additionally, the profession is culturally tied to words on paper, and concepts like extracting data from written contracts still conflict with how most commercial lawyers see their jobs.",
+      "start_seconds": 878,
+      "end_seconds": 1040,
+      "score": 8,
+      "requete": "why lawyers resist visual mapping workflow",
+      "start_exact": true
+    },
+    {
+      "q": "What is the most effective way to demonstrate value when introducing workflow visualization to legal teams?",
+      "r": "The most effective approach is to map lawyers' daily processes visually—turning work into a series of boxes, rectangles, diamonds, and triangles connected by arrows. Once attorneys see their actual day job represented in a mapped workflow process and observe the multiple boxes, arrows, and loops involved, they begin to realize inefficiencies and understand why tasks are repeated. This visual representation of chaos makes the case for process improvement more compelling than abstract arguments.",
+      "start_seconds": 1038,
+      "end_seconds": 1075,
+      "score": 8,
+      "requete": "workflow visualization legal process mapping value",
+      "start_exact": true
+    },
+    {
+      "q": "How did Aneta Baranowska validate lawyer demand before launching the Legal Icon Dictionary project?",
+      "r": "Baranowska started by asking questions and using LinkedIn to research whether lawyers were interested in and saw the need for specialized legal icon materials. She discovered there was genuine interest from the legal community and that such a resource could be helpful, particularly because lawyers implementing legal design methodology often struggled with practical tool application.",
+      "start_seconds": 771,
+      "end_seconds": 846,
+      "score": 6,
+      "requete": "Legal Icon Dictionary LinkedIn research validation",
+      "start_exact": true
+    }
+  ],
+  "guest": {
+    "prenom": "Aneta",
+    "nom": "Baranowska",
+    "titre": "Legal Design Practitioner and Project Lead",
+    "entreprise": "Legal Icon Dictionary",
+    "titre_secondaire": "",
+    "entreprise_secondaire": "",
+    "bio_context": "Aneta Baranowska is a legal design practitioner who initiated the Legal Icon Dictionary project after experiencing frustration with selecting icons for legal documents in standard Office tools. She conducted LinkedIn research with lawyers to validate the need for a specialized icon resource before developing the project, focusing on solving the challenge of enhancing document understandability while maintaining legal clarity and precision."
+  },
+  "real_quote": "Lawyers seem to always use too many words. We really are still just stuck in the black and white paper and words.",
+  "key_stats": [
+    "Lucy Bassli brings 25 years of enterprise experience to legal operations and process efficiency",
+    "ISO norm on plain language: usability is the first rule"
+  ],
+  "entities": [
+    "Legal Icon Dictionary",
+    "ISO norm on plain language",
+    "LinkedIn",
+    "Microsoft Office",
+    "Notes to My Legal Self",
+    "Legal design methodology"
+  ],
+  "transcript_full": "Sometimes I feel it's easier to convince my peers first to use the plain language, and then maybe we can build a bridge between the plain language and the visual elements. Why? If we take a look, for example, at the ISO norm on the plain language, we see that there are not only linguistic elements included in this norm. The first rule actually is usability. And for example, people need to find the things, the information that they need quickly and easily. So I think there is no strict, like a thick line between those two, like plain language rules and visual elements. We need to mix both according to the needs of the user we are creating for. With the Legal Icon Dictionary, we also asked a lot of questions before we even started working on the project. Because we started with asking lawyers. Actually, we just used LinkedIn to see if lawyers are actually interested, if they see the need of that kind of materials. and we find out that it is very interesting for them and it could be helpful because sometimes even if someone is encouraged to dive deeper into legal design into the methodology into the tools it might be hard to use them for example from my own practice I wanted to use icons in Office And you know having those thousands of icons to choose and a very difficult kind of search tool for them I was very frustrated in trying to choose the icons for the legal documents, not to lose clarity, not to lose precision, and to really enhance the understandable disability of the document. So that's why I decided that we need a tool for lawyers. Exactly. So that's how the project with Legal Icon Dictionary started. I love it. I love what you said that words are something that lawyers use to create magic. I never thought of it this way. I love the way you think and the words you use. Lucy, you bring 25 years of enterprise experience to the table. Every conversation I have with you have been very enlightening. And you know firsthand how much legal ops relies on mapping processes to drive efficiency. And as visual tools evolve, do you see enterprise teams actively using visual mapping and standardized icons to transform their workflows? Or is the culture still heavily anchored in sort of black and white documents and text SOPs And more importantly how do you show stakeholders the actual value of changing those deeply ingrained habits Sure. You know what? I'm going to just jump quickly to the concept of how we love words and how we use words to make magic. sometimes we use too many words. And that, let me rephrase, always. Lawyers seem to always use too many words. I think the short answer to the question of whether we are moving towards better visualization is not fast enough for sure. We really are still just stuck in the black and white paper and words. I'm afraid that our profession also takes itself perhaps a little bit too seriously. I was looking at the words in your intro music and some of that guidance that said, hey, we have a very serious job, but that doesn't mean we should take ourselves too seriously. I still think as a profession we do. And I think there's a perception that if we start using more imagery or icons or visualization, I'm afraid there's a natural reflex that a lot of lawyers have that then it's not a serious document. That's unfortunate and that will require change over time. Our profession is going through a huge attack on the way we do things and from every kind of from every angle and the technology is really really pushing us to rethink how we do things But I'm afraid that at the core, the profession is still very much tied to its ways of doing words on paper still. Even the concepts of, you know, disaggregating the words, you know, extracting data and insights from the words on paper, still a little bit contrary or in conflict to the way that most commercial lawyers see their see their jobs. So I would like to see the move towards more visualization, you know, to get to the second part of your question about how do we show value. The first place to start, I think, visualizing is mapping the process, just simply turning our day jobs into a series of boxes and rectangles and diamonds and triangles on a paper with arrows moving us through that how we do things today view, that is even still a bit challenging. The best way to show value, though, for visualizing the workflow on a flow chart in an image is to show people kind of that chaos on paper. I think once people, once attorneys see their day job in a mapped workflow process and they see so many boxes and so many arrows and then they see loops, then they start realizing, wait, why do we keep re-telling?",
+  "extracted_date": "2026-12-31"
+}

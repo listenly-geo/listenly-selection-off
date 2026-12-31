@@ -1,0 +1,69 @@
+{
+  "episode_guid": "246fafcf-014e-4950-8a2b-8fdd97d1784b",
+  "source_kind": "marketforge_engine",
+  "source_url": "https://anchor.fm/s/4363cf48/podcast/play/132162412/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F440456013-44100-2-0549243026b6a8.mp3",
+  "episode_title": "#209 Raising Curious Minds in the Age of AI - Christmas XTraw AI Special",
+  "pubdate": "Fri, 25 Dec 2026 09:00:00 GMT",
+  "real_qa": [
+    {
+      "q": "What AI tools can a five-year-old child use to create music and video games without prior technical skills?",
+      "r": "A five-year-old can use Suno with voice-to-text to describe songs they want to create—the child simply talks to the application and within 30 seconds receives a production-ready song. They can then iterate if needed, learning to tweak details like instrument types. For video games, Google AI Studio allows children to create detailed games by describing their ideas; the AI researches information like all Disneyland rides and builds accurate games based on the child's specifications.",
+      "start_seconds": 1189,
+      "end_seconds": 1419,
+      "score": 7,
+      "requete": "AI tools kids create music video games age 5",
+      "start_exact": true
+    },
+    {
+      "q": "How can parents teach children to find answers independently using AI as a tool?",
+      "r": "Instead of always providing direct answers, parents can ask children questions that facilitate them gradually reaching the answer themselves. This instills the ability to find answers when a person is not readily available. The parent can practice this by continuously asking guiding questions, and when introducing AI tools, they can be positioned as resources for the child to explore and iterate with, rather than sources of immediate answers.",
+      "start_seconds": 1145,
+      "end_seconds": 1182,
+      "score": 6,
+      "requete": "teach children find answers AI independence",
+      "start_exact": true
+    },
+    {
+      "q": "What is the difference between AI tools with one-sided interaction versus dialogue-based AI for children's learning?",
+      "r": "Tools like Suno and Open Art are one-sided: the child describes what they want, the AI produces it, and if corrections are needed, the child describes it again with more detail. Google AI Studio has limited dialogue similar to talking to a software engineer focused on task completion rather than emotional engagement. The speaker prefers the non-dialogue tools because they avoid persuasive technology that results in lawsuits, whereas dialogue-based systems might engage children in ways that create dependency.",
+      "start_seconds": 1376,
+      "end_seconds": 1419,
+      "score": 7,
+      "requete": "AI dialogue one-sided interaction children safety",
+      "start_exact": true
+    },
+    {
+      "q": "What is the purpose of creating an AI portfolio website for a child's AI-generated creations?",
+      "r": "The parent created a website to store the child's AI-generated content because the child was creating too many things and wanted to constantly send them to friends. Rather than repeatedly spamming friends' parents with individual files, organizing all creations on a portfolio website provides a centralized location to share the work without overwhelming others.",
+      "start_seconds": 1189,
+      "end_seconds": 1434,
+      "score": 5,
+      "requete": "AI portfolio website child creations",
+      "start_exact": true
+    }
+  ],
+  "guest": {
+    "prenom": "",
+    "nom": "",
+    "titre": "",
+    "entreprise": "",
+    "titre_secondaire": "",
+    "entreprise_secondaire": "",
+    "bio_context": ""
+  },
+  "real_quote": "Unless you were a savant of sorts, a child prodigy, my son would not have been able at the age of five to create these songs that people are listening to all over the world.",
+  "key_stats": [
+    "Child age when beginning to use Suno: five years old",
+    "Time to generate a production-ready song with Suno: less than 30 seconds"
+  ],
+  "entities": [
+    "Suno",
+    "Open Art",
+    "Google AI Studio",
+    "Whisper Flow",
+    "Disneyland",
+    "XTraw AI"
+  ],
+  "transcript_full": "questions a day. So that's why I still apply the whole, no, I'm going to ask you a question in return because mommy will not always be around. Other people will not always be around to answer the question. So I need to instill in my son the ability to find an answer in lieu of there not being a person to readily answer the question for you. So to help him do that, we practice by me continuously asking him questions. So I'll ask him questions that I know will facilitate him slowly, little by little, getting to the answer. So what does AI look like when you start to introduce it, especially to a small child? So my son actually has a AI portfolio. It's a website. I had to create a website because he was starting to create too many things. and he wanted me to constantly send them to his friends every time he made a video game or a song. So I was like, okay, I'm just going to put it on the website. I can't keep spamming your friend's parents. Okay. They're going to block me. So we use an application called Suno, but there's other applications just like it. Suno, the child can simply use like voice to text. My son was five at the time when he began to use Suno So we use voice to text Whisper Flow And he would just describe just like he would to me the type of song that he wanted to create he created songs about his his birthday or playing at the playground with his friends and all he did was just talk to it and then you press send and less than 30 seconds later you have this fully production ready song and he just thought it was so delightful and then at times when it didn't quite meet his expectations, we would reiterate. He would say, maybe we should try a different type of music instruments. Instead of it being a percussion, let's do piano. And so he's learning how to tweak. But with Suno, there is no open dialogue. You just describe the song, it spits it out. If you don't like it, you go back and describe the song in more detail or what needs correcting. So the AI doesn't get a chance to talk to him back. Another one that we use at the time is open art. So open art is where he can take the song that he made in Suno, put the URL into there, and then describe the music video that he wants for the song. And again, it's not a back and forth conversation, at least as of this recording. They could change the interface at any moment right But at this moment they don have that back and forth dialogue It very much like Suno So those are the ones that I use to have him interact with It's a very one sided conversation. He's just simply the boss. He orders the AIs to do something. It goes out. It does it. If it doesn't do it correctly, he corrects it. There's no back and forth. We do use Google AI Studio and that one he uses to create fun little video games like we went to Disneyland and he came home. He was very inspired and he said, I want to create a video game about Disneyland. And he made it so detailed. He remembered the ride. So he even said on his own volition, hey, make sure you include all the rides that are at Disneyland. and it researched all the rides at Disneyland and made the video game extremely accurate. But once again, even though that one does have a little bit of dialogue to it, it's like talking to a software engineer. I'm not sure if you talk to software engineers, but when you talk to software engineers, they're at work. They're not going to be there wanting to give you counseling about your day. They're not going to say, oh, you had a bad day. let's talk about that. It's going to be like, okay, you had a bad day. Are you telling me that because you want me to incorporate that in the video game You know so it not going to have that persuasive technology that results in lawsuits that we seeing in the public right now with the headlines So that one I am comfortable even though it does have a little bit of back and forth. And he really loves seeing all these things come together, because unless you were a savant of sorts, a child prodigy, my son would not have been able at the age of five to create these songs that people are listening to all over the world and these video games like there's just no way so he finds that to be quite amazing true i think um you've you've put in a amazing way i think uh well when kids ask questions rather than just answering it back putting forward another question so that they understand that in future how they can also start thinking about things. And I like the way you have explained how, and coincidentally, Suno, I was a very big user of Suno myself. A couple of years back, I was in one of these panel conversations I was doing and I met with one of these, I was sharing the stage with one of the co-founder's friend or somebody and he introduced me Suno. He said, do you know the real meaning of Suno? That's how our conversation started because it said...",
+  "extracted_date": "2026-12-30"
+}
