@@ -99,6 +99,14 @@ def choisir():
                     deja.update(h.get("urls", []))
         except (OSError, json.JSONDecodeError):
             pass
+    # 31/12/2026 (Etienne) : memoire des pages DEJA INDEXEES. Le controle Search Console du suivi (gsc_pull.py) ecrit l'etat de
+    # chaque page dans data/gsc/indexation_moments.json : toute fiche « indexee » n'est plus jamais proposee.
+    try:
+        for kx, vx in json.load(open("data/gsc/indexation_moments.json", encoding="utf-8")).items():
+            if isinstance(vx, dict) and vx.get("etat") == "indexee":
+                deja.add(BASE + "m/" + kx)
+    except (OSError, json.JSONDecodeError):
+        pass
     # 21/11/2026 : une fiche deja demandee/indexee l'est sous l'une OU l'autre adresse (code ou question) :
     # on ajoute la forme ancienne (code) de chaque adresse connue, car les comparaisons plus bas utilisent le code.
     for u in list(deja):
@@ -443,8 +451,11 @@ def archiver_liste_precedente():
                 deja |= set(v.get("urls_demandees", []))
         nouvelles = [u for u in urls if u not in deja]
         if nouvelles:
-            e["urls_demandees"] = list(e.get("urls_demandees", [])) + nouvelles
-            e.setdefault("note", "Liste du jour archivee automatiquement")
+            # 31/12/2026 (Etienne) : l'archivage ne PROUVE PAS qu'une demande a ete faite a Google (les listes des 26-28/12
+            # ne l'ont jamais ete). Les fiches vont donc en « urls_en_attente » : elles repassent en tete de la liste suivante
+            # tant qu'une vague reelle (Claude + Chrome) ne les a pas inscrites dans « urls_demandees » ou « deja_indexees ».
+            e["urls_en_attente"] = list(e.get("urls_en_attente", [])) + [u for u in nouvelles if u not in e.get("urls_en_attente", [])]
+            e.setdefault("note", "Liste du jour archivee automatiquement (NON demandee a Google tant qu'une vague n'est pas faite)")
             req[jour] = e
             json.dump(req, open(fp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
             print(f"archivage : {len(nouvelles)} fiche(s) de la liste du {jour} ajoutee(s) au journal")

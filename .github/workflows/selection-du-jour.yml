@@ -1,4 +1,4 @@
-name: Selection du jour - 10 fiches moment (sans Search Console)
+name: Selection du jour - 10 fiches moment
 on:
   workflow_dispatch:
     inputs:
@@ -34,7 +34,7 @@ jobs:
         if: steps.garde.outputs.skip != 'true'
         with:
           python-version: '3.11'
-      - run: pip install -q requests
+      - run: pip install -q requests google-auth
         if: steps.garde.outputs.skip != 'true'
       - name: Note des moments (avant enrichissement)
         if: steps.garde.outputs.skip != 'true'
@@ -48,10 +48,11 @@ jobs:
       - name: Note des moments (apres enrichissement)
         if: steps.garde.outputs.skip != 'true'
         run: python3 automation/scripts/moteur_autonome_moments.py
-      - name: Liste du jour (sans verification Search Console)
+      - name: Liste du jour (avec controle Search Console : les pages deja indexees sont ecartees)
         if: steps.garde.outputs.skip != 'true' && github.event.inputs.enrichir_seulement != 'true'
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GSC_SERVICE_ACCOUNT_JSON: ${{ secrets.GSC_SERVICE_ACCOUNT_JSON }}
         run: python3 automation/scripts/indexation_du_jour.py
       - name: Sauvegarde dans le depot
         if: steps.garde.outputs.skip != 'true'
