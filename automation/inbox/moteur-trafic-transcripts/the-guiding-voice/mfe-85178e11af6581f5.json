@@ -1,0 +1,72 @@
+{
+  "episode_guid": "6a4e94eff8a80edf85ee16a1",
+  "source_kind": "marketforge_engine",
+  "source_url": "https://sphinx.acast.com/p/open/s/629d98cad435d300126b7044/e/6a4e94eff8a80edf85ee16a1/media.mp3",
+  "episode_title": "Why Speed Beats 10 Years of Experience in the AI Era | James Terry | #TGV749",
+  "pubdate": "Thu, 31 Dec 2026 00:30:00 GMT",
+  "real_qa": [
+    {
+      "q": "How has the role of HR in organizations changed according to Indeed Flex leadership?",
+      "r": "HR has shifted from being viewed as a cost center focused on administration, benefits, and payroll compliance to becoming a strategic function that drives workforce improvements. Modern HR leaders now gather data from multiple systems and present operational and financial teams with concrete ways to reduce turnover, improve retention, decrease no-show rates, and boost productivity—with measurable impacts on the bottom line. This shift has been accelerated by AI and integrated data streams that enable HR to propose data-driven operational changes.",
+      "start_seconds": 896,
+      "end_seconds": 1004,
+      "score": 8,
+      "requete": "how has HR role changed in organizations",
+      "start_exact": true
+    },
+    {
+      "q": "What is the correct question to ask about AI and job displacement instead of which jobs AI will replace?",
+      "r": "Rather than asking which jobs AI will replace, the right question is: someone with AI will take your job. This reframing, highlighted by Jensen Wong at NVIDIA, acknowledges that while jobs and roles will change, AI cannot fully replace human thinking and rational decision-making. The key opportunity is that no one has yet fully figured out how to maximize AI's capabilities within any role, meaning practitioners today can make a quantum leap by investing time to master AI before the gap widens significantly.",
+      "start_seconds": 1011,
+      "end_seconds": 1184,
+      "score": 9,
+      "requete": "AI job replacement right question",
+      "start_exact": true
+    },
+    {
+      "q": "How fast is AI development compared to Moore's Law in chip processing?",
+      "r": "While Moore's Law predicted chip speeds would double yearly with decreasing costs, AI development is moving much faster. New AI models are now being released and displacing previous models almost weekly rather than annually, representing an exponentially accelerated growth cycle that makes the pace of innovation unpredictable and both exciting and daunting.",
+      "start_seconds": 1082,
+      "end_seconds": 1120,
+      "score": 7,
+      "requete": "AI development speed compared Moore's Law",
+      "start_exact": true
+    },
+    {
+      "q": "Why does James Terry believe practitioners have a unique opportunity in the AI era today?",
+      "r": "Terry emphasizes that this is the best time in history to be alive because no one has fully figured out how to use AI or maximize its capabilities within any role. Practitioners in operations, sales, marketing, finance, or any business function are not far behind those ahead of them—everyone can make a quantum leap by investing and putting time into understanding AI, meaning speed of learning matters more than years of traditional experience.",
+      "start_seconds": 1138,
+      "end_seconds": 1184,
+      "score": 8,
+      "requete": "AI era opportunity for practitioners",
+      "start_exact": true
+    }
+  ],
+  "guest": {
+    "prenom": "James",
+    "nom": "Terry",
+    "titre": "Leadership role at Indeed Flex",
+    "entreprise": "Indeed Flex",
+    "titre_secondaire": "",
+    "entreprise_secondaire": "",
+    "bio_context": "James Terry has worked in the staffing and HR technology industry for over 15 years. He has experience both selling SaaS products and in his current role at Indeed Flex, where he oversees technology and workforce delivery operations. His career has given him deep insight into how HR's role within organizations has evolved from administrative functions to strategic business drivers."
+  },
+  "real_quote": "Someone with AI is going to take your job—not AI itself that is going to take your job",
+  "key_stats": [
+    "Over 15 years in the staffing and HR technology industry",
+    "AI model release cycle: approximately weekly, compared to Moore's Law's annual doubling of chip speed"
+  ],
+  "entities": [
+    "Indeed Flex",
+    "NVIDIA",
+    "Jensen Wong",
+    "Moore's Law",
+    "SaaS",
+    "LLMs",
+    "AGI",
+    "AI",
+    "HR"
+  ],
+  "transcript_full": "Even though each person has their own individual thing or aspect they're working on, at the end of the day, it comes together to create a great dish. Right. Got it. Also, James, now let's talk about the staffing part. Like you have been in this industry for over 15 years. And what is one belief about work that you have completely changed your mind about? So one thing that I would say I have changed my mind about, but more specifically something that I am seeing is changing within organizations right now is the role of HR. So within my career, I've worked very closely with HR, both when I was selling like a SaaS product as well as now where Indeed Flex is definitely a technology, but also the delivery we have or there's a workforce that we send out. But what I've noticed has changed is that previously, years and years ago, HR was thought of more of like a cost center. And it was very administratively heavy. And they were doing benefits. And they were doing payroll. And they were doing really the administration of human resource practices, making sure that organizations were in compliance, so on and so forth. But one of the things that I think has changed in the last few years is I'm noticing there are a lot of HR leaders that are coming in and driving workforce improvements and enhancements. So what I mean by that is that you know they working and they taking data from the information that they gathering from all the systems that they have and then going to the operational teams and saying hey look you know there are certain ways that we running our business right now that are driving higher turnover lower retention higher no show rates lower productivity on the line And there are some fundamental changes that we can make to the way that we're operating our workforce operations, our human resource management, our human capital management. There are ways that we can use the data to be able to come up with different ways of approaching these types of problems. And so HR is actually going to operational to finance teams and presenting ways that they can make changes and improvements that are actually going to drive better business outcomes that will ultimately impact the bottom line in a really measurable fashion. And that's something that I don't think was happening a while ago, you know, five or six years ago. It was so admin heavy, but now with the advent of AI and more data streams that happen to work in concert with each other, I'm noticing that a lot of these HR leaders are able to grab this data and then be able to go to the operational teams and drive really, really measurable improvements around the way that organizations are operating. Yeah, got it. Also now, the elephant in the room is which jobs AI could replace. But you say that that's the wrong question, right? So what is the right question people should be asking today I think Jensen Wong said it best at NVIDIA where he said it not that AI is going to take your job It that someone with AI is going to take your job I think we'd be ignorant to say that there won't be displacement in the workforce. I think that obviously jobs will change, roles will change. but I think fundamentally like you know you see these examples all the time where you know people type in like one of them I saw on LinkedIn recently was I live 30 feet from the car wash should I you know and I need to get my car wash should I drive or should I walk and you know AI says well you should walk to the car wash because it's so close well in reality you can't get your car wash and so there's there's this like fundamental component of AI that you know it can't replace the thinking and the rational component of being a human and what makes us who we are. Now, don't get me wrong, as AI, as LLMs, as AGI becomes more built out and more grown, there will always be improvements that are made. I mean, one of the things that's so amazing about AI is the fact that, you know, you think about Moore's Law of chip processing, And it was like every year, the speed of a chip will increase, you know, it will double and the cost will go down. I mean, the growth cycle in AI, it's not a year. It like almost a week now right Like every week you seeing a new model come out that like displacing other models And so what it going to be i think one of the things that really exciting but also very scary is like and i don mean scary in like a you know in a matrix type of way but i think one of the things that's that's scary is like we don't know what it's going to be we don't know what it's going to turn into um but but i think like my guiding vision that i tell to my team and to Anyone who will listen is always like, one of the great things about this is that we are alive at one of the best times. No, the best time in history to be alive ever. And we have an opportunity to be able to set the playbook and determine what good looks like. Like no one ultimately has figured out how fully to use AI. No one has fully been able to grasp the full capabilities and how to maximize it within any role that exists. And so the people that are the practitioners today, whether you're in operations or sales or marketing or finance or whatever part of the business, like, yeah, there are people that might use AI more than you and might be a couple of steps ahead. But at the end of the day, like they're not that far ahead and you can make a quantum leap if you just invest and put the time into figuring it out. So I think that, yes, AI will change. I think AI will displace jobs. But I think overall, every single time we've come out with a world changing development of which AI, I would say, is one of those, it created wealth, it created wealth, it created",
+  "extracted_date": "2026-12-31"
+}

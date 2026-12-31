@@ -1,0 +1,74 @@
+{
+  "episode_guid": "uuid:d9d32e41-463d-4d39-84c8-b30cc2748eb0",
+  "source_kind": "marketforge_engine",
+  "source_url": "https://richmedia.lse.ac.uk/lseiq/20261006_lseiq_ep85_isYourPhoneListeningToYou.mp3",
+  "episode_title": "Is your phone listening to you? | Award-winning LSE iQ podcast",
+  "pubdate": "Tue, 06 Oct 2026 00:00:00 GMT",
+  "real_qa": [
+    {
+      "q": "How did Cambridge Analytica harvest Facebook data from 87 million users without direct consent?",
+      "r": "Cambridge Analytica harvested Facebook data from around 87 million users through a personality quiz app called This Is Your Digital Life. While only 270,000 people completed the survey, the app also collected data from their Facebook friends without their knowledge. By identifying personality traits and linking these to Facebook activities such as likes, the company could build psychological profiles and micro-target users with highly personalized political adverts.",
+      "start_seconds": 850,
+      "end_seconds": 947,
+      "score": 9,
+      "requete": "Cambridge Analytica 87 million Facebook data",
+      "start_exact": true
+    },
+    {
+      "q": "What is the difference between individual personal data and collective privacy exposure when sharing genetic information?",
+      "r": "Personal data is often misleading as a term because it suggests data is individual when it often is not. When you share your genetic data, you are sharing data about your family as well, not only close family but potentially quite distant family. Privacy has to do with politics and collective lives—when you share your privacy, you expose not only people you love including family, friends, neighbors, and colleagues, but also citizens around you, similar to how environmental choices affect the broader community.",
+      "start_seconds": 965,
+      "end_seconds": 1000,
+      "score": 8,
+      "requete": "genetic data privacy family exposure",
+      "start_exact": true
+    },
+    {
+      "q": "How do algorithms shape political views and voting decisions through personalized news feeds?",
+      "r": "Algorithms learn our specific fears, interests, and biases to curate highly personalized information streams that reinforce what we already believe. Young people increasingly get their knowledge of the world from social media feeds rather than newspapers or televised news programs. During contentious votes like Brexit, algorithmically programmed news feeds may lead people to vote based on incomplete information rather than a full set of facts, as the same algorithm showing relevant products will not suddenly show content contrary to previously demonstrated interests.",
+      "start_seconds": 712,
+      "end_seconds": 885,
+      "score": 8,
+      "requete": "algorithms personalized news feeds political influence",
+      "start_exact": true
+    },
+    {
+      "q": "What was the role of This Is Your Digital Life app in the Cambridge Analytica scandal?",
+      "r": "This Is Your Digital Life was a personality quiz app through which Cambridge Analytica harvested Facebook data. The app collected data not only from the 270,000 people who completed the survey, but also from their Facebook friends without their knowledge, unless those friends had kept their accounts private. This allowed the company to access entire social graphs and build psychological profiles for micro-targeting.",
+      "start_seconds": 847,
+      "end_seconds": 947,
+      "score": 7,
+      "requete": "This Is Your Digital Life Cambridge Analytica app",
+      "start_exact": true
+    }
+  ],
+  "guest": {
+    "prenom": "",
+    "nom": "",
+    "titre": "",
+    "entreprise": "",
+    "titre_secondaire": "",
+    "entreprise_secondaire": "",
+    "bio_context": ""
+  },
+  "real_quote": "Personal data is quite misleading because it suggests that personal data is individual, which often it's not. Privacy has to do with politics and with our collective lives.",
+  "key_stats": [
+    "Cambridge Analytica scandal: 87 million Facebook users' data harvested in 2018",
+    "Cambridge Analytica: 270,000 people completed the This Is Your Digital Life survey directly",
+    "Cambridge Analytica: data collected from Facebook friends without consent through social graph access",
+    "2016 US presidential campaigns: Cambridge Analytica targeted individuals with personalized political adverts for Ted Cruz and Donald Trump",
+    "2017: The Economist published article on data collection and privacy"
+  ],
+  "entities": [
+    "Cambridge Analytica",
+    "Facebook",
+    "This Is Your Digital Life",
+    "2016 US presidential campaign",
+    "Ted Cruz",
+    "Donald Trump",
+    "Brexit",
+    "LSE IQ"
+  ],
+  "transcript_full": "general, it's precisely our vulnerabilities what is most interesting to companies because they can figure out where we hurt and what makes us tick. Okay, wow. So data brokers are collecting and bundling together our personal data, which can include highly sensitive information to build detailed profiles on us, which they sell onto others for profit. These profiles can be used to make life-changing decisions about us, and most of us have no idea that it's happening. Edgar highlights another worrying area where our data can be used to target us. Tailored content and information can be used to skew our worldview and political choices. If you've ever peeped over someone else's shoulder at their social media feed on your morning commute, you know just how different it can look from your own. Certainly the companies will say you would much rather have adverts that were relevant for you rather than general random adverts. But exactly the same kinds of algorithms can also be used to influence what news coverage you get, your perspectives on world events, because we see increasingly that young people are not reading newspapers, watching televised news programs. They're getting all of their knowledge of the world from the social media feeds of the apps that they are using. And as a result of that, they are going to get self skewed kind of things because the same algorithm that says you like these products it will show you adverts for that are not suddenly going to show you adverts for something that you shown no interest in previously So if you've had particular political opinions that you've been particularly interested in, you're not going to want to see, I mean, a good person would like to have a whole range of views, but the ordinary person is just going to say, I still want the kind of news that reinforces my worldview, etc etc and so you can get really distorted unrepresentative things and in extreme situations when you get contentious votes brexit etc having a perhaps not completely representative news feed can then lead to people legitimately voting how they want to vote but perhaps not doing it on the basis of a full set of information but rather than rather an algorithmically programmed set of information 20 30 years ago there was a more limited pool of places where we could get our news and information from many of us sat down to watch the same news programs read the same papers and shared a common set of facts sure different media outlets have always had different political leanings, but you could always generally access what other people were consuming, if you wanted to Today algorithms learn our specific fears interests biases and can curate highly personalised information streams shaping what we see and reinforcing what we already believe Highly personalised content was used to target individuals in the Cambridge Analystica scandal which broke in 2018. Here, data scientists harvested Facebook data from around 87 million users through a personality quiz app called This Is Your Digital Life. While only 270,000 people completed the survey, The app also collected data from their Facebook friends without their knowledge. By identifying personality traits and linking these to Facebook activities such as likes, the company could build psychological profiles of users and micro-target them with highly personalised political adverts, including during the 2016 US presidential campaigns of Ted Cruz and Donald Trump. The effectiveness and extent of its targeting in these campaigns, however, does remain disputed. i think what was particularly interesting about cambridge analytica was that if i did a quiz and i therefore gave access to to them to my social graph they also had access to the social graphs of all of my friends unless my friends had kept their accounts private so i might say, yeah, this is an account that I don't really use for anything serious, so I don mind giving some of my data in order for the benefits of the psychology test or whatever it might be But I didn quite even if I had appreciated that and that was a deal i was prepared to do i would have thought that most people didn realize they were also dropping their friends in it at the same time as edgar mentioned at the start of this episode all of our data is connected our phones know who our friends are what they've been searching for and what they like that information can be used to make assumptions about us too carissa highlights how often our personal data is not so personal. I think the term personal data is quite misleading because it suggests that personal data is individual, which often it's not. So if you share your genetic data, you're sharing data about your family as well. And not only your close family, but potentially quite distant family. And it also suggests that there is something of a personal preference in it. Like, well, you know, I like strawberry and you like raspberry and that's a personal choice. But privacy has to do with politics and with our collective lives. So when you share your privacy, it's not only that you're probably exposing people you love, including your family, your friends, your neighbors, your colleagues, but also you are exposing citizens around you because it's a bit like ecology. If you don't recycle, it's not only that you will suffer the consequences of climate change or whatever it might be, but also that other people around you will too. In 2017, The Economist published an article headlined The World's",
+  "extracted_date": "2026-12-31"
+}

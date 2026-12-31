@@ -1,0 +1,75 @@
+{
+  "episode_guid": "940bc92e-0846-4e86-85fd-74932a5350f1",
+  "source_kind": "marketforge_engine",
+  "source_url": "https://anchor.fm/s/e5887170/podcast/play/131001443/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-9%2F438861615-44100-2-0c0c685e5e00b.mp3",
+  "episode_title": "Germany to Ghana: Building Businesses for Africa",
+  "pubdate": "Wed, 09 Dec 2026 13:01:16 GMT",
+  "real_qa": [
+    {
+      "q": "When will Consum open its picker application platform to the general public?",
+      "r": "Consum currently recruits pickers through existing network referrals, but plans to open the platform for public applications in 2027. New pickers will go through rigorous training to ensure they understand product quality standards, varieties, portion sizes, and proper selection criteria for items like fruits, vegetables, and meat.",
+      "start_seconds": 1810,
+      "end_seconds": 1902,
+      "score": 7,
+      "requete": "Consum Ghana picker hiring 2027",
+      "start_exact": true
+    },
+    {
+      "q": "What is Consum's delivery pricing model in Accra?",
+      "r": "Consum charges a flat rate delivery fee of 49 pesos anywhere in Accra, regardless of distance. This applies to all service areas including non-prime locations such as Odorkor, Dansoman, Achimota, Weija, Bawe, Malam, and Amasaman.",
+      "start_seconds": 2055,
+      "end_seconds": 2098,
+      "score": 7,
+      "requete": "Consum delivery fee Accra Ghana",
+      "start_exact": true
+    },
+    {
+      "q": "How did Consum adjust its pricing strategy after experiencing a decline in orders?",
+      "r": "After noticing a decline in orders, Consum reduced its price markup to the minimum level where customers could barely notice the difference compared to supermarket prices. This adjustment resulted in a surge in orders within three to four days, demonstrating that price sensitivity is critical for Ghanaian consumers.",
+      "start_seconds": 1985,
+      "end_seconds": 2007,
+      "score": 8,
+      "requete": "Consum Ghana pricing strategy pivot",
+      "start_exact": true
+    },
+    {
+      "q": "What was the primary financial challenge that prompted Consum's business pivot?",
+      "r": "Consum was bleeding money while operating dark stores with end-to-end operations control, as they had to pay for rent, inventory, and staff payroll. The pivot to partnering with supermarkets significantly reduced operational costs.",
+      "start_seconds": 2111,
+      "end_seconds": 2156,
+      "score": 7,
+      "requete": "Consum dark store pivot reasons costs",
+      "start_exact": true
+    }
+  ],
+  "guest": {
+    "prenom": "Cecilia",
+    "nom": "",
+    "titre": "Co-founder",
+    "entreprise": "Consum",
+    "titre_secondaire": "",
+    "entreprise_secondaire": "",
+    "bio_context": "Cecilia is a co-founder of Consum, a grocery delivery service operating in Ghana. She has been running the business for five years and has pivoted from operating dark stores with end-to-end operations control to partnering with supermarkets. Alfred is her co-founder who handles business operations."
+  },
+  "real_quote": "Ghanaians are really price sensitive, and they can tell. Someone actually called me and said oh, your prices have actually become more expensive.",
+  "key_stats": [
+    "2027: Consum plans to open picker application platform to public",
+    "49 pesos: flat rate delivery fee anywhere in Accra",
+    "3-4 days: timeframe in which order surge was observed after price markup reduction",
+    "Five years: duration Consum has been operating"
+  ],
+  "entities": [
+    "Consum",
+    "Ghana",
+    "Accra",
+    "Odorkor",
+    "Dansoman",
+    "Achimota",
+    "Weija",
+    "Bawe",
+    "Malam",
+    "Amasaman"
+  ],
+  "transcript_full": "very interesting. Is it open to anybody to sign up as a picker or you have? Currently not. No. So currently what we do is we hire. So we put the word out there. Also because we already have pickers in our system. So they also share the information with their network that, oh, we're looking for more hands at consumers. Especially also with December approaching, we need extra hands. So that's how we've been recruiting. we haven't made it openly public yet for people to say I actually want to become a picker at Consum but we are moving in that direction where 2027 will open up the platform for more people to actually apply to become pickers at Consum but then they go through rigorous training because we need to, there's so much that comes to play, they need to be able to weigh stuff they need to be able to understand that if someone orders bananas for instance, you can't just pick any banana, you have to really pick like the best looking bananas. If someone is ordering tomatoes, you can't just go and take eating tomatoes that is like rotten or it's too soft. We need a hard one. So there are lots of things that come to play, like varieties. You need to understand the varieties because you might see an apple on the shelf, but then the person wants the easy open and not the hard open, you know, these kind of things. If the person wants meat, how much kilogram is the person looking at? Is it one kg? Is it 500 grams? So they have to go through rigorous training. So this is part of what we're doing currently. to create like a whole system where it easy for us to be able to give the best training to the pickers that we hire so that when they do go out there they don cause any issues Are they being hired on full-time or are they on commission? So currently it's full-time. The pickers that we currently have are full-time employees. But we also see that it can get overwhelming. So we're trying to see how we can hire just part-time staff so maybe two people do that one shift. And so for just one person doing the full shift because then it gets overwhelming. it so yeah that's also one of the things okay awesome so i want to understand a little bit more of your pivots and um in regards to your revenue model and how it has affected your baseline and maybe is this something that you see is very sustainable in the sense that you do not control prices down right and you have to be adding your commission on top of somebody else's commission how has it affected your revenue model as it's transferred to costs for consumers or it's just not basically that's a very very good question and it's something that we've been discussing this week so basically the first supermarket that we are doing the pilots with they said oh we can't give you commission yet because we don't know the volume that you've been bringing us what we can do is we're going to give you the whole price list and then you have to mark it up initially we're like okay how much do we market up that is it doesn't affect the customers pockets so we might get up a bit on so there been a decline in orders because maybe because myself thinking oh their prices have become pricier than when I used to order from them a few months ago So this week we now had to sit down again and say okay, there's something not working. Maybe it's a price markup. So let's reduce the markup because now we're piloting. Let's reduce it to the barest minimum where the customers don't even, they can't even tell the difference between us and when they go to a supermarket because it's almost negligible. So that's what we're doing. and we've seen an uptake in orders in the last three, four days. We've seen a surge in the numbers we're doing. So it's like, oh, okay, so Ghanaians are really price sensitive, and they can tell. Someone actually called me and said to me, oh, your prices have actually become more expensive. What's going on? So that's when we had to sit down and like, okay, we need to do something about the pricing. Even though we're partnering with these businesses and we don't control the prices anymore, we need to think about the volume. Because the volumes, if we're getting the volume, that's what will push our business further. But if the prices are a bit, they think it's too much and they can see and feel the difference, then that's not going to work for us. So that's what we've been doing the last couple of days. We actually started this week. Okay, awesome, awesome. I have a question. I think it's gone. But yeah, so you're providing a service to consumers. Are you charging a service charge or beyond the delivery charge? No, not at all. So there's no service charge. It's just the market's up slightly. you probably won't even notice. Sometimes it just like by 49 pesos or 99 pesos You won even you can tell And then we charge a flat rate delivery fee of 49 anywhere in accra so even if for instance today we got orders from like amasaman we got orders from achimota the the areas we get orders from are not prime accra so the areas we get orders from a lot are like odoko dan soman achimota sometimes as far as like weijag bawe malam amasama and so yeah people in these areas who want the convenience of grocery shopping as well. So we charge a flat rate and then we deliver the groceries to you. Awesome. So in the five years you've been running so far, what are some of your proudest movements, achievements or any milestones you've achieved? Maybe Alfred you can handle that? Proudest moments. I mean I think the pivot was actually a really good time in our business because we have been bleeding money to be honest. Because like Cecilia mentioned, if you're running your dark store, whatever you call it, and you have to control end-to-end the operations, a lot of money goes into it. You need to pay for rent. You need to pay for the inventories or the inventory. You need to pay staff. They're always there. Pickers. And you have a lot of costs involved. and with the pivots we've reduced our costs by a lot and so I think",
+  "extracted_date": "2026-12-31"
+}
