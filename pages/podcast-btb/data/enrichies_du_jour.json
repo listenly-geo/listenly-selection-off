@@ -1,6 +1,9 @@
 {
- "date": "2026-12-30",
- "cles": [],
+ "date": "2026-12-31",
+ "cles": [
+  "date-line-nbc/c9b51c04cc",
+  "freakonomics-radio/d955a601e6"
+ ],
  "rapport": [
   {
    "groupe": "connu",
@@ -100,6 +103,24 @@
   },
   {
    "groupe": "connu",
+   "cle": "acq2-by-acquired/5e9ec108b1",
+   "question": "How much does satellite life extension cost?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-daily-podcast/840f06610a",
+   "question": "How should you prepare a dry brine for turkey compared to a wet brine method?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "the-toddle-about-show/e43381778b",
+   "question": "What is hypnobirthing and why should expectant parents consider learning about it?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
    "cle": "the-diary-of-a-ceo-with-steven-bartlett/c1568118e2",
    "question": "What is Daniel Ek's current philosophy on company culture, and how has his perspective evolved since founding Spotify?",
    "resultat": "transcription insuffisante"
@@ -120,6 +141,12 @@
    "groupe": "connu",
    "cle": "guy-kawasaki-s-remarkable-people/f4f47b8a02",
    "question": "What is Vivienne Ming's 'nemesis prompt' technique for using AI?",
+   "resultat": "transcription insuffisante"
+  },
+  {
+   "groupe": "connu",
+   "cle": "guy-kawasaki-s-remarkable-people/e4bfd8763c",
+   "question": "How does the anterior cingulate cortex contribute to learning from mistakes according to neuroscience?",
    "resultat": "transcription insuffisante"
   },
   {
@@ -156,30 +183,6 @@
    "groupe": "connu",
    "cle": "the-bob-lefsetz-podcast/1190d3c92f",
    "question": "What was the Autumn Records label and its connection to early San Francisco rock bands?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "acq2-by-acquired/5e9ec108b1",
-   "question": "How much does satellite life extension cost?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "guy-kawasaki-s-remarkable-people/e4bfd8763c",
-   "question": "How does the anterior cingulate cortex contribute to learning from mistakes according to neuroscience?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-daily-podcast/840f06610a",
-   "question": "How should you prepare a dry brine for turkey compared to a wet brine method?",
-   "resultat": "transcription insuffisante"
-  },
-  {
-   "groupe": "connu",
-   "cle": "the-toddle-about-show/e43381778b",
-   "question": "What is hypnobirthing and why should expectant parents consider learning about it?",
    "resultat": "transcription insuffisante"
   },
   {
@@ -264,13 +267,15 @@
    "groupe": "connu",
    "cle": "date-line-nbc/c9b51c04cc",
    "question": "What role did FBI hostage negotiator Daniel Gersh play in the kidnapping negotiations with Abu Sayyaf?",
-   "resultat": "transcription insuffisante"
+   "resultat": "ok",
+   "titre": "FBI negotiator Daniel Gersh Abu Sayyaf? | Dateline NBC"
   },
   {
    "groupe": "connu",
    "cle": "freakonomics-radio/d955a601e6",
    "question": "What is the sociometer theory of self-esteem according to George Loewenstein",
-   "resultat": "transcription insuffisante"
+   "resultat": "ok",
+   "titre": "What is sociometer theory? | Freakonomics Radio"
   },
   {
    "groupe": "connu",

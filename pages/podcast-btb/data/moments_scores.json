@@ -19859,6 +19859,106 @@
 "score_final": 69,
 "t": 749
 },
+"beyond-the-trees-a-financial-advisor-s-g/49a1f7d4e3": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Beyond the Trees: A Financial Advisor's Guide to Growth, Culture, & Independence",
+"podcast": "beyond-the-trees-a-financial-advisor-s-g",
+"question": "What are the main reasons to retitle a property into a revocable trust during estate planning?",
+"score": 66,
+"score_final": 53,
+"t": 911
+},
+"beyond-the-trees-a-financial-advisor-s-g/5ac343d206": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Beyond the Trees: A Financial Advisor's Guide to Growth, Culture, & Independence",
+"podcast": "beyond-the-trees-a-financial-advisor-s-g",
+"question": "What is the parachute analogy David Haughton uses to describe the risks of self-preparing estate documents?",
+"score": 56,
+"score_final": 45,
+"t": 829
+},
+"beyond-the-trees-a-financial-advisor-s-g/782749c705": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Beyond the Trees: A Financial Advisor's Guide to Growth, Culture, & Independence",
+"podcast": "beyond-the-trees-a-financial-advisor-s-g",
+"question": "What is the Massachusetts homestead exemption and why is it important when transferring property into a trust?",
+"score": 66,
+"score_final": 53,
+"t": 737
+},
+"beyond-the-trees-a-financial-advisor-s-g/a167e0c680": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Beyond the Trees: A Financial Advisor's Guide to Growth, Culture, & Independence",
+"podcast": "beyond-the-trees-a-financial-advisor-s-g",
+"question": "How does redeeding a house into a trust affect homeowners insurance coverage in Massachusetts?",
+"score": 63,
+"score_final": 50,
+"t": 757
+},
+"beyond-the-trees-a-financial-advisor-s-g/f910af195f": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "Beyond the Trees: A Financial Advisor's Guide to Growth, Culture, & Independence",
+"podcast": "beyond-the-trees-a-financial-advisor-s-g",
+"question": "Should taxable brokerage accounts be transferred into a revocable trust and what are the ownership implications?",
+"score": 76,
+"score_final": 61,
+"t": 1041
+},
 "big-ideas-in-app-architecture/1a05a2cfdc": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -26658,6 +26758,86 @@
 "score": 81,
 "score_final": 65,
 "t": 462
+},
+"building-wealth-without-borders/50847a5877": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 5,
+"maillage": 10,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Building Wealth Without Borders",
+"podcast": "building-wealth-without-borders",
+"question": "What is the average house price in the United Kingdom as of 2027?",
+"score": 43,
+"score_final": 34,
+"t": 1679
+},
+"building-wealth-without-borders/7343580399": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 11,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Building Wealth Without Borders",
+"podcast": "building-wealth-without-borders",
+"question": "How can someone earning £60,000 increase their income to £100,000 or £150,000 in 2027 without asking for a promotion?",
+"score": 56,
+"score_final": 45,
+"t": 1941
+},
+"building-wealth-without-borders/7a6bf4abfe": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 5,
+"maillage": 10,
+"richesse": 8,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "Building Wealth Without Borders",
+"podcast": "building-wealth-without-borders",
+"question": "What unconventional wealth-building strategy did Emmanuel Asuquo identify as his highest ROI in the last 24 months?",
+"score": 53,
+"score_final": 42,
+"t": 1992
+},
+"building-wealth-without-borders/eaca130f78": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Building Wealth Without Borders",
+"podcast": "building-wealth-without-borders",
+"question": "What is the average salary in London compared to the rest of the United Kingdom?",
+"score": 68,
+"score_final": 54,
+"t": 1681
 },
 "built-different-podcast-australian-prope/2ec68da1c7": {
 "bonus_recherche": 0,
@@ -39267,7 +39447,7 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 10,
-"richesse": 6,
+"richesse": 15,
 "sujet": 5
 },
 "gate": false,
@@ -39275,8 +39455,8 @@
 "nom": "Dateline NBC",
 "podcast": "date-line-nbc",
 "question": "What role did FBI hostage negotiator Daniel Gersh play in the kidnapping negotiations with Abu Sayyaf?",
-"score": 56,
-"score_final": 45,
+"score": 65,
+"score_final": 52,
 "t": 62
 },
 "date-line-nbc/c9bdc5e7f4": {
@@ -42578,6 +42758,106 @@
 "score": 81,
 "score_final": 65,
 "t": 523
+},
+"direction-not-perfection-mindset-menopau/08a24e55d3": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Direction Not Perfection - Mindset, Menopause & Sustainable Weight Loss for Women Over 40 with Dietitian, Lindsey House",
+"podcast": "direction-not-perfection-mindset-menopau",
+"question": "How should women over 40 build personalized weight loss plans instead of following generic diet programs?",
+"score": 51,
+"score_final": 41,
+"t": 641
+},
+"direction-not-perfection-mindset-menopau/1a9b8f3342": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 3,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "Direction Not Perfection - Mindset, Menopause & Sustainable Weight Loss for Women Over 40 with Dietitian, Lindsey House",
+"podcast": "direction-not-perfection-mindset-menopau",
+"question": "What does durable motivation for weight loss really depend on instead of the number on the scale?",
+"score": 73,
+"score_final": 58,
+"t": 358
+},
+"direction-not-perfection-mindset-menopau/63693dc385": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 0,
+"maillage": 10,
+"richesse": 11,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Direction Not Perfection - Mindset, Menopause & Sustainable Weight Loss for Women Over 40 with Dietitian, Lindsey House",
+"podcast": "direction-not-perfection-mindset-menopau",
+"question": "Why does the Whole30 diet often lead to weight regain and failed long-term results after initial fast weight loss?",
+"score": 41,
+"score_final": 33,
+"t": 473
+},
+"direction-not-perfection-mindset-menopau/b83334cfea": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Direction Not Perfection - Mindset, Menopause & Sustainable Weight Loss for Women Over 40 with Dietitian, Lindsey House",
+"podcast": "direction-not-perfection-mindset-menopau",
+"question": "Why should women avoid copying diet plans that worked well for someone else?",
+"score": 66,
+"score_final": 53,
+"t": 373
+},
+"direction-not-perfection-mindset-menopau/d081f8c21c": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 11,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Direction Not Perfection - Mindset, Menopause & Sustainable Weight Loss for Women Over 40 with Dietitian, Lindsey House",
+"podcast": "direction-not-perfection-mindset-menopau",
+"question": "What approach to weight loss and healthy habits can be sustained into your 80s without feeling restrictive or deprivational?",
+"score": 56,
+"score_final": 45,
+"t": 525
 },
 "disability-matters/02b35c7799": {
 "bonus_recherche": 0,
@@ -55767,16 +56047,16 @@
 "credibilite": 15,
 "forme": 20,
 "maillage": 10,
-"richesse": 6,
-"sujet": 5
+"richesse": 15,
+"sujet": 15
 },
-"gate": false,
+"gate": true,
 "impressions": 0,
 "nom": "Freakonomics Radio",
 "podcast": "freakonomics-radio",
 "question": "What is the sociometer theory of self-esteem according to George Loewenstein",
-"score": 56,
-"score_final": 45,
+"score": 75,
+"score_final": 60,
 "t": 969
 },
 "freakonomics-radio/d97817f836": {
@@ -58618,6 +58898,66 @@
 "score": 76,
 "score_final": 61,
 "t": 1369
+},
+"go-to-network/1866f9f86c": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 5,
+"richesse": 6,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "Go To Network",
+"podcast": "go-to-network",
+"question": "How does external validation and need for recognition influence ADHD individuals in sales performance?",
+"score": 71,
+"score_final": 57,
+"t": 1086
+},
+"go-to-network/1a89b4e870": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 5,
+"richesse": 6,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "Go To Network",
+"podcast": "go-to-network",
+"question": "How does ADHD affect dopamine responses to sales closures and deal achievements?",
+"score": 71,
+"score_final": 57,
+"t": 840
+},
+"go-to-network/33ad7ba7c3": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 11,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "Go To Network",
+"podcast": "go-to-network",
+"question": "Why does learning feel fun for Felix McDonald in sales when it didn't before?",
+"score": 66,
+"score_final": 53,
+"t": 1011
 },
 "good-marketing-with-stephanie/0e7417e5f8": {
 "bonus_recherche": 0,
@@ -63758,6 +64098,86 @@
 "score": 66,
 "score_final": 53,
 "t": 109
+},
+"healthy-runner-podcast/ad9999ec73": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Healthy Runner Podcast",
+"podcast": "healthy-runner-podcast",
+"question": "What fueling mistakes do runners typically make during marathon training for runDisney events?",
+"score": 66,
+"score_final": 53,
+"t": 1638
+},
+"healthy-runner-podcast/bf3ce94970": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 11,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Healthy Runner Podcast",
+"podcast": "healthy-runner-podcast",
+"question": "What is the recommended carbohydrate intake per mile for marathon fueling during runDisney events?",
+"score": 71,
+"score_final": 57,
+"t": 1558
+},
+"healthy-runner-podcast/c3184f8671": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 5,
+"maillage": 10,
+"richesse": 11,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Healthy Runner Podcast",
+"podcast": "healthy-runner-podcast",
+"question": "Should runners fuel during the 10K race in runDisney Dopey Challenge weekend?",
+"score": 46,
+"score_final": 37,
+"t": 1701
+},
+"healthy-runner-podcast/eaacd66e51": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "Healthy Runner Podcast",
+"podcast": "healthy-runner-podcast",
+"question": "What are the consequences of running without fuel on cognitive performance and muscle recovery?",
+"score": 76,
+"score_final": 61,
+"t": 1786
 },
 "healthy-wealthy-smart/9587cd23f1": {
 "bonus_recherche": 0,
@@ -93579,6 +93999,106 @@
 "score_final": 58,
 "t": 882
 },
+"myers-detox-podcast/42abf65b40": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Myers Detox Podcast",
+"podcast": "myers-detox-podcast",
+"question": "What is the normal voltage range that cell membranes require to function properly?",
+"score": 68,
+"score_final": 54,
+"t": 1078
+},
+"myers-detox-podcast/8fff777b29": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Myers Detox Podcast",
+"podcast": "myers-detox-podcast",
+"question": "How does scalar energy affect cellular polarity and healing in the human body?",
+"score": 66,
+"score_final": 53,
+"t": 1341
+},
+"myers-detox-podcast/b5de608863": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Myers Detox Podcast",
+"podcast": "myers-detox-podcast",
+"question": "How does the physics of polarity explain why biochemistry cannot function without baseline voltage?",
+"score": 66,
+"score_final": 53,
+"t": 1199
+},
+"myers-detox-podcast/c43eb70805": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 11,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "Myers Detox Podcast",
+"podcast": "myers-detox-podcast",
+"question": "What is the actual role of ATP in the body versus conventional medical understanding?",
+"score": 81,
+"score_final": 65,
+"t": 1122
+},
+"myers-detox-podcast/d912fd7d87": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Myers Detox Podcast",
+"podcast": "myers-detox-podcast",
+"question": "Why do PMF mats and energy medicine devices fail to provide lasting healing despite feeling better?",
+"score": 66,
+"score_final": 53,
+"t": 1377
+},
 "nailed-it-the-business-of-construction/5fb6683044": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -95278,6 +95798,106 @@
 "score": 61,
 "score_final": 49,
 "t": 164
+},
+"notes-to-my-legal-self/38cc5e6cd3": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Notes to My Legal Self®",
+"podcast": "notes-to-my-legal-self",
+"question": "How does the ISO norm on plain language connect visual elements and linguistic rules?",
+"score": 66,
+"score_final": 53,
+"t": 744
+},
+"notes-to-my-legal-self/4c3ef39275": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Notes to My Legal Self®",
+"podcast": "notes-to-my-legal-self",
+"question": "How did Aneta Baranowska validate lawyer demand before launching the Legal Icon Dictionary project?",
+"score": 53,
+"score_final": 42,
+"t": 771
+},
+"notes-to-my-legal-self/78526ad8ab": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "Notes to My Legal Self®",
+"podcast": "notes-to-my-legal-self",
+"question": "What is the most effective way to demonstrate value when introducing workflow visualization to legal teams?",
+"score": 76,
+"score_final": 61,
+"t": 1038
+},
+"notes-to-my-legal-self/93fc7a2440": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Notes to My Legal Self®",
+"podcast": "notes-to-my-legal-self",
+"question": "What is the Legal Icon Dictionary and why was it created?",
+"score": 56,
+"score_final": 45,
+"t": 822
+},
+"notes-to-my-legal-self/def765caab": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "Notes to My Legal Self®",
+"podcast": "notes-to-my-legal-self",
+"question": "Why are enterprise legal teams still resistant to visual mapping and icons in contract workflows?",
+"score": 66,
+"score_final": 53,
+"t": 878
 },
 "nourishing-autism/38247d933f": {
 "bonus_recherche": 0,
@@ -102738,6 +103358,86 @@
 "score": 43,
 "score_final": 34,
 "t": 1540
+},
+"reach-a-podcast-for-executive-assistants/6701f530aa": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "REACH - A Podcast for Executive Assistants",
+"podcast": "reach-a-podcast-for-executive-assistants",
+"question": "What is the difference between building a household operation from scratch versus inheriting an established system as a lead executive assistant?",
+"score": 66,
+"score_final": 53,
+"t": 1109
+},
+"reach-a-podcast-for-executive-assistants/973651c377": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 3,
+"sujet": 25
+},
+"gate": false,
+"impressions": 0,
+"nom": "REACH - A Podcast for Executive Assistants",
+"podcast": "reach-a-podcast-for-executive-assistants",
+"question": "What are the key responsibilities that distinguish executive assistant work from personal assistant work in a high-net-worth household?",
+"score": 83,
+"score_final": 66,
+"t": 1407
+},
+"reach-a-podcast-for-executive-assistants/b81cb9fd21": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "REACH - A Podcast for Executive Assistants",
+"podcast": "reach-a-podcast-for-executive-assistants",
+"question": "How should an executive assistant structure a multi-department household team to ensure seamless coordination across executive assistants, chefs, housekeeping, nannies, and security?",
+"score": 76,
+"score_final": 61,
+"t": 1309
+},
+"reach-a-podcast-for-executive-assistants/dc15ddc767": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "REACH - A Podcast for Executive Assistants",
+"podcast": "reach-a-podcast-for-executive-assistants",
+"question": "Why should a lead executive assistant prioritize creating standard operating procedures (SOPs) when joining an ultra high net worth household?",
+"score": 76,
+"score_final": 61,
+"t": 1162
 },
 "real-estate-intelligence-daily-proptech/673594ab52": {
 "bonus_recherche": 0,
@@ -121499,6 +122199,106 @@
 "score_final": 64,
 "t": 133
 },
+"the-body-pod/35ce13cb53": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Body Pod",
+"podcast": "the-body-pod",
+"question": "How does Internal Family Systems therapy help with ADHD shame and behavioral issues?",
+"score": 53,
+"score_final": 42,
+"t": 1167
+},
+"the-body-pod/4734c66b64": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Body Pod",
+"podcast": "the-body-pod",
+"question": "How do vibration tappers work for ADHD regulation and anxiety management?",
+"score": 63,
+"score_final": 50,
+"t": 1335
+},
+"the-body-pod/91e90d63e3": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Body Pod",
+"podcast": "the-body-pod",
+"question": "Why do ADHD individuals experience overthinking and rumination patterns?",
+"score": 63,
+"score_final": 50,
+"t": 1246
+},
+"the-body-pod/c75adec43b": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Body Pod",
+"podcast": "the-body-pod",
+"question": "What sensory challenges do ADHD individuals face in high-stimulation environments?",
+"score": 68,
+"score_final": 54,
+"t": 1282
+},
+"the-body-pod/d56ed1f06c": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Body Pod",
+"podcast": "the-body-pod",
+"question": "What vitamins and supplements does Cassie Blakely recommend for ADHD symptom management?",
+"score": 58,
+"score_final": 46,
+"t": 1023
+},
 "the-bookkeepers-podcast/3f3668a4be": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -122999,6 +123799,106 @@
 "score_final": 69,
 "t": 1059
 },
+"the-coach-bert-bathiany-show/16818ece21": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 8,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Coach Bert Bathiany Show",
+"podcast": "the-coach-bert-bathiany-show",
+"question": "How does Moeller High School use visual program continuity to build team culture during the season?",
+"score": 68,
+"score_final": 54,
+"t": 677
+},
+"the-coach-bert-bathiany-show/283dd88a7e": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 3,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Coach Bert Bathiany Show",
+"podcast": "the-coach-bert-bathiany-show",
+"question": "What team is Moeller High School facing in their upcoming playoff game?",
+"score": 63,
+"score_final": 50,
+"t": 478
+},
+"the-coach-bert-bathiany-show/47f33a97b9": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Coach Bert Bathiany Show",
+"podcast": "the-coach-bert-bathiany-show",
+"question": "What was Phil Bailey's performance against Martin Luther King High School in the Moeller football playoffs?",
+"score": 58,
+"score_final": 46,
+"t": 630
+},
+"the-coach-bert-bathiany-show/516cc4713d": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 3,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Coach Bert Bathiany Show",
+"podcast": "the-coach-bert-bathiany-show",
+"question": "How is AI being used in game preparation for high school football broadcast and coaching?",
+"score": 73,
+"score_final": 58,
+"t": 588
+},
+"the-coach-bert-bathiany-show/b468d042bd": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 6,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Coach Bert Bathiany Show",
+"podcast": "the-coach-bert-bathiany-show",
+"question": "What is the Moeller High School senior burn ceremony and how does it prepare players for playoff football?",
+"score": 66,
+"score_final": 53,
+"t": 732
+},
 "the-compassionate-capitalist-show-for-cr/3f596fc9c8": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -123638,6 +124538,66 @@
 "score": 76,
 "score_final": 61,
 "t": 1171
+},
+"the-constitutionals/0222cb03fd": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Constitutionals",
+"podcast": "the-constitutionals",
+"question": "What true story is The Christmas Heartbeat based on?",
+"score": 48,
+"score_final": 38,
+"t": 856
+},
+"the-constitutionals/132a2eeb3e": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 5,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Constitutionals",
+"podcast": "the-constitutionals",
+"question": "How long has it been since Hunter Sansone appeared in the DC series Stargirl?",
+"score": 48,
+"score_final": 38,
+"t": 709
+},
+"the-constitutionals/faa8ef3cd0": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 5,
+"maillage": 5,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Constitutionals",
+"podcast": "the-constitutionals",
+"question": "What was the shooting experience like for The Christmas Heartbeat movie and when was it filmed?",
+"score": 33,
+"score_final": 26,
+"t": 777
 },
 "the-content-cocktail-hour/06655255fe": {
 "bonus_recherche": 0,
@@ -131739,6 +132699,106 @@
 "score_final": 61,
 "t": 1497
 },
+"the-entrepreneur-s-kitchen/1b219a1bbe": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 3,
+"sujet": 25
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Entrepreneur’s Kitchen",
+"podcast": "the-entrepreneur-s-kitchen",
+"question": "Should companies hire candidates with potential even if they lack specific experience when on a tight budget?",
+"score": 83,
+"score_final": 66,
+"t": 1227
+},
+"the-entrepreneur-s-kitchen/3bb619e2d8": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Entrepreneur’s Kitchen",
+"podcast": "the-entrepreneur-s-kitchen",
+"question": "What framework should executives use to identify and hire the right candidate for a position?",
+"score": 76,
+"score_final": 61,
+"t": 952
+},
+"the-entrepreneur-s-kitchen/643fd28b22": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 8,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Entrepreneur’s Kitchen",
+"podcast": "the-entrepreneur-s-kitchen",
+"question": "What is C12 and why is it significant for Christian entrepreneurs integrating faith and business?",
+"score": 63,
+"score_final": 50,
+"t": 923
+},
+"the-entrepreneur-s-kitchen/76937dd65b": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Entrepreneur’s Kitchen",
+"podcast": "the-entrepreneur-s-kitchen",
+"question": "How should recruiters treat candidates who are not selected with respect and biblical principles?",
+"score": 66,
+"score_final": 53,
+"t": 1104
+},
+"the-entrepreneur-s-kitchen/f761a0bb0d": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 3,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Entrepreneur’s Kitchen",
+"podcast": "the-entrepreneur-s-kitchen",
+"question": "How should recruiters evaluate cultural and values fit when hiring executives?",
+"score": 73,
+"score_final": 58,
+"t": 1135
+},
 "the-entrepreneurial-strategy-series/2961769265": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -134838,6 +135898,86 @@
 "score": 78,
 "score_final": 62,
 "t": 50
+},
+"the-independent-cpa-firm-podcast-your-so/4462fab75f": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Independent CPA Firm Podcast: Your Source to Thrive in Today’s Market",
+"podcast": "the-independent-cpa-firm-podcast-your-so",
+"question": "Why is the accounting profession considered friendly and open compared to other industries?",
+"score": 63,
+"score_final": 50,
+"t": 619
+},
+"the-independent-cpa-firm-podcast-your-so/8f74616cb7": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Independent CPA Firm Podcast: Your Source to Thrive in Today’s Market",
+"podcast": "the-independent-cpa-firm-podcast-your-so",
+"question": "What can independent CPA firms expect when joining Conventus peer group?",
+"score": 66,
+"score_final": 53,
+"t": 499
+},
+"the-independent-cpa-firm-podcast-your-so/9b31cca08a": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Independent CPA Firm Podcast: Your Source to Thrive in Today’s Market",
+"podcast": "the-independent-cpa-firm-podcast-your-so",
+"question": "How does peer accountability help independent CPA firm leaders meet business goals?",
+"score": 76,
+"score_final": 61,
+"t": 544
+},
+"the-independent-cpa-firm-podcast-your-so/e54e8b57d9": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Independent CPA Firm Podcast: Your Source to Thrive in Today’s Market",
+"podcast": "the-independent-cpa-firm-podcast-your-so",
+"question": "What characteristics define the most successful and profitable independent accounting firms?",
+"score": 76,
+"score_final": 61,
+"t": 651
 },
 "the-industrial-wi-fi-shop-podcast/4c709427e3": {
 "bonus_recherche": 0,
@@ -139999,6 +141139,46 @@
 "score_final": 37,
 "t": 1041
 },
+"the-naked-patient/96cd00f552": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 8,
+"forme": 20,
+"maillage": 5,
+"richesse": 6,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Naked Patient",
+"podcast": "the-naked-patient",
+"question": "What is the meaning and branding strategy behind Avant Plastics and Opere?",
+"score": 54,
+"score_final": 43,
+"t": 759
+},
+"the-naked-patient/d8bdba5d5a": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 8,
+"forme": 30,
+"maillage": 5,
+"richesse": 6,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Naked Patient",
+"podcast": "the-naked-patient",
+"question": "Why did Rockwell's golf performance struggle after growing eight inches in eight months?",
+"score": 54,
+"score_final": 43,
+"t": 1012
+},
 "the-namibia-oil-and-gas-podcast/1501bd6b5e": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -140379,6 +141559,106 @@
 "score_final": 61,
 "t": 941
 },
+"the-norris-group-real-estate-radio-show/122800bc8d": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 20,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 8,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Norris Group Real Estate Radio Show and Podcast",
+"podcast": "the-norris-group-real-estate-radio-show",
+"question": "Can ADU projects be financed with private lender money or must they be all cash?",
+"score": 78,
+"score_final": 82,
+"t": 681
+},
+"the-norris-group-real-estate-radio-show/a793aba7d8": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 5,
+"maillage": 10,
+"richesse": 8,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Norris Group Real Estate Radio Show and Podcast",
+"podcast": "the-norris-group-real-estate-radio-show",
+"question": "How many ADU projects has Kristi Cirtwill completed, and does she plan to build more?",
+"score": 43,
+"score_final": 34,
+"t": 694
+},
+"the-norris-group-real-estate-radio-show/a984f6718f": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Norris Group Real Estate Radio Show and Podcast",
+"podcast": "the-norris-group-real-estate-radio-show",
+"question": "How much do separate gas meters typically cost for ADU installations?",
+"score": 48,
+"score_final": 38,
+"t": 650
+},
+"the-norris-group-real-estate-radio-show/adc51c07d7": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 3,
+"sujet": 5
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Norris Group Real Estate Radio Show and Podcast",
+"podcast": "the-norris-group-real-estate-radio-show",
+"question": "What is the typical cost of installing a separate water meter for an ADU in Los Angeles?",
+"score": 63,
+"score_final": 50,
+"t": 647
+},
+"the-norris-group-real-estate-radio-show/c7aa467a01": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 3,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Norris Group Real Estate Radio Show and Podcast",
+"podcast": "the-norris-group-real-estate-radio-show",
+"question": "How long does it typically take to get ADU plans approved compared to completing a house flip?",
+"score": 73,
+"score_final": 58,
+"t": 846
+},
 "the-only-constant-a-playbook-for-change/2f8f103d94": {
 "bonus_recherche": 0,
 "clics": 0,
@@ -140598,6 +141878,86 @@
 "score": 76,
 "score_final": 61,
 "t": 468
+},
+"the-orbrick-road/a4a7e1d4c1": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 3,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Orbrick Road",
+"podcast": "the-orbrick-road",
+"question": "What must be true in your ERP foundation before implementing advanced AI capabilities in finance?",
+"score": 73,
+"score_final": 58,
+"t": 843
+},
+"the-orbrick-road/c722feb37c": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 20,
+"maillage": 10,
+"richesse": 6,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Orbrick Road",
+"podcast": "the-orbrick-road",
+"question": "Why do AI-native ERP systems struggle with inventory management compared to traditional ERP platforms?",
+"score": 66,
+"score_final": 53,
+"t": 825
+},
+"the-orbrick-road/d01ab798ba": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 6,
+"sujet": 25
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Orbrick Road",
+"podcast": "the-orbrick-road",
+"question": "Should software companies prioritize Order to Cash or Procure to Pay first in ERP implementation?",
+"score": 71,
+"score_final": 57,
+"t": 748
+},
+"the-orbrick-road/f02aabeeca": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 15,
+"maillage": 10,
+"richesse": 11,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "The Orbrick Road",
+"podcast": "the-orbrick-road",
+"question": "What percentage of companies going through an IPO lack a stable ERP platform in place before the process begins?",
+"score": 66,
+"score_final": 53,
+"t": 679
 },
 "the-orita-podcast/3154d6caff": {
 "bonus_recherche": 0,
@@ -155838,6 +157198,106 @@
 "score": 81,
 "score_final": 65,
 "t": 1639
+},
+"values-based-life/22e79129d3": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 25
+},
+"gate": false,
+"impressions": 0,
+"nom": "Values Based Life",
+"podcast": "values-based-life",
+"question": "How does Pivot use AI in the hiring and sorting process without replacing human judgment?",
+"score": 86,
+"score_final": 69,
+"t": 1283
+},
+"values-based-life/463de99245": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 25
+},
+"gate": false,
+"impressions": 0,
+"nom": "Values Based Life",
+"podcast": "values-based-life",
+"question": "What specific skills can be identified in CPG retail roles that may not appear on a resume?",
+"score": 86,
+"score_final": 69,
+"t": 1066
+},
+"values-based-life/75b2f65001": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 3,
+"sujet": 15
+},
+"gate": false,
+"impressions": 0,
+"nom": "Values Based Life",
+"podcast": "values-based-life",
+"question": "How does Pivot detect and flag AI-generated content in job applications?",
+"score": 73,
+"score_final": 58,
+"t": 1326
+},
+"values-based-life/ef2ae250ed": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 3,
+"sujet": 25
+},
+"gate": false,
+"impressions": 0,
+"nom": "Values Based Life",
+"podcast": "values-based-life",
+"question": "What is broken about current job application sorting processes on major job boards?",
+"score": 83,
+"score_final": 66,
+"t": 1178
+},
+"values-based-life/fde3d91c4c": {
+"bonus_recherche": 0,
+"clics": 0,
+"demande": 0,
+"detail": {
+"credibilite": 15,
+"forme": 30,
+"maillage": 10,
+"richesse": 6,
+"sujet": 25
+},
+"gate": false,
+"impressions": 0,
+"nom": "Values Based Life",
+"podcast": "values-based-life",
+"question": "Why did Pivot focus specifically on the CPG (Consumer Packaged Goods) industry for talent matching?",
+"score": 86,
+"score_final": 69,
+"t": 1018
 },
 "vantage-influencers-podcast/0618bb6b28": {
 "bonus_recherche": 0,
