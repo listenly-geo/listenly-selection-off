@@ -1,0 +1,62 @@
+{
+  "episode_guid": "42e84afa-f00b-11f1-ad23-ebafddb4dffa",
+  "source_kind": "marketforge_engine",
+  "source_url": "https://traffic.megaphone.fm/FRED7283874094.mp3",
+  "episode_title": "Treat, Wait, or Escalate? Handling “Hot Potatoes” and Cases That Do Not Fit in the Box",
+  "pubdate": "Thu, 17 Dec 2026 08:00:00 -0000",
+  "real_qa": [
+    {
+      "q": "What is the prevalence of inflammatory arthritis in hydradenitis suppurativa patients, and what type is most common?",
+      "r": "Around 10% of hydradenitis suppurativa patients can develop inflammatory arthritis. It is more central and axial arthritis rather than peripheral arthritis, which is more commonly seen in psoriatic arthritis. The speaker is preparing to submit a manuscript reviewing all literature regarding hydradenitis suppurativa-related arthritis.",
+      "start_seconds": 654,
+      "end_seconds": 898,
+      "score": 8,
+      "requete": "hydradenitis suppurativa inflammatory arthritis prevalence",
+      "start_exact": true
+    },
+    {
+      "q": "How can dermatologists screen for axial arthritis in hydradenitis suppurativa patients?",
+      "r": "There is a validated screening tool called the PIER 5 survey for screening axial arthritis. Beyond that, dermatologists should ask patients about lower back stiffness, how long they are stiff, and whether stiffness improves with movement and ambulation after 45 minutes to an hour. Morning stiffness that gets better with movement is characteristic of inflammatory arthritis, whereas worsening stiffness throughout the day suggests mechanical back pain.",
+      "start_seconds": 712,
+      "end_seconds": 947,
+      "score": 9,
+      "requete": "PIER 5 survey axial arthritis screening hydradenitis",
+      "start_exact": true
+    },
+    {
+      "q": "Should dermatologists escalate treatment in early-stage hydradenitis suppurativa if arthritis screening reveals lower back stiffness?",
+      "r": "Yes. If a stage one hydradenitis patient who would normally receive topical therapy, antibiotics, or laser therapy screens positive for lower back stiffness, this is a clinical signal to escalate to more aggressive therapy based on the likelihood of underlying inflammatory arthritis.",
+      "start_seconds": 923,
+      "end_seconds": 960,
+      "score": 7,
+      "requete": "hydradenitis suppurativa stage one escalate arthritis treatment",
+      "start_exact": true
+    }
+  ],
+  "guest": {
+    "prenom": "",
+    "nom": "",
+    "titre": "",
+    "entreprise": "",
+    "titre_secondaire": "",
+    "entreprise_secondaire": "",
+    "bio_context": ""
+  },
+  "real_quote": "It's something wholly under-recognized in our patients, and it's something exceedingly under-recognized by dermatology.",
+  "key_stats": [
+    "Around 10% of hydradenitis suppurativa patients can develop inflammatory arthritis",
+    "90% of patients report back pain when asked directly, making differentiation from mechanical pain challenging"
+  ],
+  "entities": [
+    "Hydradenitis Suppurativa",
+    "PIER 5 survey",
+    "Psoriatic Arthritis",
+    "Henry Ford Hospital",
+    "HS Summit in Atlanta",
+    "ICD-10 code",
+    "Axial arthritis",
+    "Biologic therapy"
+  ],
+  "transcript_full": "I did actually talking to Dr. Hamzabi last year at the HS Summit in Atlanta, and he mentioned to a rheumatologist that he wanted to look at arthritis components of hydradenitis. And so I was like, I haven't really heard about this. I haven't really thought about it. And so I started digging through the literature, and we actually are getting ready to submit a manuscript reviewing all of the literature regarding hydradenitis supprativa-related arthritis. And do we have the ability to make a diagnostic code and an ICD-10 code for HSA? Not quite yet, but I do think it's something wholly under-recognized in our patients. And I'm screening all of my patients. I convinced Dr. Huggins, who runs the HHS clinic now at Henry Ford, to put an arthritis screening question on their intake form for the HS clinic. And it's something exceedingly under-recognized by dermatology. If you look at the literature, it's around 10% of patients can go on to develop these inflammatory arthritis. It's more central arthritis than peripheral arthritis that you can see in PSA. Let me stop you there. We talk about this, but for the clinician in the trenches, that's great. But how do I pick it up? So with psoriatic arthritis you know a lot of times it typically often peripheral though it can be axial Axial is much easier to miss because if you ask people if they have back pain 90 of them are going to say yes how do you differentiate an axial arthritis from mechanical back pain But if they have joint stiffness and some of those things not necessarily pain, we can pick that up. But with HS, you mentioned axial and central. So how are you screening for that in your conversation with the patient? So there is a validated screening tool called the Pier 5 survey that you can do to screen for axial arthritis. But additionally, you know, it's one of those things where I ask my patients, hey, do you suffer for lower back stiffness? How long are you stiff for? Again, it was one of those things where after the summit, I went back and I started asking all my patients. I said, have you struggled with lower back pain? And it's almost been 100% of these patients. But pain and stiffness are two different things, right? If I ask patients, do you have headache? As opposed to differentiating the type of headache that might be associated with some type of therapy or isotretinoin headaches that can be benign intracranial hypertension, you're differentiating them. How are you differentiating back issues with hydratonitis supprativa from people that are just picking up things all day or have a job in construction or picking up their kid to carry them and they have mechanical back pain right So how do you, stiffness and pain to me are two different things. So what do you actually ask the patient? I'm your patient. What do you ask? I'm your patient with HS. What are you asking me? you know, do you get hot, swollen joints? Again, being more axial, again, that's not going to necessarily be a thing. Some of my patients that are referred to me, they already have a diagnosis of PSA. So I'll see patients that are referred to me for HS that are being seen by rheumatology for a PSA diagnosis, because again, they're diagnosing them with a inflammatory arthritis. And then again, it's that morning component where it's worse in the morning, gets better with movement, ambulation, how long are you stiff for in the morning? And then one thing that Diego actually talks about quite a bit is how often as dermatologists, we're making these inflammatory arthritis diagnoses retrospectively. So we'll get them on an appropriate biologic therapy. And then three months later, they go, you know what, My back is way better. And again, it's still in this foundational period where I'm just asking, I'm imploring, I'm exploring it. So I don't necessarily have a hard, fast rule. There is this pure five questionnaire that patients can do. But again a lot of this is retrospective where I put a patient on a biologic therapy and I go how your back stiffness And a lot of them are feeling a lot better No I just saying as a clinician that important to me to be thinking If I have a patient with HS and I know about this, say, hey, have you noticed any change? If you've ever had back pain or back stiffness, I could proactively ask them that. Or ask them, as you said, this axial arthritis component is the same as peripheral. Are you stiff in the morning? And then when you get up and start moving around after an hour, 45 minutes, whatever, does it get better? Or does it get worse as you move throughout the day, which is more suggestive of mechanical as opposed to an axial arthritis? So from a clinician standpoint, you nailed it even without going to a validated survey to pick up on some of these patients. I think the other thing I would say is, you know, in terms of the theme of the episode, treat, wait, or escalate, if I see a stage one hydradenitis patient that we think, are we early stage one, are we going to do some topical therapy, antibiotics, some laser therapy, but I screen them, they have stage one disease and they tell me that they have lower back stiffness. Now, that's a reason to escalate. Right. That is going to be based on my clinical acumen to say, you know, I'm going to be more aggressive about this particular case because I believe in my experience that that this could.",
+  "extracted_date": "2027-01-01"
+}

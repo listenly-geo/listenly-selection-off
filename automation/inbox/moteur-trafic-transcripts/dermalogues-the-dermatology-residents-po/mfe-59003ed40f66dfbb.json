@@ -1,0 +1,76 @@
+{
+  "episode_guid": "https://blubrry.com/dermalogues/156091842/s8-ep4-beyond-the-biologic-boom-with-dr-perry-grewal/",
+  "source_kind": "marketforge_engine",
+  "source_url": "https://media.blubrry.com/dermalogues/content.blubrry.com/dermalogues/S8Ep4_Perry_Grewal_FINAL.mp3",
+  "episode_title": "S8 Ep4: Beyond the Biologic Boom with Dr. Perry Grewal",
+  "pubdate": "Thu, 19 Nov 2026 21:40:25 +0000",
+  "real_qa": [
+    {
+      "q": "What is Dr. Perry Grewal's approach to optimizing biologic therapy before switching to a different drug in psoriasis patients?",
+      "r": "Dr. Grewal attempts to optimize the current therapy before switching, using strategies such as dose escalation or adding on therapy. He will extend treatment intervals for patients seeking drug holidays and uses a slow, methodical approach—first extending injection intervals, then formally placing the drug on hold, and only canceling after approximately six months with no clinical activity.",
+      "start_seconds": 1035,
+      "end_seconds": 1129,
+      "score": 7,
+      "requete": "Perry Grewal biologic therapy optimization strategy",
+      "start_exact": true
+    },
+    {
+      "q": "What are the common reasons to switch or escalate biologic therapy in dermatology patients according to current clinical practice?",
+      "r": "Reasons for switching biologic therapy include secondary failure after years of stability, development of comorbidities such as psoriatic arthritis despite TNF or IL-17/IL-23 inhibitor use, injection frequency preferences, injection reactions, insurance changes and tiering preferences, and government-mandated switches to biosimilars.",
+      "start_seconds": 1002,
+      "end_seconds": 1216,
+      "score": 8,
+      "requete": "when to switch biologic therapy psoriasis comorbidities",
+      "start_exact": true
+    },
+    {
+      "q": "Do anti-drug antibodies develop to newer biologic agents like Stellara in dermatology patients?",
+      "r": "Dr. Grewal reports that studies with Stellara showed almost no anti-drug antibodies, and clinically it is rare to fail recapture of efficacy after discontinuation. Unlike TNF inhibitors, which historically had anti-drug antibody concerns, newer drugs are so specifically tailored to inflammatory pathways that neutralizing antibodies are not a significant concern.",
+      "start_seconds": 1204,
+      "end_seconds": 1252,
+      "score": 9,
+      "requete": "Stellara anti-drug antibodies dermatology recapture",
+      "start_exact": true
+    },
+    {
+      "q": "Can patients successfully restart biologic therapy after discontinuation without loss of efficacy?",
+      "r": "Yes, according to Dr. Grewal, there is now better data on recapture of efficacy. He does not worry about anti-drug antibodies or neutralizing antibodies with current agents. The drugs are so specifically targeted to inflammatory pathways that discontinuation and restarting typically results in recapture of the same therapeutic benefit.",
+      "start_seconds": 1204,
+      "end_seconds": 1252,
+      "score": 8,
+      "requete": "biologic therapy recapture after stopping restart efficacy",
+      "start_exact": true
+    },
+    {
+      "q": "How does Dr. Perry Grewal manage patients requesting to discontinue biologic therapy while maintaining insurance coverage?",
+      "r": "Dr. Grewal instructs patients to extend the interval between injections gradually. If a dose is missed, he advises them to provide insurance with a reason for the missed dose to prevent the pharmacy from repeatedly calling. He eventually formally places the drug on hold rather than canceling it, avoiding the need to redo extensive paperwork if therapy must be restarted.",
+      "start_seconds": 1090,
+      "end_seconds": 1206,
+      "score": 7,
+      "requete": "extending biologic injection interval drug holiday insurance",
+      "start_exact": true
+    }
+  ],
+  "guest": {
+    "prenom": "Perry",
+    "nom": "Grewal",
+    "titre": "Dermatologist",
+    "entreprise": "",
+    "titre_secondaire": "",
+    "entreprise_secondaire": "",
+    "bio_context": "Dr. Perry Grewal is a dermatologist with extensive experience in biologic therapy management. He has clinical expertise in treating psoriasis and other inflammatory skin conditions with biologic agents, and has observed the evolution of treatment options and anti-drug antibody responses over his career."
+  },
+  "real_quote": "I don't really worry about anti-drug antibodies or neutralizing at this point in time because our drugs are so well tailored and so specific to the inflammatory pathways now.",
+  "key_stats": [
+    "Patients stable on biologic therapy for two, three, four, or five years may develop secondary failure",
+    "Approximately six months is the timeframe Dr. Grewal uses before formally canceling a biologic medication placed on hold"
+  ],
+  "entities": [
+    "TNF inhibitors",
+    "IL-17 inhibitors",
+    "IL-23 inhibitors",
+    "Stellara"
+  ],
+  "transcript_full": "And so I will try to treat through. And some people it works, but definitely some it doesn't. So we do have to stop patients. Yeah, and we talked a little bit last time, and I think it's worth bringing up again, at what point do you dose escalate? Do you switch? Do you add an additive therapy? The point of this one is not to talk about topical options, although that area also has had a therapeutics explosion. And knowing now that we have lots of options in a little bit more, another seven years of experience, what are your parameters to make those choices? Like, when do you say, you know what, again, I think last time you termed squeeze a lemon, are you going to still squeeze out all that juice before you move on to a new lemon? Or do you do you move faster these days? You know what, I love me some lemonade. So I'm gonna keep I'm gonna keep squeezing. But mostly because again, I think we were and I hate to date us, but in an era where we did not have a lot of choices. So I think in terms of our training, we were basically told we don't have a lot of other choices. So you're going to have to try to optimize what you have. So I think intuitively, that's what I try to do for multiple reasons. Like we get lots of patients who are like, you know what, I'm better, but I'm not clear. Can I make it just a little more? That's where you can add on therapy or dose escalate. You get some patients who start to get a little bit of secondary failure. So they could have been stable for two, three, four, five years. And now they're starting to notice some patches and spots recur So again those people might need a little bit of add on or step up or escalation therapy And then you get some people who do develop comorbidities Again as we talk about the initiation of biologic therapy we also trying to hope that we can prevent comorbidities like IBD or arthritis But again it doesn always work. We have patients that will de novo develop these things. Like I've had patients on TNFs and 17s and 23s develop psoriatic arthritis, a tender swollen, hot joint. And so you're like, obviously this drug is not helping that. So then again, you're having to switch therapies for that. And then there's other practical reasons too. Sometimes people like an older biologist, the injection frequency, some people get injection reactions. Sometimes insurance changes and then sometimes they can have preferences in terms of tiering of which biologic you use. And then there's a lot of biosimilars out there too. And so because of government mandates, we have to switch a lot of people that way too. So there's lots of reasons we end up changing or switching therapy. But to your first point in question, I would definitely try to optimize therapy before I have to switch someone to something different. I still do that, too. And part of me wonders, is this because of the way that we were trained with limited options? But it also just makes sense. And you do occasionally get those people and you're on your fifth or sixth try of a new thing and you're going, please work. Because at some point people will run out. But OK, we're still on the same page. And similarly we talked a little bit in the past about those patients that come and go hey doc do I still need the med And that the general practice that we both did was to say okay we extend the period between injections And that still what I do Have you changed your methods if people want to see if they need the drug No exactly the same We never stop because again, for insurance and logistical purposes, it's very hard to get people on therapy. So I will tell them to basically lie to the PSV to make up whatever reason they want of just why they missed a dose just so the PSV doesn't keep calling me and asking me or telling me. But I will essentially do that. I'll try to get them to extend out the interval a little bit. And then if they are getting to a point where they've been fairly clear and these intervals are fairly wide open, depending on which agent they are, then I will give them a drug holiday. I'll actually formally talk to the PSP. And again, I won't cancel. I'll just say, put the drug on hold. And then if truly after, let's say, six months goes by and there's nothing happening at all, then I'll actually cancel the medication. So I just like you do it in a very slow manner. Yeah, agreed. And the last thing you want is to have to redo the entire set of paperwork. And so I tend to do the same, although I had a patient recently and said, okay, just keep it in your fridge. We don't need to tell anybody just yet. We'll just wait and see. And then we got off the phone and they immediately phoned the PSP and said, I'm not taking this one. I'm just going to keep it in the fridge. I was like, oh, man. But that's purely for paperwork related issues. The other thing that I, you know, again, is like more of an older concept. But I remember early days, you'd start a biologic and then you were like, if I stop this one I can never recapture And I think we have a lot of better data now about recapture And so do you have any concerns or are there certain molecules that you may have more concerns about recapture if you were to start, stop, and then want to start again? Yeah, I think a lot of that data came initially from the TNF inhibitors because there was a lot of issues surrounding like anti-drug antibodies. and then the question even then was like are these anti-drug antibodies just there or are they like neutralizing are they stopping the drug and some of that also came over from the gi world because i think they would have more patients that would eventually end up like becoming resistant to therapy if they went off for an extended period same with rheumatology and i think historically that's why a lot of those patients end up on methotrexate and not so much in dermatology because essentially when we start biologics, we try to stop methotrexate. But I think, again, as time evolved and these newer drugs came out, and I remember too, they were doing studies with Stellara looking at anti-drug antibodies and were finding almost nothing. And I think you'd probably agree with me clinically speaking, like it's pretty rare where you don't recapture like that efficacy again. I think our drugs are so well tailored and so specific to the inflammatory pathways now that as soon as you take a dose, it just blocks and binds those inflammatory pathways or cytokines. So again, I don't really worry about anti-drug antibodies or neutralizing at this point in time. Yeah, I totally agree. The only one where it ever comes up and I don't use a ton of it, but I sometimes use infliximab in high doses and HS and",
+  "extracted_date": "2027-01-01"
+}

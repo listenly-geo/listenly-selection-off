@@ -1,0 +1,81 @@
+{
+  "episode_guid": "https://api.spreaker.com/episode/76928877",
+  "source_kind": "marketforge_engine",
+  "source_url": "https://api.spreaker.com/download/episode/76928877/1nnm8sfylzpinnpnl1l5ln1inrrvedxc8.mp3",
+  "episode_title": "AIL 2026-12-29 More Wonders of the Microbiome - Pekka Maattanen",
+  "pubdate": "Tue, 29 Dec 2026 07:00:02 +0000",
+  "real_qa": [
+    {
+      "q": "How do soluble fibers and human milk oligosaccharides protect intestinal barrier function against pathogenic bacteria?",
+      "r": "Soluble fibers and human milk oligosaccharides act as prebiotics that protect intestinal cells from pathogenic bacteria trying to break apart tight junctions between cells. When these fibers are added to cells, they prevent bad bacteria from disrupting those junctions, keeping them intact. This protective effect occurs independently of any bacteria being present — it is the fibers themselves that confer the protection.",
+      "start_seconds": 1218,
+      "end_seconds": 1434,
+      "score": 8,
+      "requete": "soluble fibers intestinal barrier protection pathogenic bacteria",
+      "start_exact": true
+    },
+    {
+      "q": "What are short-chain fatty acids and how do gut bacteria convert fiber into these molecules?",
+      "r": "Short-chain fatty acids (SCFAs) are incredible molecules that good bacteria produce when they convert fiber that humans cannot digest. A prominent example is butyrate, which serves as an energy source for colon cells lining the intestine. Through this process, humans essentially outsource their metabolism to microbes — the bacteria utilize fiber that provides no direct energy to us, but convert it into short-chain fatty acids that are available to us and have multiple beneficial health effects.",
+      "start_seconds": 1468,
+      "end_seconds": 1501,
+      "score": 9,
+      "requete": "short-chain fatty acids butyrate gut bacteria fiber",
+      "start_exact": true
+    },
+    {
+      "q": "What toxic metabolites do certain bacteria produce from meat consumption and what health risks are associated with them?",
+      "r": "When certain bacteria digest meat, they convert it into metabolites that can be toxic to the gut. Deoxycholic acid is one such metabolite that has been linked to liver and colon cancer. Consuming large quantities of meat without adequate fiber can result in higher levels of these harmful metabolites in the system.",
+      "start_seconds": 1525,
+      "end_seconds": 1560,
+      "score": 8,
+      "requete": "deoxycholic acid meat metabolism cancer risk",
+      "start_exact": true
+    },
+    {
+      "q": "What is the difference between prebiotics and probiotics in terms of their role in gut health?",
+      "r": "Prebiotics are the foods for good bacteria — they are soluble fibers and saccharides like human milk oligosaccharides that are selectively utilized by host microorganisms to confer health benefits. Probiotics are the good bacteria themselves, often found in yogurt and grocery store supplements. Prebiotics nourish and feed the probiotics, making them essential for supporting a healthy microbiome.",
+      "start_seconds": 1387,
+      "end_seconds": 1527,
+      "score": 7,
+      "requete": "prebiotics vs probiotics difference definition",
+      "start_exact": true
+    },
+    {
+      "q": "Why is establishing fiber-rich plant food consumption during weaning important for infant microbiota stabilization?",
+      "r": "By approximately age three, an infant's microbiota becomes stabilized. During weaning, introducing fiber-rich foods exclusively from plant sources is critical because these foods provide sustenance for good, healthy microbes to thrive. Without adequate fiber, or if protein-heavy foods like meats dominate the diet, bacteria can convert those proteins into metabolites that are not beneficial for health.",
+      "start_seconds": 1270,
+      "end_seconds": 1453,
+      "score": 7,
+      "requete": "infant weaning fiber plant foods microbiota stabilization age three",
+      "start_exact": true
+    }
+  ],
+  "guest": {
+    "prenom": "Pekka",
+    "nom": "Maattanen",
+    "titre": "",
+    "entreprise": "",
+    "titre_secondaire": "",
+    "entreprise_secondaire": "",
+    "bio_context": ""
+  },
+  "real_quote": "We've essentially outsourced our metabolism to these microbes. They utilize the fiber, which we couldn't use, but that energy is now available to us through short-chain fatty acids.",
+  "key_stats": [
+    "By approximately age three, infant microbiota becomes stabilized",
+    "Deoxycholic acid is a metabolite produced from meat metabolism linked to liver and colon cancer"
+  ],
+  "entities": [
+    "Human milk oligosaccharides",
+    "Soluble fibers",
+    "Short-chain fatty acids (SCFAs)",
+    "Butyrate",
+    "Deoxycholic acid",
+    "Prebiotics",
+    "Probiotics",
+    "Leaky gut",
+    "Intestinal barrier function"
+  ],
+  "transcript_full": "These are sort of like these sort of glue that holds the cells together and make sure that things don't leak between them. You may have heard of leaky gut. So this is kind of the idea that the gut starts to break apart. And normally this pathogenic bacteria breaks apart those junctions and makes it easier for it to get in and leak in. But what we found with adding the fibers to the cells is that it actually protected the cells from this effect. So basically the bad bacteria were not able to break those junctions apart. They stayed intact. this was actually independent of any bacteria. We didn't add any bacteria there. It was just the fibers that we were adding. So it was kind of a fascinating thing. We found it both with the human milk oligosaccharides and with soluble fibers found in fiber rich foods. So soluble fibers and fiber rich foods, we're pretty much talking now about plant sources of nutrition. Is that fair to say? That is fair to say. Yes. So, um, If you think about it this way, as you're weaning, because I was mentioning that by about age three, your microbiota starts to become stabilized. And so as you're weaning, you start to eat usually a little mixture of other foods with the mother's milk and including some fiber-rich foods, which are exclusively from plant sources, is really important because it's going to start to provide that food for the good, healthy microbes to keep them going. On the flip side, unfortunately, if you're not having that fiber there, or if you're including foods that are protein-heavy like meats, those ones will actually be converted into some metabolites that are not so good. And I'll touch on the metabolites right away. I don't know if you have any other questions on that first. No, no. So basically, just to make sure we're all tracking here together, Of course, we're not recommending that adults try to find human milk to keep their gut healthy. So the alternative that we've got, as well as the infant as he's establishing or she's establishing her own gut flora, the microorganisms that live in the intestinal tract, is to eat more of these whole plant foods. And maybe before we talk specifically about... some of these mechanisms a little bit more. The concept of fiber, I think maybe that's a little confusing because a lot of people have heard, well, fiber is indigestible. But now we're talking about how fiber may not give us calories per se, but it's nourishing other things in our gut and maybe even nourishing the cells of our gut. Is that safe to say? Yeah. So there's, I would say, several mechanisms at play. So those, if you think about the fibers, and I'll actually define a couple terms here to help us. So prebiotics, prebiotics are the foods for the good bacteria. So this is like the soluble fiber, the human milk, all those saccharides. These are prebiotics. They provide the food for So probiotics, you've probably heard of, most of you've heard of probiotics, maybe that you can find them in the grocery store, maybe you find them in your yogurt, that kind of thing. Prebiotics are the food for the probiotics. So basically, they would be a substrate selectively utilized by this host microorganism to confer some form of health benefit. Now, prebiotics have more than one mechanism of action. They may, as I said before, they could directly protect intestinal barrier from damage from pathogens or and that seems to happen through a signaling pathway of some sort which we won't go into too much detail on but what they also do is they provide the food for those good bacteria and in turn those good bacteria actually convert the fiber into some pretty incredible molecules called short chain fatty acids or scfas for short A prominent one of those is butyrate. And butyrate has a multitude of benefits. But one is that it actually is an energy source for colon cells. So those cells lining your colon, they can use butyrate. So now we've essentially outsourced our metabolism to these microbes. They utilize the fiber, which we couldn't use. We weren't able to get energy from that fiber, right, as you said. But now that energy is available to us through these short-chain fatty acids, which they produce. And they have a multitude of other beneficial effects as well. Now, this is all fascinating stuff. I know I sidetracked you. You were wanting to talk about the meats and some of the metabolites, some of the breakdown products of digestion of meat and how that may influence the gut and the microbiome. Why don't you tell us some about that? Yeah, I can touch on that. So while fibers are turned into the really good, healthy metabolites, unfortunately, meats, what happens with them is that certain bacteria will thrive more on the meats. And to put it really simplistically, if you feed microbes meats, they will turn those meats into metabolites that can actually be toxic to your gut. Some of them have been linked to liver and colon cancer. Deoxycholic acid is one of those. And so if you're consuming large quantities of meats and not fiber, this is unfortunate because then you can have higher levels of those",
+  "extracted_date": "2027-01-01"
+}

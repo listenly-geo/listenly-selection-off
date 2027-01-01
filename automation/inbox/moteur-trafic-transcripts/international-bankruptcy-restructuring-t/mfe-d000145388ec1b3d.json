@@ -1,0 +1,77 @@
+{
+  "episode_guid": "https://justcast.com/shows/51361/audioposts/830159",
+  "source_kind": "marketforge_engine",
+  "source_url": "https://backend-api.justcast.com/public_feeds/center-of-main-interests-international-bankruptcy-and-restructuring-podcast-including-crypto/episodes/830159.mp3",
+  "episode_title": "Listen to the first Brightspeed bankruptcy court hearing audio recording (hearing held December 15, 2026 in the bankruptcy case filed in Houston as In re Connect Holding II LLC) - Part 1",
+  "pubdate": "Mon, 21 Dec 2026 13:55:41 +0000",
+  "real_qa": [
+    {
+      "q": "What was the total separation cost for Brightspeed from Lumen over the last two years?",
+      "r": "The separation from Lumen over the last two years cost approximately $300 million. Over the last 12 months alone, separation costs were approximately $190 million. The separation was complex because Lumen systems were highly integrated, and Brightspeed was required to stand up an entire new company with extensive network intertwining and separation efforts.",
+      "start_seconds": 1264,
+      "end_seconds": 1384,
+      "score": 9,
+      "requete": "Brightspeed Lumen separation cost",
+      "start_exact": true
+    },
+    {
+      "q": "How many fiber passings did Brightspeed achieve and how many fiber subscribers does it have?",
+      "r": "Brightspeed reached 3.4 million fiber passings in approximately a four-year period, achieving this about a year ahead of schedule. The company has 2.9 million fiber opportunities open for sale, and 581,000 consumer and small business subscribers on fiber. Additionally, fiber miles built increased from 75,000 to 170,000.",
+      "start_seconds": 1377,
+      "end_seconds": 1426,
+      "score": 9,
+      "requete": "Brightspeed fiber passings subscribers numbers",
+      "start_exact": true
+    },
+    {
+      "q": "What is the organizational structure of Brightspeed entities in the bankruptcy filing?",
+      "r": "Connect Holding II LLC is the primary borrower where first through fourth out debt and notes were issued. Connect Holding LLC, above that entity, issued a guarantee for credit agreement debt but not first out notes. Embark LLC issued approximately $1 billion of Embark notes and issued an unsecured guarantee for secured debt. Brightspeed of Eastern North Carolina, a subsidiary of Embark LLC, issued a limited unsecured guarantee with no secured debt as of the petition date.",
+      "start_seconds": 1129,
+      "end_seconds": 1242,
+      "score": 8,
+      "requete": "Brightspeed bankruptcy capital structure entities",
+      "start_exact": true
+    },
+    {
+      "q": "What were the main operational challenges that contributed to Brightspeed's bankruptcy filing?",
+      "r": "Multiple headwinds impacted Brightspeed: legacy copper attrition where customers moved faster than expected to competitors using satellite, cable, or wireless services; rising interest rates on floating-rate debt instruments increasing debt service; inflationary prices on labor, materials, and equipment; slower-than-projected network build; and policy changes affecting grant programs like the BEAD program for underdeveloped areas.",
+      "start_seconds": 1301,
+      "end_seconds": 1358,
+      "score": 8,
+      "requete": "Brightspeed bankruptcy causes copper attrition",
+      "start_exact": true
+    }
+  ],
+  "guest": {
+    "prenom": "",
+    "nom": "",
+    "titre": "",
+    "entreprise": "",
+    "titre_secondaire": "",
+    "entreprise_secondaire": "",
+    "bio_context": ""
+  },
+  "real_quote": "Brightspeed was really required to stand up an entire new company and just the intertwining of the networks and separating it has been very extensive.",
+  "key_stats": [
+    "Separation from Lumen cost approximately $300 million over the last two years",
+    "Separation cost approximately $190 million over the last 12 months",
+    "3.4 million fiber passings achieved in approximately four years, about one year ahead of schedule",
+    "2.9 million fiber opportunities open for sale",
+    "581,000 consumer and small business subscribers on fiber",
+    "Fiber miles built increased from 75,000 to 170,000",
+    "Approximately $1 billion of Embark notes issued"
+  ],
+  "entities": [
+    "Brightspeed",
+    "Connect Holding II LLC",
+    "Connect Holding LLC",
+    "Connect Parent Corporation",
+    "Embark LLC",
+    "Brightspeed of Eastern North Carolina",
+    "Lumen",
+    "BEAD program",
+    "Houston bankruptcy court"
+  ],
+  "transcript_full": "on the debt service that has led us here in part. I do want to cover the organizational structure because it also is a little bit different. The top three boxes here, those entities are not obligated on the funded debt. They are true holding companies, but there are different obligations at those holding companies, and there are tax attributes that run through the system that we believe will hopefully benefit the stakeholders at the end of the day, but there are different series of stock at Connect Parent Corporation as well as warrants. And then as you move your way down the capital structure and you get to Connect Holding 2 LLC, that's our primary borrower box. That's where our first through fourth out bet and our notes were issued. The entity above that, Connect Holding LLC, has issued a guarantee for the benefit of the credit agreement debt, but not the first out notes. Moving down on the picture, on the left-hand side, the subsidiary guarantors have all issued secured guarantees for the benefit of the secured debt, the first through fourth out credit agreement debt, as well as the first out notes. Embark LLC that where our possibly 1 billion of Embark notes were issued That entity has also issued an unsecured guarantee for the benefit of our secured debt The interesting situation is our entity next to that Bright Speed of Eastern North Carolina technically a subsidiary of Embark LLC. That entity has issued a limited unsecured guarantee for the benefit of our secured debt. The Embark notes are not at that box. So that entity has no secure debt as of the petition date. And then off to the side, we have a number of SPVs that were established as part of the company's pre-petition efforts to raise a securization facility in order to obtain additional liquidity in the hopes that we would not be here today. Because of the number of headwinds impacting the company and just the amount of debt that we had, We were unsuccessful in those efforts, but those entities were established to the extent that we were able to implement that securitization facility. Quick question. Pursuant to the DIP, both Embark and Brightspeed, E&C will pledge their assets in support of the DIP, correct? That is correct, Your Honor. Okay. There are obviously intercompany provisions as well in the cash management system, as you typically see, in order to ensure that if value is moving across there is administrative expense protection But all of the entities will be jointly and certainly liable on the DIP facility Okay Just briefly on the separation from Lumen, over the last 12 months, that separation has cost approximately $190 million, and it's approximately $300 million over the last two years alone. it's been a complex separation Lumen systems were highly integrated and Brightspeed was really required to stand up an entire new company and just the intertwining of the networks and separating it has been very extensive and those items continue and there were other challenges that impacted the company faster legacy copper attrition people moving off of copper to competitors whether it be satellite-based or cable or wireless-type services, happened at a greater speed than we had hoped. The bills cost inflationary prices on labor, materials, and equipment, and there's a slower build than we had projected. We also face rising interest rates. As I noted earlier, a number of our debt instruments are floating rates. So almost right at the outset, interest rates went up, creating greater debt service than we had anticipated. We also dealt with several policy changes in connection with that grant program including a program called Bede which assists with the underdeveloped areas or the underserved areas where the company footprint is And then just overall resulting liquidity constraints. But we have been successful, Your Honor, in the build-out. On the next slide, we run through just a summary of where we were at the time of the carve-out to where we are now with respect to the fiber build, and the numbers are significant. We've gotten to 3.4 million fiber passings in approximately a four-year period, which is about a year ahead of schedule to pass the 3 million mark. We have fiber open for sale, which means people can sign up with our fiber. 2.9 million opportunities there. are subscribers, as I mentioned earlier, I believe 581,000 consumer and small business subscribers on fiber, and the miles of fiber built from 75,000 to 170,000. So the build has continued. We are ahead of schedule. It has been more extensive than we would have hoped. It has taken aspects of the build. It has taken longer than we would hope, even though we built faster than the five-year projection period. Some of the other events that we have faced in light of the headwinds were efforts to see what other types of alternatives may have been out there for the company. We have spent time looking",
+  "extracted_date": "2027-01-01"
+}

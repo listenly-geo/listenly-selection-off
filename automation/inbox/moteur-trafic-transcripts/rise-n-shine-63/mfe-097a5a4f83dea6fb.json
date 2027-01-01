@@ -1,0 +1,87 @@
+{
+  "episode_guid": "72426448-5676-4d01-97d9-b247ea20ed52",
+  "source_kind": "marketforge_engine",
+  "source_url": "https://anchor.fm/s/ff1ed2b4/podcast/play/132341998/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-27%2F05bbe776-3144-cc50-c454-ad13ce4df13e.m4a",
+  "episode_title": "SIGNALS -Technology Meets Capital Dec 20-27, 2026",
+  "pubdate": "Sun, 27 Dec 2026 11:02:55 GMT",
+  "real_qa": [
+    {
+      "q": "How does Pigment's planning layer function differently from SAP's system of record?",
+      "r": "SAP holds the operating data and historical records—what was sold, spent, and stored—but it is a passive system. Pigment built the planning layer that sits at the intersection where finance, sales, hiring, and supply chain decisions meet, acting as the central nervous system that looks forward by taking historical data and forecasting what will happen next quarter.",
+      "start_seconds": 480,
+      "end_seconds": 588,
+      "score": 7,
+      "requete": "Pigment planning layer SAP difference",
+      "start_exact": true
+    },
+    {
+      "q": "What is Humanoid's timeline and scale target for deploying wheeled robots at Scheffler?",
+      "r": "Humanoid is starting trials for wheeled industrial robots at two Scheffler plants in Germany in January, with a mechanical goal of reliable running for 16 hours a day over three to six months. By 2032, Humanoid is aiming for 1,000 to 2,000 robots deployed across the Scheffler organization.",
+      "start_seconds": 597,
+      "end_seconds": 777,
+      "score": 9,
+      "requete": "Humanoid Scheffler robots 2032 deployment",
+      "start_exact": true
+    },
+    {
+      "q": "Why does Humanoid choose wheeled robots over bipedal walking robots for factory environments?",
+      "r": "Most factory customers do not need legs because the controlled environment of a modern factory floor is flat, predictable, and mapped. Walking robots solve a balance problem that does not actually exist in a warehouse; legs introduce a dozen new points of mechanical failure and drain battery power just to stay upright. Wheels are vastly more energy efficient and mechanically stable for moving heavy loads across a flat concrete floor.",
+      "start_seconds": 625,
+      "end_seconds": 840,
+      "score": 8,
+      "requete": "wheeled robots vs bipedal factory floors",
+      "start_exact": true
+    },
+    {
+      "q": "What percentage of German tech startups believe humanoids will reshape the economy, and what is their concern about capital?",
+      "r": "A BitCom survey of German tech startups found that 64% expect humanoids to reshape the economy as deeply as AI has, but 57% explicitly say there is too little capital in Germany for them to succeed on a global scale.",
+      "start_seconds": 759,
+      "end_seconds": 777,
+      "score": 9,
+      "requete": "BitCom German startups humanoids capital survey",
+      "start_exact": true
+    },
+    {
+      "q": "What funding approach did BioIT Labs use for their Series A, and what product are they developing?",
+      "r": "BioIT Labs announced a 6.7 million euro raise through a SAFE (Simple Agreement for Future Equity) as part of their Series A, allowing investors to hand over cash today in exchange for shares priced later when the full Series A closes. They build the Adams hand prosthesis, which is currently used daily by about 300 people, and use a single motor to drive four fingers through mechanical linkage instead of separate motors in every joint.",
+      "start_seconds": 785,
+      "end_seconds": 840,
+      "score": 8,
+      "requete": "BioIT Labs Adams hand prosthesis SAFE funding",
+      "start_exact": true
+    }
+  ],
+  "guest": {
+    "prenom": "",
+    "nom": "",
+    "titre": "",
+    "entreprise": "",
+    "titre_secondaire": "",
+    "entreprise_secondaire": "",
+    "bio_context": ""
+  },
+  "real_quote": "Enterprise software is fundamentally shifting from a system of record to a system of active decision-making.",
+  "key_stats": [
+    "European robotics funding: $3 billion in first eight months of 2026, lagging significantly behind United States and China",
+    "64% of German tech startups surveyed expect humanoids to reshape the economy as deeply as AI has",
+    "57% of German tech startups explicitly say there is too little capital in Germany for them to succeed on a global scale",
+    "Humanoid trial target: 16 hours per day robot operation over three to six months at Scheffler",
+    "Humanoid deployment goal by 2032: 1,000 to 2,000 robots across Scheffler organization",
+    "BioIT Labs Series A funding: 6.7 million euros raised through SAFE",
+    "Adams hand prosthesis current users: approximately 300 people using it daily"
+  ],
+  "entities": [
+    "SAP",
+    "Pigment",
+    "Humanoid",
+    "Scheffler",
+    "BioIT Labs",
+    "Adams hand prosthesis",
+    "SAFE (Simple Agreement for Future Equity)",
+    "BitCom",
+    "Rise N Shine",
+    "Germany"
+  ],
+  "transcript_full": "the historical record keeper for a company. The system of record. Yeah, it holds the data on what was sold, what was spent, what's sitting in a warehouse, but it's a passive system. It's like looking in the rear view mirror of a car. That is a highly accurate way to frame it. SAP holds the operating data, but data storage on its own doesn't make decisions. No. The planning layer, which is what Pigment built, sits at the exact intersection where finance, sales, hiring, and supply chain decisions all meet. It's the central nervous system that tries to look forward, taking that historical data and forecasting what will happen next quarter. Now imagine putting an active AI agent next to Pigment's forecasting software, all fueled by SAP's underlying data. It changes the software from a dashboard into an autopilot. Yes. Like if a forecast shows a supply chain shortage in three weeks, a traditional system just highlights a cell in red on a spreadsheet, right? And it just waits for a human to notice it. Which is inefficient. Super inefficient. But an AI-enabled planning system can see the shortage, generate a purchase order for a new supplier, and route it to a manager for a single-click approval. And that mechanical transition is exactly why SAP is moving on this. Enterprise software is fundamentally shifting from a system of record to a system of active decision-making. It's a huge pivot. Yeah. If an AI model is going to make accurate decisions for a manufacturing giant, it needs seamless access to the planning layer. SAP wants to own that intersection entirely rather than letting a third startup act as the bridge between their data and the new AI models That makes total sense Before we transition from digital software to physical hardware, make sure to visit the blog at riseandshine63.blogspot.com. So we've just discussed how AI agents are taking over the theoretical planning in the digital boardroom. But, you know, for a manufacturing giant, a plan on a screen isn't enough. Right. It has to do something physical. Exactly. That intelligence has to eventually touch the physical world, which explains a very distinct push in Europe to get these digital brains into physical robots on the factory floor. Yes, robotics. So London-based Humanoid is starting trials for their wheeled industrial robots at two Scheffler plants in Germany this coming January. Wheeled robots, right? Yeah. The mechanical goal they have set is reliable running for 16 hours a day over three to six months. By 2032, they are aiming for 1,000 to 2,000 robots deployed across the Scheffler organization. And the design choice here is highly pragmatic. Notice that these are wheeled robots, not the bipedal walking robots that get so much attention online. Right. Everyone loves a walking robot video. Oh, sure, they look cool. But Humanoid's product chief pointed out a very basic reality. Most factory customers simply do not need legs. The controlled environment of a modern factory floor is flat, predictable, and mapped. Right A walking robot is solving a balance problem that doesn actually exist in a warehouse Legs introduce a dozen new points of mechanical failure and they drain battery power just to stay upright Exactly Wheels are vastly more energy efficient and mechanically stable for moving heavy loads across a flat concrete floor There also a unique structural dynamic to this specific trial with Scheffler, because Scheffler is not just the customer testing the robots. Oh. They are also the supplier of the joint actuators being used inside the robots. Oh, wow. Which changes the nature of the development cycle completely. Totally. On one hand, being the supplier of the crucial joint components means that when a robot breaks down on the line at 2 a.m., the feedback loop is incredibly short. Very short. The engineers building the robot and the engineers building the actuator work for the same overall partnership. They can speed up fixes and iterate on the hardware design almost instantly. Right. But that integration comes with a trade-off. Because they are the supplier, this is not a fully arm's length independent test. Oh, I see what you mean. Yeah. When a company tests a product using its own components, there is a natural incentive to make the trial succeed. For external buyers watching this pilot, they'll have to weigh the impressive iteration speed against the lack of pure objectivity. That's a really good point. And they are trying to iterate in a very tough funding environment. Very tough. European robotics funding was sitting at about $3 billion in the first eight months of 2026. That lags significantly behind the U at billion and China at billion And that funding gap isn just a number in a spreadsheet You know it a palpable constraint for founders trying to scale manufacturing Real consequences Yeah A recent BitCom survey of German tech startups highlighted this tension perfectly 64% of those surveyed expect humanoids to reshape the economy as deeply as AI has. So they see the potential. The demand and the vision are there. But 57% explicitly say there is too little capital in Germany for them to succeed on a global scale. That's tough. And that environment requires European founders to be incredibly efficient with their engineering. Like take Italy's bio-IT labs as an example of this constraint-driving innovation. Right. They just announced a 6.7 million euro raise. And to clarify the mechanics of how that was done, it was raised through a safe as part of their Series A. A simple agreement for future equity. Yeah, a safe. It basically means investors hand over cash today to keep the company moving in exchange for shares that will be officially priced and issued later when the full Series A closes. It's a bridge of capital. Exactly. And what they are building with that capital is highly relevant to this factory floor discussion. BioIT Labs builds the Adams hand prosthesis, which is currently used daily by about 300 people. A prosthetic hand. Yes. And this is the part of the research that really stood out to me. The mechanical design of this prosthetic hand is brilliant. It uses a single motor to drive four fingers. Just one motor? Just one. Instead of having a heavy separate motor in every single joint, it uses a mechanical linkage...",
+  "extracted_date": "2027-01-01"
+}

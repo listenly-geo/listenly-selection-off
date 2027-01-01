@@ -1,0 +1,93 @@
+{
+  "episode_guid": "d91e64cb-473c-4b37-9aa6-943c160bcfd6",
+  "source_kind": "marketforge_engine",
+  "source_url": "https://api.riverside.com/hosting-analytics/media/037aad7f575db04688ac591e642cbbc4c1a2186932897ab9ab3a023bc1d9fa20/eyJlcGlzb2RlSWQiOiJkOTFlNjRjYi00NzNjLTRiMzctOWFhNi05NDNjMTYwYmNmZDYiLCJwb2RjYXN0SWQiOiI1Yzg1NmU1Ny01MmQ1LTQyMzAtYWY4MC0xNjFlOTEyMDQzOTUiLCJhY2NvdW50SWQiOiI2MTU1NTdlNWJhMTg3YjAwMGJhM2RkYjciLCJwYXRoIjoibWVkaWEvY2xpcHMvNmIyNTQ4YTUwYzg0ZWIyMTFiOTk5NWMzL2Zsb3dsYWItMjAyNi0xMi0xOF9fMTQtNTItMjIubXAzIn0=.mp3",
+  "episode_title": "🎙️Theranos 2.0: Bozonomics Is Shipping to Europe - The North Atlantic Power Lunch Briefing.mp4",
+  "pubdate": "Fri, 18 Dec 2026 14:52:21 GMT",
+  "real_qa": [
+    {
+      "q": "What percentage of US companies were classified as zombie firms as of January 1, 2025?",
+      "r": "According to official US statistics, 45% of US companies were classed as zombies as at 1 January 2025, according to the author's book one on Bozonomics. These statistics have since been suspended by President Trump, as the BLS was suspended for reporting certain data.",
+      "start_seconds": 728,
+      "end_seconds": 839,
+      "score": 9,
+      "requete": "zombie firms US companies 45 percent 2025",
+      "start_exact": true
+    },
+    {
+      "q": "What is the definition of zombie firm economics and how do these firms operate?",
+      "r": "Zombie firm economics refers to firms that have been held up or propped up by cheap credit rather than actual fundamentals and have over time become dependents in the system, often relying on handouts from government to stay afloat. These handouts and funds often come from taxpayer revenue, which then goes towards servicing bad debt or poor debt, rather than providing funding and support to smart, innovative players.",
+      "start_seconds": 668,
+      "end_seconds": 839,
+      "score": 8,
+      "requete": "zombie firm economics definition cheap credit",
+      "start_exact": true
+    },
+    {
+      "q": "What are the three core components of the Bozonomics model according to the author?",
+      "r": "The actual Bozonomics model is built on the P.T. Barnum circus of false value, forced scarcity, and every dirty, rotten trick in the book. False value is when valuation runs miles ahead of the product and unit economics; forced scarcity is when investors get in before a round closes to create hype that bumps up valuations; and the Cantillon effect is when new money reaches those closest to its source first, typically bankers, bureaucrats, and their tenderpreneur friends.",
+      "start_seconds": 639,
+      "end_seconds": 788,
+      "score": 9,
+      "requete": "Bozonomics model false value forced scarcity",
+      "start_exact": true
+    },
+    {
+      "q": "What percentage of UK publicly listed companies were classified as zombie firms as of January 1, 2025?",
+      "r": "As at 1 January 2025, 25% of the UK publicly listed companies were classed as zombies. Thames Water is cited as an example where dividends and profits were paid to shareholders whilst the business model was hemorrhaging value and creating environmental decay, with water systems losing up to 30% of the water in the UK.",
+      "start_seconds": 757,
+      "end_seconds": 839,
+      "score": 9,
+      "requete": "UK zombie firms 25 percent publicly listed 2025",
+      "start_exact": true
+    },
+    {
+      "q": "What happened to Allbirds in March 2026 and how does this relate to the AI wrapper trend?",
+      "r": "Allbirds sold its shoe brand for $39 million in March 2026, then rebranded the shell as Newbird AI, and again as Smartbird after that. This exemplifies how zombie firms are rebranding with what the author calls the AI wrapper, using AI as a mask to create false value and market appeal.",
+      "start_seconds": 501,
+      "end_seconds": 679,
+      "score": 8,
+      "requete": "Allbirds March 2026 39 million Newbird AI Smartbird",
+      "start_exact": true
+    }
+  ],
+  "guest": {
+    "prenom": "",
+    "nom": "",
+    "titre": "",
+    "entreprise": "",
+    "titre_secondaire": "",
+    "entreprise_secondaire": "",
+    "bio_context": ""
+  },
+  "real_quote": "The actual bozonomics model is built on the P.T. Barnum circus of false value, forced scarcity, and every dirty, rotten trick in the book.",
+  "key_stats": [
+    "WeWork valued at $47 billion in 2019 after SoftBank poured in $10 billion",
+    "FTX valued at $32 billion before it imploded in November 2022",
+    "Allbirds sold its shoe brand for $39 million in March 2026",
+    "45% of US companies classified as zombies as of January 1, 2025",
+    "25% of UK publicly listed companies classified as zombies as of January 1, 2025",
+    "Thames Water water systems losing up to 30% of water in the UK"
+  ],
+  "entities": [
+    "Theranos",
+    "Bozonomics",
+    "WeWork",
+    "SoftBank",
+    "FTX",
+    "Tesla",
+    "SolarCity",
+    "Airbnb",
+    "Allbirds",
+    "Newbird AI",
+    "Smartbird",
+    "P.T. Barnum",
+    "Thames Water",
+    "Hammersmith Bridge",
+    "BLS (Bureau of Labor Statistics)",
+    "PESTLE analysis",
+    "Cantillon effect"
+  ],
+  "transcript_full": "Thanos is one dish of the Bozonomics platter of the P.T. Barnum model. WeWork valued at $47 billion in 2019 after SoftBank poured in $10 billion. FTX valued at $32 billion before it imploded in November 2022. Tesla, SolarCity, Airbnb. The Ellison wrapper masking the zombies. Allbirds sold its shoe brand for $39 million in March 2026, then rebranded the shell as Newbird AI, and again as Smartbird after that. All of this costs money, folks. Zombies are rebranding with what we call the AI wrapper. Counting on at quantum speed. As I write in book one of Bozonomics, The actual bosonomics model is built on the P.T. Barnum circus of false value, forced scarcity, and every dirty, rotten trick in the book. This makes it very hard for others to compete. It is not helpful for any venture builder, entrepreneur, investor, or capitalist to be going out and attacking the competition. That's not what we set out to do every day. But over the last 10 years, we seen mega shocks engineered shocks that are creating dis and entropy in our markets And if we do not call these out we will be remiss in providing the full PESTLE analysis and what we used to call the SOC and FAM framework, which is what every CEO and their C-suite in the Fortune 20 and especially the Fortune 100 up to Fortune 500 wants to see a framework that looks at the strategic issues in our market, the socioeconomic and sociopolitical context of our markets, where PESL looks at politics. We need to now look at geopolitics and the asymmetric power that is leading to dis-ease and some of these bozonomics models. and they have now, this contagion rather, has now blown in from the West, from the left, from the US, through the UK and has gone on to affect markets like Europe and as far down as South Africa, Australia, New Zealand and beyond. False value is when the valuation runs miles ahead of the product and the unit economics where there's no proof of this, the pudding, as it were. Forced scarcity is when we get in now before the round closes and create the hype that bumps up the valuations The Cantillon effect is when new money reaches those closest to its source first typically the bankers, bureaucrats, and their tenderpreneur friends. By zombie firm economics, we mean the firms that have been held up or propped up by cheap credit rather than actual fundamentals and have over time become dependents in our system, often relying on handouts from government to stay afloat. These handouts and these funds are often also from taxpayer funds and taxpayer revenue, which then goes towards servicing what we call bad debt or poor debt or zombies, rather than providing oxygen and air cover, which is oxygen is funding and air cover is support, to smart, innovative players looking to come in and serve our markets by solving for needs and wants, as opposed to vanity projects that serve very few. In the case of zombie firm economics, as at 1 January 2025, I wrote in book one that 45% of US companies were classed as zombies according to official US stats, which have since then been suspended by President Trump The BLS was suspended in that year for reporting certain data that he didn like In the UK the same situation exists where the statisticians have been captured but as at 1 January 2025, 25% of the UK publicly listed companies were classed as zombies. The likes of Thames Water, where dividends and profits were paid to shareholders, whilst the actual business model was hemorrhaging actual value and creating entrepreneurial, sorry, environmental decay in runoffs from poorly maintained pipes and water systems that were losing up to 30% of the water in the UK. And that's on top of the sewage and the dumping that happens in the likes of the Thames, where we used to live on Castle now at Hammersmith Bridge. We were a few hundred meters away from Hammersmith Bridge and spent a lot of time in the Thames, literally in the Thames. over COVID we saw a lot of these polluters dumping wet wipes and all sorts of foreign bodies into the Thames. The accountability is not there. So coming back to zombie firms, 45% of the US companies are zombies as at 1 January 2025. Okay.",
+  "extracted_date": "2027-01-01"
+}

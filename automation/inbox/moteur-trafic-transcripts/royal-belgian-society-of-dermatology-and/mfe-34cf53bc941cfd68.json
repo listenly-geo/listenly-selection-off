@@ -1,0 +1,83 @@
+{
+  "episode_guid": "60b2ed3b-9003-4bfd-ba3e-69b139329e20",
+  "source_kind": "marketforge_engine",
+  "source_url": "https://traffic.libsyn.com/secure/belgiandermatology/Tom_Hillary__Reinhart_Speeckaert_-_Veiligheidsprofiel_van_Biologics.mp3?dest-id=2902964",
+  "episode_title": "Biologics safety profile by prof. Tom Hillary and prof. Reinhart Speeckaert (NL)",
+  "pubdate": "Thu, 15 Oct 2026 04:00:00 +0000",
+  "real_qa": [
+    {
+      "q": "Are vaccines safe for patients receiving biological treatments?",
+      "r": "All vaccines are safe unless given at the wrong moment. Non-live vaccines such as pneumococcal and COVID can be given at all times. For live vaccines like yellow fever, it is best to administer them before starting biologicals, with a two to four week waiting period between vaccination and starting biologicals.",
+      "start_seconds": 463,
+      "end_seconds": 617,
+      "score": 7,
+      "requete": "vaccines safe biological treatment patients",
+      "start_exact": true
+    },
+    {
+      "q": "What are the key contraindications for TNF inhibitors in specific patient populations?",
+      "r": "TNF inhibitors require absolute caution in patients with tuberculosis, necessitating screening before treatment. Additionally, TNF inhibitors are contraindicated in patients with heart failure, as there is a risk of worsening the condition.",
+      "start_seconds": 694,
+      "end_seconds": 720,
+      "score": 7,
+      "requete": "TNF inhibitors contraindications tuberculosis heart failure",
+      "start_exact": true
+    },
+    {
+      "q": "Are biological treatments safe during pregnancy and breastfeeding?",
+      "r": "Biologicals have no risk during the end of pregnancy. Certolizumab is a biological that does not cross the placenta. For breastfeeding, biologicals are also not a problem.",
+      "start_seconds": 744,
+      "end_seconds": 780,
+      "score": 6,
+      "requete": "biologics pregnancy breastfeeding safety",
+      "start_exact": true
+    },
+    {
+      "q": "What safety considerations apply to biological treatments in elderly patients?",
+      "r": "In elderly patients, you have to look carefully for heart failure, which is a specific concern only for TNF inhibitors. Giving anti-TNF therapy to patients with heart failure is a contraindication due to the risk of worsening heart failure.",
+      "start_seconds": 694,
+      "end_seconds": 720,
+      "score": 6,
+      "requete": "biologics elderly patients heart failure",
+      "start_exact": true
+    },
+    {
+      "q": "How should vaccination timing be managed for patients on biological immunosuppression?",
+      "r": "Live vaccines require a two to four week waiting period between vaccination and starting biologicals. The literature supports a range between two and four weeks, though some infectious disease specialists recommend four weeks. Non-live vaccines can generally be administered without delay.",
+      "start_seconds": 563,
+      "end_seconds": 774,
+      "score": 7,
+      "requete": "live vaccine timing biological treatment immunosuppression",
+      "start_exact": true
+    }
+  ],
+  "guest": {
+    "prenom": "Reinhart",
+    "nom": "Speeckaert",
+    "titre": "Professor",
+    "entreprise": "Royal Belgian Society of Dermatology and Venereology",
+    "titre_secondaire": "",
+    "entreprise_secondaire": "",
+    "bio_context": "Professor Reinhart Speeckaert is a speaker on biologics safety profile in dermatology and venereology, discussing clinical applications and contraindications in patient care."
+  },
+  "real_quote": "Biologicals have a very good safety profile and not specifically unique conditions for different patient groups.",
+  "key_stats": [
+    "Two to four week waiting period between live vaccination and starting biological therapy (literature range)",
+    "PCV20 or PCV21 vaccine recommended for pneumococcal protection in biological patients",
+    "Certolizumab does not cross the placenta during pregnancy"
+  ],
+  "entities": [
+    "TNF inhibitor",
+    "Certolizumab",
+    "PCV20 vaccine",
+    "PCV21 vaccine",
+    "COVID vaccine",
+    "Yellow fever vaccine",
+    "Measles vaccine",
+    "Zoster vaccine",
+    "Tuberculosis screening",
+    "Biological therapy"
+  ],
+  "transcript_full": "For a type of cancer, cancer that is given to immunotherapy, like bilanoom or long-kanker, you have to let more harder than other types of cancer. So, to be able to be able to be individual. Okay. And I'll take the contrast point. I'll say, Reinhard, the key word in what you just said is, it's probably, right? It's probably, right? We have to be very aware of that there are no trials that happen, that specifically the veil of the molecules have been on short or long term. So I'm going to be it all with the case-by-case basis. With enough serious psoriasis or cutaneproblematic, it can and it will probably be even overwogen. But with a clear understanding of the patient, we have no data, no trials, where we can base it. That's all, and that makes it very difficult in the practice. And to answer what's called vaccines, So, how are they safe or safe or safe for patients who have biological screen? Yeah, safe. I would say that all vaccines are safe, unless they are given to the right moment. Not-of-the-life vaccines, such as the most frequent, the pandemic, pneumococca, COVID, can be given to all times. For the pneumococca, we have at this moment a strong recommendation to only one with a PCV20 or PCV21 vaccine to vaccinate them And we go there a bit of a bit of that the course is for the rest of life That is at least the last thing about the HGC More about the not-levende vaccines, specifically for the leadertrexaid and the griep vaccine, is it actually well to be able to give good control patients a short pause in to be able to get one or two before the vaccination, but then one or two after the vaccination, to be able to get one or two after the vaccination. Yes, for the live vaccines, luckily, there are not so many more, but they are best to be done before the start of the biologicals. So, the live vaccines are mainly the Gele Coors, so we need to go to a land where Gele Coors comes from, because otherwise we have two to three half-hour time waiting until it can be done before the vaccine can be done and then two weeks later. That's a long time for biologicals. We have the Gele Coors, others are the same. Mazelen must not be vaccinated. But a Zona vaccine is now also a not-live vaccine, so that makes it us very easy. I have to ask, Renard, you said two weeks after the vaccine. I notice that some or many infectious diseases where I work with the live vaccines will have a lot of trouble and then that we will be able to reach four weeks and also to start to reach the long side. Do you think there are many hard data to base us No there are no hard data that is wrong There is certainly already a course on biologicals but we don think in the literature it true that it a problem I understand the infectiousologists, because they know the biomedicine much better than us, that they go to the four weeks. In the literature you find it between the two and the four weeks. So, who is there right? Okay. Okay. In which patient groups should you be extra careful? I think for example, with patients with comorbidities? Well, the nice thing about Biologics and their mode of action is that they have a very good health profile and actually not specifically to unique unique conditions. With a lot of different things that we have earlier spoken about. As contra would I say that it's possible for patients with comorbidities who also have other medications to get. If you have a biological place on top, then it can be that you will be able to get more infections, or more candidates to get to. Or other things that will be able to get, because it's complex patients. So okay, it's probably not a problem, but look at the context. And then maybe what tuberculosis is concerned, I think for the TNF inhibitor absolutely very careful to be careful. And there is the screening as we are willing to do, absolutely on its place. The role of IL and IL in the whole of the encapsulation process is well less important So you should be careful about it And all the data that we have we also have in the direction That it is less than a bad thing. But we must still attestate, at this moment, that we have done the screening. Absolutely. In the elderly, you have to let for heart failure. And that's only for the TNF inhibitors. where it's a contraindication to give patients a heart failure and anti-TNF, because it's a risk that it's a heart failure to get into a heart failure. Okay, that's clear. And that brings us also to the people who are pregnant, but maybe also, I'll try to look at it more broadly, so people with a swangership or a body of feeding. How are you there? I'm going to take a pro. So... I'm going to be laughing. Can I be the contra? No, no, no. All the time is the contra. No, no, no. Is it okay? Yeah, perfect. This will I leave here in. That's a little bit. Let us maybe do the two phases. The swangership apart. The breastfeeding apart. Yeah, that's a little bit. Okay. So I'm going to be the pro. All right. So biologicals at the end of the swangership have no risk. We have one biological sertolyzumab that doesn't go through the placenta, so it's on a lot of the most, but we see in biologicals there is no risk during the disease. That's a very important point. The second part is that for the breastfeeding, that's also not a problem.",
+  "extracted_date": "2027-01-01"
+}
