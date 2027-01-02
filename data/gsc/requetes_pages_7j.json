@@ -32,14 +32,6 @@
   "position": 68
  },
  {
-  "requete": "l'art de la gestion patrimoniale",
-  "page": "https://listenly.org/podcast-btb/l-art-de-la-gestion-patrimoniale-podcast.html",
-  "clics": 0,
-  "impressions": 2,
-  "ctr": 0,
-  "position": 80.5
- },
- {
   "requete": "taux de conversion",
   "page": "https://listenly.org/",
   "clics": 0,
@@ -48,12 +40,12 @@
   "position": 2
  },
  {
-  "requete": "the colony book",
-  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-is-the-colony-by-annika-norlin-notable",
+  "requete": "b2b tech executive interviews",
+  "page": "https://listenly.org/podcast-btb/leaders-of-b2b-podcast-interviews-on-bus-podcast.html",
   "clics": 0,
-  "impressions": 2,
+  "impressions": 1,
   "ctr": 0,
-  "position": 78.5
+  "position": 85
  },
  {
   "requete": "heardly",
@@ -78,6 +70,22 @@
   "impressions": 1,
   "ctr": 0,
   "position": 73
+ },
+ {
+  "requete": "structured multifamily portfolio financing national apartment investors us",
+  "page": "https://listenly.org/podcast-btb/multifamily-investor-nation-podcast.html",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 100
+ },
+ {
+  "requete": "the colony book",
+  "page": "https://listenly.org/podcast-btb/m/the-daily-podcast/why-is-the-colony-by-annika-norlin-notable",
+  "clics": 0,
+  "impressions": 1,
+  "ctr": 0,
+  "position": 80
  },
  {
   "requete": "wagner custom skis",
